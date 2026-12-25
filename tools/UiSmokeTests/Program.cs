@@ -34,7 +34,7 @@ internal static class Program
         if (args.Contains("--preview-history")) { Application.Run(new HistoryForm(fixture)); return 0; }
         foreach (var size in new[] { new Size(1000, 680), new Size(1180, 760), new Size(1366, 768) })
         {
-            using (var form = new MainForm())
+            using (var form = new MainForm(Path.Combine(root, "MosTrainer", "Exams")))
             {
                 form.Show(); form.MinimumSize = Size.Empty; form.Size = size; Application.DoEvents();
                 Check($"Main {size}: 3 project cards", All(form).Count(c => c.GetType().Name == "ExamTile") == 3);

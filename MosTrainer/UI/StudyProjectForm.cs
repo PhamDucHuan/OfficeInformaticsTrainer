@@ -566,7 +566,7 @@ public sealed partial class StudyProjectForm : Form
         {
             _questionTitle.Text = Current.Title;
             _text.Text = Current.Description + L("\n\nChưa có câu hỏi cho phần này trong bộ đề. Câu hỏi sẽ hiển thị khi được bổ sung.", "\n\nNo questions are available for this section.");
-            if (_contentTabs.TabPages.Contains(_imageTab)) _contentTabs.TabPages.Remove(_imageTab);
+            HideReferenceImages();
             _reference.Text = _combinedExam == null ? Current.SourceReference : $"{_combinedExam.Title} – {Current.Title}";
             _hint.Enabled = _mark.Enabled = _check.Enabled = false;
             SetFeedback("", Theme.Muted, false);
@@ -592,6 +592,13 @@ public sealed partial class StudyProjectForm : Form
             ?.Str("filename");
     }
 
+    private void HideReferenceImages()
+    {
+        if (!_contentTabs.TabPages.Contains(_imageTab)) return;
+        _contentTabs.TabPages.Remove(_imageTab);
+        _images.SetImages(Array.Empty<string>());
+    }
+
     private void ShowQuestion()
     {
         int index = _questions.SelectedIndex;
@@ -605,7 +612,7 @@ public sealed partial class StudyProjectForm : Form
             _images.SetImages(task.Images.Select(path => Path.Combine(Current.Folder, path)));
             if (_combinedExam != null) _contentTabs.SelectedTab = _imageTab;
         }
-        else if (_contentTabs.TabPages.Contains(_imageTab)) _contentTabs.TabPages.Remove(_imageTab);
+        else HideReferenceImages();
         var title = task.TitleFor(EnglishQuestions);
         _questionTitle.Text = _combinedExam == null ? L($"Câu {index + 1}/{Current.Tasks.Count}: {title}", $"Question {index + 1}/{Current.Tasks.Count}: {title}") : Current.Title + L(": yêu cầu đề gốc", ": original requirements");
         _text.Text = task.PromptFor(EnglishQuestions);

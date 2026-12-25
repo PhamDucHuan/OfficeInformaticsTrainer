@@ -24,11 +24,16 @@ internal sealed class ReferenceImageView : UserControl
 
     public void SetImages(IEnumerable<string> files)
     {
-        _files = files.Where(File.Exists).ToArray();
+        var next = files.Where(File.Exists).ToArray();
+        // Hint, mark and grading updates can refresh the same question repeatedly.
+        if (_files.SequenceEqual(next, StringComparer.OrdinalIgnoreCase)) return;
+        _files = next;
         _pages.Items.Clear();
+        var previous = _picture.Image;
+        _picture.Image = null;
+        previous?.Dispose();
         for (int index = 0; index < _files.Length; index++) _pages.Items.Add($"Hình {index + 1}/{_files.Length}");
         if (_files.Length > 0) _pages.SelectedIndex = 0;
-        else { var previous = _picture.Image; _picture.Image = null; previous?.Dispose(); }
     }
 
     private void LoadPage()

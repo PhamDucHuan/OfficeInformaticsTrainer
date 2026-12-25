@@ -1,7 +1,0 @@
-Mở Recycle Bin
-
-Tìm và chọn tập tin hoặc thư mục mà bạn muốn khôi phục.
-
-Nhấp chuột phải vào tập tin/thư mục đó.
-
-Chọn Restore.

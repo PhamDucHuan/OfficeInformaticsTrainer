@@ -82,6 +82,10 @@ with zipfile.ZipFile(ARCHIVE,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=
         archive.write(path,Path(DEST.name)/path.relative_to(DEST))
 with zipfile.ZipFile(ARCHIVE) as archive:
     assert archive.testzip() is None
-summary = {'created':datetime.now().isoformat(timespec='seconds'),'folder':str(DEST),'zip':str(ARCHIVE),'files':len(files),'bytes':ARCHIVE.stat().st_size,'sha256':hashlib.sha256(ARCHIVE.read_bytes()).hexdigest(),'target':'.NET Framework 4.6.1 / AnyCPU','os_tested':'development host only; Windows 8 / 8.1 not directly tested'}
+with ARCHIVE.open('rb') as stream:
+    checksum = hashlib.sha256()
+    for block in iter(lambda: stream.read(1024 * 1024), b''):
+        checksum.update(block)
+summary = {'created':datetime.now().isoformat(timespec='seconds'),'folder':str(DEST),'zip':str(ARCHIVE),'files':len(files),'bytes':ARCHIVE.stat().st_size,'sha256':checksum.hexdigest(),'target':'.NET Framework 4.6.1 / AnyCPU','os_tested':'development host only; Windows 8 / 8.1 not directly tested'}
 (ROOT/'artifacts'/('student-package.json' if options.student_only else 'legacy-package.json')).write_text(json.dumps(summary,ensure_ascii=False,indent=2),encoding='utf-8')
 print(json.dumps(summary,ensure_ascii=False,indent=2))

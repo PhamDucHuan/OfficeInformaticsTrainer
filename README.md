@@ -48,6 +48,17 @@ dotnet publish -c Release -r win-x64 --self-contained true -o ..\publish
 Copy thư mục `publish` sang máy phòng lab rồi chạy `MosTrainer.exe`. Thư mục `Exams` đi kèm.
 Lịch sử điểm được lưu ở `Documents\MOS Trainer\ket-qua.csv`.
 
+### Dung lượng khi phát triển
+
+Hai bản ứng dụng .NET 8 và Legacy vẫn đóng gói đầy đủ `Exams`. Các công cụ trong
+`tools` đọc chung `MosTrainer/Exams` từ thư mục gốc dự án. Khi chạy kiểm thử từ
+thư mục gốc, truyền `.` theo các ví dụ bên dưới. Khi thêm công cụ, hãy truyền
+đường dẫn này cho `ExamLoader` hoặc `MainForm` vì `tools/Directory.Build.props`
+đã tắt sao chép nội dung của dự án tham chiếu vào từng thư mục kiểm thử.
+
+Các thư mục `bin` và `obj` là đầu ra có thể tạo lại bằng `dotnet build`.
+Sau khi dọn chúng, build lại bản Release trước khi chạy `tools/package_legacy.py`.
+
 ### Thi CNTT cơ bản, CNTT nâng cao và MOS
 
 Menu trái có ba mục độc lập **Thi CNTT cơ bản**, **Thi CNTT nâng cao** và **Thi MOS**. Bộ lọc Word,

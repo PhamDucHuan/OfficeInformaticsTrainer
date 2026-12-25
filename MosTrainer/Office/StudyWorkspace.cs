@@ -14,17 +14,20 @@ public static class StudyWorkspace
             exam.ProgramKey == ExamPrograms.Mos ? "Bai-luyen-" + exam.OfficeVersionKey : exam.ProgramKey == ExamPrograms.Basic ? "Bai-luyen-CNTT-co-ban" : "Bai-luyen-CNTT-nang-cao");
         string folder = Path.Combine(root, exam.Id, DateTime.Now.ToString("yyyyMMdd-HHmmss") + "-" + Guid.NewGuid().ToString("N")[..8]);
         Directory.CreateDirectory(folder);
+        string document = source == null ? "" : Path.Combine(folder, Path.GetFileName(source));
         if (!string.IsNullOrEmpty(exam.ResourcesPath) && Directory.Exists(exam.ResourcesPath))
         {
             foreach (string resource in Directory.EnumerateFiles(exam.ResourcesPath, "*", SearchOption.AllDirectories))
             {
                 string destination = Path.Combine(folder, RuntimeCompat.RelativePath(exam.ResourcesPath, resource));
+                // The selected template is copied last. Skip only its exact output slot,
+                // keeping nested resources and any original used alongside a starter.
+                if (string.Equals(destination, document, StringComparison.OrdinalIgnoreCase)) continue;
                 Directory.CreateDirectory(Path.GetDirectoryName(destination));
                 File.Copy(resource, destination, true);
                 File.SetAttributes(destination, FileAttributes.Normal);
             }
         }
-        string document = source == null ? "" : Path.Combine(folder, Path.GetFileName(source));
         if (source != null)
         {
             File.Copy(source, document, true);

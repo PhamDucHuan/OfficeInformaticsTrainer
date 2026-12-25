@@ -1,0 +1,7 @@
+<Project>
+  <!-- Test runners read <root>/MosTrainer/Exams directly. Keep the referenced
+       assemblies but don't copy the app's content into every tool's bin. -->
+  <PropertyGroup>
+    <_GetChildProjectCopyToOutputDirectoryItems>false</_GetChildProjectCopyToOutputDirectoryItems>
+  </PropertyGroup>
+</Project>

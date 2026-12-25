@@ -434,10 +434,11 @@ public partial class MainForm : Form
         _cards.Controls.Clear();
         _cards.RowStyles.Clear();
         _cards.RowCount = 0;
-        var visible = MosMockExams.ForCatalog(_exams.Where(e => CanSee(e) && e.ProgramKey == _program &&
+        bool hasCollections = HasCollections;
+        var visible = MosMockExams.ForCatalog(_exams.Where(e => e.ProgramKey == _program && CanSee(e) &&
             (_program != ExamPrograms.Mos || e.OfficeVersionKey == _officeVersion) &&
-            (!HasCollections || e.Category == _collection) &&
-            (app == "all" || e.App.Equals(app, StringComparison.OrdinalIgnoreCase) || app == "powerpoint" && e.App.Equals("ppt", StringComparison.OrdinalIgnoreCase)))).ToList();
+            (!hasCollections || e.Category == _collection) &&
+            (app == "all" || e.App.Equals(app, StringComparison.OrdinalIgnoreCase) || app == "powerpoint" && e.App.Equals("ppt", StringComparison.OrdinalIgnoreCase))));
         for (int i = 0; i < visible.Count; i++)
         {
             if (i % 3 == 0) { _cards.RowCount++; _cards.RowStyles.Add(new RowStyle(SizeType.Absolute, UiScale.Pixels(this, 178))); }

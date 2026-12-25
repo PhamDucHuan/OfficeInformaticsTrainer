@@ -1,1 +1,12 @@
-/MosTrainer/bin
+# .NET build outputs (including the test runners)
+**/bin/
+**/obj/
+
+# Local reports, packages and editor metadata
+/artifacts/
+/dist/
+/publish/
+/.vs/
+__MACOSX/
+.DS_Store
+~$*
