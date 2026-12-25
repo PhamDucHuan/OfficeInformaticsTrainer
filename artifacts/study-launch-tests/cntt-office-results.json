@@ -1,0 +1,102 @@
+{
+  "Total": 24,
+  "Failures": 0,
+  "Results": [
+    {
+      "name": "CNTT real Windows: Explorer shows the exam workspace above the question bar",
+      "pass": true
+    },
+    {
+      "name": "CNTT real Windows: reopening reuses the same Explorer window",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/real word: correct native application opens a work copy",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/real word: work window fits above the source-image panel",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/real excel: correct native application opens a work copy",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/real excel: work window fits above the source-image panel",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/real powerpoint: correct native application opens a work copy",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/real powerpoint: work window fits above the source-image panel",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/real word: section switching preserves unsaved edits",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/real excel: section switching preserves unsaved edits",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/real powerpoint: section switching preserves unsaved edits",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/real: Office files and Windows use the same exam folder",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/real: original inputs remain unchanged",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/real word: correct native application opens a work copy",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/real word: work window fits above the source-image panel",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/real excel: correct native application opens a work copy",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/real excel: work window fits above the source-image panel",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/real powerpoint: correct native application opens a work copy",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/real powerpoint: work window fits above the source-image panel",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/real word: section switching preserves unsaved edits",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/real excel: section switching preserves unsaved edits",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/real powerpoint: section switching preserves unsaved edits",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/real: Office files and Windows use the same exam folder",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/real: original inputs remain unchanged",
+      "pass": true
+    }
+  ]
+}

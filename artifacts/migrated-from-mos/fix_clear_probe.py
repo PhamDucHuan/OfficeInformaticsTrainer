@@ -1,0 +1,2 @@
+from pathlib import Path
+r=Path('D:/UNITY/APPMOSTrainer');p=r/'tools/CertificateTests/Program.cs';s=p.read_text('utf-8').replace('Find(doc,"awarded to").WordOpenXML','doc.WordOpenXML').replace('"AFTERXML="+r.WordOpenXML','"AFTERXML="+doc.WordOpenXML').replace('r.Find.Wrap=0;r.Find.Execute();','r.Find.Wrap=0;r.Find.Forward=true;r.Find.MatchWildcards=false;r.Find.Format=false;if(!Com.True(r.Find.Execute()))throw new Exception("Missing text "+text);');p.write_text(s,'utf-8')

@@ -1,0 +1,338 @@
+{
+  "observations": 83,
+  "failures": 0,
+  "results": [
+    {
+      "name": "Exam bank loads",
+      "passed": true
+    },
+    {
+      "name": "MOS-word-True: not opened in constructor",
+      "passed": true
+    },
+    {
+      "name": "MOS-word-True: questions hidden until Open completes",
+      "passed": true
+    },
+    {
+      "name": "MOS-word-True: questions stay hidden while positioning the newly opened file",
+      "passed": true
+    },
+    {
+      "name": "MOS-word-True: opened before questions become visible",
+      "passed": true
+    },
+    {
+      "name": "MOS-word-True: no file menu, dropdown or project arrows",
+      "passed": true
+    },
+    {
+      "name": "MOS-word-True: grading follows Save project in the header",
+      "passed": true
+    },
+    {
+      "name": "MOS-word-True: grading action fits on screen",
+      "passed": true
+    },
+    {
+      "name": "MOS-word-False: not opened in constructor",
+      "passed": true
+    },
+    {
+      "name": "MOS-word-False: questions hidden until Open completes",
+      "passed": true
+    },
+    {
+      "name": "MOS-word-False: questions stay hidden while positioning the newly opened file",
+      "passed": true
+    },
+    {
+      "name": "MOS-word-False: opened before questions become visible",
+      "passed": true
+    },
+    {
+      "name": "MOS-word-False: no file menu, dropdown or project arrows",
+      "passed": true
+    },
+    {
+      "name": "MOS-word-False: grading follows Save project in the header",
+      "passed": true
+    },
+    {
+      "name": "MOS-word-False: grading action fits on screen",
+      "passed": true
+    },
+    {
+      "name": "MOS-excel-True: not opened in constructor",
+      "passed": true
+    },
+    {
+      "name": "MOS-excel-True: questions hidden until Open completes",
+      "passed": true
+    },
+    {
+      "name": "MOS-excel-True: questions stay hidden while positioning the newly opened file",
+      "passed": true
+    },
+    {
+      "name": "MOS-excel-True: opened before questions become visible",
+      "passed": true
+    },
+    {
+      "name": "MOS-excel-True: no file menu, dropdown or project arrows",
+      "passed": true
+    },
+    {
+      "name": "MOS-excel-True: grading follows Save project in the header",
+      "passed": true
+    },
+    {
+      "name": "MOS-excel-True: grading action fits on screen",
+      "passed": true
+    },
+    {
+      "name": "MOS-excel-False: not opened in constructor",
+      "passed": true
+    },
+    {
+      "name": "MOS-excel-False: questions hidden until Open completes",
+      "passed": true
+    },
+    {
+      "name": "MOS-excel-False: questions stay hidden while positioning the newly opened file",
+      "passed": true
+    },
+    {
+      "name": "MOS-excel-False: opened before questions become visible",
+      "passed": true
+    },
+    {
+      "name": "MOS-excel-False: no file menu, dropdown or project arrows",
+      "passed": true
+    },
+    {
+      "name": "MOS-excel-False: grading follows Save project in the header",
+      "passed": true
+    },
+    {
+      "name": "MOS-excel-False: grading action fits on screen",
+      "passed": true
+    },
+    {
+      "name": "MOS-powerpoint-True: not opened in constructor",
+      "passed": true
+    },
+    {
+      "name": "MOS-powerpoint-True: questions hidden until Open completes",
+      "passed": true
+    },
+    {
+      "name": "MOS-powerpoint-True: questions stay hidden while positioning the newly opened file",
+      "passed": true
+    },
+    {
+      "name": "MOS-powerpoint-True: opened before questions become visible",
+      "passed": true
+    },
+    {
+      "name": "MOS-powerpoint-True: no file menu, dropdown or project arrows",
+      "passed": true
+    },
+    {
+      "name": "MOS-powerpoint-True: grading follows Save project in the header",
+      "passed": true
+    },
+    {
+      "name": "MOS-powerpoint-True: grading action fits on screen",
+      "passed": true
+    },
+    {
+      "name": "MOS-powerpoint-False: not opened in constructor",
+      "passed": true
+    },
+    {
+      "name": "MOS-powerpoint-False: questions hidden until Open completes",
+      "passed": true
+    },
+    {
+      "name": "MOS-powerpoint-False: questions stay hidden while positioning the newly opened file",
+      "passed": true
+    },
+    {
+      "name": "MOS-powerpoint-False: opened before questions become visible",
+      "passed": true
+    },
+    {
+      "name": "MOS-powerpoint-False: no file menu, dropdown or project arrows",
+      "passed": true
+    },
+    {
+      "name": "MOS-powerpoint-False: grading follows Save project in the header",
+      "passed": true
+    },
+    {
+      "name": "MOS-powerpoint-False: grading action fits on screen",
+      "passed": true
+    },
+    {
+      "name": "cntt-basic: not opened in constructor",
+      "passed": true
+    },
+    {
+      "name": "cntt-basic: questions hidden until Open completes",
+      "passed": true
+    },
+    {
+      "name": "cntt-basic: questions stay hidden while positioning the newly opened file",
+      "passed": true
+    },
+    {
+      "name": "cntt-basic: opened before questions become visible",
+      "passed": true
+    },
+    {
+      "name": "cntt-basic: no file menu, dropdown or project arrows",
+      "passed": true
+    },
+    {
+      "name": "cntt-basic: grading follows Save project in the header",
+      "passed": true
+    },
+    {
+      "name": "cntt-basic: grading action fits on screen",
+      "passed": true
+    },
+    {
+      "name": "cntt-basic: questions hidden until Open completes",
+      "passed": true
+    },
+    {
+      "name": "cntt-basic: questions stay hidden while positioning the newly opened file",
+      "passed": true
+    },
+    {
+      "name": "cntt-basic/word: new file opens before showing its source",
+      "passed": true
+    },
+    {
+      "name": "cntt-basic: questions hidden until Open completes",
+      "passed": true
+    },
+    {
+      "name": "cntt-basic: questions stay hidden while positioning the newly opened file",
+      "passed": true
+    },
+    {
+      "name": "cntt-basic/excel: new file opens before showing its source",
+      "passed": true
+    },
+    {
+      "name": "cntt-basic: questions hidden until Open completes",
+      "passed": true
+    },
+    {
+      "name": "cntt-basic: questions stay hidden while positioning the newly opened file",
+      "passed": true
+    },
+    {
+      "name": "cntt-basic/powerpoint: new file opens before showing its source",
+      "passed": true
+    },
+    {
+      "name": "cntt-advanced: not opened in constructor",
+      "passed": true
+    },
+    {
+      "name": "cntt-advanced: questions hidden until Open completes",
+      "passed": true
+    },
+    {
+      "name": "cntt-advanced: questions stay hidden while positioning the newly opened file",
+      "passed": true
+    },
+    {
+      "name": "cntt-advanced: opened before questions become visible",
+      "passed": true
+    },
+    {
+      "name": "cntt-advanced: no file menu, dropdown or project arrows",
+      "passed": true
+    },
+    {
+      "name": "cntt-advanced: grading follows Save project in the header",
+      "passed": true
+    },
+    {
+      "name": "cntt-advanced: grading action fits on screen",
+      "passed": true
+    },
+    {
+      "name": "cntt-advanced: questions hidden until Open completes",
+      "passed": true
+    },
+    {
+      "name": "cntt-advanced: questions stay hidden while positioning the newly opened file",
+      "passed": true
+    },
+    {
+      "name": "cntt-advanced/excel: new file opens before showing its source",
+      "passed": true
+    },
+    {
+      "name": "cntt-advanced: questions hidden until Open completes",
+      "passed": true
+    },
+    {
+      "name": "cntt-advanced: questions stay hidden while positioning the newly opened file",
+      "passed": true
+    },
+    {
+      "name": "cntt-advanced/powerpoint: new file opens before showing its source",
+      "passed": true
+    },
+    {
+      "name": "Retry: no stale questions during an open attempt",
+      "passed": true
+    },
+    {
+      "name": "Failed open never reveals questions or grading",
+      "passed": true
+    },
+    {
+      "name": "Retry: no stale questions during an open attempt",
+      "passed": true
+    },
+    {
+      "name": "Successful retry reveals questions once",
+      "passed": true
+    },
+    {
+      "name": "Sample preview still reads without opening Office",
+      "passed": true
+    },
+    {
+      "name": "365/True: no file menu or project selector",
+      "passed": true
+    },
+    {
+      "name": "365/True: grading follows Save project in the header",
+      "passed": true
+    },
+    {
+      "name": "365/True: grading action fits on screen",
+      "passed": true
+    },
+    {
+      "name": "365/False: no file menu or project selector",
+      "passed": true
+    },
+    {
+      "name": "365/False: grading follows Save project in the header",
+      "passed": true
+    },
+    {
+      "name": "365/False: grading action fits on screen",
+      "passed": true
+    }
+  ]
+}

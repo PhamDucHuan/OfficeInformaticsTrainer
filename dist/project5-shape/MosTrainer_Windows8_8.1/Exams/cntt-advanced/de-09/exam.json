@@ -1,0 +1,71 @@
+{
+  "id": "cntt-advanced-de-09",
+  "program": "cntt-advanced",
+  "app": "combined",
+  "title": "Đề 9 – 16.7.2017 (De 2)",
+  "description": "Bộ đề CNTT nâng cao kết hợp Word, Excel, PowerPoint. Nội dung và hình mẫu giữ theo PDF nguồn; tự luyện, chưa chấm tự động.",
+  "studyOnly": true,
+  "timeMinutes": 120,
+  "sourceReference": "16.7.2017 (De 2) De thi UD CNTT nang cao.pdf",
+  "resourcesFolder": "Resources",
+  "sections": [
+    {
+      "app": "word",
+      "description": "Phần Word theo đề gốc.",
+      "resourcesFolder": "Resources",
+      "sourceReference": "16.7.2017 (De 2) De thi UD CNTT nang cao.pdf",
+      "template": "Resources/16.7.2017 (De 2) DuLieu_Word.docx",
+      "tasks": [
+        {
+          "title": "Nội dung và yêu cầu phần Word",
+          "text": "B. Word (4 điểm)\n\n   Dựa vào dữ liệu cho sẵn (tập tin Dulieu.Docx) thực hiên các yêu cầu sau:\n\n\n\n\n\nSC_UDNC_0551_0066_201512_346.docx                                          Trang 1/2\n\nTRUNG TÂM TIN HỌC ĐẠI HỌC KHOA HỌC TỰ NHIÊN TP. HỒ CHÍ MINH\n\n\n -   Tạo Styles theo mẫu.\n\n -   Phân chương cho cấp đề mục màu đỏ.\n\n -   Tạo tiêu đề đầu trang theo chương và đánh số trang bên phải.\n\n -   Tạo Watermark với dòng chữ “Hệ tuần hoàn máu” cho tài liệu.\n\n -   Xuất mục lục cuối tài liệu gồm 3 cấp theo đúng màu của Style. Khi cập nhật không thay đổi định dạng.",
+          "hint": "",
+          "checks": [],
+          "images": [
+            "Images/word-01.png",
+            "Images/word-02.png"
+          ],
+          "sourceReference": "16.7.2017 (De 2) De thi UD CNTT nang cao.pdf, trang 1, 2"
+        }
+      ]
+    },
+    {
+      "app": "excel",
+      "description": "Phần Excel theo đề gốc.",
+      "resourcesFolder": "Resources",
+      "sourceReference": "16.7.2017 (De 2) De thi UD CNTT nang cao.pdf",
+      "template": "Resources/16.7.2017 (De 2) Du_lieu_Excel.xlsx",
+      "tasks": [
+        {
+          "title": "Nội dung và yêu cầu phần Excel",
+          "text": "C. Excel (4 điểm)\n\n   Từ dữ liệu cho sẵn (Du_lieu_excel.xlsx) Trình bày bảng tính, lập công thức tính theo yêu cầu và lưu\n\n   bảng tính vào thư mục làm bài.\n\n    Sheet Chitiet\n\n\n\n\n\n    1.  Loại: Cho phép chọn những loại hàng có trong bảng danh mục (không nhập trực tiếp).\n\n    2. Mã hàng: Cho phép chọn ứng với từng loại hàng.\n\n    3.  Tên hàng: Dựa vào mã hàng sử dụng hàm dò tìm kết hợp với Indirect để lấy tên hàng tương ứng (sử\n\n       dụng công thức mảng).\n\n    4.  Ngày bán cho phép nhập trong 6 tháng đầu năm 2012. Số lượng nhập kiểu số nguyên từ 1  50.\n\n    5.  Đơn giá: Sử dụng hàm Index kết hợp với Indirect tra tìm lấy đơn giá (sử dụng công thức mảng).\n\n    6.  Thành tiền = Số lượng * Đơn giá. Nếu Loại KSKIDS bán với số lượng từ 10 trở lên thì được giảm 5% trên\n\n       thành tiền (sử dụng công thức mảng).\n\n    7.  Tính tổng thành tiền và dựa vào hàm VND trong tập tin Doiso.Xla hãy đổi Thành tiền ra dạng chữ .\n\n    8.  Thực hiện thống kê theo mẫu sau:\n\n\n\n\n\n    9.  Sử dụng Conditional Formatting tô màu nền cho những dòng sản phẩm được giảm giá thành tiền.\n\n\n\n\n\nSC_UDNC_0551_0066_201512_346.docx                                          Trang 2/2",
+          "hint": "",
+          "checks": [],
+          "images": [
+            "Images/excel-01.png"
+          ],
+          "sourceReference": "16.7.2017 (De 2) De thi UD CNTT nang cao.pdf, trang 2"
+        }
+      ]
+    },
+    {
+      "app": "powerpoint",
+      "description": "Phần PowerPoint theo đề gốc.",
+      "resourcesFolder": "Resources",
+      "sourceReference": "16.7.2017 (De 2) De thi UD CNTT nang cao.pdf",
+      "template": "",
+      "tasks": [
+        {
+          "title": "Nội dung và yêu cầu phần PowerPoint",
+          "text": "A. PowerPoint (2 điểm)\n\n    Thiết kế tập tin BAITHIPP.PPTX trong thư mục đang làm việc với yêu cầu:\n\n          Ban đầu khi trình chiếu chỉ hiển thị dòng chữ TRUNG TÂM TIN HỌC. Khi click vào dòng chữ này thì\n\n            hiển thị dòng chữ NGÀNH TIN HỌC ỨNG DỤNG.\n\n           Khi click vào dòng chữ NGÀNH TIN HỌC ỨNG DỤNG thì hiển thị thông tin: Các thông tin còn lại.\n\n          Tạo liên kết cho chữ Tại Đây đến trang web www.t3h.vn.",
+          "hint": "",
+          "checks": [],
+          "images": [
+            "Images/powerpoint-01.png"
+          ],
+          "sourceReference": "16.7.2017 (De 2) De thi UD CNTT nang cao.pdf, trang 1"
+        }
+      ]
+    }
+  ]
+}

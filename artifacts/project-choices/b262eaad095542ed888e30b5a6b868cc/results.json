@@ -1,0 +1,22 @@
+{
+  "checks": 4,
+  "failures": 0,
+  "results": [
+    {
+      "name": "Bank loads",
+      "pass": true
+    },
+    {
+      "name": "Native Word old work retains completed Accessibility fixes",
+      "pass": true
+    },
+    {
+      "name": "Native Word new work starts with unfixed source tables",
+      "pass": true
+    },
+    {
+      "name": "Native new-work flow preserves the old saved file",
+      "pass": true
+    }
+  ]
+}

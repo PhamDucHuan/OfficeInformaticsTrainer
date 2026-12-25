@@ -1,0 +1,32 @@
+MOS TRAINER — KẾ HOẠCH KIỂM THỬ TRỰC TIẾP TRONG MÀN HÌNH LÀM BÀI
+
+Phạm vi: thao tác bằng giao diện MOS Trainer và Microsoft Office, dùng đề gốc.
+Mã học viên kiểm thử: KIEM THU UI MOS 20261203.
+Không dùng bộ chạy OfficeSmokeTests để thay thế các bước giao diện.
+
+1. Chọn đề, nhập tên, bắt đầu làm bài và xác nhận đúng file Office được mở.
+2. Luyện tập Word: điều hướng câu, xem gợi ý, đánh dấu, kiểm tra câu chưa làm.
+3. Chèn số trang qua Word, bấm Kiểm tra câu này trong thanh đề; đối chiếu phản hồi.
+4. Nộp bài Word và đọc bảng điểm/chi tiết từng câu trên màn hình kết quả.
+5. Luyện tập PowerPoint: tạo animation qua giao diện, kiểm tra đúng/sai đối tượng
+   và nhóm hiệu ứng bằng nút Kiểm tra câu này của MOS Trainer.
+6. Nộp bài PowerPoint, xác nhận kết quả hiện trong màn hình kết quả.
+7. Thi thử Excel: xác nhận đồng hồ đếm ngược, nút gợi ý/kiểm tra câu được ẩn;
+   làm bài qua Excel, nộp bài và kiểm tra bảng điểm.
+8. Xác nhận trở lại màn hình chọn đề sau khi đóng bảng điểm.
+
+Chỉ ghi ĐẠT/SAI cho từng bước sau khi đã quan sát kết quả trên giao diện.
+Các bước chưa chạy phải ghi rõ CHƯA KIỂM THỬ.
+Không rút kết luận từ bộ kiểm thử COM cho các bước giao diện chưa thực hiện.
+
+Trạng thái thực hiện ngày 03/12/2026:
+- Đã hoàn tất 3 lượt làm bài trực tiếp trong ứng dụng bằng thao tác giao diện.
+- Word Luyện tập: thử C1, C6, gợi ý, đánh dấu và nộp bài; 286/1000, 2/7 câu.
+- PowerPoint Luyện tập: thử C2 với không animation, sai đối tượng, đúng đối tượng,
+  sai nhóm hiệu ứng rồi nộp bài; 167/1000, 1/6 câu.
+- Excel Thi thử: xác nhận đếm ngược, ẩn nút gợi ý/chấm câu; thực hiện Merge & Center;
+  hết giờ tự nộp, 143/1000, 1/7 câu, thời gian 30:00.
+- Bước nhập công thức và định dạng số Excel chưa thực hiện được trước khi hết giờ.
+- Đã đối chiếu đủ 3 dòng lịch sử và quay về màn hình chọn đề.
+- Báo cáo kết quả: ket-qua-kiem-thu-giao-dien.txt.
+- Bằng chứng quan sát: ui-evidence.json; bản ghi điểm: ui-history-evidence.txt.

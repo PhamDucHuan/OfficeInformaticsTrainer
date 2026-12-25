@@ -1,0 +1,119 @@
+{
+  "id": "mos-2019-powerpoint-mock-1-01",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "powerpoint",
+  "category": "mock-1",
+  "projectNumber": 1,
+  "studyOnly": true,
+  "title": "Project 1",
+  "description": "PowerPoint 2019. Bài thi thử 1. 5 câu theo Giao_trinh_MOS_2019.docx, mục P7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "P7, Bài thi thử 1, Project 1",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trong Slide Master, đổi theme colors thành màu xanh dương (Blue).",
+      "text": "Trong Slide Master, đổi theme colors thành màu xanh dương (Blue).",
+      "hint": "View → Slide Master → chọn slide master trên cùng → Colors → Blue. Close Master View; kiểm tra các layout dùng bộ màu mới.",
+      "sourceReference": "P7, Bài thi thử 1, Project 1, Câu 1",
+      "checks": [
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu theme colors Blue của Slide Master; cần bảng theme nguồn để không nhầm tên theme với chỉ một màu xanh."
+        }
+      ],
+      "gradingStatus": "review",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Ở Slide 2, tạo một danh sách dấu đầu dòng (a bulleted list) cho đoạn văn bả…",
+      "text": "Ở Slide 2, tạo một danh sách dấu đầu dòng (a bulleted list) cho đoạn văn bản: Leading . . . recognition. Đối với dấu đầu dòng, hãy sử dụng hình ảnh TomoLogo.png nằm trong thư mục GMetrixTemplates.",
+      "hint": "Trên slide 2, chọn các đoạn từ Leading đến recognition → Home → mũi tên Bullets → Bullets and Numbering → Picture → From a File → chọn TomoLogo.png trong GMetrixTemplates → OK.",
+      "sourceReference": "P7, Bài thi thử 1, Project 1, Câu 2",
+      "checks": [
+        {
+          "type": "ppt.picture_bullet_rule",
+          "mosRequirement": true,
+          "slide": 2,
+          "text": "Leading",
+          "filename": "TomoLogo.png"
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Cần TomoLogo.png gốc để đối chiếu ảnh bullet trên toàn bộ đoạn Leading…recognition."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Chèn vào một slide mới ở vị trí thứ 3 (a new slide 3), sử dụng lại bài trìn…",
+      "text": "Chèn vào một slide mới ở vị trí thứ 3 (a new slide 3), sử dụng lại bài trình chiếu có tiêu đề Board of Directors của tập tin FT_Draft.pptx nằm trong thư mục GMetrixTemplates.",
+      "hint": "Chọn slide 2 → Home → New Slide → Reuse Slides → Browse → mở FT_Draft.pptx. Nhấp slide Board of Directors để chèn sau slide 2, thành slide 3; kiểm tra đúng tiêu đề.",
+      "sourceReference": "P7, Bài thi thử 1, Project 1, Câu 3",
+      "checks": [
+        {
+          "type": "ppt.slide_at",
+          "mosRequirement": true,
+          "index": 3,
+          "title": "Board of Directors"
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Cần FT_Draft.pptx để đối chiếu đúng nội dung slide được tái sử dụng, không chỉ trùng tiêu đề."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Ở ngăn bên phải của slide tiêu đề FusionTomo, chèn thêm video FusionTomo.mp…",
+      "text": "Ở ngăn bên phải của slide tiêu đề FusionTomo, chèn thêm video FusionTomo.mp4 nằm trong thư mục Gmetrix Templates.",
+      "hint": "Mở slide FusionTomo, chọn ngăn nội dung bên phải → Insert → Video → Video on My PC → chọn FusionTomo.mp4. Đặt video trong ngăn bên phải; không chèn vào ngăn trái.",
+      "sourceReference": "P7, Bài thi thử 1, Project 1, Câu 4",
+      "checks": [
+        {
+          "type": "ppt.geometry_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "ppt.shape",
+            "slide_title": "FusionTomo",
+            "shape": "video"
+          },
+          "count": 1
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu FusionTomo.mp4 đúng tệp và nằm trong ngăn phải của title slide."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Kiểm tra bài trình chiếu này và chỉ xóa Document Properties và Personal Inf…",
+      "text": "Kiểm tra bài trình chiếu này và chỉ xóa Document Properties và Personal Information.",
+      "hint": "File → Info → Check for Issues → Inspect Document → Inspect. Chỉ nhấn Remove All ở Document Properties and Personal Information; không xóa các nhóm khác. Đóng hộp thoại và lưu.",
+      "sourceReference": "P7, Bài thi thử 1, Project 1, Câu 5",
+      "checks": [
+        {
+          "type": "office.personal_info_rule",
+          "mosRequirement": true
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu giữ nguyên các nhóm khác ngoài Document Properties and Personal Information."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    }
+  ]
+}

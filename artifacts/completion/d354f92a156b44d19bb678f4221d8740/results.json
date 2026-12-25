@@ -1,0 +1,14 @@
+{
+  "checks": 2,
+  "failures": 0,
+  "results": [
+    {
+      "name": "Excel submission checks the requested sheet even when saved on another sheet",
+      "pass": true
+    },
+    {
+      "name": "Inspecting a different worksheet leaves the submitted workbook unchanged",
+      "pass": true
+    }
+  ]
+}

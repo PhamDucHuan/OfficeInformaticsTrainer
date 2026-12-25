@@ -1,0 +1,52 @@
+{
+  "id": "mos-2019-powerpoint-mock-1-07",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "powerpoint",
+  "category": "mock-1",
+  "projectNumber": 7,
+  "studyOnly": true,
+  "title": "Project 7",
+  "description": "PowerPoint 2019. Bài thi thử 1. 5 câu theo Giao_trinh_MOS_2019.docx, mục P7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "P7, Bài thi thử 1, Project 7",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Áp dụng hiệu ứng chuyển tiếp Ripple cho tất cả các slide.",
+      "text": "Áp dụng hiệu ứng chuyển tiếp Ripple cho tất cả các slide.",
+      "hint": "Transitions → mở gallery → Ripple → Apply To All. Xem thử hai slide để kiểm tra hiệu ứng.",
+      "sourceReference": "P7, Bài thi thử 1, Project 7, Câu 1",
+      "checks": []
+    },
+    {
+      "title": "Trên slide 2, hãy sửa đổi hình ảnh động (animation) để tất cả các mục danh …",
+      "text": "Trên slide 2, hãy sửa đổi hình ảnh động (animation) để tất cả các mục danh sách đều vào From Bottom-Right.",
+      "hint": "Trên slide 2, chọn danh sách → Animations → chọn hiệu ứng đang có trong Animation Pane → Effect Options → From Bottom-Right. Giữ nguyên các thông số khác.",
+      "sourceReference": "P7, Bài thi thử 1, Project 7, Câu 2",
+      "checks": []
+    },
+    {
+      "title": "Trên slide 3, bên cạnh mục danh sách Pay $75, hãy chèn bình luận (comment) …",
+      "text": "Trên slide 3, bên cạnh mục danh sách Pay $75, hãy chèn bình luận (comment) có nội dung Update the fee to $90.",
+      "hint": "Trên slide 3, chọn mục Pay $75 → Review → New Comment → nhập Update the fee to $90. Không thay trực tiếp số tiền trong danh sách.",
+      "sourceReference": "P7, Bài thi thử 1, Project 7, Câu 3",
+      "checks": []
+    },
+    {
+      "title": "Trên slide 5, hãy sửa đổi hình ảnh động (animation) để các mục danh sách xu…",
+      "text": "Trên slide 5, hãy sửa đổi hình ảnh động (animation) để các mục danh sách xuất hiện theo thứ tự Theory, Skills, Ocean Dive.",
+      "hint": "Trên slide 5, mở Animations → Animation Pane; bung các mục của danh sách. Dùng Move Earlier/Move Later để thứ tự là Theory, Skills, Ocean Dive; kiểm tra bằng Preview.",
+      "sourceReference": "P7, Bài thi thử 1, Project 7, Câu 4",
+      "checks": []
+    },
+    {
+      "title": "Thêm hoạt ảnh Turntable vào 3D Model trên slide 5. Cấu hình để phát sau hoạ…",
+      "text": "Thêm hoạt ảnh Turntable vào 3D Model trên slide 5. Cấu hình để phát sau hoạt ảnh trước đó (previous animation).",
+      "hint": "Chọn mô hình 3D trên slide 5 → Animations → Add Animation → Turntable. Chọn hiệu ứng mới trong Animation Pane → Start: After Previous. Dùng Add Animation để giữ các hiệu ứng đã có.",
+      "sourceReference": "P7, Bài thi thử 1, Project 7, Câu 5",
+      "checks": []
+    }
+  ]
+}

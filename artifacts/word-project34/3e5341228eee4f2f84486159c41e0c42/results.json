@@ -1,0 +1,30 @@
+{
+  "failures": 1,
+  "results": [
+    {
+      "name": "P3 C4: absent citation",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Ch\u01B0a c\u00F3 Placeholder Citation t\u00EAn MOS."
+    },
+    {
+      "name": "P3 C4: MOS2 is not MOS",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Ch\u01B0a c\u00F3 Placeholder Citation t\u00EAn MOS."
+    },
+    {
+      "name": "P3 C4: citation in first paragraph",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Citation MOS ch\u01B0a \u1EDF cu\u1ED1i \u0111o\u1EA1n v\u0103n th\u1EE9 hai c\u1EE7a Microsoft Office Specialist."
+    },
+    {
+      "name": "P3 C4: citation in middle of second paragraph",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Citation MOS ch\u01B0a \u1EDF cu\u1ED1i \u0111o\u1EA1n v\u0103n th\u1EE9 hai c\u1EE7a Microsoft Office Specialist."
+    },
+    {
+      "name": "P3 C4: MOS placeholder at correct paragraph end",
+      "passed": true,
+      "message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    }
+  ]
+}

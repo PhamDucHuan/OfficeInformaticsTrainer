@@ -1,0 +1,58 @@
+{
+  "checks": 10,
+  "failures": 0,
+  "results": [
+    {
+      "name": "Adapted starter keeps all image/data parts byte-for-byte",
+      "pass": true
+    },
+    {
+      "name": "Only the right picture\u0027s initial wrap changes",
+      "pass": true
+    },
+    {
+      "name": "New project opens with Top and Bottom on the right picture",
+      "pass": true
+    },
+    {
+      "name": "New project: Q8 fails before the required edit",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: \u1EA2nh hoa h\u01B0\u1EDBng d\u01B0\u01A1ng l\u1EDBn b\u00EAn ph\u1EA3i ch\u01B0a \u1EDF ch\u1EBF \u0111\u1ED9 Square."
+    },
+    {
+      "name": "New project: Q8 passes after changing to Square",
+      "pass": true,
+      "expected": true,
+      "actual": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Resuming does not reset the student\u0027s completed Square edit",
+      "pass": true
+    },
+    {
+      "name": "Reset project restores Top and Bottom in a fresh copy",
+      "pass": true
+    },
+    {
+      "name": "Reset project: Q8 must be redone",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: \u1EA2nh hoa h\u01B0\u1EDBng d\u01B0\u01A1ng l\u1EDBn b\u00EAn ph\u1EA3i ch\u01B0a \u1EDF ch\u1EBF \u0111\u1ED9 Square."
+    },
+    {
+      "name": "Reset project: changing to Square passes again",
+      "pass": true,
+      "expected": true,
+      "actual": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Original supplied resource remains unchanged",
+      "pass": true
+    }
+  ]
+}

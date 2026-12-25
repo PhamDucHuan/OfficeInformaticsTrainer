@@ -1,0 +1,162 @@
+{
+  "id": "mos-2019-powerpoint-mock-1-04",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "powerpoint",
+  "category": "mock-1",
+  "projectNumber": 4,
+  "studyOnly": true,
+  "title": "Project 4",
+  "description": "PowerPoint 2019. Bài thi thử 1. 5 câu theo Giao_trinh_MOS_2019.docx, mục P7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "P7, Bài thi thử 1, Project 4",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trên slide tiêu đề, chèn một hình bầu dục (oval shape) có định dạng Colored…",
+      "text": "Trên slide tiêu đề, chèn một hình bầu dục (oval shape) có định dạng Colored Outline - Purple, Accent 6 ​​​​​, có chiều cao 2\"(5.08 cm) và chiều rộng 3.5\" (8.89 cm). Định vị hình bầu dục này ở phía sau hình ảnh của người đi xe đạp.",
+      "hint": "Trên slide tiêu đề, Insert → Shapes → Oval. Shape Format → Shape Styles → Colored Outline - Purple, Accent 6; đặt Height 2 in, Width 3.5 in. Kéo hình đến vị trí ảnh người đi xe đạp → Send Backward cho đến khi oval ở phía sau ảnh.",
+      "sourceReference": "P7, Bài thi thử 1, Project 4, Câu 1",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "ppt.shape",
+            "slide": 1,
+            "auto_shape": 9
+          },
+          "assert": [
+            {
+              "path": "Height",
+              "equals": 144,
+              "tolerance": 1
+            },
+            {
+              "path": "Width",
+              "equals": 252,
+              "tolerance": 1
+            }
+          ]
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu Colored Outline - Purple, Accent 6 và Oval nằm sau ảnh người đi xe đạp."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Thay đổi kiểu hiển thị mô hình 3D (3D Model) trên slide 4 thành Above Front…",
+      "text": "Thay đổi kiểu hiển thị mô hình 3D (3D Model) trên slide 4 thành Above Front Left.",
+      "hint": "Chọn mô hình 3D trên slide 4 → 3D Model → 3D Model Views → chọn Above Front Left theo tooltip. Giữ nguyên kích thước nếu đề không yêu cầu đổi.",
+      "sourceReference": "P7, Bài thi thử 1, Project 4, Câu 2",
+      "checks": [
+        {
+          "type": "ppt.geometry_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "ppt.shape",
+            "slide": 4,
+            "shape": "model3d"
+          },
+          "count": 1
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu 3D Model View Above Front Left trên model của slide 4."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trên slide 3, tạo một bảng trong placeholder ở bên phải với 3 cột (3 column…",
+      "text": "Trên slide 3, tạo một bảng trong placeholder ở bên phải với 3 cột (3 columns) và 6 hàng (6 rows). Chấp nhận kiểu mặc định.",
+      "hint": "Trên slide 3, nhấp biểu tượng bảng trong placeholder bên phải → nhập 3 columns và 6 rows → OK. Giữ nguyên kiểu bảng mặc định.",
+      "sourceReference": "P7, Bài thi thử 1, Project 4, Câu 3",
+      "checks": [
+        {
+          "type": "ppt.table_rule",
+          "mosRequirement": true,
+          "slide": 3,
+          "rows": 6,
+          "cols": 3
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu bảng nằm trong placeholder bên phải, dùng style mặc định."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Tạo trình chiếu tùy chỉnh có tên Discounted Bikes bằng cách sử dụng các sli…",
+      "text": "Tạo trình chiếu tùy chỉnh có tên Discounted Bikes bằng cách sử dụng các slide 1, 2, 4 và 6.",
+      "hint": "Slide Show → Custom Slide Show → Custom Shows → New. Đặt tên Discounted Bikes; thêm slide 1, 2, 4, 6 theo đúng thứ tự → OK.",
+      "sourceReference": "P7, Bài thi thử 1, Project 4, Câu 4",
+      "checks": [
+        {
+          "type": "ppt.custom_show_rule",
+          "mosRequirement": true,
+          "name": "Discounted Bikes",
+          "slides": [
+            1,
+            2,
+            4,
+            6
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Tắt Slide Show options cho narrations, timings, and media controls.",
+      "text": "Tắt Slide Show options cho narrations, timings, and media controls.",
+      "hint": "Slide Show → nhóm Set Up → bỏ chọn Play Narrations, Use Timings và Show Media Controls. Kiểm tra cả ba tùy chọn đều tắt.",
+      "sourceReference": "P7, Bài thi thử 1, Project 4, Câu 5",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root",
+            "path": "SlideShowSettings"
+          },
+          "assert": [
+            {
+              "path": "ShowWithNarration",
+              "equals": false
+            },
+            {
+              "path": "AdvanceMode",
+              "equals": 1
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "SlideShowSettings.ShowMediaControls",
+              "equals": false
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    }
+  ]
+}

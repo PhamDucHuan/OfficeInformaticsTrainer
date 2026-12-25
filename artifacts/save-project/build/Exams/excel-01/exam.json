@@ -1,0 +1,77 @@
+{
+  "id": "excel-01",
+  "program": "mos",
+  "officeVersion": "365",
+  "app": "excel",
+  "title": "Dự án 1 – Báo cáo doanh thu khóa học",
+  "description": "Tính toán, định dạng và vẽ biểu đồ doanh thu.",
+  "template": "DoanhThu.xlsx",
+  "timeMinutes": 30,
+  "tasks": [
+    {
+      "title": "Gộp ô tiêu đề",
+      "text": "Trên sheet DoanhThu, gộp và căn giữa vùng A1:E1 (Merge & Center).",
+      "hint": "Chọn A1:E1 → Home › Merge & Center.",
+      "checks": [
+        { "type": "excel.merged", "range": "A1:E1", "center": true }
+      ]
+    },
+    {
+      "title": "Tính doanh thu",
+      "text": "Tại vùng E4:E11, nhập công thức tính Doanh thu = Số học viên × Học phí.",
+      "hint": "Tại E4 nhập =C4*D4 rồi kéo công thức xuống E11.",
+      "checks": [
+        { "type": "excel.has_formula", "range": "E4:E11" },
+        { "type": "excel.cell_value", "cell": "E4", "value": 30000000 },
+        { "type": "excel.cell_value", "cell": "E5", "value": 45000000 },
+        { "type": "excel.cell_value", "cell": "E6", "value": 21600000 },
+        { "type": "excel.cell_value", "cell": "E7", "value": 36000000 },
+        { "type": "excel.cell_value", "cell": "E8", "value": 27000000 },
+        { "type": "excel.cell_value", "cell": "E9", "value": 24000000 },
+        { "type": "excel.cell_value", "cell": "E10", "value": 50000000 },
+        { "type": "excel.cell_value", "cell": "E11", "value": 28000000 }
+      ]
+    },
+    {
+      "title": "Tính tổng cộng",
+      "text": "Tại ô E12, dùng hàm SUM tính tổng doanh thu của tất cả khóa học.",
+      "hint": "Tại E12 nhập =SUM(E4:E11) hoặc dùng AutoSum.",
+      "checks": [
+        { "type": "excel.formula_contains", "cell": "E12", "text": "SUM(" },
+        { "type": "excel.cell_value", "cell": "E12", "value": 261600000 }
+      ]
+    },
+    {
+      "title": "Định dạng số",
+      "text": "Định dạng vùng D4:E12 kiểu Number, có dấu phân cách hàng nghìn, 0 chữ số thập phân.",
+      "hint": "Chọn D4:E12 → Ctrl+1 › Number › tick Use 1000 Separator, Decimal places = 0.",
+      "checks": [
+        { "type": "excel.number_format", "cell": "D4:E12", "category": "number", "decimal_places": 0, "thousands_separator": true }
+      ]
+    },
+    {
+      "title": "Định dạng Table",
+      "text": "Định dạng vùng A3:E11 thành Table có tiêu đề, kiểu Table Style Medium 4.",
+      "hint": "Chọn A3:E11 → Home › Format as Table › chọn Medium 4 → tick My table has headers.",
+      "checks": [
+        { "type": "excel.table", "sheet": 1, "range": "A3:E11", "style": "TableStyleMedium4", "headers": true }
+      ]
+    },
+    {
+      "title": "Biểu đồ cột",
+      "text": "Tạo biểu đồ Clustered Column thể hiện Doanh thu theo từng Khóa học, đặt tiêu đề biểu đồ là \"Doanh thu theo khóa học\".",
+      "hint": "Chọn B3:B11, giữ Ctrl chọn E3:E11 → Insert › Clustered Column → sửa Chart Title.",
+      "checks": [
+        { "type": "excel.chart", "sheet": 1, "chart_type": 51, "title": "Doanh thu theo khóa học", "categories": "B4:B11", "values": "E4:E11", "series_count": 1 }
+      ]
+    },
+    {
+      "title": "Cố định tiêu đề",
+      "text": "Cố định (Freeze) 3 dòng đầu của sheet DoanhThu để luôn hiển thị khi cuộn.",
+      "hint": "Chọn ô A4 → View › Freeze Panes › Freeze Panes.",
+      "checks": [
+        { "type": "excel.freeze_panes", "sheet": 1, "rows": 3, "cols": 0 }
+      ]
+    }
+  ]
+}

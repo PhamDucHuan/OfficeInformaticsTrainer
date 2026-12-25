@@ -1,0 +1,54 @@
+CHỌN ĐỀ, XEM BÀI MẪU VÀ LÀM BÀI
+
+MOS 2019: Làm bài tự mở Office, đặt cửa sổ phía trên thanh câu hỏi ở đáy màn hình
+theo bố cục video gmetrix.mp4. Có Tổng quan, các tab câu hỏi, chuyển project,
+thu gọn/hiện đề và hướng dẫn. Mỗi project có thư mục riêng, quay lại giữ bài.
+Project thiếu tệp đầu vào mở tài liệu trắng và báo rõ. Bộ đề 2019 vẫn tự luyện,
+chưa chấm điểm tự động. Xem artifacts/gmetrix-reference/nhan-xet.txt.
+
+CNTT cơ bản: Windows, Word, Excel, PowerPoint.
+CNTT nâng cao: Word, Excel, PowerPoint; không thi Windows.
+
+Hai nhóm CNTT cũng dùng thanh đề phía dưới như MOS. Explorer/Office ở phía trên,
+các tab phần thi, Tổng quan/Yêu cầu đề gốc và ảnh nguồn ở phía dưới. Có Phóng to đề
+và Thu gọn/Hiện đề. Explorer mở lại đúng cửa sổ của thư mục làm bài.
+
+Chọn thẻ đề chỉ cập nhật bài đang chọn và hai nút cố định phía dưới.
+Không tự mở cửa sổ đề, ứng dụng Office hay tạo tệp làm bài khi chọn thẻ.
+Mở bài mẫu xem đề và hình mẫu trong app; không có các thao tác thực hành.
+Làm bài mới khởi động phần thực hành của đúng đề đã chọn.
+
+Sau khi bấm Làm bài, mở phần đầu tiên có nội dung. Windows mở thư mục làm bài;
+Word, Excel, PowerPoint mở trực tiếp Microsoft Office. Khi chuyển phần cũng
+tự mở ứng dụng tương ứng. Có tệp mẫu thì dùng bản sao, không có thì tự tạo
+và lưu tệp trắng .docx/.xlsx/.pptx, không cần chọn tệp trước.
+
+Các phần cùng bộ đề dùng chung một thư mục riêng, không sửa tệp nguồn.
+Chuyển lại phần trước dùng đúng tài liệu đang mở, giữ thay đổi chưa lưu.
+Đóng cửa sổ đề chỉ giải phóng tham chiếu COM, không Close/Quit Office.
+
+Kết quả kiểm thử:
+- Chọn đề nhiều lần không mở bài, cập nhật đúng bài trên hai nút phía dưới,
+  nút vẫn hiển thị khi cuộn, xem đúng đề/hình mẫu không mở Office hay tạo tệp,
+  đóng xem mẫu giữ bài đã chọn, Làm bài mới mở bài, danh sách trống vô hiệu
+  hai nút; kèm chuyển phần, dùng chung thư mục, mở lại cùng tệp và giữ tệp gốc:
+  217/217 đạt (ui-results.json), gồm thanh MOS/CNTT, ảnh nguồn, phóng to và các chế độ ôn/thi thử.
+  Danh sách kiểm tra ở cỡ cửa sổ 960x620, 1180x760; thanh MOS theo vùng làm việc.
+- MOS 2019 trên Word, Excel, PowerPoint thật: 15/15 đạt (mos-office-results.json).
+- CNTT cơ bản/nâng cao với Explorer và Office thật: 24/24 đạt (cntt-office-results.json).
+- MOS Office 365 có chấm điểm, bố cục Office thật: 9/9 đạt (graded-office-results.json).
+- Microsoft Word, Excel, PowerPoint thật từ lần kiểm tra luồng mở Office trước:
+  18/18 đạt (office-results.json); mã mở Office không đổi trong lần sửa chọn đề.
+  Mỗi ứng dụng kiểm tra tạo tệp trắng hợp lệ, cửa sổ hiển thị, kích hoạt lại
+  cùng tài liệu, giữ nội dung chưa lưu, mở bản sao tệp mẫu và giữ tệp nguồn.
+- Bộ đề CNTT và luồng chuyển phần: 113/113 đạt.
+- Giao diện và kết quả/lịch sử: 59/59 đạt.
+- Phân nhóm và phiên bản Office: 83/83 đạt.
+- Giáo trình MOS 2019: 86/86 đạt.
+- Bộ lọc và kết quả trong cửa sổ chính: 99/99 đạt.
+Luồng giao diện và dữ liệu hiện tại: 657/657 đạt; thêm 48 kiểm tra với Explorer
+và Office thật, tổng 705/705 đạt. Build: 0 cảnh báo, 0 lỗi.
+
+Đã đóng riêng các tài liệu do kiểm thử tạo ra. Không thay đổi tệp nguồn,
+không ghi điểm thử vào lịch sử học viên. CNTT vẫn là tự luyện theo đề gốc,
+chưa bổ sung chấm điểm tự động trong thay đổi này.

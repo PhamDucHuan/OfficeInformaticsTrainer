@@ -1,0 +1,350 @@
+{
+  "Total": 86,
+  "Failures": 0,
+  "Results": [
+    {
+      "name": "All imported exams load without errors",
+      "pass": true
+    },
+    {
+      "name": "Exactly 402 questions with guides, source references and reviewed criteria",
+      "pass": true
+    },
+    {
+      "name": "Original Office 365 exams remain graded and available",
+      "pass": true
+    },
+    {
+      "name": "word/practice: complete project and question numbering",
+      "pass": true
+    },
+    {
+      "name": "word/mock-1: complete project and question numbering",
+      "pass": true
+    },
+    {
+      "name": "word/mock-2: complete project and question numbering",
+      "pass": true
+    },
+    {
+      "name": "excel/practice: complete project and question numbering",
+      "pass": true
+    },
+    {
+      "name": "excel/mock-1: complete project and question numbering",
+      "pass": true
+    },
+    {
+      "name": "excel/mock-2: complete project and question numbering",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/practice: complete project and question numbering",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/mock-1: complete project and question numbering",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/mock-2: complete project and question numbering",
+      "pass": true
+    },
+    {
+      "name": "Resource inventory: 22 practice starters and no guessed mock-test starter",
+      "pass": true
+    },
+    {
+      "name": "Missing PowerPoint 1 and 8 remain readable",
+      "pass": true
+    },
+    {
+      "name": "All 402 question texts match the DOCX directly and guides retain source wording",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-practice-01: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-practice-02: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-practice-03: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-practice-04: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-practice-05: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-practice-06: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-practice-07: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-practice-08: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-practice-01: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-practice-02: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-practice-03: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-practice-04: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-practice-05: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-practice-06: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-practice-07: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-practice-08: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-practice-01: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-practice-02: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-practice-03: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-practice-04: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-practice-05: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-practice-06: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-practice-07: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-practice-08: all companion files match originals",
+      "pass": true
+    },
+    {
+      "name": "Practice copy retains 3D companion and preserves starter",
+      "pass": true
+    },
+    {
+      "name": "Self-study cannot generate or save misleading scores",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1000, Height=680}: 2019 opens 24 practice projects",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1000, Height=680}/word/practice: no other module or group leaks",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1000, Height=680}/word/mock-1: no other module or group leaks",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1000, Height=680}/word/mock-2: no other module or group leaks",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1000, Height=680}/excel/practice: no other module or group leaks",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1000, Height=680}/excel/mock-1: no other module or group leaks",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1000, Height=680}/excel/mock-2: no other module or group leaks",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1000, Height=680}/powerpoint/practice: no other module or group leaks",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1000, Height=680}/powerpoint/mock-1: no other module or group leaks",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1000, Height=680}/powerpoint/mock-2: no other module or group leaks",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1000, Height=680}: choosing a card then clicking Lam bai opens its full 8-project module",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1000, Height=680}: Office 365 keeps the three original cards",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1000, Height=680}/training=True: correct 8 or 7-project structure",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1000, Height=680}/training=True: hints follow mode",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1000, Height=680}/training=True: full guide available after request or finish",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1000, Height=680}/training=True: last question of last project is reachable",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1000, Height=680}/training=True: question content remains usable",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1000, Height=680}/training=False: correct 8 or 7-project structure",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1000, Height=680}/training=False: hints follow mode",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1000, Height=680}/training=False: full guide available after request or finish",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1000, Height=680}/training=False: last question of last project is reachable",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1000, Height=680}/training=False: question content remains usable",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1180, Height=760}: 2019 opens 24 practice projects",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1180, Height=760}/word/practice: no other module or group leaks",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1180, Height=760}/word/mock-1: no other module or group leaks",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1180, Height=760}/word/mock-2: no other module or group leaks",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1180, Height=760}/excel/practice: no other module or group leaks",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1180, Height=760}/excel/mock-1: no other module or group leaks",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1180, Height=760}/excel/mock-2: no other module or group leaks",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1180, Height=760}/powerpoint/practice: no other module or group leaks",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1180, Height=760}/powerpoint/mock-1: no other module or group leaks",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1180, Height=760}/powerpoint/mock-2: no other module or group leaks",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1180, Height=760}: choosing a card then clicking Lam bai opens its full 8-project module",
+      "pass": true
+    },
+    {
+      "name": "Catalog/{Width=1180, Height=760}: Office 365 keeps the three original cards",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1180, Height=760}/training=True: correct 8 or 7-project structure",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1180, Height=760}/training=True: hints follow mode",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1180, Height=760}/training=True: full guide available after request or finish",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1180, Height=760}/training=True: last question of last project is reachable",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1180, Height=760}/training=True: question content remains usable",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1180, Height=760}/training=False: correct 8 or 7-project structure",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1180, Height=760}/training=False: hints follow mode",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1180, Height=760}/training=False: full guide available after request or finish",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1180, Height=760}/training=False: last question of last project is reachable",
+      "pass": true
+    },
+    {
+      "name": "Study/{Width=1180, Height=760}/training=False: question content remains usable",
+      "pass": true
+    },
+    {
+      "name": "Missing starter keeps source questions available without a file-actions dropdown",
+      "pass": true
+    }
+  ]
+}

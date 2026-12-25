@@ -1,0 +1,36 @@
+KẾT QUẢ SỬA VÀ KIỂM THỬ POWERPOINT
+Ngày: 03/12/2026 (Asia/Saigon)
+
+Đã sửa:
+- Câu animation kiểm tra đồng thời nhóm Entrance và đúng placeholder nội dung.
+- Không tính Exit, Emphasis, Motion Path hoặc animation trên tiêu đề/hình khác.
+- Chỉ áp dụng nhóm/đối tượng khi tiêu chí đề khai báo category/target/shape_name.
+- Tính cả hiệu ứng dùng Trigger; min chỉ đếm hiệu ứng thỏa đủ điều kiện.
+- Tìm slide ưu tiên tiêu đề chính xác; không chọn tùy tiện khi khớp nhiều slide.
+- Notes chỉ đọc vùng ghi chú người trình bày, loại hộp chữ ngoài vùng Notes.
+- Loại chỉ số slide không hợp lệ và trường hợp bài trống vẫn đạt all Transition.
+
+Kiểm thử tích hợp Office COM:
+- Trước sửa: 38 trường hợp, 15 kết quả lệch, không có lỗi hạ tầng.
+- Sau sửa: 47/47 trường hợp đúng kỳ vọng, 0 lệch, 0 lỗi hạ tầng.
+- File mẫu chưa làm: 0/6 câu, 0/1000 điểm.
+- Hoàn thành đầy đủ yêu cầu: 6/6 câu, 1000/1000 điểm.
+- Đã kiểm tra không đổi đường dẫn hoặc trạng thái Saved khi chấm.
+- Đã khảo sát 149 mã MsoAnimEffect: 146 mã tạo được trên khung chữ;
+  3 mã media (83–85) không áp dụng được cho khung chữ. Nhóm lấy độc lập
+  từ presetClass trong PPTX và lưu ở category-map.json.
+
+Kiểm thử trực tiếp trong phần làm bài MOS (Luyện tập, nút Kiểm tra câu này):
+- Chưa có animation: Chưa đúng.
+- Appear trên tiêu đề: Chưa đúng.
+- Appear trên đúng khung nội dung: Câu này đã làm đúng.
+- Disappear (Exit) trên đúng khung nội dung: Chưa đúng.
+- Chạy phiên xác minh hơn 7 phút, chuyển giữa MOS và PowerPoint, không đóng bất thường.
+- Bằng chứng giao diện: ui-after-fix.json.
+
+Trong quá trình thử phương án đọc bản sao XML, giao diện từng đóng bất thường
+với stack overflow trong COM. Phương án đó đã được bỏ khỏi bộ chấm cuối cùng.
+Bản cuối đọc EffectType/Exit trực tiếp, không SaveCopyAs khi chấm; kiểm thử
+tích hợp và phiên giao diện nêu trên đều dùng cách đọc trực tiếp này.
+
+Tệp kết quả chi tiết: results.json và ket-qua-kiem-thu.txt.

@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net461</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <AssemblyName>MosTrainer</AssemblyName>
+    <PackageId>MosTrainer.Legacy</PackageId>
+    <RootNamespace>MosTrainer</RootNamespace>
+    <ApplicationIcon>..\MosTrainer\Assets\tin-hoc-can-tho.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\MosTrainer\**\*.cs" Exclude="..\MosTrainer\bin\**;..\MosTrainer\obj\**" />
+    <EmbeddedResource Include="..\MosTrainer\Assets\tin-hoc-can-tho.png" LogicalName="MosTrainer.Assets.tin-hoc-can-tho.png" />
+    <EmbeddedResource Include="..\MosTrainer\Assets\tin-hoc-can-tho-symbol.png" LogicalName="MosTrainer.Assets.tin-hoc-can-tho-symbol.png" />
+    <EmbeddedResource Include="..\MosTrainer\Assets\tin-hoc-can-tho.ico" LogicalName="MosTrainer.Assets.tin-hoc-can-tho.ico" />
+    <EmbeddedResource Include="..\MosTrainer\Assets\office-*.png" LogicalName="MosTrainer.Assets.%(Filename)%(Extension)" />
+    <Content Include="..\MosTrainer\Exams\**\*" Link="Exams\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.Net.Http" />
+    <PackageReference Include="System.Text.Json" Version="6.0.11" />
+    <PackageReference Include="System.ValueTuple" Version="4.5.0" />
+  </ItemGroup>
+</Project>

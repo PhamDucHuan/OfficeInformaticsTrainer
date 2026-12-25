@@ -1,0 +1,150 @@
+{
+  "checks": 36,
+  "failures": 0,
+  "results": [
+    {
+      "name": "Bank loads",
+      "pass": true
+    },
+    {
+      "name": "No resume option before any saved project",
+      "pass": true
+    },
+    {
+      "name": "A saved project becomes available",
+      "pass": true
+    },
+    {
+      "name": "Resume selects the saved file",
+      "pass": true
+    },
+    {
+      "name": "New project bypasses both checkpoint and explicit resume path",
+      "pass": true
+    },
+    {
+      "name": "Starting fresh leaves the old saved answer intact",
+      "pass": true
+    },
+    {
+      "name": "CNTT checkpoint keeps the student\u0027s renamed Word file",
+      "pass": true
+    },
+    {
+      "name": "CNTT resume uses the exact saved filename",
+      "pass": true
+    },
+    {
+      "name": "CNTT new project creates another shared workspace",
+      "pass": true
+    },
+    {
+      "name": "mos: header grading stays hidden before the file opens",
+      "pass": true
+    },
+    {
+      "name": "mos: exactly one grading button directly follows Save project",
+      "pass": true
+    },
+    {
+      "name": "mos: header actions fit at width 960",
+      "pass": true
+    },
+    {
+      "name": "mos: header actions fit at width 1180",
+      "pass": true
+    },
+    {
+      "name": "mos: header actions fit at width 1600",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic: header grading stays hidden before the file opens",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic: exactly one grading button directly follows Save project",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic: header actions fit at width 960",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic: header actions fit at width 1180",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic: header actions fit at width 1600",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced: header grading stays hidden before the file opens",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced: exactly one grading button directly follows Save project",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced: header actions fit at width 960",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced: header actions fit at width 1180",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced: header actions fit at width 1600",
+      "pass": true
+    },
+    {
+      "name": "Unsaved project keeps the original sample/start choices",
+      "pass": true
+    },
+    {
+      "name": "Saving returns to visible old/new choices on the selected project",
+      "pass": true
+    },
+    {
+      "name": "Enter defaults to reopening old work",
+      "pass": true
+    },
+    {
+      "name": "M\u1EDF b\u00E0i m\u1EABu: visible and label fits at 960",
+      "pass": true
+    },
+    {
+      "name": "M\u1EDF l\u1EA1i b\u00E0i c\u0169: visible and label fits at 960",
+      "pass": true
+    },
+    {
+      "name": "L\u00E0m b\u00E0i m\u1EDBi: visible and label fits at 960",
+      "pass": true
+    },
+    {
+      "name": "M\u1EDF b\u00E0i m\u1EABu: visible and label fits at 1180",
+      "pass": true
+    },
+    {
+      "name": "M\u1EDF l\u1EA1i b\u00E0i c\u0169: visible and label fits at 1180",
+      "pass": true
+    },
+    {
+      "name": "L\u00E0m b\u00E0i m\u1EDBi: visible and label fits at 1180",
+      "pass": true
+    },
+    {
+      "name": "Old-work button opens the saved file",
+      "pass": true
+    },
+    {
+      "name": "New-work button opens an untouched starter",
+      "pass": true
+    },
+    {
+      "name": "Trying a new project does not overwrite old work",
+      "pass": true
+    }
+  ]
+}

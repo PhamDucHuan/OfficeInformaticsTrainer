@@ -1,0 +1,43 @@
+NHẬP GIÁO TRÌNH MOS 2019
+
+Nguồn câu hỏi: Giao_trinh_MOS_2019.docx.
+Nguồn dữ liệu: thư mục Luyện thi MOS 2019 do người dùng cung cấp.
+
+Mỗi môn Word, Excel, PowerPoint:
+- Ôn luyện: 8 project x 8 câu = 64 câu.
+- Bài thi thử 1: 7 project x 5 câu = 35 câu.
+- Bài thi thử 2: 7 project x 5 câu = 35 câu.
+Tổng: 22 project / 134 câu mỗi môn; 66 project / 402 câu toàn bộ.
+
+Đã nhập nguyên câu hỏi, hướng dẫn và tham chiếu mục/câu trong nguồn.
+Các phần lý thuyết và câu hỏi tổng hợp ngoài cấu trúc này không nhập vào 402 câu.
+Không có hình đính kèm trong các đoạn câu hỏi được nhập.
+
+Đã sao chép tài nguyên cho 24 thư mục project ôn, giữ nguyên cấu trúc và nội dung.
+Có file thực hành chính cho 22/24 project ôn: Word 8/8, Excel 8/8, PowerPoint 6/8.
+Thiếu file chính của PowerPoint Project 1 và 8. Chưa có file chính của 42 project
+thi thử trong thư mục nguồn. Một số tài nguyên được nhắc trong đề như video Office
+và presentation Achievements cũng chưa có. Không tự ghép file ôn vào bài thi khác.
+missing-starters.csv liệt kê các project thiếu file chính.
+
+Giao diện: Thi MOS -> Office 2019 -> Ôn luyện / Bài thi thử 1 / Bài thi thử 2
+-> Word / Excel / PowerPoint. Bấm thẻ để mở bộ project của đúng môn và nhóm.
+Cửa sổ đề có lựa chọn project, danh sách câu, hướng dẫn và tự đánh dấu hoàn thành.
+Thi thử mở hướng dẫn sau khi người học bấm kết thúc.
+
+Bộ 2019 hiện là tự luyện có hướng dẫn, KHÔNG CHẤM ĐIỂM TỰ ĐỘNG.
+Không tạo điểm 0/1000 hoặc lưu lịch sử điểm gây hiểu nhầm cho bộ tự luyện.
+Mở file thực hành tạo bản sao cùng tài nguyên trong Documents\MOS Trainer\Bai-luyen-2019.
+Tài liệu nguồn không bị sửa. File Office của bài luyện không bị đóng khi đóng cửa sổ đề.
+Các project thiếu file vẫn đọc được đủ đề/hướng dẫn và có nút chọn file bổ sung.
+Ba đề Office 365 và bộ chấm hiện có được giữ lại.
+
+Kiểm thử:
+- Bộ 2019, nội dung khớp DOCX, tài nguyên khớp bản gốc và luồng giao diện: 86/86 đạt.
+- Phân nhóm CNTT/MOS và phiên bản Office: 83/83 đạt.
+- Hồi quy giao diện, thanh làm bài có chấm điểm, kết quả và lịch sử: 59/59 đạt.
+Tổng: 228/228 đạt. Build cuối: 0 cảnh báo, 0 lỗi.
+
+Chi tiết: import-manifest.json, test-results.json,
+../program-split-tests/results.json, ../ui-redesign/layout-results.json.
+Hướng dẫn cấu trúc đề và bổ sung file: README.md tại thư mục gốc.

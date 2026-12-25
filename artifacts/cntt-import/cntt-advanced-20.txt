@@ -1,0 +1,102 @@
+=== TRANG 1 ===
+ TRUNG TAÂM TIN HOÏC ÑAÏI HOÏC KHOA HOÏC TÖÏ NHIEÂN TP. HOÀ CHÍ MINH
+
+
+Đề thi:
+
+   ỨNG DỤNG CÔNG NGHỆ THÔNG TIN NÂNG CAO
+
+                                           Thời gian: 120 phút
+
+                                  Đợt thi: Khóa 229
+
+                    *** Các kết quả lưu vào đĩa làm việc để chấm điểm ***
+
+                  ** Lưu ý: Bài thi gồm: PowerPoint, WinWord và Excel
+
+
+
+A. PowerPoint (2 điểm)
+
+    Thiết kế bài trình chiếu lưu với tên BaiThiPPT.PPTX theo yêu cầu sau:
+
+         a.  Khi click hình ngôi sao xuất hiện đồng thời mũi tên và chữ Star
+
+        b.  Khi click hình mặt trời xuất hiện đồng thời mũi tên và chữ Sun
+
+          c.  Khi click hình trái tim xuất hiện đồng thời mũi tên và chữ Heart
+
+
+
+
+
+B. Word (4 điểm)
+
+   Dựa vào dữ liệu cho sẵn ( tập tin Dulieu_word.DOCX), thực hiện những yêu cầu sau:
+
+       1.  Tạo tiêu đề trang
+
+            Đầu trang là Họ tên của học viên
+
+               Cuối trang là số trang có dạng là : Trang 1/8 ( trang chẵn bên phải, trang lẻ bên trái)
+
+       2.  Thay đổi lề trang chẵn lẻ
+
+       3.  Tạo Style và mục lục như hình sau
+
+             Cấp 1: màu xanh lá cây
+
+             Cấp 2: màu đỏ
+
+             Cấp 3: màu xanh dương
+
+             Cấp 4: màu cam
+
+SC_UDNC_0164_0066_201509_176.docx                                          Trang 1/2
+
+=== TRANG 2 ===
+ TRUNG TAÂM TIN HOÏC ÑAÏI HOÏC KHOA HOÏC TÖÏ NHIEÂN TP. HOÀ CHÍ MINH
+
+
+
+
+
+C. Excel (4 điểm)
+
+   Từ dữ liệu cho sẵn (Dulieu_excel.xlsx) Trình bày bảng tính, lập công thức tính theo yêu cầu và lưu
+
+   bảng tính vào thư mục làm bài.
+
+   Yêu cầu:
+
+         1.  Hãng sản xuất sẽ là một danh sách bao gồm: Honda, Suzuki, Yamaha, Kawasaki (không nhập trực
+
+             tiếp)
+
+         2.  Tên xe: dựa vào danh sách trong sheet Dulieu để chọn là danh sách các xe của hãng sản xuất
+
+           (không nhập trực tiếp)
+
+         3.  Ngày chỉ cho phép nhập trong năm 2014 và ngày sau phải >= ngày trước
+
+         4.  Số lượng: không cho phép nhập số âm và phải nhỏ hơn 10
+
+         5.  Đơn giá: tự có khi cột tên xe được chọn
+
+       6. Thành tiền = Số lượng * Đơn giá. Tăng 20% Đơn giá nếu bán từ 1/12/2014 đến 20/12/2014 (bắt
+
+         buộc sử dụng công thức mảng)
+
+         7.  Tô màu xanh lá cây những dòng được bán trong 15 ngày đầu trong tháng, tô màu xanh dương cho
+
+          những dòng được bán sau ngày 15 của tháng
+
+         8.  Cho biết tổng số xe của Hãng Yamaha và Suzuki được bán? (bắt buộc sử dụng công thức mảng)
+
+       9. Cho biết tên xe có đơn giá cao thứ 2 của hãng Honda (bắt buộc sử dụng công thức mảng)
+
+
+
+
+
+SC_UDNC_0164_0066_201509_176.docx                                          Trang 2/2

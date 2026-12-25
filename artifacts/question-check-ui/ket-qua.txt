@@ -1,0 +1,32 @@
+KIỂM TRA TỪNG CÂU VÀ MENU TỆP BÀI LÀM
+
+- Thêm Kiểm tra câu này vào thanh đề MOS/CNTT; có cả Luyện tập và Thi thử.
+- Bỏ Câu trước/Câu tiếp; chuyển câu bằng tab, danh sách câu trong chế độ xem mẫu.
+- Mở lại ứng dụng và Thư mục bài làm nằm trong menu Tệp bài làm, mở phía trên thanh đề.
+- Kiểm tra đọc tài liệu COM đang mở, nhận cả thay đổi chưa lưu; phản hồi hiện dưới câu hỏi.
+- Kết quả được giữ riêng theo câu/project. Hoàn thành tự đánh dấu dùng chấm tròn;
+  đúng/sai từ bộ chấm dùng dấu tick/cross. Câu chưa có tiêu chí có thông báo trung tính.
+- Mở lại bài có chấm điểm dùng đúng bản đang làm; nếu đã đóng tài liệu, mở lại bản
+  làm bài đã lưu, không lấy bản mẫu mới đè lên nội dung.
+
+Phạm vi dữ liệu: ba bài MOS Office 365 đang có tiêu chí. Các câu MOS 2019/CNTT nhập
+từ giáo trình/PDF vẫn chưa có tiêu chí; thay đổi này không tự tạo tiêu chí hay điểm giả.
+
+Kiểm thử:
+- Luồng chọn đề, xem mẫu, thanh đề MOS/CNTT, kiểm tra thiếu tiêu chí và menu: 236/236 đạt.
+- Bộ đề CNTT: 113/113 đạt.
+- Giao diện và chế độ: 65/65 đạt.
+- Phân nhóm: 83/83 đạt.
+- Giáo trình MOS 2019: 86/86 đạt.
+- Bộ lọc và màn hình kết quả: 99/99 đạt.
+- Kiểm tra câu/menu trên Word, Excel, PowerPoint thật: 36/36 đạt, gồm sai trước khi sửa,
+  đúng sau thay đổi chưa lưu, không chấm câu thiếu tiêu chí, giữ kết quả khi chuyển tab,
+  dropdown có hai mục và nằm trong màn hình, kích hoạt lại giữ nội dung chưa lưu,
+  đóng/mở lại dùng đúng file đã lưu, hash tệp gốc không đổi.
+  Tiêu chí cho các phép thử này được tạo riêng trong test, không chèn vào ngân hàng đề.
+- CNTT với Explorer và Office thật qua menu mới: 24/24 đạt.
+Tổng: 742/742 đạt. Build 0 cảnh báo, 0 lỗi. Không ghi điểm thử vào lịch sử học viên.
+
+Chi tiết: artifacts/study-launch-tests/ui-results.json,
+question-check-office-results.json và cntt-office-results.json.
+Ảnh: question-check-study-*.png, question-check-graded-*.png trong cùng thư mục.

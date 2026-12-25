@@ -1,0 +1,1 @@
+{"failures":0,"checks":5,"results":[{"name":"Bank loads","pass":true},{"name":"Real Word answer grades through new toolbar","pass":true},{"name":"Save closes owned Word documents","pass":true},{"name":"Saved answer exists for resume","pass":true},{"name":"Native interface test leaves source unchanged","pass":true}]}

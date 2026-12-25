@@ -1,0 +1,15 @@
+NÚT CHẤM CÂU NÀY TRONG LUYỆN TẬP
+
+- Đổi nhãn nút thành Chấm câu này, đặt đầu thanh thao tác và tô màu xanh.
+- MOS có chấm điểm mở sẵn câu đầu tiên khi vào Luyện tập, không bắt đầu ở
+  Tổng quan với nút chấm bị vô hiệu hóa.
+- Thanh MOS/CNTT luôn hiện nút trong lúc làm bài; khung CNTT gọn cũng có nút.
+- Hướng dẫn dưới phần chọn chế độ nêu rõ: bấm Làm bài rồi Chấm câu này trên thanh đề.
+- Mở bài mẫu là chế độ xem, giữ riêng với luồng Làm bài.
+- Giữ cơ chế chấm hiện có; câu chưa có tiêu chí vẫn báo trung tính, không tạo điểm giả.
+
+Kiểm tra: luồng chọn đề/vào làm bài và nút hiện, bật, không cần cuộn: 242/242 đạt.
+Giao diện, vào câu đầu tiên trong Luyện tập tại ba kích thước: 68/68 đạt.
+Chấm/menu trên Word, Excel, PowerPoint thật: 36/36 đạt.
+Tổng 346/346 đạt; build 0 cảnh báo, 0 lỗi.
+Ảnh: artifacts/study-launch-tests/mos-dock-word-practice.png.

@@ -1,0 +1,66 @@
+{
+  "Total": 15,
+  "Failures": 0,
+  "Results": [
+    {
+      "name": "MOS real word: selected 2019 starter opens automatically in Office",
+      "pass": true
+    },
+    {
+      "name": "MOS real word: Office fits above the question panel",
+      "pass": true
+    },
+    {
+      "name": "MOS real word: changing question uses the same live document",
+      "pass": true
+    },
+    {
+      "name": "MOS real word: returning to the project retains unsaved changes",
+      "pass": true
+    },
+    {
+      "name": "MOS real word: original 2019 starter is unchanged",
+      "pass": true
+    },
+    {
+      "name": "MOS real excel: selected 2019 starter opens automatically in Office",
+      "pass": true
+    },
+    {
+      "name": "MOS real excel: Office fits above the question panel",
+      "pass": true
+    },
+    {
+      "name": "MOS real excel: changing question uses the same live document",
+      "pass": true
+    },
+    {
+      "name": "MOS real excel: returning to the project retains unsaved changes",
+      "pass": true
+    },
+    {
+      "name": "MOS real excel: original 2019 starter is unchanged",
+      "pass": true
+    },
+    {
+      "name": "MOS real powerpoint: selected 2019 starter opens automatically in Office",
+      "pass": true
+    },
+    {
+      "name": "MOS real powerpoint: Office fits above the question panel",
+      "pass": true
+    },
+    {
+      "name": "MOS real powerpoint: changing question uses the same live document",
+      "pass": true
+    },
+    {
+      "name": "MOS real powerpoint: returning to the project retains unsaved changes",
+      "pass": true
+    },
+    {
+      "name": "MOS real powerpoint: original 2019 starter is unchanged",
+      "pass": true
+    }
+  ]
+}

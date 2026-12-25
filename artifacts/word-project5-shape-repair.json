@@ -1,0 +1,10 @@
+{
+  "question": 7,
+  "checks": 62,
+  "failures": 0,
+  "all_project5_questions_automatic": true,
+  "test_results": "D:\\UNITY\\MOS\\artifacts\\word-project5-starter\\f4a8375c379c45208f6c977a1fbdb6bb\\results.json",
+  "source_resource_unchanged": true,
+  "package_verified": true,
+  "prepared_app": "D:\\UNITY\\MOS\\dist\\project5-shape\\MosTrainer_Windows8_8.1\\MosTrainer.exe"
+}

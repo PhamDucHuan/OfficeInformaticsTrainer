@@ -1,0 +1,31 @@
+THI CNTT CƠ BẢN, CNTT NÂNG CAO VÀ MOS
+Cập nhật ngày 04/12/2026.
+
+Menu trái có ba mục theo thứ tự: CNTT cơ bản, CNTT nâng cao, MOS.
+Tiêu đề, danh sách đề, bộ lọc ứng dụng và lịch sử thuộc mục đang chọn.
+Chuyển mục giữ lại họ tên học viên.
+
+- MOS giữ các đề Word, Excel, PowerPoint; Excel dùng chữ E.
+- CNTT cơ bản và CNTT nâng cao hiện chưa có đề trong dự án; giao diện
+  hiển thị trạng thái chưa có bài thi và ẩn nút bắt đầu.
+- Trường program hỗ trợ mos, cntt-basic, cntt-advanced. Đề cũ thiếu program
+  mặc định thuộc MOS; nhóm không hợp lệ bị báo lỗi khi nạp.
+- Lịch sử riêng: ket-qua.csv, ket-qua-cntt-co-ban.csv,
+  ket-qua-cntt-nang-cao.csv trong Documents\MOS Trainer.
+
+Kiểm thử mới: 57/57 đạt. Bao gồm nạp ba nhóm, tương thích đề cũ, đường dẫn
+lịch sử riêng, chuyển mục qua menu, giữ tên học viên, không lẫn thẻ đề,
+nhãn menu vừa nút và trạng thái trống an toàn ở hai kích thước cửa sổ.
+Kiểm thử hồi quy giao diện: 59/59 đạt. Build: 0 cảnh báo, 0 lỗi.
+Không ghi kết quả thử vào lịch sử học viên.
+
+Chưa kiểm tra bằng thao tác điều khiển cửa sổ ở lần cập nhật này:
+Computer Use native pipe is unavailable (os error 2).
+Các kiểm thử WinForms chạy trực tiếp các form của ứng dụng đã đạt.
+
+Các đề trong fixtures/ chỉ là dữ liệu kiểm thử, không phải bộ đề được
+đưa vào ứng dụng. Bộ chấm hiện hỗ trợ bài thực hành Office.
+
+Chi tiết mới: results.json và ../ui-redesign/layout-results.json.
+ui-verification.json, mos.png và cntt-basic.png là kiểm tra trực tiếp
+của phiên bản hai mục trước khi thêm CNTT nâng cao.

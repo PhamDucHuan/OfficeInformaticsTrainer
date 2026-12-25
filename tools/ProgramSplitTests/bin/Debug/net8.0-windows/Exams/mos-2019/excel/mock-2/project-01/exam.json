@@ -1,0 +1,52 @@
+{
+  "id": "mos-2019-excel-mock-2-01",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "excel",
+  "category": "mock-2",
+  "projectNumber": 1,
+  "studyOnly": true,
+  "title": "Project 1",
+  "description": "Excel 2019. Bài thi thử 2. 5 câu theo Giao_trinh_MOS_2019.docx, mục E7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "E7, Bài thi thử 2, Project 1",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Điều hướng đến phạm vi ô được đặt tên là AppHeading2 và chỉ xóa nội dung, đ…",
+      "text": "Điều hướng đến phạm vi ô được đặt tên là AppHeading2 và chỉ xóa nội dung, để lại các ô trống.",
+      "hint": "Trong Name Box, chọn hoặc nhập AppHeading2 → Enter. Nhấn Delete hoặc Home → Clear → Clear Contents. Không dùng Delete Cells; kiểm tra vùng còn nguyên vị trí và định dạng.",
+      "sourceReference": "E7, Bài thi thử 2, Project 1, Câu 1",
+      "checks": []
+    },
+    {
+      "title": "Trên trang tính Downloads, điều chỉnh chiều cao của hàng 27 thành 78.",
+      "text": "Trên trang tính Downloads, điều chỉnh chiều cao của hàng 27 thành 78.",
+      "hint": "Mở Downloads, chọn hàng 27 → Home → Format → Row Height → nhập 78 → OK. Row Height dùng đơn vị point.",
+      "sourceReference": "E7, Bài thi thử 2, Project 1, Câu 2",
+      "checks": []
+    },
+    {
+      "title": "Áp dụng kiểu ô Light Blue, 40% - Accent 2 vào ô A27.",
+      "text": "Áp dụng kiểu ô Light Blue, 40% - Accent 2 vào ô A27.",
+      "hint": "Chọn A27 → Home → Cell Styles → mở gallery → chọn Light Blue, 40% - Accent 2 theo tooltip. Đây là kiểu ô, không phải một màu Fill đơn lẻ.",
+      "sourceReference": "E7, Bài thi thử 2, Project 1, Câu 3",
+      "checks": []
+    },
+    {
+      "title": "Tạo bảng có tiêu đề từ phạm vi ô A3:B24 bằng cách áp dụng Blue, Table Style…",
+      "text": "Tạo bảng có tiêu đề từ phạm vi ô A3:B24 bằng cách áp dụng Blue, Table Style Light 10.",
+      "hint": "Trên trang tính chứa vùng yêu cầu, chọn A3:B24 → Home → Format as Table → Blue, Table Style Light 10. Xác nhận đúng vùng và bật My table has headers → OK.",
+      "sourceReference": "E7, Bài thi thử 2, Project 1, Câu 4",
+      "checks": []
+    },
+    {
+      "title": "Chèn Footer hiển thị ngày hôm nay (today's date) ở bên phải, sau đó trở về …",
+      "text": "Chèn Footer hiển thị ngày hôm nay (today's date) ở bên phải, sau đó trở về chế độ xem Normal.",
+      "hint": "Insert → Header & Footer → Go to Footer → chọn ô bên phải → Current Date để chèn trường &[Date]. Sau đó View → Normal. Không gõ ngày cố định vì đề yêu cầu ngày hiện tại.",
+      "sourceReference": "E7, Bài thi thử 2, Project 1, Câu 5",
+      "checks": []
+    }
+  ]
+}

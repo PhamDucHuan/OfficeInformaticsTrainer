@@ -1,0 +1,35 @@
+{
+  "failures": 0,
+  "results": [
+    {
+      "name": "UI: grading does not change task-panel bounds",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: grading does not shrink the Office window",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: grading does not rearrange the Office window",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: grading feedback is visible within fixed panel",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: question remains visible with scrolling",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: showing the guide keeps panel height",
+      "passed": true,
+      "message": ""
+    }
+  ]
+}

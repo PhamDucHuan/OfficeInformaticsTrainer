@@ -1,0 +1,107 @@
+{
+  "id": "mos-2019-powerpoint-mock-2-04",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "powerpoint",
+  "category": "mock-2",
+  "projectNumber": 4,
+  "studyOnly": true,
+  "title": "Project 4",
+  "description": "PowerPoint 2019. Bài thi thử 2. 5 câu theo Giao_trinh_MOS_2019.docx, mục P7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "P7, Bài thi thử 2, Project 4",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Thêm hình ảnh Badge.png nằm trong thư mục GMetrixTemplates vào góc dưới bên…",
+      "text": "Thêm hình ảnh Badge.png nằm trong thư mục GMetrixTemplates vào góc dưới bên phải của trang chiếu chính (slide master).",
+      "hint": "View → Slide Master → chọn master trên cùng → Insert → Pictures → This Device → Badge.png. Kéo logo xuống góc dưới bên phải master → Close Master View; kiểm tra các slide dùng master đó.",
+      "sourceReference": "P7, Bài thi thử 2, Project 4, Câu 1",
+      "checks": [
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Cần ảnh Badge.png gốc để đối chiếu đúng ảnh trên Slide Master ở góc dưới bên phải."
+        }
+      ],
+      "gradingStatus": "review",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Áp dụng hiệu ứng chuyển tiếp Smoothly cho tất cả các slide trong bài trình …",
+      "text": "Áp dụng hiệu ứng chuyển tiếp Smoothly cho tất cả các slide trong bài trình chiếu này.",
+      "hint": "Đề ghi Smoothly, đây là tùy chọn của Fade. Chọn Transitions → Fade → Effect Options → Smoothly → Apply To All. Kiểm tra tên tùy chọn trong giao diện trước khi áp dụng.",
+      "sourceReference": "P7, Bài thi thử 2, Project 4, Câu 2",
+      "checks": [
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Tên chuyển tiếp Smoothly chưa xác định duy nhất hiệu ứng/biến thể trong Office 2019. Cần mẫu hoặc tên tiếng Anh chính xác để tránh gán sai hiệu ứng."
+        }
+      ],
+      "gradingStatus": "review",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Tạo hiệu ứng chuyển động cho mục danh sách ở trang chiếu cuối cùng bằng hiệ…",
+      "text": "Tạo hiệu ứng chuyển động cho mục danh sách ở trang chiếu cuối cùng bằng hiệu ứng Fly In.",
+      "hint": "Chọn các mục danh sách trên slide cuối → Animations → Fly In. Effect Options → By Paragraph nếu cần mỗi mục xuất hiện riêng; giữ hướng mặc định vì đề không nêu hướng.",
+      "sourceReference": "P7, Bài thi thử 2, Project 4, Câu 3",
+      "checks": [
+        {
+          "type": "ppt.animation_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "ppt.shape",
+            "last": true,
+            "text_body": true
+          },
+          "effect": 2,
+          "entrance": true,
+          "all_effects": true
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Thay đổi thời lượng chuyển tiếp (duration) thành .75 và áp dụng cho tất cả …",
+      "text": "Thay đổi thời lượng chuyển tiếp (duration) thành .75 và áp dụng cho tất cả các slide trong bài trình chiếu này/",
+      "hint": "Chọn tất cả thumbnail slide bằng Ctrl+A → Transitions → Duration: 0.75. Kiểm tra thời lượng đã áp dụng trên mọi slide; giữ các loại transition hiện có.",
+      "sourceReference": "P7, Bài thi thử 2, Project 4, Câu 4",
+      "checks": [
+        {
+          "type": "ppt.transition_rule",
+          "mosRequirement": true,
+          "duration": 0.75
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Hạn chế chỉnh sửa (Restrict editing) bằng cách đánh dấu bài trình chiếu này…",
+      "text": "Hạn chế chỉnh sửa (Restrict editing) bằng cách đánh dấu bài trình chiếu này là Final.",
+      "hint": "File → Info → Protect Presentation → Mark as Final → xác nhận và lưu. Mark as Final nhắc người mở tránh sửa, nhưng không phải khóa bằng mật khẩu.",
+      "sourceReference": "P7, Bài thi thử 2, Project 4, Câu 5",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Final",
+              "equals": true
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    }
+  ]
+}

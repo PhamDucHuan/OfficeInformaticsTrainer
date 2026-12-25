@@ -1,0 +1,350 @@
+{
+  "observations": 86,
+  "failures": 0,
+  "results": [
+    {
+      "name": "Bank loads",
+      "pass": true
+    },
+    {
+      "name": "Reset opens a different workspace with pristine source",
+      "pass": true
+    },
+    {
+      "name": "Reset retains prior work and leaves source untouched",
+      "pass": true
+    },
+    {
+      "name": "Reset does not replace another project\u0027s work",
+      "pass": true
+    },
+    {
+      "name": "Reset copies companion resources",
+      "pass": true
+    },
+    {
+      "name": "Failed reset retains the previously active workspace",
+      "pass": true
+    },
+    {
+      "name": "Reset bypasses resume mapping and opens a fresh source",
+      "pass": true
+    },
+    {
+      "name": "word/practice: questions hidden throughout open/reset",
+      "pass": true
+    },
+    {
+      "name": "word/practice: reset is visible and fits its header ({X=22,Y=0,Width=158,Height=38} in {X=0,Y=0,Width=463,Height=43})",
+      "pass": true
+    },
+    {
+      "name": "word/practice: completed question and grading feedback exist before reset",
+      "pass": true
+    },
+    {
+      "name": "word/practice: questions hidden throughout open/reset",
+      "pass": true
+    },
+    {
+      "name": "word/practice: failed reset hides questions and preserves prior status",
+      "pass": true
+    },
+    {
+      "name": "word/practice: questions hidden throughout open/reset",
+      "pass": true
+    },
+    {
+      "name": "word/practice: retry starts a fresh project at question one",
+      "pass": true
+    },
+    {
+      "name": "word/practice: reset clears marks, feedback and revealed hints",
+      "pass": true
+    },
+    {
+      "name": "word/practice: original training/testing hint rules remain",
+      "pass": true
+    },
+    {
+      "name": "word/practice: previous work remains available",
+      "pass": true
+    },
+    {
+      "name": "word/practice: reset fits at width 960",
+      "pass": true
+    },
+    {
+      "name": "word/practice: reset fits at width 1180",
+      "pass": true
+    },
+    {
+      "name": "word/mock: questions hidden throughout open/reset",
+      "pass": true
+    },
+    {
+      "name": "word/mock: reset is visible and fits its header ({X=22,Y=0,Width=158,Height=38} in {X=0,Y=0,Width=463,Height=43})",
+      "pass": true
+    },
+    {
+      "name": "word/mock: completed question and grading feedback exist before reset",
+      "pass": true
+    },
+    {
+      "name": "word/mock: questions hidden throughout open/reset",
+      "pass": true
+    },
+    {
+      "name": "word/mock: failed reset hides questions and preserves prior status",
+      "pass": true
+    },
+    {
+      "name": "word/mock: questions hidden throughout open/reset",
+      "pass": true
+    },
+    {
+      "name": "word/mock: retry starts a fresh project at question one",
+      "pass": true
+    },
+    {
+      "name": "word/mock: reset clears marks, feedback and revealed hints",
+      "pass": true
+    },
+    {
+      "name": "word/mock: original training/testing hint rules remain",
+      "pass": true
+    },
+    {
+      "name": "word/mock: previous work remains available",
+      "pass": true
+    },
+    {
+      "name": "word/mock: reset fits at width 960",
+      "pass": true
+    },
+    {
+      "name": "word/mock: reset fits at width 1180",
+      "pass": true
+    },
+    {
+      "name": "excel/practice: questions hidden throughout open/reset",
+      "pass": true
+    },
+    {
+      "name": "excel/practice: reset is visible and fits its header ({X=22,Y=0,Width=158,Height=38} in {X=0,Y=0,Width=463,Height=43})",
+      "pass": true
+    },
+    {
+      "name": "excel/practice: completed question and grading feedback exist before reset",
+      "pass": true
+    },
+    {
+      "name": "excel/practice: questions hidden throughout open/reset",
+      "pass": true
+    },
+    {
+      "name": "excel/practice: failed reset hides questions and preserves prior status",
+      "pass": true
+    },
+    {
+      "name": "excel/practice: questions hidden throughout open/reset",
+      "pass": true
+    },
+    {
+      "name": "excel/practice: retry starts a fresh project at question one",
+      "pass": true
+    },
+    {
+      "name": "excel/practice: reset clears marks, feedback and revealed hints",
+      "pass": true
+    },
+    {
+      "name": "excel/practice: original training/testing hint rules remain",
+      "pass": true
+    },
+    {
+      "name": "excel/practice: previous work remains available",
+      "pass": true
+    },
+    {
+      "name": "excel/practice: reset fits at width 960",
+      "pass": true
+    },
+    {
+      "name": "excel/practice: reset fits at width 1180",
+      "pass": true
+    },
+    {
+      "name": "excel/mock: questions hidden throughout open/reset",
+      "pass": true
+    },
+    {
+      "name": "excel/mock: reset is visible and fits its header ({X=22,Y=0,Width=158,Height=38} in {X=0,Y=0,Width=463,Height=43})",
+      "pass": true
+    },
+    {
+      "name": "excel/mock: completed question and grading feedback exist before reset",
+      "pass": true
+    },
+    {
+      "name": "excel/mock: questions hidden throughout open/reset",
+      "pass": true
+    },
+    {
+      "name": "excel/mock: failed reset hides questions and preserves prior status",
+      "pass": true
+    },
+    {
+      "name": "excel/mock: questions hidden throughout open/reset",
+      "pass": true
+    },
+    {
+      "name": "excel/mock: retry starts a fresh project at question one",
+      "pass": true
+    },
+    {
+      "name": "excel/mock: reset clears marks, feedback and revealed hints",
+      "pass": true
+    },
+    {
+      "name": "excel/mock: original training/testing hint rules remain",
+      "pass": true
+    },
+    {
+      "name": "excel/mock: previous work remains available",
+      "pass": true
+    },
+    {
+      "name": "excel/mock: reset fits at width 960",
+      "pass": true
+    },
+    {
+      "name": "excel/mock: reset fits at width 1180",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/practice: questions hidden throughout open/reset",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/practice: reset is visible and fits its header ({X=22,Y=0,Width=158,Height=38} in {X=0,Y=0,Width=463,Height=43})",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/practice: completed question and grading feedback exist before reset",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/practice: questions hidden throughout open/reset",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/practice: failed reset hides questions and preserves prior status",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/practice: questions hidden throughout open/reset",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/practice: retry starts a fresh project at question one",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/practice: reset clears marks, feedback and revealed hints",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/practice: original training/testing hint rules remain",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/practice: previous work remains available",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/practice: reset fits at width 960",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/practice: reset fits at width 1180",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/mock: questions hidden throughout open/reset",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/mock: reset is visible and fits its header ({X=22,Y=0,Width=158,Height=38} in {X=0,Y=0,Width=463,Height=43})",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/mock: completed question and grading feedback exist before reset",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/mock: questions hidden throughout open/reset",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/mock: failed reset hides questions and preserves prior status",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/mock: questions hidden throughout open/reset",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/mock: retry starts a fresh project at question one",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/mock: reset clears marks, feedback and revealed hints",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/mock: original training/testing hint rules remain",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/mock: previous work remains available",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/mock: reset fits at width 960",
+      "pass": true
+    },
+    {
+      "name": "powerpoint/mock: reset fits at width 1180",
+      "pass": true
+    },
+    {
+      "name": "Sample preview has no reset action",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic: MOS reset does not appear in CNTT",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced: MOS reset does not appear in CNTT",
+      "pass": true
+    },
+    {
+      "name": "Office 365 reset opens pristine new copy and resets time/question/status",
+      "pass": true
+    },
+    {
+      "name": "Office 365 reset action fits its header",
+      "pass": true
+    },
+    {
+      "name": "Button hover animates without changing selected state or layout",
+      "pass": true
+    },
+    {
+      "name": "Rapid card selection remains responsive and selects the latest exam",
+      "pass": true
+    }
+  ]
+}

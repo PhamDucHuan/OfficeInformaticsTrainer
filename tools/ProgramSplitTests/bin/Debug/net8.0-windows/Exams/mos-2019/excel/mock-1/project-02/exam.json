@@ -1,0 +1,52 @@
+{
+  "id": "mos-2019-excel-mock-1-02",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "excel",
+  "category": "mock-1",
+  "projectNumber": 2,
+  "studyOnly": true,
+  "title": "Project 2",
+  "description": "Excel 2019. Bài thi thử 1. 5 câu theo Giao_trinh_MOS_2019.docx, mục E7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "E7, Bài thi thử 1, Project 2",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Nối (Join) các ô A1:E1 của trang tính Fishing. Không thay đổi căn chỉnh (al…",
+      "text": "Nối (Join) các ô A1:E1 của trang tính Fishing. Không thay đổi căn chỉnh (alignment) nội dung.",
+      "hint": "Trên Fishing, chọn A1:E1 > mũi tên Merge & Center > Merge Cells. Dùng Merge Cells để không tự chuyển sang căn giữa. Trước khi gộp, chắc các ô ngoài A1 không có nội dung cần giữ; kiểm tra căn chỉnh sau gộp vẫn đúng yêu cầu.",
+      "sourceReference": "E7, Bài thi thử 1, Project 2, Câu 1",
+      "checks": []
+    },
+    {
+      "title": "Trên trang tính Tents, liên kết nội dung ở ô B13 với ô A4 trên trang tính F…",
+      "text": "Trên trang tính Tents, liên kết nội dung ở ô B13 với ô A4 trên trang tính Fishing.",
+      "hint": "Chọn Tents!B13 → Ctrl+K → Place in This Document → Fishing → Cell reference: A4 → OK. Giữ nội dung hiển thị; kiểm tra liên kết dẫn đúng Fishing!A4.",
+      "sourceReference": "E7, Bài thi thử 1, Project 2, Câu 2",
+      "checks": []
+    },
+    {
+      "title": "Trên trang tính Tents, áp dụng Conditional Formatting bằng cách sử dụng 3 F…",
+      "text": "Trên trang tính Tents, áp dụng Conditional Formatting bằng cách sử dụng 3 Flags Icon Set cho các giá trị trong cột Inventory.",
+      "hint": "Trên Tents, chọn phần dữ liệu của cột Inventory > Home > Conditional Formatting > Icon Sets > 3 Flags. Không chọn cả worksheet. Vào Manage Rules kiểm tra Applies to đúng Inventory, không gồm nhầm cột bên cạnh.",
+      "sourceReference": "E7, Bài thi thử 1, Project 2, Câu 3",
+      "checks": []
+    },
+    {
+      "title": "Trên trang tính Tents, mở rộng phạm vi dữ liệu biểu đồ để bao gồm cả Giant …",
+      "text": "Trên trang tính Tents, mở rộng phạm vi dữ liệu biểu đồ để bao gồm cả Giant Truck Bed Tent tại ô B7.",
+      "hint": "Chọn chart ở Tents > Select Data, mở rộng nguồn đến dòng Giant Truck Bed Tent. Bao gồm nhãn B7 và số cùng dòng tương ứng với mỗi series. Nếu biểu đồ có nhiều series, kiểm tra từng Series values và trục nhóm đều kết thúc ở dòng 7.",
+      "sourceReference": "E7, Bài thi thử 1, Project 2, Câu 4",
+      "checks": []
+    },
+    {
+      "title": "Áp dụng Style 4 cho biểu đồ trên trang tính Tents.",
+      "text": "Áp dụng Style 4 cho biểu đồ trên trang tính Tents.",
+      "hint": "Chọn chart > Chart Design > Chart Styles, mở gallery và rê chuột tìm Style 4. Áp dụng rồi kiểm tra dữ liệu vẫn còn dòng vừa bổ sung. Style 4 không phải Quick Layout 4.",
+      "sourceReference": "E7, Bài thi thử 1, Project 2, Câu 5",
+      "checks": []
+    }
+  ]
+}

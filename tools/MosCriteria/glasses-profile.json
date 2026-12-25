@@ -1,0 +1,28 @@
+{
+  "source": "Word project 4 / 3D Objects / Glasses.obj",
+  "source_sha256": "6fae672e7a49ab67a0f091f94fefe8780eb5049b0fe8ff7c7afd2a0804e919d8",
+  "method": "Actual Word Add3DModel conversion to GLB; expanded triangle vertices, bounds and coordinate moments. Camera and document size do not affect this profile.",
+  "mesh_profile": {
+    "vertices": 124002,
+    "min": [
+      -4.3023200035095215,
+      -1.7165499925613403,
+      -4.201920032501221
+    ],
+    "max": [
+      4.3023200035095215,
+      1.7165499925613403,
+      4.201920032501221
+    ],
+    "mean": [
+      -0.0031875445889171764,
+      0.3375227078957588,
+      -3.128942250388299
+    ],
+    "mean_square": [
+      7.366854353478653,
+      0.8394014335226009,
+      12.741752718074824
+    ]
+  }
+}

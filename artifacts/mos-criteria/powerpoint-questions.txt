@@ -1,0 +1,134 @@
+[mos-2019-powerpoint-mock-1-01 Q1] Trong Slide Master, đổi theme colors thành màu xanh dương (Blue).
+[mos-2019-powerpoint-mock-1-01 Q2] Ở Slide 2, tạo một danh sách dấu đầu dòng (a bulleted list) cho đoạn văn bản: Leading . . . recognition. Đối với dấu đầu dòng, hãy sử dụng hình ảnh TomoLogo.png nằm trong thư mục GMetrixTemplates.
+[mos-2019-powerpoint-mock-1-01 Q3] Chèn vào một slide mới ở vị trí thứ 3 (a new slide 3), sử dụng lại bài trình chiếu có tiêu đề Board of Directors của tập tin FT_Draft.pptx nằm trong thư mục GMetrixTemplates.
+[mos-2019-powerpoint-mock-1-01 Q4] Ở ngăn bên phải của slide tiêu đề FusionTomo, chèn thêm video FusionTomo.mp4 nằm trong thư mục Gmetrix Templates.
+[mos-2019-powerpoint-mock-1-01 Q5] Kiểm tra bài trình chiếu này và chỉ xóa Document Properties và Personal Information.
+[mos-2019-powerpoint-mock-1-02 Q1] Luyện tập lại thời gian trình chiếu và dành ít nhất một giây cho mỗi slide cũng như mọi chuyển tiếp trong slide. Lưu lại thời gian
+[mos-2019-powerpoint-mock-1-02 Q2] Trên Slide 3, thay đổi chế độ phát lại video để tự động bắt đầu khi tải slide và hiển thị lại màn hình tiêu đề sau khi phát lại hoàn tất.
+[mos-2019-powerpoint-mock-1-02 Q3] Áp dụng Style 9 cho đồ thị (chart) IEEE Wireless Network Standards trong Slide 4.
+[mos-2019-powerpoint-mock-1-02 Q4] Sửa đổi thiết kế (design) của bảng trên Slide 5 thành Medium Style 4 - Accent 6.
+[mos-2019-powerpoint-mock-1-02 Q5] Thay đổi màu của đồ họa trên slide 6 thành Colored Fill - Accent 6.
+[mos-2019-powerpoint-mock-1-03 Q1] Nhân bản (Duplicate) slide có tiêu đề Most Popular.
+[mos-2019-powerpoint-mock-1-03 Q2] Hiển thị lại (visible) slide có tiêu đề Other Activities.
+[mos-2019-powerpoint-mock-1-03 Q3] Hiển thị ngày ở góc trên bên phải của handouts được tạo từ bài trình chiếu này.
+[mos-2019-powerpoint-mock-1-03 Q4] Sắp xếp lại bài trình chiếu sao cho slide cuối cùng có tiêu đề Adventurous Trails là slide 3.
+[mos-2019-powerpoint-mock-1-03 Q5] Thay đổi cài đặt của handout để in 3 slides trên mỗi trang (3 slides per page).
+[mos-2019-powerpoint-mock-1-04 Q1] Trên slide tiêu đề, chèn một hình bầu dục (oval shape) có định dạng Colored Outline - Purple, Accent 6 ​​​​​, có chiều cao 2"(5.08 cm) và chiều rộng 3.5" (8.89 cm). Định vị hình bầu dục này ở phía sau hình ảnh của người đi xe đạp.
+[mos-2019-powerpoint-mock-1-04 Q2] Thay đổi kiểu hiển thị mô hình 3D (3D Model) trên slide 4 thành Above Front Left.
+[mos-2019-powerpoint-mock-1-04 Q3] Trên slide 3, tạo một bảng trong placeholder ở bên phải với 3 cột (3 columns) và 6 hàng (6 rows). Chấp nhận kiểu mặc định.
+[mos-2019-powerpoint-mock-1-04 Q4] Tạo trình chiếu tùy chỉnh có tên Discounted Bikes bằng cách sử dụng các slide 1, 2, 4 và 6.
+[mos-2019-powerpoint-mock-1-04 Q5] Tắt Slide Show options cho narrations, timings, and media controls.
+[mos-2019-powerpoint-mock-1-05 Q1] Thêm văn bản Summer Success vào thuộc tính Subject của tập tin này.
+[mos-2019-powerpoint-mock-1-05 Q2] Trên slide 2, áp dụng màu Yellow cho văn bản 10%, 12% và 60% và cân bằng chiều cao ký tự. Giữ nguyên tất cả các văn bản khác.
+[mos-2019-powerpoint-mock-1-05 Q3] Trên slide 2, áp dụng hiệu ứng đổ bóng Inside: Bottom Right cho hình minh họa mặt trời.
+[mos-2019-powerpoint-mock-1-05 Q4] Trên slide 5, cắt xén hình ảnh thành hình Oval.
+[mos-2019-powerpoint-mock-1-05 Q5] Ở trang chiếu cuối cùng, hãy sử dụng danh sách để tạo sơ đồ SmartArt về Basic Process.
+[mos-2019-powerpoint-mock-1-06 Q1] Xác định vị trí trung tâm của slide bằng cách hiển thị alignment guides.
+[mos-2019-powerpoint-mock-1-06 Q2] Thay đổi biểu đồ trên slide 3 thành Clustered Bar.
+[mos-2019-powerpoint-mock-1-06 Q3] Ở trang chiếu cuối cùng, sắp xếp lại các hình dạng sao cho sơ đồ có nội dung Quality Ingredients + Exciting Flavors → Amazing Ice Cream.
+[mos-2019-powerpoint-mock-1-06 Q4] Áp dụng thời lượng hiệu ứng chuyển tiếp là 1,50 cho tất cả các slide trong bản trình chiếu.
+[mos-2019-powerpoint-mock-1-06 Q5] Chỉ nhúng font characters used được sử dụng trong bài trình chiếu này. Lưu bài trình chiếu.
+[mos-2019-powerpoint-mock-1-07 Q1] Áp dụng hiệu ứng chuyển tiếp Ripple cho tất cả các slide.
+[mos-2019-powerpoint-mock-1-07 Q2] Trên slide 2, hãy sửa đổi hình ảnh động (animation) để tất cả các mục danh sách đều vào From Bottom-Right.
+[mos-2019-powerpoint-mock-1-07 Q3] Trên slide 3, bên cạnh mục danh sách Pay $75, hãy chèn bình luận (comment) có nội dung Update the fee to $90.
+[mos-2019-powerpoint-mock-1-07 Q4] Trên slide 5, hãy sửa đổi hình ảnh động (animation) để các mục danh sách xuất hiện theo thứ tự Theory, Skills, Ocean Dive.
+[mos-2019-powerpoint-mock-1-07 Q5] Thêm hoạt ảnh Turntable vào 3D Model trên slide 5. Cấu hình để phát sau hoạt ảnh trước đó (previous animation).
+[mos-2019-powerpoint-mock-2-01 Q1] Trên slide 4, cắt xén hình ảnh thành hình Oval và thay đổi kích thước thành Height là 3,5" (8,9 cm) và Width là 4,5" (11,43 cm).
+[mos-2019-powerpoint-mock-2-01 Q2] Căn giữa (Center) các hình bằng nhau (=) trên trang chiếu 5 với hình trên cùng, sau đó nhóm các hình lại.
+[mos-2019-powerpoint-mock-2-01 Q3] Chèn cước chú (legend) phía trên biểu đồ ở slide 6.
+[mos-2019-powerpoint-mock-2-01 Q4] Chuyển đổi văn bản trên slide 7 thành Target List graphic.
+[mos-2019-powerpoint-mock-2-01 Q5] Điều hướng đến bình luận (comment) của Thor Christensen có nội dung Should we show price ranges? và xóa bình luận đó.
+[mos-2019-powerpoint-mock-2-02 Q1] Nhập (Import) Marketing.rtf nằm trong thư mục GmetrixTemplates để tạo hai slide mới ngay sau slide tiêu đề.
+[mos-2019-powerpoint-mock-2-02 Q2] Trên Summary slide, chèn Screen Recording của video từ bài trình chiếu Investing in Internet Technologies. Loại trừ Record Pointer và Audio. Chỉ chọn vùng video không có viền đen. Bắt đầu ghi màn hình ở bất kỳ thời điểm nào giữa 00:06:30 và 00:07:00 giây và kết thúc giữa 00:13:00 và 00:14:50.
+[mos-2019-powerpoint-mock-2-02 Q3] Xóa hàng Word of Mouth khỏi bảng trên slide Generating Income.
+[mos-2019-powerpoint-mock-2-02 Q4] Trên slide Investing in Internet Technologies, hãy chỉnh sửa End Time của video để dừng đúng ở giây thứ 14 trong video.
+[mos-2019-powerpoint-mock-2-02 Q5] Trên silde Investing in Internet Technologies, hãy điều chỉnh kích thước cửa sổ phương tiện (media) thành chiều cao 4,7" (11,9 cm). Chấp nhận chiều rộng điều chỉnh mặc định.
+[mos-2019-powerpoint-mock-2-03 Q1] Đổi tên Untitled Section thành Intro.
+[mos-2019-powerpoint-mock-2-03 Q2] Áp dụng kiểu Bevel Rectangle cho hình ảnh trên Backpacking Trips slide.
+[mos-2019-powerpoint-mock-2-03 Q3] Đặt lại vị trí hình ảnh ở giữa trong Our Rock Crawling adventures...slide đến Align Middle và đặt nó ở phía trước hai hình ảnh còn lại.
+[mos-2019-powerpoint-mock-2-03 Q4] Chèn slide Summary Zoom giữa slide 1 và 2. Bao gồm tất cả các slide ngoại trừ slide tiêu đề. Chấp nhận tất cả các thiết lập mặc định khác.
+[mos-2019-powerpoint-mock-2-03 Q5] Tạo PDF bằng cách sử dụng tính năng trong PowerPoint. Đặt tên cho tài liệu là Backcountry.pdf và lưu vào thư mục GMetrixTemplates. Không mở tập tin sau khi xuất bản.
+[mos-2019-powerpoint-mock-2-04 Q1] Thêm hình ảnh Badge.png nằm trong thư mục GMetrixTemplates vào góc dưới bên phải của trang chiếu chính (slide master).
+[mos-2019-powerpoint-mock-2-04 Q2] Áp dụng hiệu ứng chuyển tiếp Smoothly cho tất cả các slide trong bài trình chiếu này.
+[mos-2019-powerpoint-mock-2-04 Q3] Tạo hiệu ứng chuyển động cho mục danh sách ở trang chiếu cuối cùng bằng hiệu ứng Fly In.
+[mos-2019-powerpoint-mock-2-04 Q4] Thay đổi thời lượng chuyển tiếp (duration) thành .75 và áp dụng cho tất cả các slide trong bài trình chiếu này/
+[mos-2019-powerpoint-mock-2-04 Q5] Hạn chế chỉnh sửa (Restrict editing) bằng cách đánh dấu bài trình chiếu này là Final.
+[mos-2019-powerpoint-mock-2-05 Q1] Cấu hình tùy chọn in để in các slide 1, 3 và 4 dưới dạng trang chiếu toàn trang (full-page).
+[mos-2019-powerpoint-mock-2-05 Q2] Chuẩn bị bài trình chiếu này để in ở chế độ Grayscale.
+[mos-2019-powerpoint-mock-2-05 Q3] Định dạng văn bản trên slide 4 thành hai cột với khoảng cách giữa các cột là 0,5" (1,27 cm).
+[mos-2019-powerpoint-mock-2-05 Q4] Trên slide 5, thêm một hình dạng mới vào đồ họa SmartArt giữa Invite Students from Course và Get Accepted to Camp. Chèn văn bản Enroll Students vào hình dạng mới.
+[mos-2019-powerpoint-mock-2-05 Q5] Ở slide cuối cùng, hãy thay đổi đường dẫn hoạt ảnh (animation path) cho MOS Certificate thành Square.\
+[mos-2019-powerpoint-mock-2-06 Q1] Xóa Header and Footer khỏi Notes Master.
+[mos-2019-powerpoint-mock-2-06 Q2] Thay đổi bài trình chiếu này để xem ở chế độ Widescreen (16:9) và ensure the fit.
+[mos-2019-powerpoint-mock-2-06 Q3] Cấu hình cài đặt in để in Notes Pages cho bài trình chiếu.
+[mos-2019-powerpoint-mock-2-06 Q4] Trên slide 5, thêm biểu đồ Pareto Histogram bằng cách sử dụng dữ liệu và cài đặt mặc định.
+[mos-2019-powerpoint-mock-2-06 Q5] Tạo đồ họa Upward Arrow Process SmartArt trên trang chiếu cuối cùng.
+[mos-2019-powerpoint-mock-2-07 Q1] Thêm Alt Text có nội dung Sick Computer vào đồ họa trên Slide 2.
+[mos-2019-powerpoint-mock-2-07 Q2] Ở slide cuối cùng, liên kết văn bản computerstore.gmetrix.com tới http://www.computerstore.gmetrix.com.
+[mos-2019-powerpoint-mock-2-07 Q3] Ở slide cuối cùng, chèn một hộp văn bản vào góc dưới bên phải của slide. Thay đổi kích thước chiều rộng của hộp văn bản thành 2,5" (6,35 cm) và chèn văn bản Questions? Feel free to contact us.
+[mos-2019-powerpoint-mock-2-07 Q4] Thay đổi bố cục của slide 3 thành Two Content. Áp dụng hiệu ứng Intense Effect - Blue-Gray, Accent 1 cho hình dạng.
+[mos-2019-powerpoint-mock-2-07 Q5] Áp dụng nền Blue, Solid Fill cho slide 2.
+[mos-2019-powerpoint-practice-01 Q1] Thêm Alt Text Tin Hoc Sao Viet cho hình ảnh phía trên bên phải Slide 6.
+[mos-2019-powerpoint-practice-01 Q2] Slide 5: chèn SmartArt Vertical Box List gồm: Good Knowledge Strong Skills Professional Attitude.
+[mos-2019-powerpoint-practice-01 Q3] Slide 1: chèn Slide Zoom đến slide Instructors.
+[mos-2019-powerpoint-practice-01 Q4] Slide 3: Align Top các hình ảnh nhưng không thay đổi vị trí ngang.
+[mos-2019-powerpoint-practice-01 Q5] Slide 8: chỉnh Chart để hiển thị Data Table có Legend Keys.
+[mos-2019-powerpoint-practice-01 Q6] Group 4 hình ảnh trên Slide 6.
+[mos-2019-powerpoint-practice-01 Q7] Phóng to ngôi sao nhỏ nhất để bằng kích thước các ngôi sao còn lại.
+[mos-2019-powerpoint-practice-01 Q8] Slide 5: đổi 3D Model View thành Above Front Right và Height = 5.2".
+[mos-2019-powerpoint-practice-02 Q1] Tạo Section Office 2019 chứa Slide 12–14.
+[mos-2019-powerpoint-practice-02 Q2] Slide 4: tạo Heart Motion Path cho hình ngôi sao.
+[mos-2019-powerpoint-practice-02 Q3] Trong slide Exam Lengths, xóa cột Note.
+[mos-2019-powerpoint-practice-02 Q4] Hide Slide 7.
+[mos-2019-powerpoint-practice-02 Q5] Chuyển Bulleted List thành SmartArt Basic Block List.
+[mos-2019-powerpoint-practice-02 Q6] Slide 8: áp dụng Picture Style Bevel Perspective và Artistic Effect Paint Strokes.
+[mos-2019-powerpoint-practice-02 Q7] Slide 3: áp dụng Shadow Inside: Bottom Left, Distance = 6 pt cho 2 mũi tên.
+[mos-2019-powerpoint-practice-02 Q8] Khóa Aspect Ratio của Cloud Shape và tăng gấp đôi Height.
+[mos-2019-powerpoint-practice-03 Q1] Slide 8: Animation cho Bulleted List theo hướng From Left, Duration = 1.5 giây.
+[mos-2019-powerpoint-practice-03 Q2] Slide 9: chèn Video Office và đặt bên phải hình ảnh.
+[mos-2019-powerpoint-practice-03 Q3] Slide 18: tạo Line with Markers Chart từ dữ liệu bảng.
+[mos-2019-powerpoint-practice-03 Q4] Slide MOSWC 2023: áp dụng Bevel Perspective Left, White và Paint Brush cho hình ảnh.
+[mos-2019-powerpoint-practice-03 Q5] Slide 2: chèn Section Zoom đến 3 Section được yêu cầu.
+[mos-2019-powerpoint-practice-03 Q6] Slide 12: dùng Draw → Highlighter Yellow, 6 mm để highlight nội dung yêu cầu.
+[mos-2019-powerpoint-practice-03 Q7] Slide 14: đổi Chart thành Clustered Bar Chart.
+[mos-2019-powerpoint-practice-03 Q8] Toàn bộ Slides: đặt Transition Variation = Strip Out.
+[mos-2019-powerpoint-practice-04 Q1] Chèn các slide từ presentation Logistics Services vào cuối bài.
+[mos-2019-powerpoint-practice-04 Q2] Slide 3: chèn một 3D Model và đặt: Height = 1.66" Width = 2.8".
+[mos-2019-powerpoint-practice-04 Q3] Thêm Footer gồm Slide Number và LAIP-Draft, áp dụng cho tất cả trừ Title Slide.
+[mos-2019-powerpoint-practice-04 Q4] Sau slide Logistics Services, tạo Summary Zoom liên kết đến 4 slide được yêu cầu.
+[mos-2019-powerpoint-practice-04 Q5] Slide 2: áp dụng Shadow Inside: Top Left, Distance = 3 pt cho 4 mũi tên.
+[mos-2019-powerpoint-practice-04 Q6] Chuyển URL thành Hyperlink và đổi Display Text thành Contact Us.
+[mos-2019-powerpoint-practice-04 Q7] Thiết lập in 3 bản Notes Pages, đảm bảo tất cả bản sao trang 1 in trước trang 2.
+[mos-2019-powerpoint-practice-04 Q8] Xóa Hidden Properties và Personal Information của presentation.
+[mos-2019-powerpoint-practice-05 Q1] Thiết lập in 5 bản Notes Pages, Portrait Orientation.
+[mos-2019-powerpoint-practice-05 Q2] Slide 1: Crop hình xe sao cho cạnh phải trùng cạnh phải Slide nhưng không đổi Scale.
+[mos-2019-powerpoint-practice-05 Q3] Slide 3: đưa Bulleted List thành 2 columns.
+[mos-2019-powerpoint-practice-05 Q4] Slide 4: chèn SmartArt Vertical Curved List gồm Person và Travel.
+[mos-2019-powerpoint-practice-05 Q5] Thêm Footer gồm Slide Number và website được yêu cầu, trừ Title Slide.
+[mos-2019-powerpoint-practice-05 Q6] Slide 3: áp dụng Animation Swivel cho hình xe.
+[mos-2019-powerpoint-practice-05 Q7] Slide 1: đổi 3D Model View thành Above Front Right, Height = 4.5".
+[mos-2019-powerpoint-practice-05 Q8] Toàn bộ Slides: Transition Duration = 2 seconds.
+[mos-2019-powerpoint-practice-06 Q1] Trong Handout Master, đổi Header bên trái và Footer bên trái theo nội dung yêu cầu.
+[mos-2019-powerpoint-practice-06 Q2] Slide Good Learning Environment: đặt hình Shaking Hands làm Background và Transparency = 75%.
+[mos-2019-powerpoint-practice-06 Q3] Sau slide Lecturers, tạo Slides bằng cách Import Outline từ tài liệu Lecturers.
+[mos-2019-powerpoint-practice-06 Q4] Slide 1: thiết lập Audio Fade In 2 giây và tiếp tục phát qua nhiều Slide nhưng chỉ phát một lần.
+[mos-2019-powerpoint-practice-06 Q5] Đổi màu Text Fill của nội dung Facebook thành Blue-Gray, Accent 1.
+[mos-2019-powerpoint-practice-06 Q6] Slide Master: duplicate Blank Layout và đặt tên Pictures with Text, thêm Image Placeholder bên trái và Text Placeholder bên phải.
+[mos-2019-powerpoint-practice-06 Q7] Slide Overview: áp dụng Bevel Perspective Left, White và Paint Brush cho hình ảnh.
+[mos-2019-powerpoint-practice-06 Q8] Toàn bộ Slides: áp dụng Transition Rotate, Variation From Left.
+[mos-2019-powerpoint-practice-07 Q1] Slide 2: tạo Animation Fly In cho hình PowerPoint từ góc trên bên trái, Duration = 2 giây.
+[mos-2019-powerpoint-practice-07 Q2] Slide 3: chia Bulleted List thành 2 columns.
+[mos-2019-powerpoint-practice-07 Q3] Slide 1: chèn SmartArt Vertical Curved List gồm For Windows và For MacOS.
+[mos-2019-powerpoint-practice-07 Q4] File Properties: thêm Office 2019 vào Subject.
+[mos-2019-powerpoint-practice-07 Q5] Slide 8: áp dụng Entrance Animation Swivel cho Heart Shape.
+[mos-2019-powerpoint-practice-07 Q6] Slide 4: thêm một hàng vào cuối bảng và nhập dữ liệu được yêu cầu.
+[mos-2019-powerpoint-practice-07 Q7] Slide Microsoft PowerPoint 2019: chuyển Bulleted List thành Segmented Cycle SmartArt.
+[mos-2019-powerpoint-practice-07 Q8] Toàn bộ Slides: Transition Variation = Wedge.
+[mos-2019-powerpoint-practice-08 Q1] Trong Slide Master, thay Bullet Level 1 bằng hình CheckBox.
+[mos-2019-powerpoint-practice-08 Q2] Chèn các Slide từ presentation Achievements vào cuối bài.
+[mos-2019-powerpoint-practice-08 Q3] Slide 7: sắp xếp thứ tự Shape: Orange phía trước Green ở giữa Blue phía sau.
+[mos-2019-powerpoint-practice-08 Q4] Slide 3: Animation Bulleted List → From Left, Duration = 1.5 giây.
+[mos-2019-powerpoint-practice-08 Q5] Slide Our Team: tạo 3-D Clustered Column Chart chỉ hiển thị dữ liệu bảng.
+[mos-2019-powerpoint-practice-08 Q6] Thiết lập Slide Show để người xem phải chuyển Slide thủ công.
+[mos-2019-powerpoint-practice-08 Q7] Slide 3: áp dụng Animation Jump and Turn cho 3D Model.
+[mos-2019-powerpoint-practice-08 Q8] Slide 7: tạo Down Motion Path cho Shape Rectangle: Folded Corner.

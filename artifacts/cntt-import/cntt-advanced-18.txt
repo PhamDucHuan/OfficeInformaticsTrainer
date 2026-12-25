@@ -1,0 +1,152 @@
+=== TRANG 1 ===
+ TRUNG TAÂM TIN HOÏC ÑAÏI HOÏC KHOA HOÏC TÖÏ NHIEÂN TP. HOÀ CHÍ MINH
+
+
+Đề thi:
+
+   ỨNG DỤNG CÔNG NGHỆ THÔNG TIN NÂNG CAO
+
+                                           Thời gian: 120 phút
+
+                                  Đợt thi: Khóa 229
+
+                    *** Các kết quả lưu vào đĩa làm việc để chấm điểm ***
+
+                  ** Lưu ý: Bài thi gồm: PowerPoint, WinWord và Excel
+
+
+
+A. PowerPoint (2 điểm)
+
+    Thiết kế bài trình chiếu lưu với tên BaiThiPPT.PPTX theo yêu cầu sau:
+
+         a.  Khi click hình ngôi sao xuất hiện đồng thời mũi tên và chữ Star
+
+        b.  Khi click hình mặt trời xuất hiện đồng thời mũi tên và chữ Sun
+
+          c.  Khi click hình trái tim xuất hiện đồng thời mũi tên và chữ Heart
+
+
+
+
+
+B. Word (4 điểm)
+
+   Bài 1: Dựa vào dữ liệu cho sẵn (Tập tin Dulieu_word.docx), thực hiện các yêu cầu sau:
+
+        1.  Ngắt chương theo từng phần, bắt đầu từ phần màu đỏ, tạo tiêu đề theo chương
+
+        2.  Thay đổi dạng giấy dọc ngang khác nhau giữa các chương
+
+        3.  Tạo Watermark là Họ tên của học viên
+
+        4.  Đánh số trang theo dạng chẵn bên trái lẻ bên phải
+
+        5.  Tạo Slyte và mục lục như hình sau :
+
+               Cấp 1: màu đỏ
+
+               Cấp 2: màu xanh dương
+
+               Cấp 3: mày xanh lá cây
+
+
+
+
+
+SC_UDNC_0164_0066_201509_174.docx                                          Trang 1/3
+
+=== TRANG 2 ===
+ TRUNG TAÂM TIN HOÏC ÑAÏI HOÏC KHOA HOÏC TÖÏ NHIEÂN TP. HOÀ CHÍ MINH
+
+
+
+
+
+C. Excel (4 điểm)
+
+   Dựa vào dữ liệu cho sẵn (tập tin Dulieu_Excel.xlsx) thực hiện các yêu cầu sau:
+
+
+          BẢNG CHI TiẾT BÁN XE GẮN MÁY THÁNG 10/2014
+
+
+
+    STT      Hãng sản xuất     Tên xe     Ngày   Số lượng   Đơn giá   Thành tiền
+
+    1                ?                 ?        ?         ?                 ?       ?
+
+    2
+
+    3
+
+    4
+
+    5
+
+    6
+
+    7
+
+ Honda                        Suzuki                    Yamaha
+
+ Tên xe      Đơn giá             Tên xe   Đơn giá                Tên xe      Đơn giá
+
+ Dream         32000000          Viva         24000000               Sirius            18000000
+
+ Wave          18000000         Fx           28000000           Nouvo           36000000
+
+ Spacy         45000000          Avenis       40000000            Majesty          60000000
+
+ @            50000000
+
+                                                  Kawasaki
+
+ BẢNG THỐNG KÊ TỪ NGÀY 1 ĐẾN NGÀY 15               Tên xe     Đơn giá
+ Hãng sản xuất   Tổng số lương    Tổng thành tiền          Max I        17500000
+
+ Honda                  ?                  ?               Max II       20000000
+
+ Suzuki                  ?                  ?
+
+ Yamaha                ?                  ?
+
+ Kawasaki               ?                  ?
+
+Yêu cầu:
+
+    1.  Hãng sản xuất: dựa vào danh sách để chọn (không nhập trực tiếp)
+
+    2.  Tên xe: là danh sách những xe của hãng được chọn (không nhập trực tiếp)
+
+    3.  Ngày: chỉ cho phép nhập trong tháng 10/2014 và ngày sau >=ngày nhập trước đó
+
+    4.  Số lượng: chỉ cho phép nhập số >=0
+
+SC_UDNC_0164_0066_201509_174.docx                                          Trang 2/3
+
+=== TRANG 3 ===
+ TRUNG TAÂM TIN HOÏC ÑAÏI HOÏC KHOA HOÏC TÖÏ NHIEÂN TP. HOÀ CHÍ MINH
+
+
+    5.  Đơn giá: tự có khi cột Tên xe được chọn
+
+    6.  Thành tiền = Số lượng * Đơn giá. Giảm 5% nếu là xe Viva của Suzuki (sử dụng công thức mảng)
+
+    7.  Tô màu đỏ những dòng của hãng sản xuất là Honda, có số lượng >10, tô màu vàng cho những dòng của
+
+       hãng sản xuất là Yamaha và tên xe là nouvo
+
+    8.  Dùng Consolidate tạo thống kê tổng thành tiền theo từng hãng sản xuất (cho phép cập nhật lại khi dữ
+
+        liệu nguồn có thay đổi)
+
+    9.  Tính bảng thống kê từ ngày 1 đến ngày 15 (bắt buộc dùng Data Table 1 biến)
+
+    10. Cho biết Tên xe có đơn giá thấp thứ 2 của hãng HONDA (sử dụng công thức mảng)
+
+
+
+
+
+SC_UDNC_0164_0066_201509_174.docx                                          Trang 3/3

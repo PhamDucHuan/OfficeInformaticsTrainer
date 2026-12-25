@@ -1,0 +1,142 @@
+{
+  "id": "mos-2019-powerpoint-mock-1-05",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "powerpoint",
+  "category": "mock-1",
+  "projectNumber": 5,
+  "studyOnly": true,
+  "title": "Project 5",
+  "description": "PowerPoint 2019. Bài thi thử 1. 5 câu theo Giao_trinh_MOS_2019.docx, mục P7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "P7, Bài thi thử 1, Project 5",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Thêm văn bản Summer Success vào thuộc tính Subject của tập tin này.",
+      "text": "Thêm văn bản Summer Success vào thuộc tính Subject của tập tin này.",
+      "hint": "File → Info → Properties → Show All Properties → Subject → nhập Summer Success. Nếu không thấy Subject, mở Advanced Properties → Summary.",
+      "sourceReference": "P7, Bài thi thử 1, Project 5, Câu 1",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "BuiltInDocumentProperties['Subject'].Value",
+              "equals": "Summer Success"
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trên slide 2, áp dụng màu Yellow cho văn bản 10%, 12% và 60% và cân bằng ch…",
+      "text": "Trên slide 2, áp dụng màu Yellow cho văn bản 10%, 12% và 60% và cân bằng chiều cao ký tự. Giữ nguyên tất cả các văn bản khác.",
+      "hint": "Trên slide 2, lần lượt chọn riêng 10%, 12% và 60% → Home → Font Color → Yellow. Với từng đoạn đã chọn, mở hộp thoại Font → bật Equalize character height → OK; không chọn toàn bộ hộp văn bản.",
+      "sourceReference": "P7, Bài thi thử 1, Project 5, Câu 2",
+      "checks": [
+        {
+          "type": "ppt.text_format_rule",
+          "mosRequirement": true,
+          "slide": 2,
+          "text": [
+            "10%",
+            "12%",
+            "60%"
+          ],
+          "rgb": 65535,
+          "equalize": true
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Cần file gốc để xác nhận các văn bản khác giữ nguyên."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trên slide 2, áp dụng hiệu ứng đổ bóng Inside: Bottom Right cho hình minh h…",
+      "text": "Trên slide 2, áp dụng hiệu ứng đổ bóng Inside: Bottom Right cho hình minh họa mặt trời.",
+      "hint": "Chọn hình mặt trời trên slide 2 → Shape Format → Shape Effects → Shadow → Inside → Bottom Right. Nếu đối tượng là ảnh, dùng Picture Effects → Shadow với cùng mẫu.",
+      "sourceReference": "P7, Bài thi thử 1, Project 5, Câu 3",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "ppt.shape",
+            "slide": 2,
+            "auto_shape": 23
+          },
+          "assert": [
+            {
+              "path": "Shadow.Type",
+              "equals": 38
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trên slide 5, cắt xén hình ảnh thành hình Oval.",
+      "text": "Trên slide 5, cắt xén hình ảnh thành hình Oval.",
+      "hint": "Chọn ảnh trên slide 5 → Picture Format → mũi tên Crop → Crop to Shape → Oval. Không thay ảnh bằng một hình vẽ oval.",
+      "sourceReference": "P7, Bài thi thử 1, Project 5, Câu 4",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "ppt.shape",
+            "slide": 5,
+            "shape": "picture"
+          },
+          "assert": [
+            {
+              "path": "AutoShapeType",
+              "equals": 9
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Ở trang chiếu cuối cùng, hãy sử dụng danh sách để tạo sơ đồ SmartArt về Bas…",
+      "text": "Ở trang chiếu cuối cùng, hãy sử dụng danh sách để tạo sơ đồ SmartArt về Basic Process.",
+      "hint": "Chọn danh sách trên slide cuối → Home → Convert to SmartArt → More SmartArt Graphics → Process → Basic Process → OK. Kiểm tra đủ các mục của danh sách.",
+      "sourceReference": "P7, Bài thi thử 1, Project 5, Câu 5",
+      "checks": [
+        {
+          "type": "ppt.smartart_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "ppt.shape",
+            "last": true,
+            "shape": "smartart"
+          },
+          "layout": "Basic Process"
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Thiếu presentation nguồn để đối chiếu toàn bộ nội dung danh sách được chuyển thành SmartArt."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    }
+  ]
+}

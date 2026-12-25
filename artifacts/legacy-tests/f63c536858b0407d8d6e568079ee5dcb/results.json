@@ -1,0 +1,61 @@
+{
+  "runtime": "8.0.17",
+  "os": "Microsoft Windows NT 10.0.26300.0",
+  "bits": 64,
+  "checks": 13,
+  "failures": 0,
+  "results": [
+    {
+      "name": "Tests execute on modern .NET",
+      "pass": true
+    },
+    {
+      "name": "All exam files load on the selected runtime",
+      "pass": true
+    },
+    {
+      "name": "word: Framework saves and closes live Office",
+      "pass": true
+    },
+    {
+      "name": "Word submission reader keeps its application hidden",
+      "pass": true
+    },
+    {
+      "name": "word: all 8 questions grade without missing Framework APIs",
+      "pass": true
+    },
+    {
+      "name": "Word: saved Square on the right picture still passes",
+      "pass": true
+    },
+    {
+      "name": "word: submitted score uses the 100-point practice scale",
+      "pass": true
+    },
+    {
+      "name": "excel: Framework saves and closes live Office",
+      "pass": true
+    },
+    {
+      "name": "excel: all 8 questions grade without missing Framework APIs",
+      "pass": true
+    },
+    {
+      "name": "excel: submitted score uses the 100-point practice scale",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: Framework saves and closes live Office",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: all 8 questions grade without missing Framework APIs",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: submitted score uses the 100-point practice scale",
+      "pass": true
+    }
+  ]
+}

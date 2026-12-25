@@ -1,0 +1,160 @@
+﻿MOS TRAINER — KẾT QUẢ KIỂM THỬ OFFICE THẬT
+Thời điểm: 2026-12-11 14:33:23 +07:00
+Nạp đề exam.json và bộ chấm đang build; không thay đổi đề trong quá trình chạy.
+Các ca *-regression dùng tiêu chí JSON riêng để kiểm tra tính tương thích và lỗi của từng môn.
+Kỳ vọng dựa trên nội dung yêu cầu của đề/ca thử; Actual là kết quả Grader trả về.
+
+Office word-01: 16.0
+
+word-01 — File mẫu chưa làm bài
+  C1 Áp dụng style Title: kỳ vọng SAI, thực tế SAI — KHỚP
+    Đoạn "TRUNG TÂM TIN HỌC CẦN THƠ" đang dùng style "Normal", yêu cầu "Title".
+  C2 Áp dụng Heading 1: kỳ vọng SAI, thực tế SAI — KHỚP
+    Đoạn "Giới thiệu" đang dùng style "Normal", yêu cầu "Heading 1". | Đoạn "Lịch khai giảng" đang dùng style "Normal", yêu cầu "Heading 1". | Đoạn "Liên hệ" đang dùng style "Normal", yêu cầu "Heading 1".
+  C3 Định dạng cụm từ: kỳ vọng SAI, thực tế SAI — KHỚP
+    "Microsoft Office Specialist": chưa in đậm toàn bộ, chưa in nghiêng toàn bộ.
+  C4 Chuyển văn bản thành bảng: kỳ vọng SAI, thực tế SAI — KHỚP
+    Tài liệu có 0 bảng, yêu cầu ít nhất 1.
+  C5 Thiết lập lề trang: kỳ vọng SAI, thực tế SAI — KHỚP
+    section 1: lề trên đang là 2.54 cm, yêu cầu 2 cm; section 1: lề dưới đang là 2.54 cm, yêu cầu 2 cm; section 1: lề trái đang là 3.17 cm, yêu cầu 3 cm; section 1: lề phải đang là 3.17 cm, yêu cầu 2 cm.
+  C6 Chèn số trang: kỳ vọng SAI, thực tế SAI — KHỚP
+    Chưa có số trang ở chân trang.
+  C7 Thuộc tính tài liệu: kỳ vọng SAI, thực tế SAI — KHỚP
+    Thuộc tính Title đang là "", yêu cầu "Bản tin MOS tháng 11".
+
+word-01 — Hoàn thành đầy đủ yêu cầu
+  C1 Áp dụng style Title: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+  C2 Áp dụng Heading 1: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+  C3 Định dạng cụm từ: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+  C4 Chuyển văn bản thành bảng: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+  C5 Thiết lập lề trang: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+  C6 Chèn số trang: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+  C7 Thuộc tính tài liệu: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+word-01 — Không có số trang
+  C6 Chèn số trang: kỳ vọng SAI, thực tế SAI — KHỚP
+    Chưa có số trang ở chân trang.
+    HeaderFields=0; FooterFields=0; FooterAlignment=1; FooterText=
+
+word-01 — PAGE field chỉ nằm ở header
+  C6 Chèn số trang: kỳ vọng SAI, thực tế SAI — KHỚP
+    Chưa có số trang ở chân trang.
+    HeaderFields=1; FooterFields=0; FooterAlignment=1; FooterText=
+
+word-01 — Gõ số 1 bằng tay ở footer
+  C6 Chèn số trang: kỳ vọng SAI, thực tế SAI — KHỚP
+    Chưa có số trang ở chân trang.
+    HeaderFields=0; FooterFields=0; FooterAlignment=1; FooterText=1
+
+word-01 — PAGE đơn giản căn giữa footer (bố cục Plain Number 2)
+  C6 Chèn số trang: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+    HeaderFields=0; FooterFields=1; FooterAlignment=1; FooterText=1
+
+word-01 — PAGE ở footer căn trái, sai bố cục Plain Number 2
+  C6 Chèn số trang: kỳ vọng SAI, thực tế SAI — KHỚP
+    Số trang chưa căn giữa.
+    HeaderFields=0; FooterFields=1; FooterAlignment=0; FooterText=1
+
+word-01 — PAGE ở footer căn phải, sai bố cục Plain Number 2
+  C6 Chèn số trang: kỳ vọng SAI, thực tế SAI — KHỚP
+    Số trang chưa căn giữa.
+    HeaderFields=0; FooterFields=1; FooterAlignment=2; FooterText=1
+
+word-01 — Footer có thêm chữ Trang trước số, sai kiểu Plain Number 2
+  C6 Chèn số trang: kỳ vọng SAI, thực tế SAI — KHỚP
+    Dòng số trang phải chỉ có số trang tự động, không kèm chữ, ký hiệu hoặc hình bổ sung.
+    HeaderFields=0; FooterFields=1; FooterAlignment=1; FooterText=Trang 1
+
+word-regression — Đề chỉ yêu cầu footer: cho phép chữ Trang trước số
+  C1 Đề chỉ yêu cầu footer: cho phép chữ Trang trước số: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+word-regression — Đề chỉ yêu cầu footer: cho phép căn trái
+  C1 Đề chỉ yêu cầu footer: cho phép căn trái: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+word-regression — Chỉ yêu cầu dòng số đơn giản, không yêu cầu căn giữa
+  C1 Chỉ yêu cầu dòng số đơn giản, không yêu cầu căn giữa: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+word-regression — Chỉ yêu cầu căn giữa, không yêu cầu dòng số đơn giản
+  C1 Chỉ yêu cầu căn giữa, không yêu cầu dòng số đơn giản: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+word-regression — Yêu cầu plain phải loại chữ Trang dù căn giữa
+  C1 Yêu cầu plain phải loại chữ Trang dù căn giữa: kỳ vọng SAI, thực tế SAI — KHỚP
+    Dòng số trang phải chỉ có số trang tự động, không kèm chữ, ký hiệu hoặc hình bổ sung.
+
+word-regression — Căn lề không hợp lệ phải báo tiêu chí sai
+  C1 Căn lề không hợp lệ phải báo tiêu chí sai: kỳ vọng SAI, thực tế SAI — KHỚP
+    Căn lề số trang không hợp lệ trong tiêu chí: unknown.
+
+word-regression — PAGE trong textbox thân bài không phải footer
+  C1 PAGE trong textbox thân bài không phải footer: kỳ vọng SAI, thực tế SAI — KHỚP
+    Chưa có số trang ở chân trang.
+
+word-regression — PAGE trong textbox thân bài không phải header
+  C1 PAGE trong textbox thân bài không phải header: kỳ vọng SAI, thực tế SAI — KHỚP
+    Chưa có số trang ở đầu trang.
+
+word-regression — Chữ trong textbox thân bài không phải nội dung header
+  C1 Chữ trong textbox thân bài không phải nội dung header: kỳ vọng SAI, thực tế SAI — KHỚP
+    Chưa có "BODY_ONLY" ở đầu trang.
+
+word-regression — PAGE trong textbox header được nhận là header
+  C1 PAGE trong textbox header được nhận là header: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+word-regression — PAGE trong textbox header không được nhận là footer
+  C1 PAGE trong textbox header không được nhận là footer: kỳ vọng SAI, thực tế SAI — KHỚP
+    Chưa có số trang ở chân trang.
+
+word-regression — Nhận chữ trong textbox header
+  C1 Nhận chữ trong textbox header: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+word-regression — Không nhận textbox header thành nội dung footer
+  C1 Không nhận textbox header thành nội dung footer: kỳ vọng SAI, thực tế SAI — KHỚP
+    Chưa có "HEADER_ONLY" ở chân trang.
+
+word-regression — PAGE trong textbox footer được nhận là footer
+  C1 PAGE trong textbox footer được nhận là footer: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+word-regression — PAGE trong textbox footer không được nhận là header
+  C1 PAGE trong textbox footer không được nhận là header: kỳ vọng SAI, thực tế SAI — KHỚP
+    Chưa có số trang ở đầu trang.
+
+word-regression — In đậm hỗn hợp không đạt yêu cầu toàn bộ không đậm
+  C1 In đậm hỗn hợp không đạt yêu cầu toàn bộ không đậm: kỳ vọng SAI, thực tế SAI — KHỚP
+    "Microsoft Office Specialist": chưa bỏ in đậm toàn bộ.
+
+word-regression — In nghiêng hỗn hợp không đạt yêu cầu toàn bộ không nghiêng
+  C1 In nghiêng hỗn hợp không đạt yêu cầu toàn bộ không nghiêng: kỳ vọng SAI, thực tế SAI — KHỚP
+    "Microsoft Office Specialist": chưa bỏ in nghiêng toàn bộ.
+
+word-regression — Gạch chân hỗn hợp không đạt yêu cầu toàn bộ gạch chân
+  C1 Gạch chân hỗn hợp không đạt yêu cầu toàn bộ gạch chân: kỳ vọng SAI, thực tế SAI — KHỚP
+    "Microsoft Office Specialist": chưa gạch chân toàn bộ.
+
+word-regression — Định dạng đồng nhất không đậm/không nghiêng/không gạch chân vẫn đạt
+  C1 Định dạng đồng nhất không đậm/không nghiêng/không gạch chân vẫn đạt: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+word-regression — Định dạng đồng nhất đậm/nghiêng/gạch chân vẫn đạt
+  C1 Định dạng đồng nhất đậm/nghiêng/gạch chân vẫn đạt: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+word-01 — Lề đúng section 1 nhưng sai section 2 không đạt yêu cầu toàn tài liệu
+  C5 Thiết lập lề trang: kỳ vọng SAI, thực tế SAI — KHỚP
+    section 2: lề trái đang là 4 cm, yêu cầu 3 cm.
+
+word-regression — Đề chỉ yêu cầu section 1: lề đúng vẫn đạt
+  C1 Đề chỉ yêu cầu section 1: lề đúng vẫn đạt: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+word-regression — Đề yêu cầu section 2: lề sai phải trượt
+  C1 Đề yêu cầu section 2: lề sai phải trượt: kỳ vọng SAI, thực tế SAI — KHỚP
+    section 2: lề trái đang là 4 cm, yêu cầu 3 cm.
+
+word-regression — Hướng trang toàn tài liệu không đạt khi section 2 nằm ngang
+  C1 Hướng trang toàn tài liệu không đạt khi section 2 nằm ngang: kỳ vọng SAI, thực tế SAI — KHỚP
+    Section 2 đang có hướng trang ngang.
+
+word-regression — Đề chỉ yêu cầu section 1 hướng dọc vẫn đạt
+  C1 Đề chỉ yêu cầu section 1 hướng dọc vẫn đạt: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+word-regression — Đề chỉ yêu cầu section 2 hướng ngang vẫn đạt
+  C1 Đề chỉ yêu cầu section 2 hướng ngang vẫn đạt: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+Tổng: 47 lượt chấm, 47 khớp kỳ vọng, 0 lệch kỳ vọng, 0 lỗi chạy kiểm thử.

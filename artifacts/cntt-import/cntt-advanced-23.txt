@@ -1,0 +1,117 @@
+=== TRANG 1 ===
+ TRUNG TAÂM TIN HOÏC ÑAÏI HOÏC KHOA HOÏC TÖÏ NHIEÂN TP. HOÀ CHÍ MINH
+
+
+Đề thi:
+
+   ỨNG DỤNG CÔNG NGHỆ THÔNG TIN NÂNG CAO
+
+                                           Thời gian: 120 phút
+
+                                  Đợt thi: Khóa 229
+
+                    *** Các kết quả lưu vào đĩa làm việc để chấm điểm ***
+
+                  ** Lưu ý: Bài thi gồm: PowerPoint, WinWord và Excel
+
+
+
+A. PowerPoint (2 điểm)
+
+    Thiết kế bài trình chiếu lưu với tên BaiThiPPT.PPTX theo yêu cầu sau:
+
+         a.  Sao cho dòng chữ : “Bài Thi Power Point” luôn có khi thêm slide mới và tạo hiệu ứng đổi màu chữ
+
+          cho dòng chữ này.
+
+        b.  Tạo hiệu ứng động cho hình cây đèn chạy ngang qua dòng chữ “Bài Thi Power Point” liên tục 3
+
+            lần dừng.
+
+          c.  Khi click vào hình cây đèn thì 3 ngôi sao hiện ra và chuyển động 3 lần dừng, sau đó đổi hiệu ứng
+
+          chuyển động khác chạy cho tới khi nhấp chuột thì dừng.
+
+
+
+
+
+B. Word (4 điểm)
+
+   Dựa vào dữ liệu cho sẵn (Tập tin Dulieu_word.docx), thực hiện các yêu cầu sau:
+
+        1.  Ngắt chương theo từng phần, bắt đầu từ phần màu đỏ, tạo tiêu đề chương
+
+        2.  Thay đổi dạng giấy dọc ngang khác nhau giữa các chương
+
+        3.  Tạo Watermark là Họ tên của học viên
+
+        4.  Đánh số trang theo dạng chẵn bên trái lẻ bên phải
+
+        5.  Tạo Slyte và mục lục như hình sau :
+
+               Cấp 1: màu đỏ
+
+               Cấp 2: màu xanh dương
+
+               Cấp 3: mày xanh lá cây
+
+
+
+SC_UDNC_0164_0066_201509_179.docx                                          Trang 1/2
+
+=== TRANG 2 ===
+ TRUNG TAÂM TIN HOÏC ÑAÏI HOÏC KHOA HOÏC TÖÏ NHIEÂN TP. HOÀ CHÍ MINH
+
+
+
+
+
+C. Excel (4 điểm)
+
+   Từ dữ liệu cho sẵn (Du_lieu_excel.xlsx) Trình bày bảng tính, lập công thức tính theo yêu cầu và lưu
+
+   bảng tính vào thư mục làm bài.
+
+        BẢNG CHI TIẾT BÁN XE GẮN MÁY THÁNG 03/2015
+
+    STT    Hãng sản xuất     Tên xe     Ngày    Số lượng    Đơn giá     Thành tiền
+
+     1              ?                 ?        ?            ?                  ?        ?
+     2
+
+     3
+
+     4
+
+   …
+
+    1.  Hãng sản xuất dựa vào danh sách để chọn (không nhập trực tiếp)
+
+    2.  Tên xe là danh sách những xe của hãng được chọn (không nhập trực tiếp)
+
+    3.  Ngày chỉ cho phép nhập trong tháng 03/2015 với ngày sau phải >= ngày nhập trước đó
+
+    4.  Số lượng: chỉ cho phép nhập số nguyên >=0 và khi tên xe đã được chọn
+
+    5.  Đơn giá: tự có khi cột tên xe được chọn
+
+    6.  Thành tiền: số lượng * đơn giá, giảm 5% nếu là xe Wave của Honda (bắt buộc sử dụng công thức
+
+      mảng)
+
+    7.  Tô màu đỏ những dòng của hãng sản xuất là Honda, có số lượng >10, tô màu vàng cho những dòng của
+
+       hãng sản xuất là Yamaha và tên xe là nouvo
+
+    8.  Dùng Consolidate tạo thống kê tổng thành tiền theo từng hãng sản xuất (cho phép cập nhật lại khi dữ
+
+        liệu nguồn có thay đổi)
+
+    9.  Tính bảng thống kê từ ngày 16 đến ngày 31 (bắt buộc dùng Data Table 1 biến)
+
+
+
+
+
+SC_UDNC_0164_0066_201509_179.docx                                          Trang 2/2

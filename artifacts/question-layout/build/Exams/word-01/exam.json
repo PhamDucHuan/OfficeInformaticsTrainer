@@ -1,0 +1,70 @@
+{
+  "id": "word-01",
+  "program": "mos",
+  "officeVersion": "365",
+  "app": "word",
+  "title": "Dự án 1 – Bản tin khóa học",
+  "description": "Định dạng bản tin giới thiệu khóa học MOS.",
+  "template": "BanTin.docx",
+  "timeMinutes": 30,
+  "tasks": [
+    {
+      "title": "Áp dụng style Title",
+      "text": "Áp dụng style Title cho đoạn văn đầu tiên \"TRUNG TÂM TIN HỌC CẦN THƠ\".",
+      "hint": "Đặt con trỏ vào đoạn văn → Home › Styles › chọn Title.",
+      "checks": [
+        { "type": "word.paragraph_style", "text": "TRUNG TÂM TIN HỌC CẦN THƠ", "style": "Title" }
+      ]
+    },
+    {
+      "title": "Áp dụng Heading 1",
+      "text": "Áp dụng style Heading 1 cho ba đoạn \"Giới thiệu\", \"Lịch khai giảng\" và \"Liên hệ\".",
+      "hint": "Chọn từng đoạn (hoặc giữ Ctrl để chọn cả ba) → Home › Styles › Heading 1.",
+      "checks": [
+        { "type": "word.paragraph_style", "text": "Giới thiệu", "style": "Heading1" },
+        { "type": "word.paragraph_style", "text": "Lịch khai giảng", "style": "Heading1" },
+        { "type": "word.paragraph_style", "text": "Liên hệ", "style": "Heading1" }
+      ]
+    },
+    {
+      "title": "Định dạng cụm từ",
+      "text": "Trong phần Giới thiệu, định dạng cụm từ \"Microsoft Office Specialist\" thành in đậm và in nghiêng.",
+      "hint": "Bôi đen cụm từ → Ctrl+B rồi Ctrl+I.",
+      "checks": [
+        { "type": "word.text_format", "text": "Microsoft Office Specialist", "bold": true, "italic": true }
+      ]
+    },
+    {
+      "title": "Chuyển văn bản thành bảng",
+      "text": "Chuyển 4 dòng văn bản phân cách bằng tab bên dưới tiêu đề \"Lịch khai giảng\" thành bảng 3 cột.",
+      "hint": "Bôi đen 4 dòng → Insert › Table › Convert Text to Table… → Separate text at: Tabs.",
+      "checks": [
+        { "type": "word.table", "rows": 4, "cols": 3 }
+      ]
+    },
+    {
+      "title": "Thiết lập lề trang",
+      "text": "Thiết lập lề trang cho toàn bộ tài liệu: Trên 2 cm, Dưới 2 cm, Trái 3 cm, Phải 2 cm.",
+      "hint": "Layout › Margins › Custom Margins…",
+      "checks": [
+        { "type": "word.margins", "top": 2, "bottom": 2, "left": 3, "right": 2 }
+      ]
+    },
+    {
+      "title": "Chèn số trang",
+      "text": "Chèn số trang ở cuối trang theo kiểu Plain Number 2.",
+      "hint": "Insert › Page Number › Bottom of Page › Plain Number 2.",
+      "checks": [
+        { "type": "word.page_number", "part": "footer", "alignment": "center", "plain": true }
+      ]
+    },
+    {
+      "title": "Thuộc tính tài liệu",
+      "text": "Đặt thuộc tính Title của tài liệu là \"Bản tin MOS tháng 11\".",
+      "hint": "File › Info › Properties (cột bên phải) › Title.",
+      "checks": [
+        { "type": "word.doc_property", "name": "Title", "value": "Bản tin MOS tháng 11" }
+      ]
+    }
+  ]
+}

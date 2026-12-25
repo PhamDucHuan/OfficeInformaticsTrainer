@@ -1,0 +1,101 @@
+=== TRANG 1 ===
+   TRUNG TÂM TIN HỌC ĐẠI HỌC KHOA HỌC TỰ NHIÊN TP. HỒ CHÍ MINH
+
+Đề thi:
+   ỨNG DỤNG CÔNG NGHỆ THÔNG TIN NÂNG CAO
+                                           Thời gian: 120 phút
+                               Ngày thi: 06/12/2018
+
+                   ***Cáckếtquảlưuvàođĩalàmviệcđểchấmđiểm***
+
+                  ** Lưu ý: Bài thi gồm: PowerPoint, WinWord và Excel
+
+
+
+A. PowerPoint (2 điểm)
+
+   Tạo trang trình chiếu lưu với tên BAITHIPP.PPTX có nội dung như mẫu với các yêu cầu sau: Khi trình chiếu
+    hiện 5 ô vuông. Ô đầu tiên chứa chữ “H”. Ô cuối cùng chứa chữ “O”. 3 ô vuông ở giữa để trống. Khi click vào
+   ô vuông thứ 2 thì xuất hiện chữ “E”. Khi click vào ô vuông thứ 3 thì xuất hiện chữ “L”. Khi click vào ô vuông
+    thứ 4 thì xuất hiện chữ “L”.
+
+
+
+
+
+B. Word (4 điểm)
+
+   Từ file dữ liệu cho sẵn Dulieu_Word.docx trình bày văn bảng theo các yêu cầu sau :
+
+
+
+
+
+  Yêu cầu :
+
+       a. Tạo 3 Style định dạng cho các tiêu đề như mẫu trên.
+
+      b. Tạo các phân chương (Section) cho các Chương I, Chương II, … ( vị trí chữ màu đỏ ).
+
+       c. Tạo nội dung tiêu đề đầu trang cho mỗi section theo tiêu đề chương, đánh số trang.
+
+      d. Tạo Watermark với nội dung Họ tên thí sinh.
+
+       e. Tạo mục lục tự động (có 3 cấp) ở đầu trang cuối văn bản và tạo tiêu đề là Mục Lục
+
+SC_UDNC_0830_0066_201509_395                                               Trang 1/2
+
+=== TRANG 2 ===
+   TRUNG TÂM TIN HỌC ĐẠI HỌC KHOA HỌC TỰ NHIÊN TP. HỒ CHÍ MINH
+
+C. Excel (4 điểm)
+
+   Từ tập tin DLThiExcel.xlsx trình bày bảng tính, lập công thức theo yêu cầu và lưu bảng tính với tên
+    BaiThiExcel.xlsx vào thư mục đang làm việc..
+
+Sheet DS_Khoa-Nganh:
+
+      o  Tạo list động cho DMuc Khoa, DS các ngành thi.
+
+Sheet DS_ThiSinh:
+
+      o  Khống chế dữ liệu cột khoa: chỉ được chọn thì List DMuc_Khoa;
+
+      o  Khống chế dữ liệu Ngành: chỉ được chọn trong danh sách các ngành của mỗi khoa;
+
+      o  Tô màu xen kẽ theo dòng;
+
+      o  Dùng công thức mảng (kết hợp Index & Match) tra cứu thí sinh dự thi theo So_BD như sau:
+
+              Nếu tìm thấy:
+
+                   Hiển thị thông tin thí sinh trên dãy ô chứa thông tin thí sinh
+
+                  Ô kết quả tìm kiếm cho biết thí sinh được tìm thấy tại dòng thứ mấy trong danh sách.
+
+
+
+
+
+              Nếu tìm không thấy:
+                  Bỏ trống dãy ô chứa thông tin thí sinh,
+                  Ô kết quả tra cứu ghi “không tìm thấy”.
+
+
+
+
+
+Sheet Thong_Ke:
+
+      o  Dùng Data Table kết hợp công thức mảng thống kê số lượng thí sinh dự thi của từng khoa theo từng
+            khối thi.
+      o  Dựa trên dữ liệu thống kê vẽ biểu đồ dạng Clustered Bar để thống kê số lượng sinh viên theo từng
+          Khoa
+
+
+
+  Kết quả thi sẽ được công bố vào ngày 21/12/2018. Thời hạn nhận đơn phúc khảo từ ngày 21/12/2018 đến hết
+ ngày 23/12/2018. Ngày công bố kết quả phúc khảo 26/12/2018. Xem điểm thi tại địa chỉ: http://www.csc.edu.vn
+
+
+SC_UDNC_0830_0066_201509_395                                               Trang 2/2

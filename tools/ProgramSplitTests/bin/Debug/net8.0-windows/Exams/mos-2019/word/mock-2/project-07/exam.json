@@ -1,0 +1,52 @@
+{
+  "id": "mos-2019-word-mock-2-07",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "word",
+  "category": "mock-2",
+  "projectNumber": 7,
+  "studyOnly": true,
+  "title": "Project 7",
+  "description": "Word 2019. Bài thi thử 2. 5 câu theo Giao_trinh_MOS_2019.docx, mục W8. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "W8, Bài thi thử 2, Project 7",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Ba lần chỉnh sửa đã được thực hiện đối với tài liệu này. Mở ngăn Review. Ch…",
+      "text": "Ba lần chỉnh sửa đã được thực hiện đối với tài liệu này. Mở ngăn Review. Chấp nhận việc chèn Hey, Teachers! và thay thế Camp bằng Workshop, nhưng từ chối thay thế Saturday bằng Friday.",
+      "hint": "Xét duyệt ba sửa đổi: mở Reviewing Pane; chấp nhận chèn Hey, Teachers!; chấp nhận xóa Camp và chèn Workshop; từ chối xóa Saturday và chèn Friday. Kết quả cuối phải có Hey, Teachers!, Workshop, Saturday. Một lần thay từ có thể hiện thành hai thay đổi; W6 2.",
+      "sourceReference": "W8, Bài thi thử 2, Project 7, Câu 1",
+      "checks": []
+    },
+    {
+      "title": "Đặt khoảng cách dòng của danh sách thành 1.0.",
+      "text": "Đặt khoảng cách dòng của danh sách thành 1.0.",
+      "hint": "Giãn dòng danh sách: chọn danh sách → Paragraph → Line spacing Single, hoặc Multiple 1.0. Không sửa khoảng cách đoạn thành 1 pt.",
+      "sourceReference": "W8, Bài thi thử 2, Project 7, Câu 2",
+      "checks": []
+    },
+    {
+      "title": "Tăng cấp độ danh sách của danh sách lên Level 2.",
+      "text": "Tăng cấp độ danh sách của danh sách lên Level 2.",
+      "hint": "Level 2: chọn danh sách được yêu cầu → Change List Level → Level 2. Kiểm tra cấp cấu trúc, không chỉ thụt chữ thủ công.",
+      "sourceReference": "W8, Bài thi thử 2, Project 7, Câu 3",
+      "checks": []
+    },
+    {
+      "title": "Thêm hiệu ứng hình dạng Bevel, Relaxed Inset vào ba hình dạng của đồ họa Sm…",
+      "text": "Thêm hiệu ứng hình dạng Bevel, Relaxed Inset vào ba hình dạng của đồ họa SmartArt.",
+      "hint": "Bevel Relaxed Inset: chọn ba hình của SmartArt → SmartArt Format → Shape Effects → Bevel → Relaxed Inset. Nếu sơ đồ chỉ gồm ba hình và đề yêu cầu cả ba, chọn khung ngoài để áp cho toàn sơ đồ.",
+      "sourceReference": "W8, Bài thi thử 2, Project 7, Câu 4",
+      "checks": []
+    },
+    {
+      "title": "Lưu tài liệu vào thư mục GMetrixTemplates ở định dạng file .pdf với tên MSW…",
+      "text": "Lưu tài liệu vào thư mục GMetrixTemplates ở định dạng file .pdf với tên MSWorkshop. Không mở pdf.",
+      "hint": "MSWorkshop.pdf: Save As → PDF → tên MSWorkshop → thư mục GMetrixTemplates → bỏ Open file after publishing → Save. Không mở PDF sau lưu; W1 2.",
+      "sourceReference": "W8, Bài thi thử 2, Project 7, Câu 5",
+      "checks": []
+    }
+  ]
+}

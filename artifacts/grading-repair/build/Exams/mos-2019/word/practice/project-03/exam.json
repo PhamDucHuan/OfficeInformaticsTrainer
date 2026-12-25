@@ -1,0 +1,174 @@
+{
+  "id": "mos-2019-word-practice-03",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 3,
+  "studyOnly": true,
+  "title": "Project 3 – MOS Intro",
+  "description": "Word 2019. Ôn luyện. 8 câu theo Giao_trinh_MOS_2019.docx, mục W7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "W7, Ôn luyện, Project 3",
+  "template": "Resources/Word - Project 03.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Kiểm tra tài liệu về các vấn đề Accessibility và sửa lỗi liên quan đến bảng…",
+      "text": "Kiểm tra tài liệu về các vấn đề Accessibility và sửa lỗi liên quan đến bảng bằng hành động được đề xuất đầu tiên.",
+      "hint": "Review → Check Accessibility → chọn lỗi liên quan đúng bảng → đọc Recommended Actions → thực hiện hành động đầu tiên. Kết quả phụ thuộc tài liệu thực hành chưa được đính kèm, nên không thể kết luận trước là thêm Alt Text hay đánh dấu Header Row. Chạy lại kiểm tra để xác minh lỗi bảng đã được xử lý; W1 6 giải thích sự phân biệt.",
+      "sourceReference": "W7, Ôn luyện, Project 3, Câu 1",
+      "checks": [
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Cần đối chiếu kết quả Accessibility của bảng và hành động đề xuất đầu tiên; đề không nêu lỗi cụ thể."
+        }
+      ],
+      "gradingStatus": "review",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Chỉ thay đổi Orientation của trang 3 thành Landscape.",
+      "text": "Chỉ thay đổi Orientation của trang 3 thành Landscape.",
+      "hint": "Bật ¶, kiểm tra trước và sau nội dung trang 3. Tạo hai Section Break Next Page nếu cần; đặt con trỏ trong section trang 3 → Layout → Page Setup → Landscape → This section. Kiểm tra trang 2 và phần theo sau vẫn Portrait. Không dùng Orientation ngay khi con trỏ còn ở section bao toàn bộ tài liệu.",
+      "sourceReference": "W7, Ôn luyện, Project 3, Câu 2",
+      "checks": [
+        {
+          "type": "word.page_orientation_rule",
+          "mosRequirement": true,
+          "page": 3,
+          "orientation": 1,
+          "other_orientation": 0
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trong phần Introduce, đặt độ rộng mỗi cột của bảng là 1.57\" (3.98 cm).",
+      "text": "Trong phần Introduce, đặt độ rộng mỗi cột của bảng là 1.57\" (3.98 cm).",
+      "hint": "Chọn toàn bảng trong Introduce → Table Layout → Cell Size → Width: 1.57\". Kiểm tra từng cột có cùng độ rộng; nếu cần dùng Table Properties → Column → Preferred width. Quy đổi chính xác là 3.9878 cm, gần 3.99 cm; nhập inch để tránh sai do số cm làm tròn trong đề.",
+      "sourceReference": "W7, Ôn luyện, Project 3, Câu 3",
+      "checks": [
+        {
+          "type": "word.table_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.table",
+            "near": "Introduce"
+          },
+          "column_width": 113.04
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trong phần Microsoft Office Specialist, chèn Placeholder Citation tên MOS ở…",
+      "text": "Trong phần Microsoft Office Specialist, chèn Placeholder Citation tên MOS ở cuối đoạn văn thứ hai.",
+      "hint": "Trong Microsoft Office Specialist, xác định đoạn thứ hai sau heading → đặt con trỏ ở cuối đoạn trước ¶ → References → Insert Citation → Add New Placeholder → nhập MOS. Không tạo một Add New Source với tác giả MOS.",
+      "sourceReference": "W7, Ôn luyện, Project 3, Câu 4",
+      "checks": [
+        {
+          "type": "word.field_rule",
+          "mosRequirement": true,
+          "field": "CITATION",
+          "code_contains": "MOS"
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu điểm chèn ở cuối đoạn thứ hai của Microsoft Office Specialist."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Thay đổi nội dung hiển thị của SmartArt để liệt kê các phiên bản Office từ …",
+      "text": "Thay đổi nội dung hiển thị của SmartArt để liệt kê các phiên bản Office từ trái sang phải.",
+      "hint": "Chọn khung ngoài SmartArt → SmartArt Design → Right to Left để đổi hướng nếu sơ đồ đang hiển thị ngược. Xác minh phiên bản đầu ở bên trái và phiên bản cuối ở bên phải. Giữ nguyên thứ tự trong Text Pane; chỉ đổi hướng hiển thị của sơ đồ.",
+      "sourceReference": "W7, Ôn luyện, Project 3, Câu 5",
+      "checks": [
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//dgm:pt[dgm:t//a:t[contains(.,'Office')]])",
+          "message": "Chưa có danh sách phiên bản Office trong SmartArt."
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu thứ tự các phiên bản Office từ trái sang phải trong SmartArt với mẫu gốc."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trong phần MOS Version, đặt Alt Text cho SmartArt là Process flow.",
+      "text": "Trong phần MOS Version, đặt Alt Text cho SmartArt là Process flow.",
+      "hint": "Chọn toàn SmartArt trong MOS Version → nhấp phải → Edit Alt Text hoặc Format Object → Alt Text → nhập Description: Process flow. Kiểm tra mô tả thuộc sơ đồ, không phải một hình con. Không thay chữ hiển thị trên các ô bằng chuỗi này.",
+      "sourceReference": "W7, Ôn luyện, Project 3, Câu 6",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.shape",
+            "shape": "smartart",
+            "name": "Diagram 27"
+          },
+          "assert": [
+            {
+              "path": "AlternativeText",
+              "equals": "Process flow"
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trong File Properties, thêm tinhoccantho.vn vào Category.",
+      "text": "Trong File Properties, thêm tinhoccantho.vn vào Category.",
+      "hint": "File → Info → Show All Properties → Categories → nhập tinhoccantho.vn. Nếu đã có giá trị và đề nói thêm, thêm một mục theo cách trường hỗ trợ, giữ giá trị trước khi không được yêu cầu xóa.",
+      "sourceReference": "W7, Ôn luyện, Project 3, Câu 7",
+      "checks": [
+        {
+          "type": "word.doc_property",
+          "mosRequirement": true,
+          "name": "Category",
+          "value": "tinhoccantho.vn"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Sao chép định dạng của đoạn văn thứ nhất trong phần Microsoft Office Specia…",
+      "text": "Sao chép định dạng của đoạn văn thứ nhất trong phần Microsoft Office Specialist sang đoạn văn thứ hai.",
+      "hint": "Chọn đoạn thứ nhất trong Microsoft Office Specialist kèm ¶ → Home → Format Painter → quét đoạn thứ hai. Kiểm tra chữ của đoạn thứ hai không đổi, nhưng định dạng chữ và đoạn khớp đoạn thứ nhất. Đừng Copy/Paste nội dung để thay đoạn thứ hai.",
+      "sourceReference": "W7, Ôn luyện, Project 3, Câu 8",
+      "checks": [
+        {
+          "type": "word.format_match",
+          "mosRequirement": true,
+          "source": {
+            "after": "Microsoft Office Specialist",
+            "count": 1
+          },
+          "destination": {
+            "after": "Microsoft Office Specialist",
+            "skip": 1,
+            "count": 1
+          }
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    }
+  ]
+}

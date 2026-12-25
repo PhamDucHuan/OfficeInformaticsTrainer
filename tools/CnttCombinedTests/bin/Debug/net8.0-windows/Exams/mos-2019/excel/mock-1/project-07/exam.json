@@ -1,0 +1,52 @@
+{
+  "id": "mos-2019-excel-mock-1-07",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "excel",
+  "category": "mock-1",
+  "projectNumber": 7,
+  "studyOnly": true,
+  "title": "Project 7",
+  "description": "Excel 2019. Bài thi thử 1. 5 câu theo Giao_trinh_MOS_2019.docx, mục E7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "E7, Bài thi thử 1, Project 7",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trên trang tính Employee Bonuses, hãy chèn tham chiếu hỗn hợp vào ô F4 để c…",
+      "text": "Trên trang tính Employee Bonuses, hãy chèn tham chiếu hỗn hợp vào ô F4 để công thức tính toán chính xác tiền hoa hồng khi sao chép từ F4 đến F11. Sao chép tham chiếu xuống cột để xác minh tính toán chính xác.",
+      "hint": "Tại Employee Bonuses!F4, xem công thức đang có và xác định ô tỷ lệ hoa hồng. Giữ tham chiếu doanh số tương đối, khóa hàng của tỷ lệ bằng mixed reference khi kéo xuống. Ví dụ giả định doanh số E4 và tỷ lệ C2: =E4*C$2, kéo đến F11. Kiểm tra F11 thành =E11*C$2. Không coi C2 là vị trí thật khi chưa có workbook.",
+      "sourceReference": "E7, Bài thi thử 1, Project 7, Câu 1",
+      "checks": []
+    },
+    {
+      "title": "Trên trang tính Employee Bonuses, sử dụng Autofill để sao chép công thức tr…",
+      "text": "Trên trang tính Employee Bonuses, sử dụng Autofill để sao chép công thức trong ô G4 để tính Total Compensation cho mỗi nhân viên.",
+      "hint": "Chọn G4 và kéo fill handle đến hàng nhân viên cuối, thường tương ứng hàng 11 nếu cùng bảng của câu trước. Kiểm tra công thức Total Compensation đã thay hàng cho mỗi người và không ghi vào dòng tổng. Có thể nháy đúp fill handle khi cột bên cạnh liên tục, nhưng cần kiểm tra điểm dừng.",
+      "sourceReference": "E7, Bài thi thử 1, Project 7, Câu 2",
+      "checks": []
+    },
+    {
+      "title": "Trên trang tính Parts, xóa hàng có chứa nhân viên bán hàng tên Allen.",
+      "text": "Trên trang tính Parts, xóa hàng có chứa nhân viên bán hàng tên Allen.",
+      "hint": "Trên Parts, tìm hàng chứa Allen. Nếu dữ liệu là table, chọn ô ở hàng đó → Home → Delete → Delete Table Rows. Nếu là vùng thường và đề yêu cầu cả hàng worksheet, dùng Delete Sheet Rows. Kiểm tra các bản ghi còn lại không lệch cột.",
+      "sourceReference": "E7, Bài thi thử 1, Project 7, Câu 3",
+      "checks": []
+    },
+    {
+      "title": "Trên trang tính Parts, hãy đổi kiểu bảng thành White, Table Style Medium 1.",
+      "text": "Trên trang tính Parts, hãy đổi kiểu bảng thành White, Table Style Medium 1.",
+      "hint": "Chọn table trên Parts > Table Design > Table Styles > White, Table Style Medium 1. Đừng áp dụng Cell Style có tên tương tự. Banded Rows giữ theo thiết lập hiện có trừ khi đề yêu cầu khác.",
+      "sourceReference": "E7, Bài thi thử 1, Project 7, Câu 4",
+      "checks": []
+    },
+    {
+      "title": "Trên trang tính Parts, chèn biểu đồ Line Sparkline vào ô F4 để biểu diễn xu…",
+      "text": "Trên trang tính Parts, chèn biểu đồ Line Sparkline vào ô F4 để biểu diễn xu hướng bán hàng từ Jan đến Mar.",
+      "hint": "Chọn F4 > Insert > Sparklines > Line. Data Range là ba ô January–March của bản ghi hàng 4, Location Range F4. Nếu ba tháng ở C4:E4 thì nhập C4:E4, nhưng kiểm tra header thật trước. Sparkline phải xuất hiện trong F4 và có ba điểm thời gian.",
+      "sourceReference": "E7, Bài thi thử 1, Project 7, Câu 5",
+      "checks": []
+    }
+  ]
+}

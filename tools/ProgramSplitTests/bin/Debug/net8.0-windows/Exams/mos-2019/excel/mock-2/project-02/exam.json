@@ -1,0 +1,52 @@
+{
+  "id": "mos-2019-excel-mock-2-02",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "excel",
+  "category": "mock-2",
+  "projectNumber": 2,
+  "studyOnly": true,
+  "title": "Project 2",
+  "description": "Excel 2019. Bài thi thử 2. 5 câu theo Giao_trinh_MOS_2019.docx, mục E7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "E7, Bài thi thử 2, Project 2",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Nhập (Import) PetFoods.txt nằm trong thư mục GMetrixTemplates dưới dạng bản…",
+      "text": "Nhập (Import) PetFoods.txt nằm trong thư mục GMetrixTemplates dưới dạng bảng trên một trang tính mới.",
+      "hint": "Data → From Text/CSV → chọn PetFoods.txt. Kiểm tra dấu phân cách trong bản xem trước; nếu tệp phân tách bằng tab, chọn Tab. Load → Load To → Table → New worksheet → OK. Không chọn thêm Data Model khi đề không yêu cầu.",
+      "sourceReference": "E7, Bài thi thử 2, Project 2, Câu 1",
+      "checks": []
+    },
+    {
+      "title": "Trên trang tính Feed Inventory, hãy xóa chức năng siêu liên kết nhưng giữ n…",
+      "text": "Trên trang tính Feed Inventory, hãy xóa chức năng siêu liên kết nhưng giữ nguyên văn bản trong ô C27.",
+      "hint": "Chọn Feed Inventory!C27 → nhấp phải → Remove Hyperlink. Kiểm tra chữ trong ô vẫn còn; không dùng Clear Contents.",
+      "sourceReference": "E7, Bài thi thử 2, Project 2, Câu 2",
+      "checks": []
+    },
+    {
+      "title": "Xóa định dạng có điều kiện (conditional formatting) khỏi cột Inventory trên…",
+      "text": "Xóa định dạng có điều kiện (conditional formatting) khỏi cột Inventory trên trang tính Feed Inventory.",
+      "hint": "Trên Feed Inventory, chọn phần dữ liệu của cột Inventory → Home → Conditional Formatting → Clear Rules → Clear Rules from Selected Cells. Không xóa các quy tắc ở cột khác.",
+      "sourceReference": "E7, Bài thi thử 2, Project 2, Câu 3",
+      "checks": []
+    },
+    {
+      "title": "Trên trang tính Organic Feed, định dạng phạm vi dữ liệu A3:F10 thành bảng c…",
+      "text": "Trên trang tính Organic Feed, định dạng phạm vi dữ liệu A3:F10 thành bảng có tiêu đề. Áp dụng định dạng Dark Red, Table Style Medium 7.",
+      "hint": "Trên Organic Feed, chọn A3:F10 → Home → Format as Table → Dark Red, Table Style Medium 7. Bật My table has headers và xác nhận đúng vùng.",
+      "sourceReference": "E7, Bài thi thử 2, Project 2, Câu 4",
+      "checks": []
+    },
+    {
+      "title": "Trên trang tính Feed Inventory, áp dụng Style 11 vào biểu đồ.",
+      "text": "Trên trang tính Feed Inventory, áp dụng Style 11 vào biểu đồ.",
+      "hint": "Chọn biểu đồ trên Feed Inventory → Chart Design → Chart Styles → mở gallery → chọn Style 11 theo tooltip. Không dùng Quick Layout 11.",
+      "sourceReference": "E7, Bài thi thử 2, Project 2, Câu 5",
+      "checks": []
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "mos-2019-excel-mock-1-04",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "excel",
+  "category": "mock-1",
+  "projectNumber": 4,
+  "studyOnly": true,
+  "title": "Project 4",
+  "description": "Excel 2019. Bài thi thử 1. 5 câu theo Giao_trinh_MOS_2019.docx, mục E7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "E7, Bài thi thử 1, Project 4",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Tạo một phạm vi được đặt tên từ các phạm vi ô D5:D15 và D18:D26. Đặt tên ch…",
+      "text": "Tạo một phạm vi được đặt tên từ các phạm vi ô D5:D15 và D18:D26. Đặt tên cho phạm vi là Prices.",
+      "hint": "Chọn D5:D15, giữ Ctrl chọn D18:D26 > Formulas > Define Name > Prices, Scope Workbook. Xem Refers to có đúng hai vùng rời. Sau OK, chọn Prices trong Name Box để nhìn vùng; D16:D17 không được chọn.",
+      "sourceReference": "E7, Bài thi thử 1, Project 4, Câu 1",
+      "checks": [
+        {
+          "type": "excel.named_range_rule",
+          "mosRequirement": true,
+          "name": "Prices",
+          "areas": [
+            "D5:D15",
+            "D18:D26"
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trong ô H5, nhập công thức tham chiếu đến các phạm vi được đặt tên là Price…",
+      "text": "Trong ô H5, nhập công thức tham chiếu đến các phạm vi được đặt tên là Price_10G, Install_10G và Support_10G để hiển thị tổng giá trị của 10 Gbps Routers.",
+      "hint": "Chọn H5, nhập =SUM(Price_10G,Install_10G,Support_10G). Công thức dùng đúng ba tên đã cho và vẫn tính được khi mỗi tên là một vùng số. Mở Name Manager nếu báo #NAME?; không tự tạo lại tên với vùng đoán từ vị trí gần ô H5.",
+      "sourceReference": "E7, Bài thi thử 1, Project 4, Câu 2",
+      "checks": [
+        {
+          "type": "excel.formula_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Price List",
+            "range": "H5"
+          },
+          "operation": "sum_names",
+          "names": [
+            "Price_10G",
+            "Install_10G",
+            "Support_10G"
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Xóa tất cả conditional formatting trên trang tính.",
+      "text": "Xóa tất cả conditional formatting trên trang tính.",
+      "hint": "Trên worksheet được câu hỏi chỉ định, Home > Conditional Formatting > Clear Rules > Clear Rules from Entire Sheet. Vào Manage Rules > This Worksheet xác nhận không còn rule. Không dùng Clear All vì sẽ mất dữ liệu.",
+      "sourceReference": "E7, Bài thi thử 1, Project 4, Câu 3",
+      "checks": [
+        {
+          "type": "excel.conditional_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet"
+          },
+          "absent": true
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đề chưa chỉ rõ worksheet cần xóa toàn bộ Conditional Formatting; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trên trang tính Price List, xoay một cách đồng thời các văn bản Port Size, …",
+      "text": "Trên trang tính Price List, xoay một cách đồng thời các văn bản Port Size, Band Size, Price, Install và Support trong cả hai bảng theo Angle Counterclockwise.",
+      "hint": "Trên Price List, giữ Ctrl chọn cùng lúc các ô tiêu đề Port Size, Band Size, Price, Install và Support trong cả hai bảng → Home → Orientation → Angle Counterclockwise. Không chọn các tiêu đề ngoài yêu cầu.",
+      "sourceReference": "E7, Bài thi thử 1, Project 4, Câu 4",
+      "checks": [
+        {
+          "type": "excel.header_rotation_rule",
+          "mosRequirement": true,
+          "sheet": "Price List",
+          "headers": [
+            "Port Size",
+            "Band Size",
+            "Price",
+            "Install",
+            "Support"
+          ],
+          "orientation": 45
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu đủ hai bảng trong file gốc."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Thực hiện sắp xếp (sort) nhiều cột trên dữ liệu trong bảng Wired Equipment.…",
+      "text": "Thực hiện sắp xếp (sort) nhiều cột trên dữ liệu trong bảng Wired Equipment. Đầu tiên, sắp xếp theo thứ tự bảng chữ cái theo Wired Equipment (từ A đến Z), sau đó sắp xếp theo Port Size (từ A đến Z).",
+      "hint": "Chọn ô trong bảng Wired Equipment > Data > Sort, My data has headers. Sort by Wired Equipment, A to Z; Add Level > Port Size, A to Z. Xác nhận thứ tự hai mức, rồi kiểm tra các dòng cùng Wired Equipment đã tăng theo Port Size.",
+      "sourceReference": "E7, Bài thi thử 1, Project 4, Câu 5",
+      "checks": [
+        {
+          "type": "excel.sort_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.table",
+            "sheet": "Price List",
+            "column": "Wired Equipment"
+          },
+          "keys": [
+            {
+              "column": "Wired Equipment"
+            },
+            {
+              "column": "Port Size"
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    }
+  ]
+}

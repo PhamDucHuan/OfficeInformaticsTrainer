@@ -1,0 +1,54 @@
+MOS TRAINER — XÁC NHẬN BẢN SỬA CHẤM EXCEL
+
+Đã sửa bộ chấm và đề excel-01:
+1. Kiểm tra giá trị đủ E4:E11 cùng yêu cầu mọi ô là công thức. Một công thức sai ở giữa
+   không còn lọt qua chỉ vì hai ô đầu/cuối đúng.
+2. formula_contains nhận biết lời gọi hàm thực sự. DSUM và chữ SUM trong chuỗi văn bản
+   không được nhận nhầm là hàm SUM. Hỗ trợ ô, vùng và mảng địa chỉ, kiểm tra đủ từng ô.
+3. Kiểm tra định dạng ở mọi ô D4:E12: Number, 0 chữ số thập phân, có dấu hàng nghìn.
+   Loại định dạng có số lẻ, phần trăm, tiền tệ, chuỗi giả mã định dạng và chia tỷ lệ 1000.
+   Cách hiển thị số âm/màu số âm khác vẫn được chấp nhận nếu các thuộc tính yêu cầu đúng.
+4. So đúng hình dạng và vị trí vùng gộp, không chỉ so tổng số ô.
+5. Table phải cùng thỏa vùng A3:E11, style Medium 4 và có tiêu đề. min_count đếm số Table
+   cùng đáp ứng điều kiện, không ghép điều kiện của các Table khác nhau.
+6. Biểu đồ đối chiếu worksheet, loại, tiêu đề, nhãn khóa học, doanh thu và số series.
+   Dữ liệu nhãn/giá trị được so theo nội dung và thứ tự của cùng một series, chấp nhận
+   tham chiếu vùng hoặc mảng giá trị tương đương.
+7. Định dạng đậm/nghiêng hỗn hợp không được coi là đã bỏ định dạng cho toàn vùng.
+   Các tiêu chí thiếu địa chỉ ô không còn tự trả Đạt. Khôi phục sheet sau khi đọc Freeze Panes.
+
+Điều kiện chi tiết chỉ được áp dụng khi khai báo trong JSON. Bộ kiểm thử xác nhận:
+- contains không tự áp thêm số chữ số thập phân;
+- Table chỉ yêu cầu style không tự ép range;
+- biểu đồ chỉ yêu cầu loại không tự ép dữ liệu, tiêu đề hoặc số series;
+- title_contains tiếp tục cho phép tiêu đề dài hơn;
+- không khai báo sheet thì Chart tiếp tục tìm được biểu đồ trên worksheet khác.
+
+Kết quả bản build cuối:
+- Build thành công, 0 lỗi, 0 cảnh báo.
+- 56/56 lượt chấm trên Microsoft Excel 16.0 khớp kỳ vọng, không có lỗi chạy kiểm thử.
+- File mẫu chưa làm: 0/1000. Hoàn thành đủ 7 câu: 1000/1000.
+- Các ca kiểm thử được tách để tính năng tự điền công thức trong Table và việc Excel chèn
+  lại hàng tiêu đề không làm thay đổi dữ liệu của ca kiểm thử khác.
+
+Đã kiểm tra trực tiếp trong màn hình làm bài MOS:
+- Chọn D4:E12, áp dụng Number có 2 chữ số thập phân: Kiểm tra câu 4 báo Sai,
+  hiển thị “Ô D4 cần 0 chữ số thập phân”.
+- Mở Format Cells, giữ dấu hàng nghìn và đổi Decimal places về 0: Kiểm tra lại báo Đúng.
+- Đã thoát phiên giao diện thử mà không nộp thêm điểm thử vào lịch sử học viên.
+
+Các tệp mã/cấu hình thay đổi:
+- MosTrainer/Grading/ExcelChecks.cs
+- MosTrainer/Grading/ExcelNumberFormat.cs
+- MosTrainer/Exams/excel-01/exam.json
+- tools/OfficeSmokeTests/Program.cs
+- README.md
+
+Bản chạy đã cập nhật: MosTrainer/bin/Debug/net8.0-windows/MosTrainer.exe.
+Báo cáo cuối: results.json, ket-qua-kiem-thu.txt.
+Bằng chứng giao diện: ui-after-fix.json.
+before-results.json và before-ket-qua-kiem-thu.txt giữ báo cáo tham khảo trước sửa;
+bộ ca sau sửa đã bổ sung và điều chỉnh fixture để kiểm soát tự điền công thức của Table.
+
+Chạy lại từ thư mục gốc:
+dotnet run --project tools/OfficeSmokeTests/OfficeSmokeTests.csproj -- . --excel-only

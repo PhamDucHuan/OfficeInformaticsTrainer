@@ -1,0 +1,154 @@
+{
+  "failures": 0,
+  "checks": 37,
+  "results": [
+    {
+      "name": "Bank loads",
+      "pass": true
+    },
+    {
+      "name": "Subject chooser visible",
+      "pass": true
+    },
+    {
+      "name": "Tin Hoc Can Tho logo visible",
+      "pass": true
+    },
+    {
+      "name": "Projects remain available",
+      "pass": true
+    },
+    {
+      "name": "Question language field fits both choices at 940 px",
+      "pass": true
+    },
+    {
+      "name": "Question language field fits both choices at 760 px",
+      "pass": true
+    },
+    {
+      "name": "English question language can be selected",
+      "pass": true
+    },
+    {
+      "name": "Setup defaults to testing",
+      "pass": true
+    },
+    {
+      "name": "Mode switch works",
+      "pass": true
+    },
+    {
+      "name": "Practice keeps the language selected before starting",
+      "pass": true
+    },
+    {
+      "name": "Practice exposes no question language selector",
+      "pass": true
+    },
+    {
+      "name": "Collapse stays visible at 1280 px",
+      "pass": true
+    },
+    {
+      "name": "All question tabs fit vertically at 1280 px",
+      "pass": true
+    },
+    {
+      "name": "Collapse stays visible at 960 px",
+      "pass": true
+    },
+    {
+      "name": "All question tabs fit vertically at 960 px",
+      "pass": true
+    },
+    {
+      "name": "Collapse stays visible at 640 px",
+      "pass": true
+    },
+    {
+      "name": "All question tabs fit vertically at 640 px",
+      "pass": true
+    },
+    {
+      "name": "Next task changes question",
+      "pass": true
+    },
+    {
+      "name": "Collapse hides questions and gives space back to Office",
+      "pass": true
+    },
+    {
+      "name": "Show exam restores current question",
+      "pass": true
+    },
+    {
+      "name": "Review marker set",
+      "pass": true
+    },
+    {
+      "name": "Review paints the yellow right corner",
+      "pass": true
+    },
+    {
+      "name": "Completion and review show both corners",
+      "pass": true
+    },
+    {
+      "name": "Removing review leaves the green completion corner",
+      "pass": true
+    },
+    {
+      "name": "Clearing both marks restores plain corners",
+      "pass": true
+    },
+    {
+      "name": "Review marker survives navigation",
+      "pass": true
+    },
+    {
+      "name": "Review marker survives project switch",
+      "pass": true
+    },
+    {
+      "name": "Clock visible",
+      "pass": true
+    },
+    {
+      "name": "Prompt stays scrollable",
+      "pass": true
+    },
+    {
+      "name": "Summary includes all projects",
+      "pass": true
+    },
+    {
+      "name": "Summary chooses exact project/task",
+      "pass": true
+    },
+    {
+      "name": "Project 6 hides the save folder on question 7",
+      "pass": true
+    },
+    {
+      "name": "Project 6 shows the configured save folder for Cert.dotx",
+      "pass": true
+    },
+    {
+      "name": "Project 7 hides the save folder on question 7",
+      "pass": true
+    },
+    {
+      "name": "Project 7 shows the configured save folder for Notes.dotx",
+      "pass": true
+    },
+    {
+      "name": "Testing hides hint",
+      "pass": true
+    },
+    {
+      "name": "Testing counts down",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "mos-2019-word-mock-1-04",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "word",
+  "category": "mock-1",
+  "projectNumber": 4,
+  "studyOnly": true,
+  "title": "Project 4",
+  "description": "Word 2019. Bài thi thử 1. 5 câu theo Giao_trinh_MOS_2019.docx, mục W8. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "W8, Bài thi thử 1, Project 4",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Ở trang cuối, hãy đánh dấu tiêu đề WORLD-CLASS SKI RESORTS. Đặt tên cho dấu…",
+      "text": "Ở trang cuối, hãy đánh dấu tiêu đề WORLD-CLASS SKI RESORTS. Đặt tên cho dấu trang là Resorts.",
+      "hint": "Bookmark Resorts: chọn heading WORLD CLASS SKI RESORTS trên trang cuối theo chữ thực tế, kể cả dấu gạch nối trong đề → Insert → Bookmark → Resorts → Add. Câu này đánh dấu vùng tiêu đề, khác bookmark đầu đoạn ở W7 Project 7 câu 4.",
+      "sourceReference": "W8, Bài thi thử 1, Project 4, Câu 1",
+      "checks": [
+        {
+          "type": "word.bookmark_rule",
+          "mosRequirement": true,
+          "name": "Resorts",
+          "text": "WORLD-CLASS SKI RESORTS"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Ngay bên dưới tiêu đề TABLE OF CONTENTS,hãy chèn một mục lục tùy chỉnh được…",
+      "text": "Ngay bên dưới tiêu đề TABLE OF CONTENTS,hãy chèn một mục lục tùy chỉnh được hiển thị theo định dạng Formal chỉ hiển thị các kiểu sau ở các cấp độ liên quan: Caption: 4 Heading 1: 2 Heading 2: 3 Title: 1",
+      "hint": "Mục lục Formal: con trỏ dưới TABLE OF CONTENTS → Custom Table of Contents → Formal → Options: Title 1, Heading 1 mức 2, Heading 2 mức 3, Caption 4; bỏ mức của style khác. Show levels 4; W4 1.",
+      "sourceReference": "W8, Bài thi thử 1, Project 4, Câu 2",
+      "checks": [
+        {
+          "type": "word.field_rule",
+          "mosRequirement": true,
+          "field": "TOC",
+          "code_contains": "Caption,4,Heading 1,2,Heading 2,3,Title,1"
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu định dạng Formal và vị trí dưới TABLE OF CONTENTS."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Ở cuối trang cuối cùng, tạo một bảng từ văn bản Resort Name đến cuối tài li…",
+      "text": "Ở cuối trang cuối cùng, tạo một bảng từ văn bản Resort Name đến cuối tài liệu. Tạo bảng có 5 cột với Fixed Column Width tự động, được phân tách bởi Tabs. Áp dụng kiểu bảng Grid Table 5 Dark - Accent 1.",
+      "hint": "Bảng khu nghỉ dưỡng: chọn từ Resort Name tới cuối tài liệu → Convert Text to Table → 5 columns → Fixed column width: Auto → Tabs. Chọn bảng → Table Styles → Grid Table 5 Dark – Accent 1; W3 1–2.",
+      "sourceReference": "W8, Bài thi thử 1, Project 4, Câu 3",
+      "checks": [
+        {
+          "type": "word.table_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.table",
+            "contains": "Resort Name"
+          },
+          "cols": 5,
+          "style": "Grid Table 5 Dark - Accent 1"
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu toàn bộ văn bản Resort Name đến cuối tài liệu được chuyển thành bảng theo Tabs, cột Auto."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trong thanh bên ở trang 3, hãy đổi các dấu đầu dòng của danh sách SKI RESOR…",
+      "text": "Trong thanh bên ở trang 3, hãy đổi các dấu đầu dòng của danh sách SKI RESORTS hành hình vuông đậm để khớp với các danh sách khác.",
+      "hint": "Bullet vuông đặc: chọn danh sách SKI RESORTS trong sidebar trang 3 → Bullets → chọn solid square; nếu không có, Define New Bullet → Symbol → ký hiệu vuông đặc thích hợp. Đừng đổi màu nền ô sidebar.",
+      "sourceReference": "W8, Bài thi thử 1, Project 4, Câu 4",
+      "checks": [
+        {
+          "type": "word.list_rule",
+          "mosRequirement": true,
+          "text": "SKI RESORTS",
+          "list": "bullet",
+          "character": 9632
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu danh sách trong sidebar trang 3 và dấu vuông đậm khớp các danh sách khác."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Giải quyết (Resolve) bình luận ở trang cuối.",
+      "text": "Giải quyết (Resolve) bình luận ở trang cuối.",
+      "hint": "Resolve: chọn bình luận cuối trang → Resolve. Giữ lịch sử bình luận; cùng phương pháp W7 Project 5 câu 6.",
+      "sourceReference": "W8, Bài thi thử 1, Project 4, Câu 5",
+      "checks": [
+        {
+          "type": "word.comment_rule",
+          "mosRequirement": true,
+          "action": "resolved",
+          "page": -1
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    }
+  ]
+}

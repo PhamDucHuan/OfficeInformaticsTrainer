@@ -1,0 +1,153 @@
+{
+  "failures": 0,
+  "observations": 21,
+  "results": [
+    {
+      "name": "Original picture has no Pencil Sketch",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Artistic Effect c\u1EE7a \u1EA3nh ch\u01B0a \u0111\u00FAng y\u00EAu c\u1EA7u."
+    },
+    {
+      "name": "Pencil Sketch on other picture does not pass Rosa",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Artistic Effect c\u1EE7a \u1EA3nh ch\u01B0a \u0111\u00FAng y\u00EAu c\u1EA7u."
+    },
+    {
+      "name": "Pencil Sketch on original inline Rosa picture",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Original style set differs from Lines Stylish",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: B\u1ED9 ki\u1EC3u to\u00E0n t\u00E0i li\u1EC7u ch\u01B0a kh\u1EDBp Lines (Stylish) (ki\u1EC3u Heading1)."
+    },
+    {
+      "name": "Actual Word Lines Stylish gallery style",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Lines Simple is not Lines Stylish",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: B\u1ED9 ki\u1EC3u to\u00E0n t\u00E0i li\u1EC7u ch\u01B0a kh\u1EDBp Lines (Stylish) (ki\u1EC3u Heading1)."
+    },
+    {
+      "name": "Actual Word Lines Simple gallery style",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Five bullets in the actual source project",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Bullets away from left margin",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: D\u1EA5u \u0111\u1EA7u d\u00F2ng ch\u01B0a c\u0103n theo l\u1EC1 y\u00EAu c\u1EA7u."
+    },
+    {
+      "name": "Footnote at original Contact Us heading",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Real Insert Symbol dialog equivalent",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Actual Integral header except first page",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Integral inside gallery content-control wrapper",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Integral incorrectly displayed on first page",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Trang \u0111\u1EA7u v\u1EABn c\u00F2n \u0111\u1EA7u/ch\u00E2n trang."
+    },
+    {
+      "name": "Merge original table\u0027s first row",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Later section may show header on its own first page",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Vietnamese day/month dates in ascending order",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Incorrect day/month date order",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Th\u1EE9 t\u1EF1 s\u1EAFp x\u1EBFp c\u00E1c c\u1ED9t ch\u01B0a \u0111\u00FAng."
+    },
+    {
+      "name": "Intense Emphasis applied to text excluding paragraph mark",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Original project 4: picture identification and artistic effect",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Original project 6: picture identification and artistic effect",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    }
+  ]
+}

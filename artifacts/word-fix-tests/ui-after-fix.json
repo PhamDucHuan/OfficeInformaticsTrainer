@@ -1,0 +1,17 @@
+[
+  {
+    "label": "Sau sửa: Plain Number 2 từ gallery được chấm Đúng",
+    "time": "2026-12-03T10:34:02.613Z",
+    "tree": "Window: \"MOS Trainer – Dự án 1 – Bản tin khóa học\", App: MosTrainer.exe.\n\t0 window MOS Trainer – Dự án 1 – Bản tin khóa học Secondary Actions: Raise\n\t\t1 pane\n\t\t\t2 text Chèn số trang ở cuối trang theo kiểu Plain Number 2.\n\t\t\t3 text ✔ Câu này đã làm đúng.\n\t\t\t4 text Câu 6/7: Chèn số trang\n\t\t5 list Câu 6/7: Chèn số trang\n\t\t\t6 scroll bar (settable, float) Vertical Value: 0 ID: NonClientVerticalScrollBar\n\t\t\t\t7 button Line up ID: UpButton\n\t\t\t\t8 thumb Position ID: ScrollbarThumb\n\t\t\t\t9 button Page down ID: DownPageButton\n\t\t\t\t10 button Line down ID: DownButton\n\t\t\t11 list item (selectable) Câu 1\n\t\t\t12 list item (selectable) Câu 2\n\t\t\t13 list item (selectable) Câu 3\n\t\t\t14 list item (selectable) Câu 4\n\t\t\t15 list item (selectable) Câu 5\n\t\t\t16 list item (selectable) Câu 6\n\t\t\t17 list item (selectable) Câu 7\n\t\t18 pane\n\t\t\t19 button ◀ Câu trước\n\t\t\t20 button Câu tiếp ▶\n\t\t\t21 button ⚑ Đánh dấu xem lại\n\t\t\t22 button ✔ Kiểm tra câu này\n\t\t\t23 button Gợi ý\n\t\t\t24 button ↺ Làm lại dự án\n\t\t\t25 button Nộp bài\n\t\t\t26 button Thoát\n\t\t27 pane\n\t\t\t28 text Word · Dự án 1 – Bản tin khóa học | Học viên: KIEM THU SUA WORD | Luyện tập\n\t\t\t29 text Thời gian: 02:02\n\nThe focused UI element is 0 window MOS Trainer – Dự án 1 – Bản tin khóa học Secondary Actions: Raise."
+  },
+  {
+    "label": "Sau sửa: đổi số trang footer sang căn trái bằng Ctrl+L",
+    "time": "2026-12-03T10:34:19.453Z",
+    "tree": ""
+  },
+  {
+    "label": "Sau sửa: căn trái bị chấm Sai với thông báo Số trang chưa căn giữa",
+    "time": "2026-12-03T10:36:18.666Z",
+    "tree": "Window: \"MOS Trainer – Dự án 1 – Bản tin khóa học\", App: MosTrainer.exe.\n\t0 window MOS Trainer – Dự án 1 – Bản tin khóa học Secondary Actions: Raise\n\t\t1 pane\n\t\t\t2 text Chèn số trang ở cuối trang theo kiểu Plain Number 2.\n\t\t\t3 text ✘ Chưa đúng: Số trang chưa căn giữa.\n\t\t\t4 text Câu 6/7: Chèn số trang\n\t\t5 list Câu 6/7: Chèn số trang\n\t\t\t6 scroll bar (settable, float) Vertical Value: 0 ID: NonClientVerticalScrollBar\n\t\t\t\t7 button Line up ID: UpButton\n\t\t\t\t8 thumb Position ID: ScrollbarThumb\n\t\t\t\t9 button Page down ID: DownPageButton\n\t\t\t\t10 button Line down ID: DownButton\n\t\t\t11 list item (selectable) Câu 1\n\t\t\t12 list item (selectable) Câu 2\n\t\t\t13 list item (selectable) Câu 3\n\t\t\t14 list item (selectable) Câu 4\n\t\t\t15 list item (selectable) Câu 5\n\t\t\t16 list item (selectable) Câu 6\n\t\t\t17 list item (selectable) Câu 7\n\t\t18 pane\n\t\t\t19 button ◀ Câu trước\n\t\t\t20 button Câu tiếp ▶\n\t\t\t21 button ⚑ Đánh dấu xem lại\n\t\t\t22 button ✔ Kiểm tra câu này\n\t\t\t23 button Gợi ý\n\t\t\t24 button ↺ Làm lại dự án\n\t\t\t25 button Nộp bài\n\t\t\t26 button Thoát\n\t\t27 pane\n\t\t\t28 text Word · Dự án 1 – Bản tin khóa học | Học viên: KIEM THU SUA WORD | Luyện tập\n\t\t\t29 text Thời gian: 02:44\n\nThe focused UI element is 0 window MOS Trainer – Dự án 1 – Bản tin khóa học Secondary Actions: Raise."
+  }
+]

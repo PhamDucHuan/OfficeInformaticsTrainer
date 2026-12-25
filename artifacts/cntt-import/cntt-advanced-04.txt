@@ -1,0 +1,137 @@
+=== TRANG 1 ===
+ TRUNG TÂM TIN HỌC ĐẠI HỌC KHOA HỌC TỰ NHIÊN TP. HỒ CHÍ MINH
+
+
+Đề thi:
+
+   ỨNG DỤNG CÔNG NGHỆ THÔNG TIN NÂNG CAO
+
+                                           Thời gian: 120 phút
+
+                               Ngày thi: 16/04/2017
+
+                    *** Các kết quả lưu vào đĩa làm việc để chấm điểm ***
+
+                  ** Lưu ý: Bài thi gồm: PowerPoint, WinWord và Excel
+
+
+
+
+A. PowerPoint (2 điểm)
+
+    Thiết kế bài trình chiếu lưu với tên BaiThiPPT.PPTX theo yêu cầu sau:
+
+                    1                       2                       3
+
+
+
+
+
+                                             5                     4                                               6
+
+
+
+
+
+         a.  Tại slide 1 tạo SmartArt nội dung chứa hình thu nhỏ các tỉnh thành với tên tương ứng
+
+        b.  Tạo custom show cho từng slide tỉnh thành tương ứng
+
+          c.  Thiết lập liên kết khi click vào hình nhỏ trên slide 1 thì nhảy đến slide tỉnh thành tương ứng, và khi
+
+              click vào bất kỳ điểm nào tại slide đang đứng thì sẽ quay về slide 1 (ứng dụng show and return)
+
+B. Word (4 điểm)
+
+   Từ dữ liệu cho sẳn (MucLuc.docx), định dạng văn bản theo mẫu sau và lưu vào thư mục đang làm
+
+    việc.
+
+  Yêu cầu:
+                -   Áp dụng style Title cho 2 dòng đầu tiên
+
+                -   Tạo style 4 cấp và áp dụng cho văn bản theo mẫu trên. Trong đó:
+
+              o  Phần văn bản cấp 1 dạng: Chương I.
+
+              o  Phần văn bản cấp 2 dạng: Bài 1.
+
+              o  Phần văn bản cấp 3 dạng: I.
+
+              o  Phần văn bản cấp 4 dạng: 1.
+
+                -   Tạo mục lục 4 cấp, màu mục lục mỗi cấp theo style đã tạo ở đầu văn bản;
+
+
+SC_UDNC_0830_0066_201509_186.docx                                          Trang 1/3
+
+=== TRANG 2 ===
+ TRUNG TÂM TIN HỌC ĐẠI HỌC KHOA HỌC TỰ NHIÊN TP. HỒ CHÍ MINH
+
+                -   Header: phần mục lục ghi “Mục lục”, phần các chương là tên chương theo từng chương;
+
+                -   Footer: Đánh số trang theo dạng trang/tổng số trang, canh giữa, đóng khung trên.
+
+                -   Đóng dấu chìm cho văn bản là Họ tên học viên.
+
+
+
+
+
+C. Excel (4 điểm)
+
+   Từ tập tin DuLieuThiExcel.xlsx trình bày bảng tính, lập công thức theo yêu cầu và lưu bảng tính vào
+
+   thư mục đang làm việc.
+
+    Sheet TheoDoiBanHan:
+
+
+
+
+
+   Yêu cầu:
+
+     -   Khống chế dữ liệu nhập:
+         o  Nhóm thuốc: là danh sách chọn từ List nhóm thuốc trong Sheet NhomThuoc;
+         o  Tên thuốc:là danh sách chọn dựa trên từng nhóm thuốc trong từng sheet tương ứng;
+         o  Ngày bán: sáu tháng cuối năm 2011, ngày nhập sau phải lớn hơn ngày nhập trước.
+         o  Số lượng: được nhập sao cho tổng số lượng nhỏ hơn số lượng từng loại tương ứng.
+
+     -   Định dạng có điều kiện: Tô màu cam những dòng không nhập ngày bán;
+
+SC_UDNC_0830_0066_201509_186.docx                                          Trang 2/3
+
+=== TRANG 3 ===
+ TRUNG TÂM TIN HỌC ĐẠI HỌC KHOA HỌC TỰ NHIÊN TP. HỒ CHÍ MINH
+
+
+     -   Lập công thức:
+         o  Nhà sản xuất, đơn vị, đơn giá bán: dựa trên Tên thuốc tra trong từng sheet tương ứng. Riêng
+
+                đối với đơn giá bán thì tăng 30%.
+         o  Thành tiền (dùng công thức mảng):Số lượng*Đơn giá. Nếu SL trong kho còn >100 thì giảm
+
+            10%, Nếu số lượng bán lớn hơn 5 hoặc thuộc nhóm thuốc tim mạch thì giảm 5%. Ngược lại
+
+             không giảm.( chú ý: nếu đơn hàng thỏa cả 2 điều kiện giảm thì chỉ được nhận giảm 1 lần cao
+
+               nhất)
+
+    Sheet ThongKe:
+
+
+
+
+
+     -  Dùng Consolidate thống kê Tổng Số lượng và Tổng Thành tiền theo Nhóm thuốc (cho phép cập nhật lại
+
+        khi dữ liệu nguồn thay đổi).
+
+     -  Dựa trên số liệu thống kê vẽ biểu đồ theo mẫu trên.
+
+
+
+
+
+SC_UDNC_0830_0066_201509_186.docx                                          Trang 3/3

@@ -1,0 +1,1703 @@
+﻿{
+  "Timestamp": "2026-12-04T19:44:40.3298484+07:00",
+  "Runtime": "8.0.17",
+  "OfficeVersions": {
+    "word-01": "16.0",
+    "ppt-01": "16.0",
+    "excel-01": "16.0"
+  },
+  "Observations": 150,
+  "Matched": 150,
+  "Mismatches": 0,
+  "InfrastructureErrors": [],
+  "Results": [
+    {
+      "Exam": "word-01",
+      "Task": 1,
+      "Title": "Áp dụng style Title",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Đoạn \"TRUNG TÂM TIN HỌC CẦN THƠ\" đang dùng style \"Normal\", yêu cầu \"Title\"."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 2,
+      "Title": "Áp dụng Heading 1",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Đoạn \"Giới thiệu\" đang dùng style \"Normal\", yêu cầu \"Heading 1\".",
+        "Đoạn \"Lịch khai giảng\" đang dùng style \"Normal\", yêu cầu \"Heading 1\".",
+        "Đoạn \"Liên hệ\" đang dùng style \"Normal\", yêu cầu \"Heading 1\"."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 3,
+      "Title": "Định dạng cụm từ",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "\"Microsoft Office Specialist\": chưa in đậm toàn bộ, chưa in nghiêng toàn bộ."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 4,
+      "Title": "Chuyển văn bản thành bảng",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Tài liệu có 0 bảng, yêu cầu ít nhất 1."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 5,
+      "Title": "Thiết lập lề trang",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "section 1: lề trên đang là 2.54 cm, yêu cầu 2 cm; section 1: lề dưới đang là 2.54 cm, yêu cầu 2 cm; section 1: lề trái đang là 3.17 cm, yêu cầu 3 cm; section 1: lề phải đang là 3.17 cm, yêu cầu 2 cm."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 6,
+      "Title": "Chèn số trang",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có số trang ở chân trang."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 7,
+      "Title": "Thuộc tính tài liệu",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Thuộc tính Title đang là \"\", yêu cầu \"Bản tin MOS tháng 11\"."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 1,
+      "Title": "Áp dụng style Title",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 2,
+      "Title": "Áp dụng Heading 1",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 3,
+      "Title": "Định dạng cụm từ",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 4,
+      "Title": "Chuyển văn bản thành bảng",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 5,
+      "Title": "Thiết lập lề trang",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 6,
+      "Title": "Chèn số trang",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 7,
+      "Title": "Thuộc tính tài liệu",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 6,
+      "Title": "Chèn số trang",
+      "Scenario": "Không có số trang",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có số trang ở chân trang."
+      ],
+      "Evidence": "HeaderFields=0; FooterFields=0; FooterAlignment=1; FooterText="
+    },
+    {
+      "Exam": "word-01",
+      "Task": 6,
+      "Title": "Chèn số trang",
+      "Scenario": "PAGE field chỉ nằm ở header",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có số trang ở chân trang."
+      ],
+      "Evidence": "HeaderFields=1; FooterFields=0; FooterAlignment=1; FooterText="
+    },
+    {
+      "Exam": "word-01",
+      "Task": 6,
+      "Title": "Chèn số trang",
+      "Scenario": "Gõ số 1 bằng tay ở footer",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có số trang ở chân trang."
+      ],
+      "Evidence": "HeaderFields=0; FooterFields=0; FooterAlignment=1; FooterText=1"
+    },
+    {
+      "Exam": "word-01",
+      "Task": 6,
+      "Title": "Chèn số trang",
+      "Scenario": "PAGE đơn giản căn giữa footer (bố cục Plain Number 2)",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": "HeaderFields=0; FooterFields=1; FooterAlignment=1; FooterText=1"
+    },
+    {
+      "Exam": "word-01",
+      "Task": 6,
+      "Title": "Chèn số trang",
+      "Scenario": "PAGE ở footer căn trái, sai bố cục Plain Number 2",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Số trang chưa căn giữa."
+      ],
+      "Evidence": "HeaderFields=0; FooterFields=1; FooterAlignment=0; FooterText=1"
+    },
+    {
+      "Exam": "word-01",
+      "Task": 6,
+      "Title": "Chèn số trang",
+      "Scenario": "PAGE ở footer căn phải, sai bố cục Plain Number 2",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Số trang chưa căn giữa."
+      ],
+      "Evidence": "HeaderFields=0; FooterFields=1; FooterAlignment=2; FooterText=1"
+    },
+    {
+      "Exam": "word-01",
+      "Task": 6,
+      "Title": "Chèn số trang",
+      "Scenario": "Footer có thêm chữ Trang trước số, sai kiểu Plain Number 2",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Dòng số trang phải chỉ có số trang tự động, không kèm chữ, ký hiệu hoặc hình bổ sung."
+      ],
+      "Evidence": "HeaderFields=0; FooterFields=1; FooterAlignment=1; FooterText=Trang 1"
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu footer: cho phép chữ Trang trước số",
+      "Scenario": "Đề chỉ yêu cầu footer: cho phép chữ Trang trước số",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu footer: cho phép căn trái",
+      "Scenario": "Đề chỉ yêu cầu footer: cho phép căn trái",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Chỉ yêu cầu dòng số đơn giản, không yêu cầu căn giữa",
+      "Scenario": "Chỉ yêu cầu dòng số đơn giản, không yêu cầu căn giữa",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Chỉ yêu cầu căn giữa, không yêu cầu dòng số đơn giản",
+      "Scenario": "Chỉ yêu cầu căn giữa, không yêu cầu dòng số đơn giản",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Yêu cầu plain phải loại chữ Trang dù căn giữa",
+      "Scenario": "Yêu cầu plain phải loại chữ Trang dù căn giữa",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Dòng số trang phải chỉ có số trang tự động, không kèm chữ, ký hiệu hoặc hình bổ sung."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Căn lề không hợp lệ phải báo tiêu chí sai",
+      "Scenario": "Căn lề không hợp lệ phải báo tiêu chí sai",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Căn lề số trang không hợp lệ trong tiêu chí: unknown."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "PAGE trong textbox thân bài không phải footer",
+      "Scenario": "PAGE trong textbox thân bài không phải footer",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có số trang ở chân trang."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "PAGE trong textbox thân bài không phải header",
+      "Scenario": "PAGE trong textbox thân bài không phải header",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có số trang ở đầu trang."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Chữ trong textbox thân bài không phải nội dung header",
+      "Scenario": "Chữ trong textbox thân bài không phải nội dung header",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có \"BODY_ONLY\" ở đầu trang."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "PAGE trong textbox header được nhận là header",
+      "Scenario": "PAGE trong textbox header được nhận là header",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "PAGE trong textbox header không được nhận là footer",
+      "Scenario": "PAGE trong textbox header không được nhận là footer",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có số trang ở chân trang."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Nhận chữ trong textbox header",
+      "Scenario": "Nhận chữ trong textbox header",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Không nhận textbox header thành nội dung footer",
+      "Scenario": "Không nhận textbox header thành nội dung footer",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có \"HEADER_ONLY\" ở chân trang."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "PAGE trong textbox footer được nhận là footer",
+      "Scenario": "PAGE trong textbox footer được nhận là footer",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "PAGE trong textbox footer không được nhận là header",
+      "Scenario": "PAGE trong textbox footer không được nhận là header",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có số trang ở đầu trang."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "In đậm hỗn hợp không đạt yêu cầu toàn bộ không đậm",
+      "Scenario": "In đậm hỗn hợp không đạt yêu cầu toàn bộ không đậm",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "\"Microsoft Office Specialist\": chưa bỏ in đậm toàn bộ."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "In nghiêng hỗn hợp không đạt yêu cầu toàn bộ không nghiêng",
+      "Scenario": "In nghiêng hỗn hợp không đạt yêu cầu toàn bộ không nghiêng",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "\"Microsoft Office Specialist\": chưa bỏ in nghiêng toàn bộ."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Gạch chân hỗn hợp không đạt yêu cầu toàn bộ gạch chân",
+      "Scenario": "Gạch chân hỗn hợp không đạt yêu cầu toàn bộ gạch chân",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "\"Microsoft Office Specialist\": chưa gạch chân toàn bộ."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Định dạng đồng nhất không đậm/không nghiêng/không gạch chân vẫn đạt",
+      "Scenario": "Định dạng đồng nhất không đậm/không nghiêng/không gạch chân vẫn đạt",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Định dạng đồng nhất đậm/nghiêng/gạch chân vẫn đạt",
+      "Scenario": "Định dạng đồng nhất đậm/nghiêng/gạch chân vẫn đạt",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 5,
+      "Title": "Thiết lập lề trang",
+      "Scenario": "Lề đúng section 1 nhưng sai section 2 không đạt yêu cầu toàn tài liệu",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "section 2: lề trái đang là 4 cm, yêu cầu 3 cm."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu section 1: lề đúng vẫn đạt",
+      "Scenario": "Đề chỉ yêu cầu section 1: lề đúng vẫn đạt",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Đề yêu cầu section 2: lề sai phải trượt",
+      "Scenario": "Đề yêu cầu section 2: lề sai phải trượt",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "section 2: lề trái đang là 4 cm, yêu cầu 3 cm."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Hướng trang toàn tài liệu không đạt khi section 2 nằm ngang",
+      "Scenario": "Hướng trang toàn tài liệu không đạt khi section 2 nằm ngang",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Section 2 đang có hướng trang ngang."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu section 1 hướng dọc vẫn đạt",
+      "Scenario": "Đề chỉ yêu cầu section 1 hướng dọc vẫn đạt",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu section 2 hướng ngang vẫn đạt",
+      "Scenario": "Đề chỉ yêu cầu section 2 hướng ngang vẫn đạt",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 1,
+      "Title": "Thêm slide Title Only",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Bài có 4 slide, yêu cầu 5.",
+        "Slide 3 có tiêu đề \"Lịch học\", yêu cầu \"Lợi ích chứng chỉ MOS\"."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 3,
+      "Title": "Chèn bảng",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Lịch học\" chưa có bảng."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 4,
+      "Title": "Hiệu ứng chuyển trang",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Các slide chưa có hiệu ứng chuyển trang: 1, 2, 3, 4."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 5,
+      "Title": "Ẩn slide",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Liên hệ\" chưa được ẩn."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 6,
+      "Title": "Ghi chú cho người trình bày",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ghi chú (Notes) của slide 1 chưa có \"Chào mừng các bạn học viên\"."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 1,
+      "Title": "Thêm slide Title Only",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 3,
+      "Title": "Chèn bảng",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 4,
+      "Title": "Hiệu ứng chuyển trang",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 5,
+      "Title": "Ẩn slide",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 6,
+      "Title": "Ghi chú cho người trình bày",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Không có animation trên slide yêu cầu",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": "MainSequence.Count=0"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Entrance Appear trên đúng khung nội dung",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": "MainSequence.Count=1 | EffectType=1; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Exit trên đúng khung nội dung, sai nhóm Entrance",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": "MainSequence.Count=1 | EffectType=1; Exit=-1; Shape=Content Placeholder 2; PlaceholderType=7"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Entrance trên tiêu đề, sai khung nội dung",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": "MainSequence.Count=1 | EffectType=1; Exit=0; Shape=Title 1; PlaceholderType=1"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Entrance trên hình chữ nhật, sai khung nội dung",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": "MainSequence.Count=1 | EffectType=1; Exit=0; Shape=Rectangle 3; PlaceholderType=0"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Entrance chỉ có trên slide khác",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": "MainSequence.Count=0"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Entrance khác Appear, EffectType=10",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": "MainSequence.Count=1 | EffectType=10; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Entrance khác Appear, EffectType=2",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": "MainSequence.Count=1 | EffectType=2; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Entrance khác Appear, EffectType=48",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": "MainSequence.Count=1 | EffectType=48; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Emphasis/Motion Path không phải Entrance, EffectType=61",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": "MainSequence.Count=1 | EffectType=61; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Emphasis/Motion Path không phải Entrance, EffectType=52",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": "MainSequence.Count=1 | EffectType=52; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Emphasis/Motion Path không phải Entrance, EffectType=86",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": "MainSequence.Count=1 | EffectType=86; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7"
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu có animation vẫn chấp nhận Motion Path",
+      "Scenario": "Đề chỉ yêu cầu có animation vẫn chấp nhận Motion Path",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Chỉ yêu cầu đúng khung nội dung, không yêu cầu nhóm hiệu ứng",
+      "Scenario": "Chỉ yêu cầu đúng khung nội dung, không yêu cầu nhóm hiệu ứng",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Entrance ở tiêu đề và Emphasis ở nội dung không được ghép thành đạt",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": "MainSequence.Count=2 | EffectType=61; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7 | EffectType=1; Exit=0; Shape=Title 1; PlaceholderType=1"
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Chỉ yêu cầu nhóm Entrance, không giới hạn đối tượng",
+      "Scenario": "Chỉ yêu cầu nhóm Entrance, không giới hạn đối tượng",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Nhóm animation không hợp lệ phải báo sai",
+      "Scenario": "Nhóm animation không hợp lệ phải báo sai",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Nhóm animation không hợp lệ: unknown."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Đối tượng animation không hợp lệ phải báo sai",
+      "Scenario": "Đối tượng animation không hợp lệ phải báo sai",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Đối tượng animation không hợp lệ: unknown."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "min chỉ đếm các hiệu ứng trên đúng khung nội dung",
+      "Scenario": "min chỉ đếm các hiệu ứng trên đúng khung nội dung",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide 2 có 1 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 2."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Đủ hai Entrance trên đúng khung nội dung",
+      "Scenario": "Đủ hai Entrance trên đúng khung nội dung",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Có thể giới hạn animation theo tên đối tượng",
+      "Scenario": "Có thể giới hạn animation theo tên đối tượng",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Tên đối tượng không tồn tại phải báo sai",
+      "Scenario": "Tên đối tượng không tồn tại phải báo sai",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide 2 có 0 hiệu ứng thuộc nhóm entrance trên đối tượng \"missing\", yêu cầu ít nhất 1."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Có Entrance trên tiêu đề khi đề yêu cầu title",
+      "Scenario": "Có Entrance trên tiêu đề khi đề yêu cầu title",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "min=0 không được tự động đạt",
+      "Scenario": "min=0 không được tự động đạt",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Số animation tối thiểu phải lớn hơn 0."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Nhận đúng nhóm exit khi đề khai báo",
+      "Scenario": "Nhận đúng nhóm exit khi đề khai báo",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Nhận đúng nhóm emphasis khi đề khai báo",
+      "Scenario": "Nhận đúng nhóm emphasis khi đề khai báo",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Nhận đúng nhóm motion_path khi đề khai báo",
+      "Scenario": "Nhận đúng nhóm motion_path khi đề khai báo",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Entrance kích hoạt bằng Trigger vẫn đúng yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Ưu tiên đúng tiêu đề, không nhận animation của slide có tiêu đề dài hơn",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Tiêu đề tìm kiếm khớp nhiều slide phải báo không xác định",
+      "Scenario": "Tiêu đề tìm kiếm khớp nhiều slide phải báo không xác định",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Không tìm thấy slide \"Nội dung\"."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 6,
+      "Title": "Ghi chú cho người trình bày",
+      "Scenario": "Chữ nằm ngoài vùng ghi chú người trình bày không được nhận là Notes",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ghi chú (Notes) của slide 1 chưa có \"Chào mừng các bạn học viên\"."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Tiêu chí Notes thiếu nội dung phải báo sai",
+      "Scenario": "Tiêu chí Notes thiếu nội dung phải báo sai",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Tiêu chí Notes chưa có nội dung cần tìm."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 6,
+      "Title": "Ghi chú cho người trình bày",
+      "Scenario": "Có Notes nhưng sai nội dung vẫn không đạt",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ghi chú (Notes) của slide 1 chưa có \"Chào mừng các bạn học viên\"."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Chỉ số slide 0 phải báo sai",
+      "Scenario": "Chỉ số slide 0 phải báo sai",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Bài có 5 slide, chỉ số slide 0 không hợp lệ."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Không có slide không được đạt Transition cho tất cả",
+      "Scenario": "Không có slide không được đạt Transition cho tất cả",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Bài chưa có slide để kiểm tra chuyển trang."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 1,
+      "Title": "Gộp ô tiêu đề",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Vùng A1:E1 chưa được gộp đúng (Merge)."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 2,
+      "Title": "Tính doanh thu",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Vùng E4:E11 chưa dùng công thức ở tất cả các ô.",
+        "Ô E4 đang là \"(trống)\", yêu cầu 30,000,000.",
+        "Ô E5 đang là \"(trống)\", yêu cầu 45,000,000.",
+        "Ô E6 đang là \"(trống)\", yêu cầu 21,600,000.",
+        "Ô E7 đang là \"(trống)\", yêu cầu 36,000,000.",
+        "Ô E8 đang là \"(trống)\", yêu cầu 27,000,000.",
+        "Ô E9 đang là \"(trống)\", yêu cầu 24,000,000.",
+        "Ô E10 đang là \"(trống)\", yêu cầu 50,000,000.",
+        "Ô E11 đang là \"(trống)\", yêu cầu 28,000,000."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 3,
+      "Title": "Tính tổng cộng",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô E12 đang là \"\", yêu cầu công thức có SUM(.",
+        "Ô E12 đang là \"(trống)\", yêu cầu 261,600,000."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 4,
+      "Title": "Định dạng số",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô D4 cần định dạng Number (đang dùng \"General\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 5,
+      "Title": "Định dạng Table",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Có 0 Table đáp ứng các yêu cầu về vùng dữ liệu, kiểu và tiêu đề; cần ít nhất 1."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 6,
+      "Title": "Biểu đồ cột",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có biểu đồ nào."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 7,
+      "Title": "Cố định tiêu đề",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa cố định (Freeze Panes)."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 1,
+      "Title": "Gộp ô tiêu đề",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 2,
+      "Title": "Tính doanh thu",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 3,
+      "Title": "Tính tổng cộng",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 4,
+      "Title": "Định dạng số",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 5,
+      "Title": "Định dạng Table",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 6,
+      "Title": "Biểu đồ cột",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 7,
+      "Title": "Cố định tiêu đề",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 2,
+      "Title": "Tính doanh thu",
+      "Scenario": "Công thức sai ở giữa vùng E4:E11 dù hai ô đầu/cuối đúng",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô E6 đang là \"1\", yêu cầu 21,600,000."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 3,
+      "Title": "Tính tổng cộng",
+      "Scenario": "Tổng đúng nhưng chữ SUM chỉ nằm trong chuỗi, không gọi hàm SUM",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô E12 đang là \"=261600000+N(\"SUM(\")\", yêu cầu công thức có SUM(."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "DSUM không phải hàm SUM",
+      "Scenario": "DSUM không phải hàm SUM",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô H40 đang là \"=DSUM(A3:E11,\"Doanh thu\",G40:G41)\", yêu cầu công thức có SUM(."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Văn bản giống công thức không được nhận là công thức SUM",
+      "Scenario": "Văn bản giống công thức không được nhận là công thức SUM",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô H41 đang là \"=SUM(1,2)\", yêu cầu công thức có SUM(."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "formula_contains hỗ trợ mảng ô khi tất cả đều gọi SUM",
+      "Scenario": "formula_contains hỗ trợ mảng ô khi tất cả đều gọi SUM",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "formula_contains kiểm tra đủ mọi ô trong mảng",
+      "Scenario": "formula_contains kiểm tra đủ mọi ô trong mảng",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô H43 đang là \"=7\", yêu cầu công thức có SUM(."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 3,
+      "Title": "Tính tổng cộng",
+      "Scenario": "Hàm SUM hợp lệ có khoảng trắng vẫn đạt",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 4,
+      "Title": "Định dạng số",
+      "Scenario": "Có 2 số thập phân phải trượt yêu cầu 0 số thập phân",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô D4 cần 0 chữ số thập phân (đang dùng \"#,##0.00\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu contains vẫn chấp nhận #,##0.00",
+      "Scenario": "Đề chỉ yêu cầu contains vẫn chấp nhận #,##0.00",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 4,
+      "Title": "Định dạng số",
+      "Scenario": "Một ô D7 sai định dạng trong vùng D4:E12 phải trượt",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô D7 cần định dạng Number (đang dùng \"General\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 4,
+      "Title": "Định dạng số",
+      "Scenario": "Kiểu phần trăm không phải kiểu Number theo đề",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô D4 cần định dạng Number (đang dùng \"#,##0%\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 4,
+      "Title": "Định dạng số",
+      "Scenario": "Chuỗi ký tự #,##0 không phải định dạng số",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô D4 cần định dạng Number (đang dùng \"\"#,##0\"\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 4,
+      "Title": "Định dạng số",
+      "Scenario": "Định dạng chia giá trị cho 1000 không phải Number nguyên theo đề",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô D4 cần định dạng Number (đang dùng \"#,##0,\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 4,
+      "Title": "Định dạng số",
+      "Scenario": "Định dạng tiền tệ không phải Number theo đề",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô D4 cần định dạng Number (đang dùng \"$#,##0\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 4,
+      "Title": "Định dạng số",
+      "Scenario": "Number 0 số lẻ với kiểu số âm khác vẫn hợp lệ",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Kiểm tra từng ô cho range có định dạng khác nhau nhưng đều thỏa contains",
+      "Scenario": "Kiểm tra từng ô cho range có định dạng khác nhau nhưng đều thỏa contains",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Gộp 5 ô theo cột không được nhận nhầm 5 ô theo hàng",
+      "Scenario": "Gộp 5 ô theo cột không được nhận nhầm 5 ô theo hàng",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Vùng G20:K20 chưa được gộp đúng (Merge)."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Gộp đúng vùng và căn giữa vẫn đạt",
+      "Scenario": "Gộp đúng vùng và căn giữa vẫn đạt",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Đề không yêu cầu center vẫn cho phép gộp căn trái",
+      "Scenario": "Đề không yêu cầu center vẫn cho phép gộp căn trái",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Đề yêu cầu center phải loại gộp căn trái",
+      "Scenario": "Đề yêu cầu center phải loại gộp căn trái",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Vùng G20:K20 đã gộp nhưng chưa căn giữa."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Font đậm không đồng nhất không đạt yêu cầu bỏ đậm toàn vùng",
+      "Scenario": "Font đậm không đồng nhất không đạt yêu cầu bỏ đậm toàn vùng",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "G26 chưa bỏ in đậm toàn bộ."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Font nghiêng không đồng nhất không đạt yêu cầu bỏ nghiêng toàn vùng",
+      "Scenario": "Font nghiêng không đồng nhất không đạt yêu cầu bỏ nghiêng toàn vùng",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "G27 chưa bỏ in nghiêng toàn bộ."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Font đồng nhất bỏ đậm vẫn đạt",
+      "Scenario": "Font đồng nhất bỏ đậm vẫn đạt",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 5,
+      "Title": "Định dạng Table",
+      "Scenario": "Table đúng style nhưng sai vùng A3:E11 phải trượt",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Có 0 Table đáp ứng các yêu cầu về vùng dữ liệu, kiểu và tiêu đề; cần ít nhất 1."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu style không ép vùng Table",
+      "Scenario": "Đề chỉ yêu cầu style không ép vùng Table",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 5,
+      "Title": "Định dạng Table",
+      "Scenario": "Ẩn tiêu đề Table không đạt yêu cầu có tiêu đề",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Có 0 Table đáp ứng các yêu cầu về vùng dữ liệu, kiểu và tiêu đề; cần ít nhất 1."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Yêu cầu tiêu đề Table được kiểm tra độc lập với range",
+      "Scenario": "Yêu cầu tiêu đề Table được kiểm tra độc lập với range",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Có 0 Table đáp ứng các yêu cầu về vùng dữ liệu, kiểu và tiêu đề; cần ít nhất 1."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "min_count=2 phải có đủ 2 Table đúng style yêu cầu",
+      "Scenario": "min_count=2 phải có đủ 2 Table đúng style yêu cầu",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Có 1 Table đáp ứng các yêu cầu về vùng dữ liệu, kiểu và tiêu đề; cần ít nhất 2."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu 2 Table không ép style",
+      "Scenario": "Đề chỉ yêu cầu 2 Table không ép style",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 6,
+      "Title": "Biểu đồ cột",
+      "Scenario": "Biểu đồ đúng loại/tiêu đề nhưng dùng Học phí thay Doanh thu",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Biểu đồ chưa đúng loại, tiêu đề hoặc dữ liệu được yêu cầu (đang có: loại 51, tiêu đề \"Doanh thu theo khóa học\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu loại biểu đồ không ép nguồn dữ liệu",
+      "Scenario": "Đề chỉ yêu cầu loại biểu đồ không ép nguồn dữ liệu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 6,
+      "Title": "Biểu đồ cột",
+      "Scenario": "Biểu đồ sai nhãn Khóa học phải trượt",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Biểu đồ chưa đúng loại, tiêu đề hoặc dữ liệu được yêu cầu (đang có: loại 51, tiêu đề \"Doanh thu theo khóa học\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 6,
+      "Title": "Biểu đồ cột",
+      "Scenario": "Tiêu đề có thêm chữ không đạt yêu cầu tiêu đề chính xác",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Biểu đồ chưa đúng loại, tiêu đề hoặc dữ liệu được yêu cầu (đang có: loại 51, tiêu đề \"Sai Doanh thu theo khóa học\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "title_contains vẫn chấp nhận tiêu đề dài hơn",
+      "Scenario": "title_contains vẫn chấp nhận tiêu đề dài hơn",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 6,
+      "Title": "Biểu đồ cột",
+      "Scenario": "Biểu đồ có thêm chuỗi dữ liệu Học phí không đúng đề",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Biểu đồ chưa đúng loại, tiêu đề hoặc dữ liệu được yêu cầu (đang có: loại 51, tiêu đề \"Doanh thu theo khóa học\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 6,
+      "Title": "Biểu đồ cột",
+      "Scenario": "Biểu đồ đủ loại, tên, nhãn và doanh thu đúng vẫn đạt",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": "SeriesCount=1 | ExpectedValues=30000000,45000000,21600000,36000000,27000000,24000000,50000000,28000000 | ExpectedCategories=MOS Word,MOS Excel,MOS PowerPoint,Tin học văn phòng cơ bản,IC3 GS6,Photoshop,Lập trình Python,Thiết kế Web | Formula==SERIES(\"Doanh thu\",DoanhThu!$B$4:$B$11,DoanhThu!$E$4:$E$11,1); Values=30000000,45000000,21600000,36000000,27000000,24000000,50000000,28000000; Categories=MOS Word,MOS Excel,MOS PowerPoint,Tin học văn phòng cơ bản,IC3 GS6,Photoshop,Lập trình Python,Thiết kế Web"
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "cell_value thiếu ô phải báo sai cấu hình",
+      "Scenario": "cell_value thiếu ô phải báo sai cấu hình",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Không kiểm tra được: Tiêu chí thiếu ô/vùng cần kiểm tra (cell)."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "number_format thiếu ô phải báo sai cấu hình",
+      "Scenario": "number_format thiếu ô phải báo sai cấu hình",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Không kiểm tra được: Tiêu chí thiếu ô/vùng cần kiểm tra (cell)."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "font thiếu ô phải báo sai cấu hình",
+      "Scenario": "font thiếu ô phải báo sai cấu hình",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Không kiểm tra được: Tiêu chí thiếu ô/vùng cần kiểm tra (cell)."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Biểu đồ ở sheet khác không thỏa sheet được yêu cầu",
+      "Scenario": "Biểu đồ ở sheet khác không thỏa sheet được yêu cầu",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có biểu đồ nào."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Không khai báo sheet thì biểu đồ ở sheet khác vẫn được tìm thấy",
+      "Scenario": "Không khai báo sheet thì biểu đồ ở sheet khác vẫn được tìm thấy",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 7,
+      "Title": "Cố định tiêu đề",
+      "Scenario": "Chấm Freeze Panes đúng khi người dùng đang ở sheet khác",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    }
+  ]
+}

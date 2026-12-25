@@ -1,0 +1,52 @@
+{
+  "id": "mos-2019-word-mock-1-01",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "word",
+  "category": "mock-1",
+  "projectNumber": 1,
+  "studyOnly": true,
+  "title": "Project 1",
+  "description": "Word 2019. Bài thi thử 1. 5 câu theo Giao_trinh_MOS_2019.docx, mục W8. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "W8, Bài thi thử 1, Project 1",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trên trang cuối cùng dưới tiêu đề Weekly Rental, chuyển đổi bảng thành văn …",
+      "text": "Trên trang cuối cùng dưới tiêu đề Weekly Rental, chuyển đổi bảng thành văn bản. Tách dữ liệu bằng tabs.",
+      "hint": "Weekly Rental thành văn bản ngăn bằng tab: chọn bảng dưới heading → Table Layout → Convert to Text → Tabs. Sau chuyển, bật ¶ để thấy tab giữa dữ liệu và dấu ¶ cuối từng hàng; W3 1.",
+      "sourceReference": "W8, Bài thi thử 1, Project 1, Câu 1",
+      "checks": []
+    },
+    {
+      "title": "Trong câu thứ hai ở trang đầu tiên, hãy liên kết văn bản log cabin với tran…",
+      "text": "Trong câu thứ hai ở trang đầu tiên, hãy liên kết văn bản log cabin với trang web này: https://en.wikipedia.org/wiki/Log_cabin",
+      "hint": "Liên kết log cabin: chọn đúng cụm trong câu thứ hai trang đầu → Ctrl+K → Address: https://en.wikipedia.org/wiki/Log_cabin. Chữ hiển thị vẫn là log cabin; W1 3.",
+      "sourceReference": "W8, Bài thi thử 1, Project 1, Câu 2",
+      "checks": []
+    },
+    {
+      "title": "Chèn Continuous Section Break vào trang thứ hai ngay trước tiêu đề Affordab…",
+      "text": "Chèn Continuous Section Break vào trang thứ hai ngay trước tiêu đề Affordable Pricing.",
+      "hint": "Continuous trước Affordable Pricing: con trỏ trước heading ở trang thứ hai → Layout → Breaks → Continuous. Kiểm tra loại section break; tương tự W7 Project 4 câu 5, đổi vị trí đích.",
+      "sourceReference": "W8, Bài thi thử 1, Project 1, Câu 3",
+      "checks": []
+    },
+    {
+      "title": "Trong danh sách đầu tiên, hãy thay thế các dấu đầu dòng cho văn bản Living …",
+      "text": "Trong danh sách đầu tiên, hãy thay thế các dấu đầu dòng cho văn bản Living area . . . dryer bằng tệp Trees.png nằm trong thư mục GMetrixTemplates.",
+      "hint": "Bullet bằng Trees.png: chọn các mục từ Living area đến dryer trong danh sách đầu → Bullets → Define New Bullet → Picture → From a File → Trees.png trong GMetrixTemplates. Chỉ đổi bullet, giữ chữ; W3 4.",
+      "sourceReference": "W8, Bài thi thử 1, Project 1, Câu 4",
+      "checks": []
+    },
+    {
+      "title": "Áp dụng kiểu Simple Frame, Black cho sơ đồ mặt bằng ở trang đầu tiên.",
+      "text": "Áp dụng kiểu Simple Frame, Black cho sơ đồ mặt bằng ở trang đầu tiên.",
+      "hint": "Khung sơ đồ mặt bằng: chọn ảnh mặt bằng trang đầu → Picture Styles → Simple Frame, Black. Không áp dụng Page Border; W5 3.",
+      "sourceReference": "W8, Bài thi thử 1, Project 1, Câu 5",
+      "checks": []
+    }
+  ]
+}

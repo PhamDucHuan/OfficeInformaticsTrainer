@@ -1,0 +1,78 @@
+{
+  "checks": 18,
+  "failures": 0,
+  "results": [
+    {
+      "name": "Bank loads",
+      "pass": true
+    },
+    {
+      "name": "Live edits are saved inside the configured temporary folder",
+      "pass": true
+    },
+    {
+      "name": "Reset\u0027s older open document is also saved before closing",
+      "pass": true
+    },
+    {
+      "name": "Companions and empty Windows folders are retained",
+      "pass": true
+    },
+    {
+      "name": "Windows practice file attributes are retained",
+      "pass": true
+    },
+    {
+      "name": "The current session also points to its saved file",
+      "pass": true
+    },
+    {
+      "name": "All session files close only after the resume index is committed",
+      "pass": true
+    },
+    {
+      "name": "A new app session restores the saved project",
+      "pass": true
+    },
+    {
+      "name": "Original starter stays unchanged",
+      "pass": true
+    },
+    {
+      "name": "Failed save does not close files or commit a stale checkpoint",
+      "pass": true
+    },
+    {
+      "name": "Successful retry saves and closes normally",
+      "pass": true
+    },
+    {
+      "name": "A close error still retains the committed saved file",
+      "pass": true
+    },
+    {
+      "name": "Retry after a close error completes safely",
+      "pass": true
+    },
+    {
+      "name": "CNTT saves all open Word, Excel and PowerPoint files together",
+      "pass": true
+    },
+    {
+      "name": "CNTT resumes all four parts from the shared saved folder",
+      "pass": true
+    },
+    {
+      "name": "Save project replaces the old return button and fits the header",
+      "pass": true
+    },
+    {
+      "name": "UI save failure leaves the project and files open with retry available",
+      "pass": true
+    },
+    {
+      "name": "UI saves, closes files, and returns from the project window",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "project": "mos-2019-word-practice-05",
+  "checks": 129,
+  "failures": 0,
+  "evidence": [
+    "artifacts/word-project5-starter/80c50e855a654a4096d31acdc166ae37/results.json",
+    "artifacts/word-project34/58237cef886a4f0ba1285cbd79faaa3e/results.json",
+    "artifacts/legacy-tests/d1aabd0f6e244d77be969c24dc9876cb/results.json"
+  ],
+  "original_resource_sha256": "5fd46af819271193f99757da350841b2386dfa38cf0b705120fb12ba90dba191",
+  "starter_sha256": "4efe22f1774e02d1e2ee59f30464ed9cd649a2c3c7930224b36a1ea27fc88a5e",
+  "package_verified": true,
+  "executable": "D:\\UNITY\\MOS\\dist\\MosTrainer_Windows8_8.1\\MosTrainer.exe",
+  "archive": "D:\\UNITY\\MOS\\dist\\MosTrainer_Windows8_8.1.zip",
+  "manual_review_remaining": "Shape visual position at the bottom of page 2"
+}

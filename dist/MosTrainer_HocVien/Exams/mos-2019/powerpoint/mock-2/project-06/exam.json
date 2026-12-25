@@ -1,0 +1,138 @@
+{
+  "id": "mos-2019-powerpoint-mock-2-06",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "powerpoint",
+  "category": "mock-2",
+  "projectNumber": 6,
+  "studyOnly": true,
+  "title": "Project 6",
+  "description": "PowerPoint 2019. Bài thi thử 2. 5 câu theo Giao_trinh_MOS_2019.docx, mục P7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "P7, Bài thi thử 2, Project 6",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Xóa Header and Footer khỏi Notes Master.",
+      "text": "Xóa Header and Footer khỏi Notes Master.",
+      "hint": "View → Notes Master → nhóm Placeholders → bỏ chọn Header và Footer → Close Master View. Giữ Date, Slide Number và các thành phần khác nếu đề không yêu cầu bỏ.",
+      "sourceReference": "P7, Bài thi thử 2, Project 6, Câu 1",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root",
+            "path": "NotesMaster.HeadersFooters"
+          },
+          "assert": [
+            {
+              "path": "Header.Visible",
+              "equals": false
+            },
+            {
+              "path": "Footer.Visible",
+              "equals": false
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Thay đổi bài trình chiếu này để xem ở chế độ Widescreen (16:9) và ensure th…",
+      "text": "Thay đổi bài trình chiếu này để xem ở chế độ Widescreen (16:9) và ensure the fit.",
+      "hint": "Design → Slide Size → Widescreen (16:9) → Ensure Fit. Kiểm tra nội dung vẫn nằm trong slide.",
+      "sourceReference": "P7, Bài thi thử 2, Project 6, Câu 2",
+      "checks": [
+        {
+          "type": "ppt.aspect_rule",
+          "mosRequirement": true,
+          "ratio": 1.7777777777777777
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu Ensure Fit với nội dung nguồn; chỉ tỷ lệ 16:9 chưa xác nhận nội dung được co vừa."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Cấu hình cài đặt in để in Notes Pages cho bài trình chiếu.",
+      "text": "Cấu hình cài đặt in để in Notes Pages cho bài trình chiếu.",
+      "hint": "File → Print → mở Full Page Slides → Notes Pages. Xem trước một trang để xác nhận có slide và phần ghi chú.",
+      "sourceReference": "P7, Bài thi thử 2, Project 6, Câu 3",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root",
+            "path": "PrintOptions"
+          },
+          "assert": [
+            {
+              "path": "OutputType",
+              "equals": 5
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trên slide 5, thêm biểu đồ Pareto Histogram bằng cách sử dụng dữ liệu và cà…",
+      "text": "Trên slide 5, thêm biểu đồ Pareto Histogram bằng cách sử dụng dữ liệu và cài đặt mặc định.",
+      "hint": "Trên slide 5, Insert → Chart → Histogram → Pareto → OK. Giữ nguyên dữ liệu và cài đặt mặc định trong bảng Excel mở ra; đóng cửa sổ dữ liệu để quay lại slide.",
+      "sourceReference": "P7, Bài thi thử 2, Project 6, Câu 4",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "ppt.chart",
+            "slide": 5
+          },
+          "assert": [
+            {
+              "path": "ChartType",
+              "equals": 122
+            }
+          ]
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu dữ liệu và thiết lập biểu đồ mặc định, không chỉ loại Pareto."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Tạo đồ họa Upward Arrow Process SmartArt trên trang chiếu cuối cùng.",
+      "text": "Tạo đồ họa Upward Arrow Process SmartArt trên trang chiếu cuối cùng.",
+      "hint": "Trên slide cuối, Insert → SmartArt → Process → Upward Arrow Process → OK. Giữ nội dung mặc định khi đề không nêu văn bản cần nhập.",
+      "sourceReference": "P7, Bài thi thử 2, Project 6, Câu 5",
+      "checks": [
+        {
+          "type": "ppt.smartart_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "ppt.shape",
+            "last": true,
+            "shape": "smartart"
+          },
+          "layout": "Upward Arrow Process"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    }
+  ]
+}

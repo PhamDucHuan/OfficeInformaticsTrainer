@@ -1,0 +1,150 @@
+{
+  "Total": 36,
+  "Failures": 0,
+  "Results": [
+    {
+      "name": "Study real word: checking missing content gives a failing result",
+      "pass": true
+    },
+    {
+      "name": "Study real word: checking reads unsaved live content",
+      "pass": true
+    },
+    {
+      "name": "Study real word: missing criteria remain neutral",
+      "pass": true
+    },
+    {
+      "name": "Study real word: per-question result is retained when switching tabs",
+      "pass": true
+    },
+    {
+      "name": "Study real word: file dropdown displays both actions on screen",
+      "pass": true
+    },
+    {
+      "name": "Study real word: reopen menu preserves the same unsaved document",
+      "pass": true
+    },
+    {
+      "name": "Graded real word: question checking works in testing mode",
+      "pass": true
+    },
+    {
+      "name": "Graded real word: live unsaved content changes the result to pass",
+      "pass": true
+    },
+    {
+      "name": "Graded real word: file menu activation retains work",
+      "pass": true
+    },
+    {
+      "name": "Graded real word: reopening a closed document uses the saved working copy",
+      "pass": true
+    },
+    {
+      "name": "Graded real word: no criteria never becomes a failing grade",
+      "pass": true
+    },
+    {
+      "name": "Real word: question checking and menu actions leave the source unchanged",
+      "pass": true
+    },
+    {
+      "name": "Study real excel: checking missing content gives a failing result",
+      "pass": true
+    },
+    {
+      "name": "Study real excel: checking reads unsaved live content",
+      "pass": true
+    },
+    {
+      "name": "Study real excel: missing criteria remain neutral",
+      "pass": true
+    },
+    {
+      "name": "Study real excel: per-question result is retained when switching tabs",
+      "pass": true
+    },
+    {
+      "name": "Study real excel: file dropdown displays both actions on screen",
+      "pass": true
+    },
+    {
+      "name": "Study real excel: reopen menu preserves the same unsaved document",
+      "pass": true
+    },
+    {
+      "name": "Graded real excel: question checking works in testing mode",
+      "pass": true
+    },
+    {
+      "name": "Graded real excel: live unsaved content changes the result to pass",
+      "pass": true
+    },
+    {
+      "name": "Graded real excel: file menu activation retains work",
+      "pass": true
+    },
+    {
+      "name": "Graded real excel: reopening a closed document uses the saved working copy",
+      "pass": true
+    },
+    {
+      "name": "Graded real excel: no criteria never becomes a failing grade",
+      "pass": true
+    },
+    {
+      "name": "Real excel: question checking and menu actions leave the source unchanged",
+      "pass": true
+    },
+    {
+      "name": "Study real powerpoint: checking missing content gives a failing result",
+      "pass": true
+    },
+    {
+      "name": "Study real powerpoint: checking reads unsaved live content",
+      "pass": true
+    },
+    {
+      "name": "Study real powerpoint: missing criteria remain neutral",
+      "pass": true
+    },
+    {
+      "name": "Study real powerpoint: per-question result is retained when switching tabs",
+      "pass": true
+    },
+    {
+      "name": "Study real powerpoint: file dropdown displays both actions on screen",
+      "pass": true
+    },
+    {
+      "name": "Study real powerpoint: reopen menu preserves the same unsaved document",
+      "pass": true
+    },
+    {
+      "name": "Graded real powerpoint: question checking works in testing mode",
+      "pass": true
+    },
+    {
+      "name": "Graded real powerpoint: live unsaved content changes the result to pass",
+      "pass": true
+    },
+    {
+      "name": "Graded real powerpoint: file menu activation retains work",
+      "pass": true
+    },
+    {
+      "name": "Graded real powerpoint: reopening a closed document uses the saved working copy",
+      "pass": true
+    },
+    {
+      "name": "Graded real powerpoint: no criteria never becomes a failing grade",
+      "pass": true
+    },
+    {
+      "name": "Real powerpoint: question checking and menu actions leave the source unchanged",
+      "pass": true
+    }
+  ]
+}

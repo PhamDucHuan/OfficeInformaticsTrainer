@@ -1,0 +1,30 @@
+{
+  "checks": 6,
+  "failures": 0,
+  "results": [
+    {
+      "name": "Tests execute on .NET Framework CLR 4",
+      "pass": true
+    },
+    {
+      "name": "All exam files load on System.Text.Json 6",
+      "pass": true
+    },
+    {
+      "name": "word: Framework saves and closes live Office",
+      "pass": true
+    },
+    {
+      "name": "word: all 8 questions grade without missing Framework APIs",
+      "pass": true
+    },
+    {
+      "name": "Word: saved Square on the right picture still passes",
+      "pass": true
+    },
+    {
+      "name": "word: submitted score uses the 100-point practice scale",
+      "pass": true
+    }
+  ]
+}

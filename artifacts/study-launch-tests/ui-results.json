@@ -1,0 +1,974 @@
+{
+  "Total": 242,
+  "Failures": 0,
+  "Results": [
+    {
+      "name": "cntt-basic: first section opens automatically",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic: CNTT uses the same bottom question bar as MOS",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/windows: section change opens the requested application",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/windows: original reference image remains readable below the application",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/windows: checking an ungraded source requirement gives an honest neutral response",
+      "pass": true
+    },
+    {
+      "name": "Windows opens the work folder without an Office document",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/word: section change opens the requested application",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/word: original reference image remains readable below the application",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/word: checking an ungraded source requirement gives an honest neutral response",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/word: an editable file path is ready without a picker",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/excel: section change opens the requested application",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/excel: original reference image remains readable below the application",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/excel: checking an ungraded source requirement gives an honest neutral response",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/excel: an editable file path is ready without a picker",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/powerpoint: section change opens the requested application",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/powerpoint: original reference image remains readable below the application",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/powerpoint: checking an ungraded source requirement gives an honest neutral response",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/powerpoint: an editable file path is ready without a picker",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic: all sections share the same exam workspace",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic: returning to a section preserves its document path",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic: reselecting a section reuses existing work without a file menu",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic: enlarging the source image resizes the work area and restores cleanly",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic: overview and source-image tabs never reopen the application",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced: first section opens automatically",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced: CNTT uses the same bottom question bar as MOS",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/word: section change opens the requested application",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/word: original reference image remains readable below the application",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/word: checking an ungraded source requirement gives an honest neutral response",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/word: an editable file path is ready without a picker",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/excel: section change opens the requested application",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/excel: original reference image remains readable below the application",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/excel: checking an ungraded source requirement gives an honest neutral response",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/excel: an editable file path is ready without a picker",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/powerpoint: section change opens the requested application",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/powerpoint: original reference image remains readable below the application",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/powerpoint: checking an ungraded source requirement gives an honest neutral response",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/powerpoint: an editable file path is ready without a picker",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced: all sections share the same exam workspace",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced: returning to a section preserves its document path",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced: reselecting a section reuses existing work without a file menu",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced: enlarging the source image resizes the work area and restores cleanly",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced: overview and source-image tabs never reopen the application",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/960/cntt-basic-de-05: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/960/cntt-basic-de-05: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/960/cntt-basic-de-01: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/960/cntt-basic-de-01: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/960/cntt-basic-de-05: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/960/cntt-basic-de-05: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/960: both lower actions remain visible and their labels fit",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/960: scrolling the list keeps the actions visible",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/960: Mo bai mau displays the selected source and images inside the app",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/960: preview has no practice actions and never launches Office or creates work files",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/960: closing preview preserves the selected exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/960: only Lam bai starts the selected practice exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/960: training opens with Cham cau nay visible and enabled without scrolling",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/960/cntt-advanced-de-24: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/960/cntt-advanced-de-24: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/960/cntt-advanced-de-01: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/960/cntt-advanced-de-01: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/960/cntt-advanced-de-24: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/960/cntt-advanced-de-24: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/960: both lower actions remain visible and their labels fit",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/960: scrolling the list keeps the actions visible",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/960: Mo bai mau displays the selected source and images inside the app",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/960: preview has no practice actions and never launches Office or creates work files",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/960: closing preview preserves the selected exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/960: only Lam bai starts the selected practice exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/960: training opens with Cham cau nay visible and enabled without scrolling",
+      "pass": true
+    },
+    {
+      "name": "mos/365/960/word-01: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "mos/365/960/word-01: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "mos/365/960/excel-01: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "mos/365/960/excel-01: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "mos/365/960/word-01: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "mos/365/960/word-01: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "mos/365/960: both lower actions remain visible and their labels fit",
+      "pass": true
+    },
+    {
+      "name": "mos/365/960: scrolling the list keeps the actions visible",
+      "pass": true
+    },
+    {
+      "name": "mos/365/960: Mo bai mau displays the selected source and images inside the app",
+      "pass": true
+    },
+    {
+      "name": "mos/365/960: preview has no practice actions and never launches Office or creates work files",
+      "pass": true
+    },
+    {
+      "name": "mos/365/960: closing preview preserves the selected exam",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/960/mos-2019-word-practice-08: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/960/mos-2019-word-practice-08: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/960/mos-2019-excel-practice-01: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/960/mos-2019-excel-practice-01: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/960/mos-2019-word-practice-08: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/960/mos-2019-word-practice-08: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/960: both lower actions remain visible and their labels fit",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/960: scrolling the list keeps the actions visible",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/960: Mo bai mau displays the selected source and images inside the app",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/960: preview has no practice actions and never launches Office or creates work files",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/960: closing preview preserves the selected exam",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/960: only Lam bai starts the selected practice exam",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/960: training opens with Cham cau nay visible and enabled without scrolling",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/1180/cntt-basic-de-05: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/1180/cntt-basic-de-05: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/1180/cntt-basic-de-01: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/1180/cntt-basic-de-01: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/1180/cntt-basic-de-05: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/1180/cntt-basic-de-05: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/1180: both lower actions remain visible and their labels fit",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/1180: scrolling the list keeps the actions visible",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/1180: Mo bai mau displays the selected source and images inside the app",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/1180: preview has no practice actions and never launches Office or creates work files",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/1180: closing preview preserves the selected exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/1180: only Lam bai starts the selected practice exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/365/1180: training opens with Cham cau nay visible and enabled without scrolling",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/1180/cntt-advanced-de-24: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/1180/cntt-advanced-de-24: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/1180/cntt-advanced-de-01: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/1180/cntt-advanced-de-01: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/1180/cntt-advanced-de-24: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/1180/cntt-advanced-de-24: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/1180: both lower actions remain visible and their labels fit",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/1180: scrolling the list keeps the actions visible",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/1180: Mo bai mau displays the selected source and images inside the app",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/1180: preview has no practice actions and never launches Office or creates work files",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/1180: closing preview preserves the selected exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/1180: only Lam bai starts the selected practice exam",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/365/1180: training opens with Cham cau nay visible and enabled without scrolling",
+      "pass": true
+    },
+    {
+      "name": "mos/365/1180/word-01: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "mos/365/1180/word-01: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "mos/365/1180/excel-01: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "mos/365/1180/excel-01: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "mos/365/1180/word-01: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "mos/365/1180/word-01: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "mos/365/1180: both lower actions remain visible and their labels fit",
+      "pass": true
+    },
+    {
+      "name": "mos/365/1180: scrolling the list keeps the actions visible",
+      "pass": true
+    },
+    {
+      "name": "mos/365/1180: Mo bai mau displays the selected source and images inside the app",
+      "pass": true
+    },
+    {
+      "name": "mos/365/1180: preview has no practice actions and never launches Office or creates work files",
+      "pass": true
+    },
+    {
+      "name": "mos/365/1180: closing preview preserves the selected exam",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/1180/mos-2019-word-practice-08: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/1180/mos-2019-word-practice-08: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/1180/mos-2019-excel-practice-01: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/1180/mos-2019-excel-practice-01: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/1180/mos-2019-word-practice-08: card selection never opens a form or an application",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/1180/mos-2019-word-practice-08: lower actions describe the selected exam",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/1180: both lower actions remain visible and their labels fit",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/1180: scrolling the list keeps the actions visible",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/1180: Mo bai mau displays the selected source and images inside the app",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/1180: preview has no practice actions and never launches Office or creates work files",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/1180: closing preview preserves the selected exam",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/1180: only Lam bai starts the selected practice exam",
+      "pass": true
+    },
+    {
+      "name": "mos/2019/1180: training opens with Cham cau nay visible and enabled without scrolling",
+      "pass": true
+    },
+    {
+      "name": "Empty Office 2016 bank disables both actions",
+      "pass": true
+    },
+    {
+      "name": "Reopening never recopies over the student\u0027s modified file",
+      "pass": true
+    },
+    {
+      "name": "Original input remains unchanged",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/practice: Lam bai opens the matching application immediately",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/practice: question bar sits below Office with no overlap",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/practice: all question tabs and overview are present",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/practice: application summary fits and the project picker is hidden",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/practice: changing questions never reopens or replaces the working document",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/practice: file actions are removed and grading follows Save project",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/practice: criteria request the live document when needed and keep missing connections neutral",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/practice: hints follow practice and mock-test mode",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/practice: guide remains readable in training, mock offers Complete",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/practice: next project gets a separate workspace",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/practice: returning to a project preserves its work",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/practice: completion mark survives project switching",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/practice: collapsing and restoring changes the space available to Office",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/practice: overview lists the selected project\u0027s questions",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/practice: selecting a tab from overview returns to the first question",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/practice: closing the question bar retains the working file",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/mock: Lam bai opens the matching application immediately",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/mock: question bar sits below Office with no overlap",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/mock: all question tabs and overview are present",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/mock: application summary fits and the project picker is hidden",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/mock: changing questions never reopens or replaces the working document",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/mock: file actions are removed and grading follows Save project",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/mock: criteria request the live document when needed and keep missing connections neutral",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/mock: hints follow practice and mock-test mode",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/mock: guide remains readable in training, mock offers Complete",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/mock: next project gets a separate workspace",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/mock: returning to a project preserves its work",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/mock: completion mark survives project switching",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/mock: collapsing and restoring changes the space available to Office",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/mock: overview lists the selected project\u0027s questions",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/mock: selecting a tab from overview returns to the first question",
+      "pass": true
+    },
+    {
+      "name": "MOS/word/mock: closing the question bar retains the working file",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/practice: Lam bai opens the matching application immediately",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/practice: question bar sits below Office with no overlap",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/practice: all question tabs and overview are present",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/practice: application summary fits and the project picker is hidden",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/practice: changing questions never reopens or replaces the working document",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/practice: file actions are removed and grading follows Save project",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/practice: criteria request the live document when needed and keep missing connections neutral",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/practice: hints follow practice and mock-test mode",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/practice: guide remains readable in training, mock offers Complete",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/practice: next project gets a separate workspace",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/practice: returning to a project preserves its work",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/practice: completion mark survives project switching",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/practice: collapsing and restoring changes the space available to Office",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/practice: overview lists the selected project\u0027s questions",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/practice: selecting a tab from overview returns to the first question",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/practice: closing the question bar retains the working file",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/mock: Lam bai opens the matching application immediately",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/mock: question bar sits below Office with no overlap",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/mock: all question tabs and overview are present",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/mock: application summary fits and the project picker is hidden",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/mock: changing questions never reopens or replaces the working document",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/mock: file actions are removed and grading follows Save project",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/mock: criteria request the live document when needed and keep missing connections neutral",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/mock: hints follow practice and mock-test mode",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/mock: guide remains readable in training, mock offers Complete",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/mock: next project gets a separate workspace",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/mock: returning to a project preserves its work",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/mock: completion mark survives project switching",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/mock: collapsing and restoring changes the space available to Office",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/mock: overview lists the selected project\u0027s questions",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/mock: selecting a tab from overview returns to the first question",
+      "pass": true
+    },
+    {
+      "name": "MOS/excel/mock: closing the question bar retains the working file",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/practice: Lam bai opens the matching application immediately",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/practice: question bar sits below Office with no overlap",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/practice: all question tabs and overview are present",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/practice: application summary fits and the project picker is hidden",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/practice: changing questions never reopens or replaces the working document",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/practice: file actions are removed and grading follows Save project",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/practice: criteria request the live document when needed and keep missing connections neutral",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/practice: hints follow practice and mock-test mode",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/practice: guide remains readable in training, mock offers Complete",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/practice: next project gets a separate workspace",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/practice: returning to a project preserves its work",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/practice: completion mark survives project switching",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/practice: collapsing and restoring changes the space available to Office",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/practice: overview lists the selected project\u0027s questions",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/practice: selecting a tab from overview returns to the first question",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/practice: closing the question bar retains the working file",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/mock: Lam bai opens the matching application immediately",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/mock: question bar sits below Office with no overlap",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/mock: all question tabs and overview are present",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/mock: application summary fits and the project picker is hidden",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/mock: changing questions never reopens or replaces the working document",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/mock: file actions are removed and grading follows Save project",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/mock: criteria request the live document when needed and keep missing connections neutral",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/mock: hints follow practice and mock-test mode",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/mock: guide remains readable in training, mock offers Complete",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/mock: next project gets a separate workspace",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/mock: returning to a project preserves its work",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/mock: completion mark survives project switching",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/mock: collapsing and restoring changes the space available to Office",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/mock: overview lists the selected project\u0027s questions",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/mock: selecting a tab from overview returns to the first question",
+      "pass": true
+    },
+    {
+      "name": "MOS/powerpoint/mock: closing the question bar retains the working file",
+      "pass": true
+    },
+    {
+      "name": "CNTT empty Windows section stays honest without launching an application",
+      "pass": true
+    }
+  ]
+}

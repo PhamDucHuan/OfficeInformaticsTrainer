@@ -1,0 +1,115 @@
+{
+  "checks": 19,
+  "failures": 0,
+  "results": [
+    {
+      "name": "Question has complete automatic criteria",
+      "pass": true
+    },
+    {
+      "name": "Starter matches screenshot: five tables with no header flags",
+      "pass": true
+    },
+    {
+      "name": "Unmodified starter reports all five missing headers",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: C\u00F2n 5/5 b\u1EA3ng thi\u1EBFu h\u00E0ng ti\u00EAu \u0111\u1EC1 (b\u1EA3ng 1, 2, 3, 4, 5). Ch\u1ECDn Use first row as header cho c\u00E1c b\u1EA3ng n\u00E0y."
+    },
+    {
+      "name": "Fixing only the displayed first table leaves four issues",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: C\u00F2n 4/5 b\u1EA3ng thi\u1EBFu h\u00E0ng ti\u00EAu \u0111\u1EC1 (b\u1EA3ng 2, 3, 4, 5). Ch\u1ECDn Use first row as header cho c\u00E1c b\u1EA3ng n\u00E0y."
+    },
+    {
+      "name": "All five first-row header fixes pass while unsaved",
+      "pass": true,
+      "expected": true,
+      "actual": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "First Column, Alt Text and bold text cannot replace first-row headers",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: C\u00F2n 5/5 b\u1EA3ng thi\u1EBFu h\u00E0ng ti\u00EAu \u0111\u1EC1 (b\u1EA3ng 1, 2, 3, 4, 5). Ch\u1ECDn Use first row as header cho c\u00E1c b\u1EA3ng n\u00E0y."
+    },
+    {
+      "name": "Header Row flags on valid Word table styles are accepted",
+      "pass": true,
+      "expected": true,
+      "actual": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Word 2019 first-row Repeat Header Rows is accepted",
+      "pass": true,
+      "expected": true,
+      "actual": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Mixed supported header methods pass for all tables",
+      "pass": true,
+      "expected": true,
+      "actual": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Feedback identifies the remaining fifth table",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: C\u00F2n 1/5 b\u1EA3ng thi\u1EBFu h\u00E0ng ti\u00EAu \u0111\u1EC1 (b\u1EA3ng 5). Ch\u1ECDn Use first row as header cho c\u00E1c b\u1EA3ng n\u00E0y."
+    },
+    {
+      "name": "Completing the final missing table passes",
+      "pass": true,
+      "expected": true,
+      "actual": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Existing repeat-header criteria remain stricter than Header Row",
+      "pass": true
+    },
+    {
+      "name": "Saved and reopened header fixes still pass",
+      "pass": true,
+      "expected": true,
+      "actual": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Practice question names Missing table header and first recommended action",
+      "pass": true
+    },
+    {
+      "name": "Displayed hint provides the fix instead of claiming the file is missing",
+      "pass": true
+    },
+    {
+      "name": "Practice Check button accepts the corrected tables",
+      "pass": true
+    },
+    {
+      "name": "Practice Check button lists the exact remaining table",
+      "pass": true
+    },
+    {
+      "name": "Deleting an unresolved table cannot bypass grading",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: B\u00E0i n\u00E0y c\u1EA7n gi\u1EEF \u0111\u1EE7 5 b\u1EA3ng g\u1ED1c; hi\u1EC7n c\u00F3 4 b\u1EA3ng."
+    },
+    {
+      "name": "Original project file is unchanged",
+      "pass": true
+    }
+  ]
+}

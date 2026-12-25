@@ -1,0 +1,4027 @@
+{
+  "Total": 402,
+  "Failures": 0,
+  "BankErrors": [],
+  "Results": [
+    {
+      "Id": "mos-2019-excel-mock-1-01",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-01",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-01",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-01",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-01",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-02",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-02",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-02",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-02",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-02",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-03",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-03",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-03",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-03",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-03",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-04",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-04",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-04",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-04",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-04",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-05",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-05",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-05",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-05",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-05",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-06",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-06",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-06",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-06",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-06",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-07",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-07",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-07",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-07",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-1-07",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-01",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-01",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-01",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-01",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-01",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-02",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-02",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-02",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-02",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-02",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-03",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-03",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-03",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-03",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-03",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-04",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-04",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-04",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-04",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-04",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-05",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-05",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-05",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-05",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-05",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-06",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-06",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-06",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-06",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-06",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-07",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-07",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-07",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-07",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-mock-2-07",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-01",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-01",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-01",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-01",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-01",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-01",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-01",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-01",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-02",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-02",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-02",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-02",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-02",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-02",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-02",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-02",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-03",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-03",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-03",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-03",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-03",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-03",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-03",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-03",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-04",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-04",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-04",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-04",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-04",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-04",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-04",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-04",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-05",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-05",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-05",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-05",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-05",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-05",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-05",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-05",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-06",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-06",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-06",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-06",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-06",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-06",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-06",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-06",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-07",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-07",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-07",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-07",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-07",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-07",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-07",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-07",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-08",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-08",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-08",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-08",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-08",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-08",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-08",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-excel-practice-08",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-01",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-01",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-01",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-01",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-01",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-02",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-02",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-02",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-02",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-02",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-03",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-03",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-03",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-03",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-03",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-04",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-04",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-04",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-04",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-04",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-05",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-05",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-05",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-05",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-05",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-06",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-06",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-06",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-06",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-06",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-07",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-07",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-07",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-07",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-1-07",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-01",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-01",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-01",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-01",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-01",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-02",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-02",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-02",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-02",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-02",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-03",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-03",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-03",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-03",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-03",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-04",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-04",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-04",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-04",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-04",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-05",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-05",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-05",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-05",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-05",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-06",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-06",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-06",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-06",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-06",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-07",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-07",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-07",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-07",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-mock-2-07",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-01",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-01",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-01",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-01",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-01",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-01",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-01",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-01",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-02",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-02",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-02",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-02",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-02",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-02",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-02",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-02",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-03",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-03",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-03",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-03",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-03",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-03",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-03",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-03",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-04",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-04",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-04",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-04",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-04",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-04",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-04",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-04",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-05",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-05",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-05",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-05",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-05",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-05",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-05",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-05",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-06",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-06",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-06",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-06",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-06",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-06",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-06",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-06",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-07",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-07",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-07",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-07",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-07",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-07",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-07",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-07",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-08",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-08",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-08",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-08",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-08",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-08",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-08",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-powerpoint-practice-08",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-01",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-01",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-01",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-01",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-01",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-02",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-02",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-02",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-02",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-02",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-03",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-03",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-03",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-03",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-03",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-04",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-04",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-04",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-04",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-04",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-05",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-05",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-05",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-05",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-05",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-06",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-06",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-06",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-06",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-06",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-07",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-07",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-07",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-07",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-1-07",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-01",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-01",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-01",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-01",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-01",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-02",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-02",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-02",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-02",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-02",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-03",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-03",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-03",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-03",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-03",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-04",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-04",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-04",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-04",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-04",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-05",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-05",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-05",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-05",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-05",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-06",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-06",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-06",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-06",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-06",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-07",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-07",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-07",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-07",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-mock-2-07",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "testing",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-01",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-01",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-01",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-01",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-01",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-01",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-01",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-01",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-02",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-02",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-02",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-02",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-02",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-02",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-02",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-02",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-03",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-03",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-03",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-03",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-03",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-03",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-03",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-03",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-04",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-04",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-04",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-04",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-04",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-04",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-04",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-04",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-05",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-05",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-05",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-05",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-05",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-05",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-05",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-05",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-06",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-06",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-06",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-06",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-06",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-06",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-06",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-06",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-07",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-07",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-07",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-07",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-07",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-07",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-07",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-07",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-08",
+      "Question": 1,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-08",
+      "Question": 2,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-08",
+      "Question": 3,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-08",
+      "Question": 4,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-08",
+      "Question": 5,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-08",
+      "Question": 6,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-08",
+      "Question": 7,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    },
+    {
+      "Id": "mos-2019-word-practice-08",
+      "Question": 8,
+      "Passed": true,
+      "PromptCorrect": true,
+      "HeaderCheckAvailable": true,
+      "HiddenBeforeOpen": true,
+      "Mode": "training",
+      "Method": "WinForms integration test; fake Office launcher, not desktop mouse/keyboard"
+    }
+  ]
+}

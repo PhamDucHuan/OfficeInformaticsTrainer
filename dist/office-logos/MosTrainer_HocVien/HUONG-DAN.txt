@@ -1,0 +1,2 @@
+Giải nén toàn bộ thư mục, mở MosTrainer.exe và nhập tên đăng nhập cùng mật khẩu được cấp.
+Nếu chưa có tài khoản hoặc không kết nối được, liên hệ quản trị viên.

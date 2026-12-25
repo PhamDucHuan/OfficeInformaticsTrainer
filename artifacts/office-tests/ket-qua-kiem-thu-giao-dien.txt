@@ -1,0 +1,66 @@
+MOS TRAINER — KẾT QUẢ KIỂM THỬ TRỰC TIẾP TRONG MÀN HÌNH LÀM BÀI
+Ngày thực hiện: 03/12/2026 (Asia/Saigon).
+Học viên kiểm thử: KIEM THU UI MOS 20261203.
+
+Phương pháp: mở MosTrainer.exe, chọn đề, thao tác trực tiếp trong Word/PowerPoint/
+Excel, sử dụng các nút của MOS Trainer và đọc bảng điểm trên giao diện.
+Không gọi OfficeSmokeTests để tạo ra các kết quả dưới đây.
+Không thay đổi mã nguồn ứng dụng hoặc các đề gốc trong lần kiểm thử này.
+
+1. WORD — LUYỆN TẬP
+- Mở đúng file BanTin.docx và thanh yêu cầu 7 câu.
+- C1 chưa thực hiện: Kiểm tra báo Sai, style đang là Normal, yêu cầu Title.
+- Nút Gợi ý: mở đúng hướng dẫn áp dụng style Title.
+- Áp dụng Title cho đoạn đầu bằng Apply Styles trong Word.
+- C1 chấm lại: Đạt.
+- Chèn số trang từ Insert > Page Number > Bottom of Page > Plain Number 2.
+- C6 chấm: Đạt.
+- Đổi đoạn số trang ở footer sang căn trái bằng Ctrl+L, quan sát số chuyển sang trái.
+- C6 bấm Kiểm tra lại: vẫn Đạt — LỆCH YÊU CẦU vì Plain Number 2 phải căn giữa.
+- Nút Đánh dấu xem lại: hiện ký hiệu cờ ở câu 6.
+- Bấm Nộp bài và xác nhận: xuất hiện bảng điểm 286/1000, đúng 2/7 câu.
+- Bảng điểm đánh dấu C1 và C6 Đạt; C2, C3, C4, C5, C7 chưa làm được báo Sai
+  kèm lý do tương ứng. C6 vẫn Đạt dù trạng thái cuối cùng là căn trái.
+- Đóng bảng điểm: quay về màn hình chọn đề.
+- Lịch sử lưu lúc 16:34, thời gian làm bài 07:25, đúng điểm và chi tiết trên màn hình.
+
+2. POWERPOINT — LUYỆN TẬP
+- Mở đúng file GioiThieu.pptx và thanh yêu cầu 6 câu.
+- C2 chưa có animation: Kiểm tra báo Sai, slide có 0 hiệu ứng.
+- Trên slide Nội dung khóa học, chọn Title TextBox rồi áp dụng Entrance Appear.
+- C2 bấm Kiểm tra: Đạt — LỆCH YÊU CẦU vì đề yêu cầu khung nội dung.
+- Gỡ hiệu ứng tiêu đề bằng None, chọn Content Placeholder và áp dụng Entrance Appear.
+- C2 bấm Kiểm tra: Đạt, khớp yêu cầu.
+- Trên đúng Content Placeholder, thay hiệu ứng bằng Exit Disappear (ngôi sao đỏ).
+- C2 bấm Kiểm tra lại: vẫn Đạt — LỆCH YÊU CẦU vì đề yêu cầu Entrance.
+- Bấm Nộp bài và xác nhận: xuất hiện bảng điểm 167/1000, đúng 1/6 câu.
+- Bảng điểm đánh dấu C2 Đạt dù hiệu ứng cuối cùng là Exit; các câu còn lại chưa làm
+  được báo Sai với ghi chú tương ứng.
+- Đóng bảng điểm: quay về màn hình chọn đề.
+- Lịch sử lưu lúc 16:42, thời gian 05:55, đúng điểm và chi tiết trên màn hình.
+
+3. EXCEL — THI THỬ
+- Chọn Thi thử, mở đúng file DoanhThu.xlsx và thanh yêu cầu 7 câu.
+- Hiện đồng hồ Còn lại 29:50; không có nút Gợi ý hoặc Kiểm tra câu này.
+- Chọn A1:E1 bằng Name Box, dùng Merge & Center trên ribbon Excel.
+- Quan sát tiêu đề đã được gộp và căn giữa.
+- Công cụ đọc trạng thái giao diện Excel bị timeout và mất phiên, cần khởi tạo lại;
+  đồng hồ của MOS vẫn tiếp tục chạy. Chưa nhập công thức, định dạng số, bảng,
+  biểu đồ hoặc Freeze Panes trước khi hết giờ.
+- Bảng điểm tự xuất hiện khi hết giờ, chưa bấm nút Nộp bài trong lượt Excel.
+- Kết quả: 143/1000, đúng 1/7 câu, thời gian 30:00; C1 Đạt, C2–C7 Sai vì chưa làm.
+- Đây xác nhận đường tự nộp khi hết giờ trong điều kiện Office có thể chấm được.
+- Đóng bảng điểm: quay về màn hình chọn đề.
+- Lịch sử lưu lúc 17:14, thời gian 30:00, đúng điểm và chi tiết trên màn hình.
+
+ĐỐI CHIẾU VÀ PHẠM VI
+- Đã đọc được đủ 3 dòng lịch sử mới mang tên học viên kiểm thử, khớp cả 3 bảng điểm.
+- Các lượt này kiểm tra các câu đại diện và luồng làm bài/nộp bài; không phải đã
+  làm đúng toàn bộ 20 câu bằng giao diện. Điểm thấp phản ánh phạm vi các lượt thử.
+- Ba tình huống chấm Đạt nhầm đã tái hiện trực tiếp trên giao diện: Word căn trái
+  số trang; PowerPoint Entrance sai đối tượng; PowerPoint Exit đúng đối tượng.
+- Các trường hợp Office bận, tự nộp khi Office bận và Làm lại dự án chưa được
+  kiểm thử trực tiếp trong lần này.
+
+Bằng chứng: ui-evidence.json (cây trợ năng của giao diện và ghi nhận quan sát),
+ui-history-evidence.txt (3 dòng lịch sử chỉ chứa học viên kiểm thử).

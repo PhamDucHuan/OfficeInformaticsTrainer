@@ -1,0 +1,110 @@
+{
+  "checks": 26,
+  "failures": 0,
+  "results": [
+    {
+      "name": "Practice 7/10 pending=0: score and 70% decision",
+      "pass": true
+    },
+    {
+      "name": "Practice 6/10 pending=0: score and 70% decision",
+      "pass": true
+    },
+    {
+      "name": "Practice 5/8 pending=1: score and 70% decision",
+      "pass": true
+    },
+    {
+      "name": "Practice 6/8 pending=1: score and 70% decision",
+      "pass": true
+    },
+    {
+      "name": "Practice 4/8 pending=1: score and 70% decision",
+      "pass": true
+    },
+    {
+      "name": "Mock exactly 70% passes at 700/1000",
+      "pass": true
+    },
+    {
+      "name": "24/35 questions stays below the mock threshold",
+      "pass": true
+    },
+    {
+      "name": "25/35 questions exceeds the mock threshold",
+      "pass": true
+    },
+    {
+      "name": "Rounding 69.95 to 70 cannot award a pass",
+      "pass": true
+    },
+    {
+      "name": "Unverified questions do not fabricate a full score or failure",
+      "pass": true
+    },
+    {
+      "name": "Empty result is not a pass",
+      "pass": true
+    },
+    {
+      "name": "Missing result rows cannot reduce the exam denominator",
+      "pass": true
+    },
+    {
+      "name": "Submission saves and closes all live answers before grading",
+      "pass": true
+    },
+    {
+      "name": "Grading reads only after all practice files close",
+      "pass": true
+    },
+    {
+      "name": "Grading reads only after all practice files close",
+      "pass": true
+    },
+    {
+      "name": "All seven projects count toward the final score",
+      "pass": true
+    },
+    {
+      "name": "Unopened projects get zero without launching Office",
+      "pass": true
+    },
+    {
+      "name": "Result rows retain project and local question identity",
+      "pass": true
+    },
+    {
+      "name": "History includes the 1000-point scale and project detail",
+      "pass": true
+    },
+    {
+      "name": "Practice history records 75/100 with pass status",
+      "pass": true
+    },
+    {
+      "name": "Grouped result shows all 35 questions and their project numbers",
+      "pass": true
+    },
+    {
+      "name": "Pending result stays neutral and explains the incomplete score",
+      "pass": true
+    },
+    {
+      "name": "Training shows the Complete button",
+      "pass": true
+    },
+    {
+      "name": "Complete exits practice, closes files and shows the embedded 100-point result",
+      "pass": true
+    },
+    {
+      "name": "Completed practice is written to the isolated history",
+      "pass": true
+    },
+    {
+      "name": "Complete grades the entire mock, including unopened projects",
+      "pass": true
+    }
+  ]
+}

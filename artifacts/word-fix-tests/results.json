@@ -1,0 +1,539 @@
+﻿{
+  "Timestamp": "2026-12-11T14:33:23.9304606+07:00",
+  "Runtime": "8.0.17",
+  "OfficeVersions": {
+    "word-01": "16.0"
+  },
+  "Observations": 47,
+  "Matched": 47,
+  "Mismatches": 0,
+  "InfrastructureErrors": [],
+  "Results": [
+    {
+      "Exam": "word-01",
+      "Task": 1,
+      "Title": "Áp dụng style Title",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Đoạn \"TRUNG TÂM TIN HỌC CẦN THƠ\" đang dùng style \"Normal\", yêu cầu \"Title\"."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 2,
+      "Title": "Áp dụng Heading 1",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Đoạn \"Giới thiệu\" đang dùng style \"Normal\", yêu cầu \"Heading 1\".",
+        "Đoạn \"Lịch khai giảng\" đang dùng style \"Normal\", yêu cầu \"Heading 1\".",
+        "Đoạn \"Liên hệ\" đang dùng style \"Normal\", yêu cầu \"Heading 1\"."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 3,
+      "Title": "Định dạng cụm từ",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "\"Microsoft Office Specialist\": chưa in đậm toàn bộ, chưa in nghiêng toàn bộ."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 4,
+      "Title": "Chuyển văn bản thành bảng",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Tài liệu có 0 bảng, yêu cầu ít nhất 1."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 5,
+      "Title": "Thiết lập lề trang",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "section 1: lề trên đang là 2.54 cm, yêu cầu 2 cm; section 1: lề dưới đang là 2.54 cm, yêu cầu 2 cm; section 1: lề trái đang là 3.17 cm, yêu cầu 3 cm; section 1: lề phải đang là 3.17 cm, yêu cầu 2 cm."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 6,
+      "Title": "Chèn số trang",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có số trang ở chân trang."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 7,
+      "Title": "Thuộc tính tài liệu",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Thuộc tính Title đang là \"\", yêu cầu \"Bản tin MOS tháng 11\"."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 1,
+      "Title": "Áp dụng style Title",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 2,
+      "Title": "Áp dụng Heading 1",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 3,
+      "Title": "Định dạng cụm từ",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 4,
+      "Title": "Chuyển văn bản thành bảng",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 5,
+      "Title": "Thiết lập lề trang",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 6,
+      "Title": "Chèn số trang",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 7,
+      "Title": "Thuộc tính tài liệu",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 6,
+      "Title": "Chèn số trang",
+      "Scenario": "Không có số trang",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có số trang ở chân trang."
+      ],
+      "Evidence": "HeaderFields=0; FooterFields=0; FooterAlignment=1; FooterText="
+    },
+    {
+      "Exam": "word-01",
+      "Task": 6,
+      "Title": "Chèn số trang",
+      "Scenario": "PAGE field chỉ nằm ở header",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có số trang ở chân trang."
+      ],
+      "Evidence": "HeaderFields=1; FooterFields=0; FooterAlignment=1; FooterText="
+    },
+    {
+      "Exam": "word-01",
+      "Task": 6,
+      "Title": "Chèn số trang",
+      "Scenario": "Gõ số 1 bằng tay ở footer",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có số trang ở chân trang."
+      ],
+      "Evidence": "HeaderFields=0; FooterFields=0; FooterAlignment=1; FooterText=1"
+    },
+    {
+      "Exam": "word-01",
+      "Task": 6,
+      "Title": "Chèn số trang",
+      "Scenario": "PAGE đơn giản căn giữa footer (bố cục Plain Number 2)",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": "HeaderFields=0; FooterFields=1; FooterAlignment=1; FooterText=1"
+    },
+    {
+      "Exam": "word-01",
+      "Task": 6,
+      "Title": "Chèn số trang",
+      "Scenario": "PAGE ở footer căn trái, sai bố cục Plain Number 2",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Số trang chưa căn giữa."
+      ],
+      "Evidence": "HeaderFields=0; FooterFields=1; FooterAlignment=0; FooterText=1"
+    },
+    {
+      "Exam": "word-01",
+      "Task": 6,
+      "Title": "Chèn số trang",
+      "Scenario": "PAGE ở footer căn phải, sai bố cục Plain Number 2",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Số trang chưa căn giữa."
+      ],
+      "Evidence": "HeaderFields=0; FooterFields=1; FooterAlignment=2; FooterText=1"
+    },
+    {
+      "Exam": "word-01",
+      "Task": 6,
+      "Title": "Chèn số trang",
+      "Scenario": "Footer có thêm chữ Trang trước số, sai kiểu Plain Number 2",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Dòng số trang phải chỉ có số trang tự động, không kèm chữ, ký hiệu hoặc hình bổ sung."
+      ],
+      "Evidence": "HeaderFields=0; FooterFields=1; FooterAlignment=1; FooterText=Trang 1"
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu footer: cho phép chữ Trang trước số",
+      "Scenario": "Đề chỉ yêu cầu footer: cho phép chữ Trang trước số",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu footer: cho phép căn trái",
+      "Scenario": "Đề chỉ yêu cầu footer: cho phép căn trái",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Chỉ yêu cầu dòng số đơn giản, không yêu cầu căn giữa",
+      "Scenario": "Chỉ yêu cầu dòng số đơn giản, không yêu cầu căn giữa",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Chỉ yêu cầu căn giữa, không yêu cầu dòng số đơn giản",
+      "Scenario": "Chỉ yêu cầu căn giữa, không yêu cầu dòng số đơn giản",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Yêu cầu plain phải loại chữ Trang dù căn giữa",
+      "Scenario": "Yêu cầu plain phải loại chữ Trang dù căn giữa",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Dòng số trang phải chỉ có số trang tự động, không kèm chữ, ký hiệu hoặc hình bổ sung."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Căn lề không hợp lệ phải báo tiêu chí sai",
+      "Scenario": "Căn lề không hợp lệ phải báo tiêu chí sai",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Căn lề số trang không hợp lệ trong tiêu chí: unknown."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "PAGE trong textbox thân bài không phải footer",
+      "Scenario": "PAGE trong textbox thân bài không phải footer",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có số trang ở chân trang."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "PAGE trong textbox thân bài không phải header",
+      "Scenario": "PAGE trong textbox thân bài không phải header",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có số trang ở đầu trang."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Chữ trong textbox thân bài không phải nội dung header",
+      "Scenario": "Chữ trong textbox thân bài không phải nội dung header",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có \"BODY_ONLY\" ở đầu trang."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "PAGE trong textbox header được nhận là header",
+      "Scenario": "PAGE trong textbox header được nhận là header",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "PAGE trong textbox header không được nhận là footer",
+      "Scenario": "PAGE trong textbox header không được nhận là footer",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có số trang ở chân trang."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Nhận chữ trong textbox header",
+      "Scenario": "Nhận chữ trong textbox header",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Không nhận textbox header thành nội dung footer",
+      "Scenario": "Không nhận textbox header thành nội dung footer",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có \"HEADER_ONLY\" ở chân trang."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "PAGE trong textbox footer được nhận là footer",
+      "Scenario": "PAGE trong textbox footer được nhận là footer",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "PAGE trong textbox footer không được nhận là header",
+      "Scenario": "PAGE trong textbox footer không được nhận là header",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có số trang ở đầu trang."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "In đậm hỗn hợp không đạt yêu cầu toàn bộ không đậm",
+      "Scenario": "In đậm hỗn hợp không đạt yêu cầu toàn bộ không đậm",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "\"Microsoft Office Specialist\": chưa bỏ in đậm toàn bộ."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "In nghiêng hỗn hợp không đạt yêu cầu toàn bộ không nghiêng",
+      "Scenario": "In nghiêng hỗn hợp không đạt yêu cầu toàn bộ không nghiêng",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "\"Microsoft Office Specialist\": chưa bỏ in nghiêng toàn bộ."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Gạch chân hỗn hợp không đạt yêu cầu toàn bộ gạch chân",
+      "Scenario": "Gạch chân hỗn hợp không đạt yêu cầu toàn bộ gạch chân",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "\"Microsoft Office Specialist\": chưa gạch chân toàn bộ."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Định dạng đồng nhất không đậm/không nghiêng/không gạch chân vẫn đạt",
+      "Scenario": "Định dạng đồng nhất không đậm/không nghiêng/không gạch chân vẫn đạt",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Định dạng đồng nhất đậm/nghiêng/gạch chân vẫn đạt",
+      "Scenario": "Định dạng đồng nhất đậm/nghiêng/gạch chân vẫn đạt",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-01",
+      "Task": 5,
+      "Title": "Thiết lập lề trang",
+      "Scenario": "Lề đúng section 1 nhưng sai section 2 không đạt yêu cầu toàn tài liệu",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "section 2: lề trái đang là 4 cm, yêu cầu 3 cm."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu section 1: lề đúng vẫn đạt",
+      "Scenario": "Đề chỉ yêu cầu section 1: lề đúng vẫn đạt",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Đề yêu cầu section 2: lề sai phải trượt",
+      "Scenario": "Đề yêu cầu section 2: lề sai phải trượt",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "section 2: lề trái đang là 4 cm, yêu cầu 3 cm."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Hướng trang toàn tài liệu không đạt khi section 2 nằm ngang",
+      "Scenario": "Hướng trang toàn tài liệu không đạt khi section 2 nằm ngang",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Section 2 đang có hướng trang ngang."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu section 1 hướng dọc vẫn đạt",
+      "Scenario": "Đề chỉ yêu cầu section 1 hướng dọc vẫn đạt",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "word-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu section 2 hướng ngang vẫn đạt",
+      "Scenario": "Đề chỉ yêu cầu section 2 hướng ngang vẫn đạt",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    }
+  ]
+}

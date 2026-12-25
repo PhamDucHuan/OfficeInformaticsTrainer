@@ -1,0 +1,121 @@
+{
+  "id": "mos-2019-word-mock-2-04",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "word",
+  "category": "mock-2",
+  "projectNumber": 4,
+  "studyOnly": true,
+  "title": "Project 4",
+  "description": "Word 2019. Bài thi thử 2. 5 câu theo Giao_trinh_MOS_2019.docx, mục W8. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "W8, Bài thi thử 2, Project 4",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trên trang cuối cùng, chèn một Bibliography bên dưới tiêu đề Bibliography.",
+      "text": "Trên trang cuối cùng, chèn một Bibliography bên dưới tiêu đề Bibliography.",
+      "hint": "Bibliography: dưới heading Bibliography trang cuối → References → Bibliography → mẫu Bibliography. Không tự nhập dữ liệu nguồn nếu tài liệu đã có nguồn; W4 3.",
+      "sourceReference": "W8, Bài thi thử 2, Project 4, Câu 1",
+      "checks": [
+        {
+          "type": "word.field_rule",
+          "mosRequirement": true,
+          "field": "BIBLIOGRAPHY",
+          "anchor": "Bibliography"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Sử dụng tính năng Go To để điều hướng đến dấu trang của sites và xóa cả tiê…",
+      "text": "Sử dụng tính năng Go To để điều hướng đến dấu trang của sites và xóa cả tiêu đề và đoạn văn bắt đầu từ Where to find…",
+      "hint": "Go To sites rồi xóa nội dung: Ctrl+G → Bookmark → sites → Go To; chọn cả heading và đoạn bắt đầu Where to find rồi Delete. Chỉ xóa bookmark sẽ không xóa nội dung được yêu cầu; W1 3.",
+      "sourceReference": "W8, Bài thi thử 2, Project 4, Câu 2",
+      "checks": [
+        {
+          "type": "word.text_not_exists",
+          "mosRequirement": true,
+          "text": "Where to find"
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Thiếu tài liệu gốc để đối chiếu đã xóa đủ cả tiêu đề và đoạn tại bookmark sites."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Thêm chân trang Blank có văn bản Ancient Cultures. Không hiển thị footer tr…",
+      "text": "Thêm chân trang Blank có văn bản Ancient Cultures. Không hiển thị footer trên trang bìa.",
+      "hint": "Blank footer: Insert → Footer → Blank → nhập Ancient Cultures; bật Different First Page và để First Page Footer trống. Kiểm tra footer các trang sau còn nội dung.",
+      "sourceReference": "W8, Bài thi thử 2, Project 4, Câu 3",
+      "checks": [
+        {
+          "type": "word.header_rule",
+          "mosRequirement": true,
+          "part": "footer",
+          "text": "Ancient Cultures",
+          "exclude_first": true
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu preset Blank; không chỉ có chữ chân trang."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Chèn trích dẫn cho David Greywolfe ở trang 3, ở cuối đoạn thứ hai ngay sau …",
+      "text": "Chèn trích dẫn cho David Greywolfe ở trang 3, ở cuối đoạn thứ hai ngay sau …created rock art.",
+      "hint": "Citation David Greywolfe: trang 3, cuối đoạn thứ hai ngay sau created rock art → Insert Citation → chọn nguồn David Greywolfe có sẵn. Không chọn placeholder hoặc thêm tác giả giả; W4 3.",
+      "sourceReference": "W8, Bài thi thử 2, Project 4, Câu 4",
+      "checks": [
+        {
+          "type": "word.field_rule",
+          "mosRequirement": true,
+          "field": "CITATION",
+          "anchor": "created rock art."
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu nguồn Citation David Greywolfe trên trang 3 với danh mục nguồn gốc."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Thêm mục lục Automatic Table 2 vào trang đánh số 1, thay thế dòng chữ <Inse…",
+      "text": "Thêm mục lục Automatic Table 2 vào trang đánh số 1, thay thế dòng chữ <Insert Table of Contents Here>.",
+      "hint": "Automatic Table 2: chọn dòng <Insert Table of Contents Here> trên trang mang số 1 → References → Table of Contents → Automatic Table 2. Đừng nhầm trang mang số 1 với trang đầu vật lý nếu bìa không đánh số; W4 1.",
+      "sourceReference": "W8, Bài thi thử 2, Project 4, Câu 5",
+      "checks": [
+        {
+          "type": "word.field_rule",
+          "mosRequirement": true,
+          "field": "TOC"
+        },
+        {
+          "type": "word.text_not_exists",
+          "mosRequirement": true,
+          "text": "<Insert Table of Contents Here>"
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu preset Automatic Table 2 và vị trí ở trang đánh số 1."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    }
+  ]
+}

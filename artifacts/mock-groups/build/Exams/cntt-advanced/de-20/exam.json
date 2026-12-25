@@ -1,0 +1,71 @@
+{
+  "id": "cntt-advanced-de-20",
+  "program": "cntt-advanced",
+  "app": "combined",
+  "title": "Đề 20 – Khoa 229 (De 4)",
+  "description": "Bộ đề CNTT nâng cao kết hợp Word, Excel, PowerPoint. Nội dung và hình mẫu giữ theo PDF nguồn; tự luyện, chưa chấm tự động.",
+  "studyOnly": true,
+  "timeMinutes": 120,
+  "sourceReference": "Khoa 229 (De 4) De thi UD CNTT nang cao.pdf",
+  "resourcesFolder": "Resources",
+  "sections": [
+    {
+      "app": "word",
+      "description": "Phần Word theo đề gốc.",
+      "resourcesFolder": "Resources",
+      "sourceReference": "Khoa 229 (De 4) De thi UD CNTT nang cao.pdf",
+      "template": "Resources/Khoa 229 (De 4) DuLieu_Word.docx",
+      "tasks": [
+        {
+          "title": "Nội dung và yêu cầu phần Word",
+          "text": "B. Word (4 điểm)\n\n   Dựa vào dữ liệu cho sẵn ( tập tin Dulieu_word.DOCX), thực hiện những yêu cầu sau:\n\n       1.  Tạo tiêu đề trang\n\n            Đầu trang là Họ tên của học viên\n\n               Cuối trang là số trang có dạng là : Trang 1/8 ( trang chẵn bên phải, trang lẻ bên trái)\n\n       2.  Thay đổi lề trang chẵn lẻ\n\n       3.  Tạo Style và mục lục như hình sau\n\n             Cấp 1: màu xanh lá cây\n\n             Cấp 2: màu đỏ\n\n             Cấp 3: màu xanh dương\n\n             Cấp 4: màu cam\n\nSC_UDNC_0164_0066_201509_176.docx                                          Trang 1/2\n\nTRUNG TAÂM TIN HOÏC ÑAÏI HOÏC KHOA HOÏC TÖÏ NHIEÂN TP. HOÀ CHÍ MINH",
+          "hint": "",
+          "checks": [],
+          "images": [
+            "Images/word-01.png",
+            "Images/word-02.png"
+          ],
+          "sourceReference": "Khoa 229 (De 4) De thi UD CNTT nang cao.pdf, trang 1, 2"
+        }
+      ]
+    },
+    {
+      "app": "excel",
+      "description": "Phần Excel theo đề gốc.",
+      "resourcesFolder": "Resources",
+      "sourceReference": "Khoa 229 (De 4) De thi UD CNTT nang cao.pdf",
+      "template": "Resources/Khoa 229 (De 4) Dulieu_Excel.xlsx",
+      "tasks": [
+        {
+          "title": "Nội dung và yêu cầu phần Excel",
+          "text": "C. Excel (4 điểm)\n\n   Từ dữ liệu cho sẵn (Dulieu_excel.xlsx) Trình bày bảng tính, lập công thức tính theo yêu cầu và lưu\n\n   bảng tính vào thư mục làm bài.\n\n   Yêu cầu:\n\n         1.  Hãng sản xuất sẽ là một danh sách bao gồm: Honda, Suzuki, Yamaha, Kawasaki (không nhập trực\n\n             tiếp)\n\n         2.  Tên xe: dựa vào danh sách trong sheet Dulieu để chọn là danh sách các xe của hãng sản xuất\n\n           (không nhập trực tiếp)\n\n         3.  Ngày chỉ cho phép nhập trong năm 2014 và ngày sau phải >= ngày trước\n\n         4.  Số lượng: không cho phép nhập số âm và phải nhỏ hơn 10\n\n         5.  Đơn giá: tự có khi cột tên xe được chọn\n\n       6. Thành tiền = Số lượng * Đơn giá. Tăng 20% Đơn giá nếu bán từ 1/12/2014 đến 20/12/2014 (bắt\n\n         buộc sử dụng công thức mảng)\n\n         7.  Tô màu xanh lá cây những dòng được bán trong 15 ngày đầu trong tháng, tô màu xanh dương cho\n\n          những dòng được bán sau ngày 15 của tháng\n\n         8.  Cho biết tổng số xe của Hãng Yamaha và Suzuki được bán? (bắt buộc sử dụng công thức mảng)\n\n       9. Cho biết tên xe có đơn giá cao thứ 2 của hãng Honda (bắt buộc sử dụng công thức mảng)\n\n\n\n\n\nSC_UDNC_0164_0066_201509_176.docx                                          Trang 2/2",
+          "hint": "",
+          "checks": [],
+          "images": [
+            "Images/excel-01.png"
+          ],
+          "sourceReference": "Khoa 229 (De 4) De thi UD CNTT nang cao.pdf, trang 2"
+        }
+      ]
+    },
+    {
+      "app": "powerpoint",
+      "description": "Phần PowerPoint theo đề gốc.",
+      "resourcesFolder": "Resources",
+      "sourceReference": "Khoa 229 (De 4) De thi UD CNTT nang cao.pdf",
+      "template": "",
+      "tasks": [
+        {
+          "title": "Nội dung và yêu cầu phần PowerPoint",
+          "text": "A. PowerPoint (2 điểm)\n\n    Thiết kế bài trình chiếu lưu với tên BaiThiPPT.PPTX theo yêu cầu sau:\n\n         a.  Khi click hình ngôi sao xuất hiện đồng thời mũi tên và chữ Star\n\n        b.  Khi click hình mặt trời xuất hiện đồng thời mũi tên và chữ Sun\n\n          c.  Khi click hình trái tim xuất hiện đồng thời mũi tên và chữ Heart",
+          "hint": "",
+          "checks": [],
+          "images": [
+            "Images/powerpoint-01.png"
+          ],
+          "sourceReference": "Khoa 229 (De 4) De thi UD CNTT nang cao.pdf, trang 1"
+        }
+      ]
+    }
+  ]
+}

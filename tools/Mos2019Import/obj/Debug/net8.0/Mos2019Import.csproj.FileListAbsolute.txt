@@ -1,0 +1,14 @@
+D:\UNITY\MOS\tools\Mos2019Import\bin\Debug\net8.0\Mos2019Import.exe
+D:\UNITY\MOS\tools\Mos2019Import\bin\Debug\net8.0\Mos2019Import.deps.json
+D:\UNITY\MOS\tools\Mos2019Import\bin\Debug\net8.0\Mos2019Import.runtimeconfig.json
+D:\UNITY\MOS\tools\Mos2019Import\bin\Debug\net8.0\Mos2019Import.dll
+D:\UNITY\MOS\tools\Mos2019Import\bin\Debug\net8.0\Mos2019Import.pdb
+D:\UNITY\MOS\tools\Mos2019Import\obj\Debug\net8.0\Mos2019Import.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNITY\MOS\tools\Mos2019Import\obj\Debug\net8.0\Mos2019Import.AssemblyInfoInputs.cache
+D:\UNITY\MOS\tools\Mos2019Import\obj\Debug\net8.0\Mos2019Import.AssemblyInfo.cs
+D:\UNITY\MOS\tools\Mos2019Import\obj\Debug\net8.0\Mos2019Import.csproj.CoreCompileInputs.cache
+D:\UNITY\MOS\tools\Mos2019Import\obj\Debug\net8.0\Mos2019Import.dll
+D:\UNITY\MOS\tools\Mos2019Import\obj\Debug\net8.0\refint\Mos2019Import.dll
+D:\UNITY\MOS\tools\Mos2019Import\obj\Debug\net8.0\Mos2019Import.pdb
+D:\UNITY\MOS\tools\Mos2019Import\obj\Debug\net8.0\Mos2019Import.genruntimeconfig.cache
+D:\UNITY\MOS\tools\Mos2019Import\obj\Debug\net8.0\ref\Mos2019Import.dll

@@ -1,0 +1,57 @@
+=== TRANG 1 ===
+PHẦN A. XỬ LÝ VĂN BẢN
+
+Thực hiện các yêu cầu định dạng ở toàn văn bản:
+
+   −  Font toàn văn bản: Times New Roman – cỡ 12
+   −  Căn lề trang
+          •  Trên (Top): 2 cm
+          •  Dưới (Bottom): 2.5 cm
+          •   Trái (Left): 3 cm
+          •  Phải (Right): 2 cm
+   −  Thêm Họ tên thí sinh – MSSV vào Header
+
+Thực hiện xử lý văn bản theo mẫu sau:
+
+=== TRANG 2 ===
+PHẦN B. XỬ LÝ BẢN TÍNH (EXCEL)
+
+Câu 1: Thực hiện format dữ liệu tiền tệ (đ) và cột ngày bán
+
+Câu 2: Tìm giá bán dựa cột Mã SP - Loại. Biết rằng 5 ký tự đầu tiên là mã sản phẩm, ký tự cuối
+cùng là loại sản phẩm
+
+Câu 3: Thực hiện tính thành tiền = <Giá bán> x <Số lượng> - <Số tiền được giảm> biết:
+
+Nếu số lượng bán từ 100 đến 300 và sản phẩm loại 2 thì được giảm 5%
+
+Nếu số lượng bán lớn hơn 300 và sản phẩm loại 3 thì được giảm 10%
+
+Các trường hợp còn lại không giảm
+
+Câu 4: Thực hiện xếp loại hàng hoá theo công thức
+
+Nếu số lượng bán hơn 300 hoặc thành tiền lớn 1.000.000 (Một triệu đồng) thì là “Bán chạy”
+
+=== TRANG 3 ===
+Nếu số lượng bán hơn 100 và nhỏ hơn 300 hoặc thành tiền lớn hơn 500.000 (Năm trăm nghìn
+đồng) và nhỏ hơn 1.000.000 (Một triệu đồng) thì là “Bán trung bình”
+
+Trường hợp còn lại là “Bán chậm”
+
+Câu 5: Vẽ biểu đồ hình tròn thể hiện số lượng sản phẩm theo xếp loại
+
+PHẦN C. POWERPOINT
+
+Slide 1: Thí sinh nhập thêm họ và tên, số báo danh của chính thí sinh.
+
+Slide 2: Nhập nội dung và Design theo mẫu bên dưới. Tạo hiệu ứng Fly In cho tất
+cả các thành phần trong slide. Tạo hiệu ứng chuyển tiếp Slide sau 2 giây theo kiểu
+Push.
+
+Slide 3: Nhập nội dung và Design theo mẫu bên dưới. Tạo hiệu ứng Entrance cho
+các đối tượng trên Slide kiểu Wheel, hiệu ứng này lặp lại cho đến khi kết thúc
+Slide. Tạo hiệu ứng chuyển tiếp Slide theo kiểu Box
+
+=== TRANG 4 ===
+.

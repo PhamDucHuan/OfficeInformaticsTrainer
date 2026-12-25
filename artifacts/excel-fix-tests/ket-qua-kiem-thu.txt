@@ -1,0 +1,188 @@
+﻿MOS TRAINER — KẾT QUẢ KIỂM THỬ OFFICE THẬT
+Thời điểm: 2026-12-03 18:15:22 +07:00
+Nạp đề exam.json và bộ chấm đang build; không thay đổi đề trong quá trình chạy.
+Các ca *-regression dùng tiêu chí JSON riêng để kiểm tra tính tương thích và lỗi của từng môn.
+Kỳ vọng dựa trên nội dung yêu cầu của đề/ca thử; Actual là kết quả Grader trả về.
+
+Office excel-01: 16.0
+
+excel-01 — File mẫu chưa làm bài
+  C1 Gộp ô tiêu đề: kỳ vọng SAI, thực tế SAI — KHỚP
+    Vùng A1:E1 chưa được gộp đúng (Merge).
+  C2 Tính doanh thu: kỳ vọng SAI, thực tế SAI — KHỚP
+    Vùng E4:E11 chưa dùng công thức ở tất cả các ô. | Ô E4 đang là "(trống)", yêu cầu 30,000,000. | Ô E5 đang là "(trống)", yêu cầu 45,000,000. | Ô E6 đang là "(trống)", yêu cầu 21,600,000. | Ô E7 đang là "(trống)", yêu cầu 36,000,000. | Ô E8 đang là "(trống)", yêu cầu 27,000,000. | Ô E9 đang là "(trống)", yêu cầu 24,000,000. | Ô E10 đang là "(trống)", yêu cầu 50,000,000. | Ô E11 đang là "(trống)", yêu cầu 28,000,000.
+  C3 Tính tổng cộng: kỳ vọng SAI, thực tế SAI — KHỚP
+    Ô E12 đang là "", yêu cầu công thức có SUM(. | Ô E12 đang là "(trống)", yêu cầu 261,600,000.
+  C4 Định dạng số: kỳ vọng SAI, thực tế SAI — KHỚP
+    Ô D4 cần định dạng Number (đang dùng "General").
+  C5 Định dạng Table: kỳ vọng SAI, thực tế SAI — KHỚP
+    Có 0 Table đáp ứng các yêu cầu về vùng dữ liệu, kiểu và tiêu đề; cần ít nhất 1.
+  C6 Biểu đồ cột: kỳ vọng SAI, thực tế SAI — KHỚP
+    Chưa có biểu đồ nào.
+  C7 Cố định tiêu đề: kỳ vọng SAI, thực tế SAI — KHỚP
+    Chưa cố định (Freeze Panes).
+
+excel-01 — Hoàn thành đầy đủ yêu cầu
+  C1 Gộp ô tiêu đề: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+  C2 Tính doanh thu: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+  C3 Tính tổng cộng: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+  C4 Định dạng số: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+  C5 Định dạng Table: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+  C6 Biểu đồ cột: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+  C7 Cố định tiêu đề: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+excel-01 — Công thức sai ở giữa vùng E4:E11 dù hai ô đầu/cuối đúng
+  C2 Tính doanh thu: kỳ vọng SAI, thực tế SAI — KHỚP
+    Ô E6 đang là "1", yêu cầu 21,600,000.
+
+excel-01 — Tổng đúng nhưng chữ SUM chỉ nằm trong chuỗi, không gọi hàm SUM
+  C3 Tính tổng cộng: kỳ vọng SAI, thực tế SAI — KHỚP
+    Ô E12 đang là "=261600000+N("SUM(")", yêu cầu công thức có SUM(.
+
+excel-regression — DSUM không phải hàm SUM
+  C1 DSUM không phải hàm SUM: kỳ vọng SAI, thực tế SAI — KHỚP
+    Ô H40 đang là "=DSUM(A3:E11,"Doanh thu",G40:G41)", yêu cầu công thức có SUM(.
+
+excel-regression — Văn bản giống công thức không được nhận là công thức SUM
+  C1 Văn bản giống công thức không được nhận là công thức SUM: kỳ vọng SAI, thực tế SAI — KHỚP
+    Ô H41 đang là "=SUM(1,2)", yêu cầu công thức có SUM(.
+
+excel-regression — formula_contains hỗ trợ mảng ô khi tất cả đều gọi SUM
+  C1 formula_contains hỗ trợ mảng ô khi tất cả đều gọi SUM: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+excel-regression — formula_contains kiểm tra đủ mọi ô trong mảng
+  C1 formula_contains kiểm tra đủ mọi ô trong mảng: kỳ vọng SAI, thực tế SAI — KHỚP
+    Ô H43 đang là "=7", yêu cầu công thức có SUM(.
+
+excel-01 — Hàm SUM hợp lệ có khoảng trắng vẫn đạt
+  C3 Tính tổng cộng: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+excel-01 — Có 2 số thập phân phải trượt yêu cầu 0 số thập phân
+  C4 Định dạng số: kỳ vọng SAI, thực tế SAI — KHỚP
+    Ô D4 cần 0 chữ số thập phân (đang dùng "#,##0.00").
+
+excel-regression — Đề chỉ yêu cầu contains vẫn chấp nhận #,##0.00
+  C1 Đề chỉ yêu cầu contains vẫn chấp nhận #,##0.00: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+excel-01 — Một ô D7 sai định dạng trong vùng D4:E12 phải trượt
+  C4 Định dạng số: kỳ vọng SAI, thực tế SAI — KHỚP
+    Ô D7 cần định dạng Number (đang dùng "General").
+
+excel-01 — Kiểu phần trăm không phải kiểu Number theo đề
+  C4 Định dạng số: kỳ vọng SAI, thực tế SAI — KHỚP
+    Ô D4 cần định dạng Number (đang dùng "#,##0%").
+
+excel-01 — Chuỗi ký tự #,##0 không phải định dạng số
+  C4 Định dạng số: kỳ vọng SAI, thực tế SAI — KHỚP
+    Ô D4 cần định dạng Number (đang dùng ""#,##0"").
+
+excel-01 — Định dạng chia giá trị cho 1000 không phải Number nguyên theo đề
+  C4 Định dạng số: kỳ vọng SAI, thực tế SAI — KHỚP
+    Ô D4 cần định dạng Number (đang dùng "#,##0,").
+
+excel-01 — Định dạng tiền tệ không phải Number theo đề
+  C4 Định dạng số: kỳ vọng SAI, thực tế SAI — KHỚP
+    Ô D4 cần định dạng Number (đang dùng "$#,##0").
+
+excel-01 — Number 0 số lẻ với kiểu số âm khác vẫn hợp lệ
+  C4 Định dạng số: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+excel-regression — Kiểm tra từng ô cho range có định dạng khác nhau nhưng đều thỏa contains
+  C1 Kiểm tra từng ô cho range có định dạng khác nhau nhưng đều thỏa contains: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+excel-regression — Gộp 5 ô theo cột không được nhận nhầm 5 ô theo hàng
+  C1 Gộp 5 ô theo cột không được nhận nhầm 5 ô theo hàng: kỳ vọng SAI, thực tế SAI — KHỚP
+    Vùng G20:K20 chưa được gộp đúng (Merge).
+
+excel-regression — Gộp đúng vùng và căn giữa vẫn đạt
+  C1 Gộp đúng vùng và căn giữa vẫn đạt: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+excel-regression — Đề không yêu cầu center vẫn cho phép gộp căn trái
+  C1 Đề không yêu cầu center vẫn cho phép gộp căn trái: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+excel-regression — Đề yêu cầu center phải loại gộp căn trái
+  C1 Đề yêu cầu center phải loại gộp căn trái: kỳ vọng SAI, thực tế SAI — KHỚP
+    Vùng G20:K20 đã gộp nhưng chưa căn giữa.
+
+excel-regression — Font đậm không đồng nhất không đạt yêu cầu bỏ đậm toàn vùng
+  C1 Font đậm không đồng nhất không đạt yêu cầu bỏ đậm toàn vùng: kỳ vọng SAI, thực tế SAI — KHỚP
+    G26 chưa bỏ in đậm toàn bộ.
+
+excel-regression — Font nghiêng không đồng nhất không đạt yêu cầu bỏ nghiêng toàn vùng
+  C1 Font nghiêng không đồng nhất không đạt yêu cầu bỏ nghiêng toàn vùng: kỳ vọng SAI, thực tế SAI — KHỚP
+    G27 chưa bỏ in nghiêng toàn bộ.
+
+excel-regression — Font đồng nhất bỏ đậm vẫn đạt
+  C1 Font đồng nhất bỏ đậm vẫn đạt: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+excel-01 — Table đúng style nhưng sai vùng A3:E11 phải trượt
+  C5 Định dạng Table: kỳ vọng SAI, thực tế SAI — KHỚP
+    Có 0 Table đáp ứng các yêu cầu về vùng dữ liệu, kiểu và tiêu đề; cần ít nhất 1.
+
+excel-regression — Đề chỉ yêu cầu style không ép vùng Table
+  C1 Đề chỉ yêu cầu style không ép vùng Table: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+excel-01 — Ẩn tiêu đề Table không đạt yêu cầu có tiêu đề
+  C5 Định dạng Table: kỳ vọng SAI, thực tế SAI — KHỚP
+    Có 0 Table đáp ứng các yêu cầu về vùng dữ liệu, kiểu và tiêu đề; cần ít nhất 1.
+
+excel-regression — Yêu cầu tiêu đề Table được kiểm tra độc lập với range
+  C1 Yêu cầu tiêu đề Table được kiểm tra độc lập với range: kỳ vọng SAI, thực tế SAI — KHỚP
+    Có 0 Table đáp ứng các yêu cầu về vùng dữ liệu, kiểu và tiêu đề; cần ít nhất 1.
+
+excel-regression — min_count=2 phải có đủ 2 Table đúng style yêu cầu
+  C1 min_count=2 phải có đủ 2 Table đúng style yêu cầu: kỳ vọng SAI, thực tế SAI — KHỚP
+    Có 1 Table đáp ứng các yêu cầu về vùng dữ liệu, kiểu và tiêu đề; cần ít nhất 2.
+
+excel-regression — Đề chỉ yêu cầu 2 Table không ép style
+  C1 Đề chỉ yêu cầu 2 Table không ép style: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+excel-01 — Biểu đồ đúng loại/tiêu đề nhưng dùng Học phí thay Doanh thu
+  C6 Biểu đồ cột: kỳ vọng SAI, thực tế SAI — KHỚP
+    Biểu đồ chưa đúng loại, tiêu đề hoặc dữ liệu được yêu cầu (đang có: loại 51, tiêu đề "Doanh thu theo khóa học").
+
+excel-regression — Đề chỉ yêu cầu loại biểu đồ không ép nguồn dữ liệu
+  C1 Đề chỉ yêu cầu loại biểu đồ không ép nguồn dữ liệu: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+excel-01 — Biểu đồ sai nhãn Khóa học phải trượt
+  C6 Biểu đồ cột: kỳ vọng SAI, thực tế SAI — KHỚP
+    Biểu đồ chưa đúng loại, tiêu đề hoặc dữ liệu được yêu cầu (đang có: loại 51, tiêu đề "Doanh thu theo khóa học").
+
+excel-01 — Tiêu đề có thêm chữ không đạt yêu cầu tiêu đề chính xác
+  C6 Biểu đồ cột: kỳ vọng SAI, thực tế SAI — KHỚP
+    Biểu đồ chưa đúng loại, tiêu đề hoặc dữ liệu được yêu cầu (đang có: loại 51, tiêu đề "Sai Doanh thu theo khóa học").
+
+excel-regression — title_contains vẫn chấp nhận tiêu đề dài hơn
+  C1 title_contains vẫn chấp nhận tiêu đề dài hơn: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+excel-01 — Biểu đồ có thêm chuỗi dữ liệu Học phí không đúng đề
+  C6 Biểu đồ cột: kỳ vọng SAI, thực tế SAI — KHỚP
+    Biểu đồ chưa đúng loại, tiêu đề hoặc dữ liệu được yêu cầu (đang có: loại 51, tiêu đề "Doanh thu theo khóa học").
+
+excel-01 — Biểu đồ đủ loại, tên, nhãn và doanh thu đúng vẫn đạt
+  C6 Biểu đồ cột: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+    SeriesCount=1 | ExpectedValues=30000000,45000000,21600000,36000000,27000000,24000000,50000000,28000000 | ExpectedCategories=MOS Word,MOS Excel,MOS PowerPoint,Tin học văn phòng cơ bản,IC3 GS6,Photoshop,Lập trình Python,Thiết kế Web | Formula==SERIES("Doanh thu",DoanhThu!$B$4:$B$11,DoanhThu!$E$4:$E$11,1); Values=30000000,45000000,21600000,36000000,27000000,24000000,50000000,28000000; Categories=MOS Word,MOS Excel,MOS PowerPoint,Tin học văn phòng cơ bản,IC3 GS6,Photoshop,Lập trình Python,Thiết kế Web
+
+excel-regression — cell_value thiếu ô phải báo sai cấu hình
+  C1 cell_value thiếu ô phải báo sai cấu hình: kỳ vọng SAI, thực tế SAI — KHỚP
+    Không kiểm tra được: Tiêu chí thiếu ô/vùng cần kiểm tra (cell).
+
+excel-regression — number_format thiếu ô phải báo sai cấu hình
+  C1 number_format thiếu ô phải báo sai cấu hình: kỳ vọng SAI, thực tế SAI — KHỚP
+    Không kiểm tra được: Tiêu chí thiếu ô/vùng cần kiểm tra (cell).
+
+excel-regression — font thiếu ô phải báo sai cấu hình
+  C1 font thiếu ô phải báo sai cấu hình: kỳ vọng SAI, thực tế SAI — KHỚP
+    Không kiểm tra được: Tiêu chí thiếu ô/vùng cần kiểm tra (cell).
+
+excel-regression — Biểu đồ ở sheet khác không thỏa sheet được yêu cầu
+  C1 Biểu đồ ở sheet khác không thỏa sheet được yêu cầu: kỳ vọng SAI, thực tế SAI — KHỚP
+    Chưa có biểu đồ nào.
+
+excel-regression — Không khai báo sheet thì biểu đồ ở sheet khác vẫn được tìm thấy
+  C1 Không khai báo sheet thì biểu đồ ở sheet khác vẫn được tìm thấy: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+excel-01 — Chấm Freeze Panes đúng khi người dùng đang ở sheet khác
+  C7 Cố định tiêu đề: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+Tổng: 56 lượt chấm, 56 khớp kỳ vọng, 0 lệch kỳ vọng, 0 lỗi chạy kiểm thử.

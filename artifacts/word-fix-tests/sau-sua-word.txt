@@ -1,0 +1,30 @@
+MOS TRAINER — XÁC NHẬN CÁC BẢN SỬA CHẤM WORD
+
+Đã sửa:
+1. Đề word-01 yêu cầu số trang Plain Number 2 nay khai báo rõ alignment=center,
+   plain=true. Số trang căn trái/căn phải hoặc kèm chữ Trang không còn được chấm Đạt.
+   Các điều kiện mới chỉ được kiểm tra khi có trong JSON; đề chỉ yêu cầu có số trang
+   trong footer vẫn cho phép cách căn lề và nội dung khác.
+2. Phân biệt đúng textbox neo trong thân bài, header và footer. Không nhận textbox
+   thân bài thành header/footer; đọc được số trang và chữ trong textbox header/footer thật.
+3. Định dạng đậm/nghiêng/gạch chân hỗn hợp không còn bị xem là đã đáp ứng toàn bộ yêu cầu.
+4. Lề và hướng trang được kiểm tra ở tất cả section khi tiêu chí áp dụng toàn tài liệu;
+   tham số section tùy chọn cho phép đề giới hạn kiểm tra vào một section cụ thể.
+
+Kiểm thử:
+- Build thành công, 0 lỗi và 0 cảnh báo.
+- Bộ kiểm thử Word trên Microsoft Word 16.0: 47/47 lượt chấm khớp kỳ vọng,
+  0 lỗi chạy kiểm thử. File mẫu chưa làm đạt 0/1000; làm đúng 7 câu đạt 1000/1000.
+- Đã kiểm tra thêm trực tiếp trong ứng dụng vừa build:
+  + Chèn Plain Number 2 qua Insert > Page Number > Bottom of Page: nút Kiểm tra báo Đúng.
+  + Đổi số trang đó sang căn trái bằng Ctrl+L rồi bấm Kiểm tra lại: báo Sai,
+    hiển thị “Số trang chưa căn giữa.”
+- Đã thoát phiên giao diện kiểm thử mà không nộp thêm điểm thử vào lịch sử học viên.
+
+Tệp thay đổi: MosTrainer/Grading/WordChecks.cs, MosTrainer/Exams/word-01/exam.json,
+tools/OfficeSmokeTests/Program.cs và README.md.
+Bản chạy đã build: MosTrainer/bin/Debug/net8.0-windows/MosTrainer.exe.
+
+Chi tiết kiểm thử: results.json và ket-qua-kiem-thu.txt.
+Báo cáo trước sửa: before-results.json và before-ket-qua-kiem-thu.txt.
+Bằng chứng giao diện sau sửa: ui-after-fix.json.

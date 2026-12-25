@@ -1,0 +1,650 @@
+﻿{
+  "Timestamp": "2026-12-03T18:15:22.0337954+07:00",
+  "Runtime": "8.0.17",
+  "OfficeVersions": {
+    "excel-01": "16.0"
+  },
+  "Observations": 56,
+  "Matched": 56,
+  "Mismatches": 0,
+  "InfrastructureErrors": [],
+  "Results": [
+    {
+      "Exam": "excel-01",
+      "Task": 1,
+      "Title": "Gộp ô tiêu đề",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Vùng A1:E1 chưa được gộp đúng (Merge)."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 2,
+      "Title": "Tính doanh thu",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Vùng E4:E11 chưa dùng công thức ở tất cả các ô.",
+        "Ô E4 đang là \"(trống)\", yêu cầu 30,000,000.",
+        "Ô E5 đang là \"(trống)\", yêu cầu 45,000,000.",
+        "Ô E6 đang là \"(trống)\", yêu cầu 21,600,000.",
+        "Ô E7 đang là \"(trống)\", yêu cầu 36,000,000.",
+        "Ô E8 đang là \"(trống)\", yêu cầu 27,000,000.",
+        "Ô E9 đang là \"(trống)\", yêu cầu 24,000,000.",
+        "Ô E10 đang là \"(trống)\", yêu cầu 50,000,000.",
+        "Ô E11 đang là \"(trống)\", yêu cầu 28,000,000."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 3,
+      "Title": "Tính tổng cộng",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô E12 đang là \"\", yêu cầu công thức có SUM(.",
+        "Ô E12 đang là \"(trống)\", yêu cầu 261,600,000."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 4,
+      "Title": "Định dạng số",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô D4 cần định dạng Number (đang dùng \"General\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 5,
+      "Title": "Định dạng Table",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Có 0 Table đáp ứng các yêu cầu về vùng dữ liệu, kiểu và tiêu đề; cần ít nhất 1."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 6,
+      "Title": "Biểu đồ cột",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có biểu đồ nào."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 7,
+      "Title": "Cố định tiêu đề",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa cố định (Freeze Panes)."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 1,
+      "Title": "Gộp ô tiêu đề",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 2,
+      "Title": "Tính doanh thu",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 3,
+      "Title": "Tính tổng cộng",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 4,
+      "Title": "Định dạng số",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 5,
+      "Title": "Định dạng Table",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 6,
+      "Title": "Biểu đồ cột",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 7,
+      "Title": "Cố định tiêu đề",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 2,
+      "Title": "Tính doanh thu",
+      "Scenario": "Công thức sai ở giữa vùng E4:E11 dù hai ô đầu/cuối đúng",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô E6 đang là \"1\", yêu cầu 21,600,000."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 3,
+      "Title": "Tính tổng cộng",
+      "Scenario": "Tổng đúng nhưng chữ SUM chỉ nằm trong chuỗi, không gọi hàm SUM",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô E12 đang là \"=261600000+N(\"SUM(\")\", yêu cầu công thức có SUM(."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "DSUM không phải hàm SUM",
+      "Scenario": "DSUM không phải hàm SUM",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô H40 đang là \"=DSUM(A3:E11,\"Doanh thu\",G40:G41)\", yêu cầu công thức có SUM(."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Văn bản giống công thức không được nhận là công thức SUM",
+      "Scenario": "Văn bản giống công thức không được nhận là công thức SUM",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô H41 đang là \"=SUM(1,2)\", yêu cầu công thức có SUM(."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "formula_contains hỗ trợ mảng ô khi tất cả đều gọi SUM",
+      "Scenario": "formula_contains hỗ trợ mảng ô khi tất cả đều gọi SUM",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "formula_contains kiểm tra đủ mọi ô trong mảng",
+      "Scenario": "formula_contains kiểm tra đủ mọi ô trong mảng",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô H43 đang là \"=7\", yêu cầu công thức có SUM(."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 3,
+      "Title": "Tính tổng cộng",
+      "Scenario": "Hàm SUM hợp lệ có khoảng trắng vẫn đạt",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 4,
+      "Title": "Định dạng số",
+      "Scenario": "Có 2 số thập phân phải trượt yêu cầu 0 số thập phân",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô D4 cần 0 chữ số thập phân (đang dùng \"#,##0.00\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu contains vẫn chấp nhận #,##0.00",
+      "Scenario": "Đề chỉ yêu cầu contains vẫn chấp nhận #,##0.00",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 4,
+      "Title": "Định dạng số",
+      "Scenario": "Một ô D7 sai định dạng trong vùng D4:E12 phải trượt",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô D7 cần định dạng Number (đang dùng \"General\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 4,
+      "Title": "Định dạng số",
+      "Scenario": "Kiểu phần trăm không phải kiểu Number theo đề",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô D4 cần định dạng Number (đang dùng \"#,##0%\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 4,
+      "Title": "Định dạng số",
+      "Scenario": "Chuỗi ký tự #,##0 không phải định dạng số",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô D4 cần định dạng Number (đang dùng \"\"#,##0\"\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 4,
+      "Title": "Định dạng số",
+      "Scenario": "Định dạng chia giá trị cho 1000 không phải Number nguyên theo đề",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô D4 cần định dạng Number (đang dùng \"#,##0,\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 4,
+      "Title": "Định dạng số",
+      "Scenario": "Định dạng tiền tệ không phải Number theo đề",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ô D4 cần định dạng Number (đang dùng \"$#,##0\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 4,
+      "Title": "Định dạng số",
+      "Scenario": "Number 0 số lẻ với kiểu số âm khác vẫn hợp lệ",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Kiểm tra từng ô cho range có định dạng khác nhau nhưng đều thỏa contains",
+      "Scenario": "Kiểm tra từng ô cho range có định dạng khác nhau nhưng đều thỏa contains",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Gộp 5 ô theo cột không được nhận nhầm 5 ô theo hàng",
+      "Scenario": "Gộp 5 ô theo cột không được nhận nhầm 5 ô theo hàng",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Vùng G20:K20 chưa được gộp đúng (Merge)."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Gộp đúng vùng và căn giữa vẫn đạt",
+      "Scenario": "Gộp đúng vùng và căn giữa vẫn đạt",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Đề không yêu cầu center vẫn cho phép gộp căn trái",
+      "Scenario": "Đề không yêu cầu center vẫn cho phép gộp căn trái",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Đề yêu cầu center phải loại gộp căn trái",
+      "Scenario": "Đề yêu cầu center phải loại gộp căn trái",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Vùng G20:K20 đã gộp nhưng chưa căn giữa."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Font đậm không đồng nhất không đạt yêu cầu bỏ đậm toàn vùng",
+      "Scenario": "Font đậm không đồng nhất không đạt yêu cầu bỏ đậm toàn vùng",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "G26 chưa bỏ in đậm toàn bộ."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Font nghiêng không đồng nhất không đạt yêu cầu bỏ nghiêng toàn vùng",
+      "Scenario": "Font nghiêng không đồng nhất không đạt yêu cầu bỏ nghiêng toàn vùng",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "G27 chưa bỏ in nghiêng toàn bộ."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Font đồng nhất bỏ đậm vẫn đạt",
+      "Scenario": "Font đồng nhất bỏ đậm vẫn đạt",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 5,
+      "Title": "Định dạng Table",
+      "Scenario": "Table đúng style nhưng sai vùng A3:E11 phải trượt",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Có 0 Table đáp ứng các yêu cầu về vùng dữ liệu, kiểu và tiêu đề; cần ít nhất 1."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu style không ép vùng Table",
+      "Scenario": "Đề chỉ yêu cầu style không ép vùng Table",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 5,
+      "Title": "Định dạng Table",
+      "Scenario": "Ẩn tiêu đề Table không đạt yêu cầu có tiêu đề",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Có 0 Table đáp ứng các yêu cầu về vùng dữ liệu, kiểu và tiêu đề; cần ít nhất 1."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Yêu cầu tiêu đề Table được kiểm tra độc lập với range",
+      "Scenario": "Yêu cầu tiêu đề Table được kiểm tra độc lập với range",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Có 0 Table đáp ứng các yêu cầu về vùng dữ liệu, kiểu và tiêu đề; cần ít nhất 1."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "min_count=2 phải có đủ 2 Table đúng style yêu cầu",
+      "Scenario": "min_count=2 phải có đủ 2 Table đúng style yêu cầu",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Có 1 Table đáp ứng các yêu cầu về vùng dữ liệu, kiểu và tiêu đề; cần ít nhất 2."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu 2 Table không ép style",
+      "Scenario": "Đề chỉ yêu cầu 2 Table không ép style",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 6,
+      "Title": "Biểu đồ cột",
+      "Scenario": "Biểu đồ đúng loại/tiêu đề nhưng dùng Học phí thay Doanh thu",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Biểu đồ chưa đúng loại, tiêu đề hoặc dữ liệu được yêu cầu (đang có: loại 51, tiêu đề \"Doanh thu theo khóa học\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu loại biểu đồ không ép nguồn dữ liệu",
+      "Scenario": "Đề chỉ yêu cầu loại biểu đồ không ép nguồn dữ liệu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 6,
+      "Title": "Biểu đồ cột",
+      "Scenario": "Biểu đồ sai nhãn Khóa học phải trượt",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Biểu đồ chưa đúng loại, tiêu đề hoặc dữ liệu được yêu cầu (đang có: loại 51, tiêu đề \"Doanh thu theo khóa học\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 6,
+      "Title": "Biểu đồ cột",
+      "Scenario": "Tiêu đề có thêm chữ không đạt yêu cầu tiêu đề chính xác",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Biểu đồ chưa đúng loại, tiêu đề hoặc dữ liệu được yêu cầu (đang có: loại 51, tiêu đề \"Sai Doanh thu theo khóa học\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "title_contains vẫn chấp nhận tiêu đề dài hơn",
+      "Scenario": "title_contains vẫn chấp nhận tiêu đề dài hơn",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 6,
+      "Title": "Biểu đồ cột",
+      "Scenario": "Biểu đồ có thêm chuỗi dữ liệu Học phí không đúng đề",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Biểu đồ chưa đúng loại, tiêu đề hoặc dữ liệu được yêu cầu (đang có: loại 51, tiêu đề \"Doanh thu theo khóa học\")."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 6,
+      "Title": "Biểu đồ cột",
+      "Scenario": "Biểu đồ đủ loại, tên, nhãn và doanh thu đúng vẫn đạt",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": "SeriesCount=1 | ExpectedValues=30000000,45000000,21600000,36000000,27000000,24000000,50000000,28000000 | ExpectedCategories=MOS Word,MOS Excel,MOS PowerPoint,Tin học văn phòng cơ bản,IC3 GS6,Photoshop,Lập trình Python,Thiết kế Web | Formula==SERIES(\"Doanh thu\",DoanhThu!$B$4:$B$11,DoanhThu!$E$4:$E$11,1); Values=30000000,45000000,21600000,36000000,27000000,24000000,50000000,28000000; Categories=MOS Word,MOS Excel,MOS PowerPoint,Tin học văn phòng cơ bản,IC3 GS6,Photoshop,Lập trình Python,Thiết kế Web"
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "cell_value thiếu ô phải báo sai cấu hình",
+      "Scenario": "cell_value thiếu ô phải báo sai cấu hình",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Không kiểm tra được: Tiêu chí thiếu ô/vùng cần kiểm tra (cell)."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "number_format thiếu ô phải báo sai cấu hình",
+      "Scenario": "number_format thiếu ô phải báo sai cấu hình",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Không kiểm tra được: Tiêu chí thiếu ô/vùng cần kiểm tra (cell)."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "font thiếu ô phải báo sai cấu hình",
+      "Scenario": "font thiếu ô phải báo sai cấu hình",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Không kiểm tra được: Tiêu chí thiếu ô/vùng cần kiểm tra (cell)."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Biểu đồ ở sheet khác không thỏa sheet được yêu cầu",
+      "Scenario": "Biểu đồ ở sheet khác không thỏa sheet được yêu cầu",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Chưa có biểu đồ nào."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-regression",
+      "Task": 1,
+      "Title": "Không khai báo sheet thì biểu đồ ở sheet khác vẫn được tìm thấy",
+      "Scenario": "Không khai báo sheet thì biểu đồ ở sheet khác vẫn được tìm thấy",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "excel-01",
+      "Task": 7,
+      "Title": "Cố định tiêu đề",
+      "Scenario": "Chấm Freeze Panes đúng khi người dùng đang ở sheet khác",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    }
+  ]
+}

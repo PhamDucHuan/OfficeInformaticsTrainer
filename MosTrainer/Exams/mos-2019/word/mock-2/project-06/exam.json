@@ -1,0 +1,106 @@
+{
+  "id": "mos-2019-word-mock-2-06",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "word",
+  "category": "mock-2",
+  "projectNumber": 6,
+  "studyOnly": true,
+  "title": "Project 6",
+  "description": "Word 2019. Bài thi thử 2. 5 câu theo Giao_trinh_MOS_2019.docx, mục W8. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "W8, Bài thi thử 2, Project 6",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Bên dưới tiêu đề Landscaping Made Easy, chèn một đoạn cắt (chụp) màn hình c…",
+      "text": "Bên dưới tiêu đề Landscaping Made Easy, chèn một đoạn cắt (chụp) màn hình của ảnh hiển thị trên tài liệu Project.",
+      "hint": "Screen Clipping: mở ảnh nguồn trong tài liệu Project theo đề; trong tài liệu đích, con trỏ dưới Landscaping Made Easy → Insert → Screenshot → Screen Clipping → quét đúng phần ảnh. Không chụp cả cửa sổ; W5 1.",
+      "sourceReference": "W8, Bài thi thử 2, Project 6, Câu 1",
+      "checks": [
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Cần ảnh/tài liệu Project để đối chiếu đúng vùng Screen Clipping dưới Landscaping Made Easy."
+        }
+      ],
+      "gradingStatus": "review",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Chuyển đổi chú thích cuối trang (footnote) liên quan đến tiêu đề Designing …",
+      "text": "Chuyển đổi chú thích cuối trang (footnote) liên quan đến tiêu đề Designing Your Yard thành chú thích cuối (endnote).",
+      "hint": "Đổi một footnote: đến nội dung footnote gắn heading Designing Your Yard → nhấp phải → Convert to Endnote. Không đổi toàn bộ footnote; W4 2.",
+      "sourceReference": "W8, Bài thi thử 2, Project 6, Câu 2",
+      "checks": [
+        {
+          "type": "word.note_rule",
+          "mosRequirement": true,
+          "note": "endnote",
+          "anchor": "Designing Your Yard"
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu giữ đúng nội dung Footnote nguồn khi chuyển sang Endnote."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Bên dưới tiêu đề Choosing a Tree, bắt đầu bằng tiêu đề General Appearance..…",
+      "text": "Bên dưới tiêu đề Choosing a Tree, bắt đầu bằng tiêu đề General Appearance... và kết thúc bằng văn bản ...height of the tree., định dạng tất cả danh sách thành 2 cột có chiều rộng 3.1\" (7.874 cm) và đường thẳng tách các cột. Chấp nhận tất cả các giá trị mặc định khác.",
+      "hint": "Hai cột có đường: chọn từ General Appearance đến height of the tree dưới Choosing a Tree → More Columns → Two, Equal column width, Width 3.1\", Line between; các giá trị còn lại giữ mặc định.",
+      "sourceReference": "W8, Bài thi thử 2, Project 6, Câu 3",
+      "checks": [
+        {
+          "type": "word.columns_rule",
+          "mosRequirement": true,
+          "text": "General Appearance",
+          "through": "height of the tree.",
+          "count": 2,
+          "width": 223.2,
+          "line": true
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Chèn Column Break ngay trước mục dấu đầu dòng cuối cùng trong danh sách Tru…",
+      "text": "Chèn Column Break ngay trước mục dấu đầu dòng cuối cùng trong danh sách Trunk: The bigger the root ball, the better.",
+      "hint": "Column Break: con trỏ trước bullet cuối trong Trunk, bắt đầu The bigger the root ball, the better → Layout → Breaks → Column. Không chọn Continuous tại đây.",
+      "sourceReference": "W8, Bài thi thử 2, Project 6, Câu 4",
+      "checks": [
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:p[contains(.,'The bigger the root ball, the better.')]/preceding-sibling::w:p[1]//w:br[@w:type='column'] | //w:p[contains(.,'The bigger the root ball, the better.')]//w:br[@w:type='column'])",
+          "message": "Chưa có Column Break ngay trước mục cuối trong Trunk."
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Thêm tiêu đề văn bản thay thế Office Hours vào bảng trong tài liệu.",
+      "text": "Thêm tiêu đề văn bản thay thế Office Hours vào bảng trong tài liệu.",
+      "hint": "Alt Text Title của bảng: Table Properties → Alt Text → Title: Office Hours. Đây là Title, không phải Description; W3 3.",
+      "sourceReference": "W8, Bài thi thử 2, Project 6, Câu 5",
+      "checks": [
+        {
+          "type": "word.table_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.table"
+          },
+          "title": "Office Hours"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    }
+  ]
+}

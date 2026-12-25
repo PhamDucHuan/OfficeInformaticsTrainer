@@ -1,0 +1,134 @@
+[mos-2019-word-mock-1-01 Q1] Trên trang cuối cùng dưới tiêu đề Weekly Rental, chuyển đổi bảng thành văn bản. Tách dữ liệu bằng tabs.
+[mos-2019-word-mock-1-01 Q2] Trong câu thứ hai ở trang đầu tiên, hãy liên kết văn bản log cabin với trang web này: https://en.wikipedia.org/wiki/Log_cabin
+[mos-2019-word-mock-1-01 Q3] Chèn Continuous Section Break vào trang thứ hai ngay trước tiêu đề Affordable Pricing.
+[mos-2019-word-mock-1-01 Q4] Trong danh sách đầu tiên, hãy thay thế các dấu đầu dòng cho văn bản Living area . . . dryer bằng tệp Trees.png nằm trong thư mục GMetrixTemplates.
+[mos-2019-word-mock-1-01 Q5] Áp dụng kiểu Simple Frame, Black cho sơ đồ mặt bằng ở trang đầu tiên.
+[mos-2019-word-mock-1-02 Q1] Đặt đoạn văn cuối cùng bắt đầu bằng Note: vào hộp văn bản ở cuối trang.
+[mos-2019-word-mock-1-02 Q2] Chỉnh sửa toàn bộ tài liệu sao cho lề trên và dưới là 1.0" (2.54 cm) và lề trái và phải là 1.5" (3.81 cm).
+[mos-2019-word-mock-1-02 Q3] Áp dụng kiểu Lines (Simple) được thiết lập cho tài liệu.
+[mos-2019-word-mock-1-02 Q4] Áp dụng đường viền Box xung quanh toàn bộ tài liệu là đường liền, 1 1/2 pt wide (rộng), Light Blue color (màu). Chấp nhận tất cả các mặc định khác.
+[mos-2019-word-mock-1-02 Q5] Chèn tệp Apps.jpg, từ thư mục GmetrixTemplates, giữa tiêu đề và đoạn văn đầu tiên. Áp dụng chế độ ngắt dòng văn bản Tight.
+[mos-2019-word-mock-1-03 Q1] Ở trang đầu tiên, sắp xếp bảng theo thứ tự bảng chữ cái theo Flavor vị từ A đến Z.
+[mos-2019-word-mock-1-03 Q2] Ở trang thứ hai, bên dưới tiêu đề Key Clients, hãy chuyển đổi văn bản The Party People . . . I Scream, U Scream thành danh sách có dấu đầu dòng mặc định.
+[mos-2019-word-mock-1-03 Q3] Ở trang đầu tiên, ngay trước câu trích dẫn “We love the unique . . . Salt Lake City, hãy chèn hộp văn bản Austin Quote. Di chuyển câu trích dẫn vào hộp văn bản.
+[mos-2019-word-mock-1-03 Q4] Áp dụng Paint Brush Artistic Effect (Hiệu ứng nghệ thuật) cho hình ảnh Ice Cream.
+[mos-2019-word-mock-1-03 Q5] Áp dụng 3-D Rotation, Parallel, Off Axis 1: Right Picture Effect cho hình ảnh Ice Cream.
+[mos-2019-word-mock-1-04 Q1] Ở trang cuối, hãy đánh dấu tiêu đề WORLD-CLASS SKI RESORTS. Đặt tên cho dấu trang là Resorts.
+[mos-2019-word-mock-1-04 Q2] Ngay bên dưới tiêu đề TABLE OF CONTENTS,hãy chèn một mục lục tùy chỉnh được hiển thị theo định dạng Formal chỉ hiển thị các kiểu sau ở các cấp độ liên quan: Caption: 4 Heading 1: 2 Heading 2: 3 Title: 1
+[mos-2019-word-mock-1-04 Q3] Ở cuối trang cuối cùng, tạo một bảng từ văn bản Resort Name đến cuối tài liệu. Tạo bảng có 5 cột với Fixed Column Width tự động, được phân tách bởi Tabs. Áp dụng kiểu bảng Grid Table 5 Dark - Accent 1.
+[mos-2019-word-mock-1-04 Q4] Trong thanh bên ở trang 3, hãy đổi các dấu đầu dòng của danh sách SKI RESORTS hành hình vuông đậm để khớp với các danh sách khác.
+[mos-2019-word-mock-1-04 Q5] Giải quyết (Resolve) bình luận ở trang cuối.
+[mos-2019-word-mock-1-05 Q1] Định dạng tài liệu thành hai cột bắt đầu bằng tiêu đề 1.1 SEEK TRUTH AND REPORT IT cho đến khi kết thúc tài liệu. Chấp nhận tất cả các mặc định.
+[mos-2019-word-mock-1-05 Q2] Change the endnote number format to 1,2,3 … At the end of the subtitle Improving and protecting journalism since 1909, insert an endnote that reads http://www.spj.org/index.asp. Thay đổi định dạng số chú thích cuối trang thành 1,2,3 … Ở cuối phụ đề Improving and protecting journalism since 1909, chèn chú thích cuối trang có nội dung http://www.spj.org/index.asp.
+[mos-2019-word-mock-1-05 Q3] Ở trang thứ hai, thay đổi đồ họa bằng cách áp dụng màu sắc Colorful Range - Accent Colors 5 to 6.
+[mos-2019-word-mock-1-05 Q4] Thêm hình dạng thứ tư vào sơ đồ nằm ở cuối tài liệu và thêm văn bản Be Accountable and Transparent vào hình dạng mới.
+[mos-2019-word-mock-1-05 Q5] Di chuyển SmartArt từ trang thứ hai đến trang đầu tiên. Đặt nó giữa tiêu đề và 1 Code of Ethics.
+[mos-2019-word-mock-1-06 Q1] Hiển thị paragraph marks trên tài liệu.
+[mos-2019-word-mock-1-06 Q2] Sử dụng Document Inspector để xóa tất cả Headers, Footers, và Watermarks khỏi tờ rơi. Giữ nguyên tất cả các thuộc tính ẩn khác.
+[mos-2019-word-mock-1-06 Q3] Trả lời bình luận bằng cách nhập Green.
+[mos-2019-word-mock-1-06 Q4] Ở trang đầu tiên, áp dụng kiểu Heading 2 cho tiêu đề Preventing Fleas and Ticks.
+[mos-2019-word-mock-1-06 Q5] Thay đổi kích thước bảng để tự động vừa với nội dung của bảng.
+[mos-2019-word-mock-1-07 Q1] Thay đổi thuộc tính Status của tài liệu thành Draft.
+[mos-2019-word-mock-1-07 Q2] Đặt biểu tượng nhãn hiệu đã đăng ký (®) sau tiêu đề Registered.
+[mos-2019-word-mock-1-07 Q3] Áp dụng hiệu ứng Small Caps cho ba tiêu đề đoạn văn (Trademark, Registered, và Copyright).
+[mos-2019-word-mock-1-07 Q4] Bật theo dõi thay đổi trên tài liệu này và khóa nó bằng mật khẩu Legal.
+[mos-2019-word-mock-1-07 Q5] Ở cuối trang, thêm bình luận vào Fair Use Law ở cuối câu cuối cùng có nội dung như sau Should we explain Fair Use Law?
+[mos-2019-word-mock-2-01 Q1] Thêm số trang vào cuối tất cả các trang theo định dạng Accent Bar 4.
+[mos-2019-word-mock-2-01 Q2] Thêm thẻ Course vào tài liệu.
+[mos-2019-word-mock-2-01 Q3] Hiển thị các dấu phân đoạn (paragraph marks) trên tài liệu.
+[mos-2019-word-mock-2-01 Q4] Xóa đồng thời tất cả các bình luận.
+[mos-2019-word-mock-2-01 Q5] Thêm một bảng có 6 hàng và 2 cột ở trang cuối giữa các tiêu đề GRADING và COURSE LENGTH.
+[mos-2019-word-mock-2-02 Q1] Bật tính năng theo dõi sửa đổi tài liệu (track change).
+[mos-2019-word-mock-2-02 Q2] Xóa bảng trong khi vẫn giữ lại dữ liệu. Giữ nguyên định dạng phông chữ và phân tách dữ liệu bằng dấu phân đoạn.
+[mos-2019-word-mock-2-02 Q3] Đổi danh sách được đánh số bên dưới tiêu đề What is Regular Maintenance? thành số từ 1 đến 5.
+[mos-2019-word-mock-2-02 Q4] Thêm hình Heart với blue shape fill (có phần tô màu xanh) bên dưới dòng văn bản cuối cùng trong tài liệu.
+[mos-2019-word-mock-2-02 Q5] Di chuyển hình ảnh ở đầu tài liệu sao cho cạnh trái của hình ảnh được căn chỉnh theo lề trái và phần trên của hình ảnh được căn chỉnh theo câu đầu tiên bắt đầu bằng Does your computer...
+[mos-2019-word-mock-2-03 Q1] Trong ô màu xám ở đầu trang thứ hai, chèn 3D Model Visor.glb nằm trong thư mục GMetrixTemplates. Đặt ở Middle Center with Square Text Wrapping.
+[mos-2019-word-mock-2-03 Q2] Thêm nhãn Trademark (™) ngay sau tiêu đề Game Over.
+[mos-2019-word-mock-2-03 Q3] Trên trang thứ hai, hợp nhất tất cả các ô trong bảng More of Our Most Popular Games! vào trong 1 ô.
+[mos-2019-word-mock-2-03 Q4] Trên trang thứ hai, hãy chuyển đổi văn bản bên dưới More of Our Most Popular Games! vào một danh sách được đánh số. Tiếp tục đánh số thứ tự từ danh sách ở trang đầu tiên.
+[mos-2019-word-mock-2-03 Q5] Xóa nền khỏi hình minh họa các nhân vật trong trò chơi nằm ở góc dưới bên phải của trang đầu tiên.
+[mos-2019-word-mock-2-04 Q1] Trên trang cuối cùng, chèn một Bibliography bên dưới tiêu đề Bibliography.
+[mos-2019-word-mock-2-04 Q2] Sử dụng tính năng Go To để điều hướng đến dấu trang của sites và xóa cả tiêu đề và đoạn văn bắt đầu từ Where to find…
+[mos-2019-word-mock-2-04 Q3] Thêm chân trang Blank có văn bản Ancient Cultures. Không hiển thị footer trên trang bìa.
+[mos-2019-word-mock-2-04 Q4] Chèn trích dẫn cho David Greywolfe ở trang 3, ở cuối đoạn thứ hai ngay sau …created rock art.
+[mos-2019-word-mock-2-04 Q5] Thêm mục lục Automatic Table 2 vào trang đánh số 1, thay thế dòng chữ <Insert Table of Contents Here>.
+[mos-2019-word-mock-2-05 Q1] Sao chép định dạng của Vol 5 Issue 1 nằm ở góc trên bên phải của trang đầu tiên và áp dụng cho ngày ở góc đối diện.
+[mos-2019-word-mock-2-05 Q2] Kiểm tra tài liệu để biết các vấn đề về khả năng truy cập. Đối với ảnh đầu tiên thiếu văn bản thay thế, hãy thêm văn bản New Logo.
+[mos-2019-word-mock-2-05 Q3] Thay đổi độ rộng của cột trong bảng Month thành 1.0" (2.54 cm).
+[mos-2019-word-mock-2-05 Q4] Chèn hình minh họa Hiker.png, nằm trong thư mục GMetrixTemplates, phía trên tiêu đề Don't Forget Your Permit. Tạo bao quanh văn bản Top and Bottom, và đặt kích thước hình minh họa cao 1.5" (3.81 cm).
+[mos-2019-word-mock-2-05 Q5] Ở cuối trang cuối cùng phía trên câu For more information..., thêm SmartArt Basic Process với kích thước rộng 6" (15.24 cm) và cao 0.5" (1.27 cm). Thay đổi màu thành Colored Fill - Accent 5.
+[mos-2019-word-mock-2-06 Q1] Bên dưới tiêu đề Landscaping Made Easy, chèn một đoạn cắt (chụp) màn hình của ảnh hiển thị trên tài liệu Project.
+[mos-2019-word-mock-2-06 Q2] Chuyển đổi chú thích cuối trang (footnote) liên quan đến tiêu đề Designing Your Yard thành chú thích cuối (endnote).
+[mos-2019-word-mock-2-06 Q3] Bên dưới tiêu đề Choosing a Tree, bắt đầu bằng tiêu đề General Appearance... và kết thúc bằng văn bản ...height of the tree., định dạng tất cả danh sách thành 2 cột có chiều rộng 3.1" (7.874 cm) và đường thẳng tách các cột. Chấp nhận tất cả các giá trị mặc định khác.
+[mos-2019-word-mock-2-06 Q4] Chèn Column Break ngay trước mục dấu đầu dòng cuối cùng trong danh sách Trunk: The bigger the root ball, the better.
+[mos-2019-word-mock-2-06 Q5] Thêm tiêu đề văn bản thay thế Office Hours vào bảng trong tài liệu.
+[mos-2019-word-mock-2-07 Q1] Ba lần chỉnh sửa đã được thực hiện đối với tài liệu này. Mở ngăn Review. Chấp nhận việc chèn Hey, Teachers! và thay thế Camp bằng Workshop, nhưng từ chối thay thế Saturday bằng Friday.
+[mos-2019-word-mock-2-07 Q2] Đặt khoảng cách dòng của danh sách thành 1.0.
+[mos-2019-word-mock-2-07 Q3] Tăng cấp độ danh sách của danh sách lên Level 2.
+[mos-2019-word-mock-2-07 Q4] Thêm hiệu ứng hình dạng Bevel, Relaxed Inset vào ba hình dạng của đồ họa SmartArt.
+[mos-2019-word-mock-2-07 Q5] Lưu tài liệu vào thư mục GMetrixTemplates ở định dạng file .pdf với tên MSWorkshop. Không mở pdf.
+[mos-2019-word-practice-01 Q1] Áp dụng bộ kiểu dáng Lines (Stylish) cho toàn bộ tài liệu.
+[mos-2019-word-practice-01 Q2] Trong phần Rosa, chuyển 5 đoạn văn bắt đầu bằng Banksianae thành danh sách Bullets và căn dấu đầu dòng theo lề trái.
+[mos-2019-word-practice-01 Q3] Trong phần Contact Us, chèn Footnote bên phải tiêu đề với nội dung "includes Address".
+[mos-2019-word-practice-01 Q4] Hiển thị Header kiểu Integral trên tất cả các trang ngoại trừ trang 1.
+[mos-2019-word-practice-01 Q5] Trong phần About Us, chèn biểu tượng tia chớp trước cụm With the vision of sharing our knowledge..., sử dụng font Webdings, mã ký tự 126.
+[mos-2019-word-practice-01 Q6] Trong phần Rosa, áp dụng hiệu ứng nghệ thuật Pencil Sketch cho hình ảnh hoa.
+[mos-2019-word-practice-01 Q7] Ở cuối trang đầu tiên, gộp các ô trong dòng đầu tiên của bảng.
+[mos-2019-word-practice-01 Q8] Trong phần Contact Us, đặt chế độ Wrap Text của hình ảnh thành Square.
+[mos-2019-word-practice-02 Q1] Tìm từ automatic và xóa khỏi tài liệu.
+[mos-2019-word-practice-02 Q2] Thay thế toàn bộ Informatics Technology bằng Basic Informatics.
+[mos-2019-word-practice-02 Q3] Trong phần Lecturers, chuyển văn bản được phân cách bằng Tab thành bảng 2 cột.
+[mos-2019-word-practice-02 Q4] Sau tiêu đề tài liệu, chèn Table of Contents – Automatic Table 1.
+[mos-2019-word-practice-02 Q5] Trong phần Contact Us, thêm nội dung Anytime Account Access. vào Text Box màu xanh đậm.
+[mos-2019-word-practice-02 Q6] Xóa Comment gắn với từ proud.
+[mos-2019-word-practice-02 Q7] Trong phần Overview, đặt Line Spacing của 2 đoạn văn thành Exactly 14 pt.
+[mos-2019-word-practice-02 Q8] Áp dụng Style Intense Emphasis cho đoạn văn ngay sau tiêu đề Lecturers.
+[mos-2019-word-practice-03 Q1] Kiểm tra tài liệu về các vấn đề Accessibility và sửa lỗi liên quan đến bảng bằng hành động được đề xuất đầu tiên.
+[mos-2019-word-practice-03 Q2] Chỉ thay đổi Orientation của trang 3 thành Landscape.
+[mos-2019-word-practice-03 Q3] Trong phần Introduce, đặt độ rộng mỗi cột của bảng là 1.57" (3.98 cm).
+[mos-2019-word-practice-03 Q4] Trong phần Microsoft Office Specialist, chèn Placeholder Citation tên MOS ở cuối đoạn văn thứ hai.
+[mos-2019-word-practice-03 Q5] Thay đổi nội dung hiển thị của SmartArt để liệt kê các phiên bản Office từ trái sang phải.
+[mos-2019-word-practice-03 Q6] Trong phần MOS Version, đặt Alt Text cho SmartArt là Process flow.
+[mos-2019-word-practice-03 Q7] Trong File Properties, thêm tinhoccantho.vn vào Category.
+[mos-2019-word-practice-03 Q8] Sao chép định dạng của đoạn văn thứ nhất trong phần Microsoft Office Specialist sang đoạn văn thứ hai.
+[mos-2019-word-practice-04 Q1] Trong phần MOS 2019, sắp xếp bảng theo Date tăng dần, sau đó theo Score tăng dần.
+[mos-2019-word-practice-04 Q2] Trong phần IC3 Certification, chuyển mục Internet Computing Core Certification - Global Standard 5 sang List Level 3.
+[mos-2019-word-practice-04 Q3] Chèn mô hình 3D Glasses từ thư mục 3D Objects và đặt Wrap Text là In Line with Text.
+[mos-2019-word-practice-04 Q4] Áp dụng hiệu ứng nghệ thuật Pencil Sketch cho hình ảnh chứng chỉ.
+[mos-2019-word-practice-04 Q5] Chèn Continuous Section Break trước tiêu đề MOS 2019.
+[mos-2019-word-practice-04 Q6] Thiết lập để dòng đầu tiên của bảng tự động lặp lại ở đầu mỗi trang.
+[mos-2019-word-practice-04 Q7] Trong phần MOS Level, áp dụng hiệu ứng Soft Round Bevel cho SmartArt.
+[mos-2019-word-practice-04 Q8] Trong phần MOS Certification, đặt Wrap Text của hình ảnh thành Square.
+[mos-2019-word-practice-05 Q1] Đặt Line Spacing của toàn bộ tài liệu thành 1.4 lines.
+[mos-2019-word-practice-05 Q2] Trong phần Categories, tiếp tục đánh số danh sách ở đầu cột thứ hai từ 1 đến 6.
+[mos-2019-word-practice-05 Q3] Chia 4 đoạn văn trước hình ảnh thành 2 cột, khoảng cách cột 0.4".
+[mos-2019-word-practice-05 Q4] Thiết lập Paragraph để tiêu đề Founder Information và đoạn văn tiếp theo luôn nằm cùng một trang.
+[mos-2019-word-practice-05 Q5] Chèn Placeholder Citation tên Signature1 sau cụm Signature by:.
+[mos-2019-word-practice-05 Q6] Resolve Comment trong phần Founder Information.
+[mos-2019-word-practice-05 Q7] Ở cuối trang 2, chèn Shape Horizontal Scroll, nhập Congratulation!, đặt Wrap Text là Square.
+[mos-2019-word-practice-05 Q8] Kiểm tra tài liệu và xóa toàn bộ Header, Footer và Watermark.
+[mos-2019-word-practice-06 Q1] Áp dụng Pencil Sketch cho logo ở góc trên bên phải.
+[mos-2019-word-practice-06 Q2] Thêm Page Border 3 pt Red, Accent 1 Box cho toàn bộ tài liệu.
+[mos-2019-word-practice-06 Q3] Chỉnh Bullets bằng font Segoe UI Emoji, mã ký tự 25B8 – RIGHT-POINTING BLACK TRIANGLE.
+[mos-2019-word-practice-06 Q4] Thêm bikes vào Category trong File Properties.
+[mos-2019-word-practice-06 Q5] Thay thế toàn bộ community bằng connectivity.
+[mos-2019-word-practice-06 Q6] Thêm Hyperlink vào logo, liên kết đến trang Facebook được yêu cầu trong tài liệu.
+[mos-2019-word-practice-06 Q7] Xóa toàn bộ Formatting khỏi cụm từ awarded to.
+[mos-2019-word-practice-06 Q8] Lưu một bản sao thành Word 2019 Template tên Cert, không hỗ trợ Macro.
+[mos-2019-word-practice-07 Q1] Đưa tài liệu ra khỏi Compatibility Mode.
+[mos-2019-word-practice-07 Q2] Trong Header, áp dụng Text Effect Fill: Blue, Accent 1; Shadow.
+[mos-2019-word-practice-07 Q3] Trong phần Author, đặt Wrap Text của hình ảnh thành Square.
+[mos-2019-word-practice-07 Q4] Tạo Bookmark tên Ico ở đầu đoạn bắt đầu bằng Internal use refers to items for use in a project.
+[mos-2019-word-practice-07 Q5] Cập nhật Table of Contents để chỉ hiển thị Level 1 headings.
+[mos-2019-word-practice-07 Q6] Thay thế toàn bộ TinHocCanTho bằng THSV.
+[mos-2019-word-practice-07 Q7] Chuyển toàn bộ Footnotes thành Endnotes.
+[mos-2019-word-practice-07 Q8] Lưu bản sao thành Word 2019 Template tên Notes, không hỗ trợ Macro.
+[mos-2019-word-practice-08 Q1] Sau từ sources trong đoạn đầu tiên dưới Overview, chèn Footnote Free resources.
+[mos-2019-word-practice-08 Q2] Đặt lề: Top/Bottom: 0.75" Left/Right: 0.5"
+[mos-2019-word-practice-08 Q3] Kiểm tra Accessibility và sửa các lỗi bằng hành động đề xuất đầu tiên.
+[mos-2019-word-practice-08 Q4] Xóa toàn bộ Formatting của đoạn bắt đầu bằng MOS is the only justification.
+[mos-2019-word-practice-08 Q5] Trong bảng đầu tiên, đặt Cell Spacing thành 0.02".
+[mos-2019-word-practice-08 Q6] Resolve Comment trong phần MOS Version.
+[mos-2019-word-practice-08 Q7] Trên trang 1, đổi màu Border của hình ảnh thành Blue, Accent 1, Darker 25%.
+[mos-2019-word-practice-08 Q8] Accept toàn bộ Insertions/Deletions và Reject toàn bộ Layout Changes.

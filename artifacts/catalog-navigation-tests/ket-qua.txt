@@ -1,0 +1,30 @@
+SỬA BỘ LỌC, ĐÁNH SỐ BÀI VÀ KẾT QUẢ TRONG CỬA SỔ CHÍNH
+
+1. MOS Office 2019 dùng ba nút Ôn luyện / Bài thi thử 1 / Bài thi thử 2.
+   Mỗi lần bấm thay ngay danh sách project, nút đang chọn, tiêu đề và số bài.
+   Kiểm tra trực tiếp ID project khi đổi nhóm ở Word, Excel và PowerPoint.
+   Ôn luyện có 8 bài/môn, mỗi bài thi thử có 7 project/môn.
+   Ẩn phần thiết lập chế độ cũ dưới danh sách giáo trình để tránh nhầm với bộ lọc.
+
+2. Đánh số hiển thị: Bài ôn 1–8; Bài thi thử 1/2 – Project 1–7.
+   Giữ tên nội dung như Flower, Website và số tham chiếu giáo trình.
+   Cửa sổ đề và tên truy cập của thẻ dùng cùng cách đánh số.
+   Mở bài thi thử sẽ giữ hướng dẫn ẩn cho đến khi người học kết thúc.
+
+3. Kết quả đã làm hiển thị HistoryView trong vùng nội dung của MainForm.
+   Sau khi nộp bài có chấm điểm, TaskBarForm gửi dữ liệu về MainForm và đóng thanh đề;
+   ResultView hiển thị trong cửa sổ chính, không tạo ResultForm mới.
+   Có nút quay lại; giữ phiên bản, môn, nhóm đề và họ tên học viên.
+   Trên cửa sổ nhỏ, lịch sử ưu tiên điểm/kết quả và bảng điểm cuộn được toàn trang.
+
+Kiểm thử:
+- Bộ lọc, đánh số, số lượng cửa sổ, lịch sử/kết quả nội tuyến và điều hướng: 99/99 đạt.
+- Nội dung giáo trình 402 câu, tài nguyên và giao diện project 2019: 86/86 đạt.
+- Phân nhóm CNTT/MOS, phiên bản Office và tương thích đề cũ: 83/83 đạt.
+- Hồi quy giao diện, kết quả, lịch sử và thanh làm bài: 59/59 đạt.
+Tổng 327/327 đạt. Build cuối: 0 cảnh báo, 0 lỗi.
+Các kiểm thử chỉ đọc lịch sử thật; dữ liệu thử được lưu trong artifacts.
+Không ghi điểm giả vào lịch sử của học viên.
+
+results.json lưu chi tiết kiểm tra mới. Các ảnh *-inline-*.png là ảnh dựng các
+trang kết quả/lịch sử trong cửa sổ chính; filter-mock-*.png thể hiện nhóm thi thử.

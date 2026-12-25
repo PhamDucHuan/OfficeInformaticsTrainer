@@ -1,0 +1,52 @@
+{
+  "id": "mos-2019-powerpoint-mock-2-03",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "powerpoint",
+  "category": "mock-2",
+  "projectNumber": 3,
+  "studyOnly": true,
+  "title": "Project 3",
+  "description": "PowerPoint 2019. Bài thi thử 2. 5 câu theo Giao_trinh_MOS_2019.docx, mục P7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "P7, Bài thi thử 2, Project 3",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Đổi tên Untitled Section thành Intro.",
+      "text": "Đổi tên Untitled Section thành Intro.",
+      "hint": "Nhấp phải thanh Untitled Section trong ngăn thumbnail → Rename Section → nhập Intro → Rename.",
+      "sourceReference": "P7, Bài thi thử 2, Project 3, Câu 1",
+      "checks": []
+    },
+    {
+      "title": "Áp dụng kiểu Bevel Rectangle cho hình ảnh trên Backpacking Trips slide.",
+      "text": "Áp dụng kiểu Bevel Rectangle cho hình ảnh trên Backpacking Trips slide.",
+      "hint": "Chọn ảnh trên Backpacking Trips → Picture Format → Picture Styles → mở gallery → chọn Bevel Rectangle theo tooltip.",
+      "sourceReference": "P7, Bài thi thử 2, Project 3, Câu 2",
+      "checks": []
+    },
+    {
+      "title": "Đặt lại vị trí hình ảnh ở giữa trong Our Rock Crawling adventures...slide đ…",
+      "text": "Đặt lại vị trí hình ảnh ở giữa trong Our Rock Crawling adventures...slide đến Align Middle và đặt nó ở phía trước hai hình ảnh còn lại.",
+      "hint": "Chọn ảnh giữa trên Our Rock Crawling adventures... → Picture Format → Align → Align to Slide → Align Middle. Sau đó Bring to Front để ảnh nằm trước hai ảnh còn lại; giữ vị trí ngang khi căn giữa theo chiều dọc.",
+      "sourceReference": "P7, Bài thi thử 2, Project 3, Câu 3",
+      "checks": []
+    },
+    {
+      "title": "Chèn slide Summary Zoom giữa slide 1 và 2. Bao gồm tất cả các slide ngoại t…",
+      "text": "Chèn slide Summary Zoom giữa slide 1 và 2. Bao gồm tất cả các slide ngoại trừ slide tiêu đề. Chấp nhận tất cả các thiết lập mặc định khác.",
+      "hint": "Chọn slide 1 → Insert → Zoom → Summary Zoom. Chọn tất cả slide trừ slide tiêu đề → Insert. Kiểm tra slide Summary Zoom mới nằm giữa slide 1 và 2; giữ mặc định khác.",
+      "sourceReference": "P7, Bài thi thử 2, Project 3, Câu 4",
+      "checks": []
+    },
+    {
+      "title": "Tạo PDF bằng cách sử dụng tính năng trong PowerPoint. Đặt tên cho tài liệu …",
+      "text": "Tạo PDF bằng cách sử dụng tính năng trong PowerPoint. Đặt tên cho tài liệu là Backcountry.pdf và lưu vào thư mục GMetrixTemplates. Không mở tập tin sau khi xuất bản.",
+      "hint": "File → Export → Create PDF/XPS → tên Backcountry.pdf, thư mục GMetrixTemplates. Bỏ Open file after publishing → Publish. Không dùng Save As để ghi đè presentation.",
+      "sourceReference": "P7, Bài thi thử 2, Project 3, Câu 5",
+      "checks": []
+    }
+  ]
+}

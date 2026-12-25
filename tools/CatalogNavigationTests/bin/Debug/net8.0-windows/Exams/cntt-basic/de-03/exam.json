@@ -1,0 +1,91 @@
+{
+  "id": "cntt-basic-de-03",
+  "program": "cntt-basic",
+  "app": "combined",
+  "title": "Đề 3 – Buoi 10_ Luyện Đề 03",
+  "description": "Bộ đề CNTT cơ bản kết hợp Windows, Word, Excel, PowerPoint. Nội dung và hình mẫu giữ theo PDF nguồn; tự luyện, chưa chấm tự động.",
+  "studyOnly": true,
+  "timeMinutes": 90,
+  "sourceReference": "Luyen_De03.pdf",
+  "resourcesFolder": "Resources",
+  "sections": [
+    {
+      "app": "windows",
+      "description": "Phần Windows theo đề gốc.",
+      "resourcesFolder": "Resources",
+      "sourceReference": "Luyen_De03.pdf",
+      "template": "",
+      "tasks": [
+        {
+          "title": "Nội dung và yêu cầu phần Windows",
+          "text": "I. Phần Windows (1.5 điểm)\nTạo thư mục Thi_Windows trong ổ đĩa và thư mục được qui định tại phòng thi; thực hiện các yêu\ncầu sau:\nCâu 1: Mở ứng dụng Notepad.exe. Nhập vào và lưu lại tập tin với tên Thi_Windows.TXT trong\nthư mục Thi_Windows nội dung như sau:\nTên mặt hàng: Mì gấu đỏ; Số lượng: 90 gói Tiền Vốn: 200 000; Đơn giá 1 gói:? Chuyên chở: 30\n000; Giá bán: 3000; Lãi: ?\nCâu 2: Dùng chức năng cắt hình trong Windows (Snipping Tool), tạo file hình giống Hình 1 (chụp\ncửa sổ File Explorer hiển thị nội dung file txt ở chế độ Preview pane). Lưu file hình với tên Hinh-\nDE2.PNG trong thư mục Thi_Windows .\n\n\n\n\n\n                                   Nội dung của tập tin Thi_Windows.TXT ở\n                                       chế đố preview panel trong tab View của\n                                                                       file Explorer\nCâu 3: Đặt thuộc tính chỉ đọc (Read - only) cho các tập tin trong thư mục Thi_Windows.\nCâu 4: Nén thư mục Thi_Windows thành tập tin có tên WIN.rar và Upload tập tin WIN.rar lên hệ\nthống theo qui định nộp bài .",
+          "hint": "",
+          "checks": [],
+          "images": [
+            "Images/windows-01.png",
+            "Images/windows-02.png"
+          ],
+          "sourceReference": "Luyen_De03.pdf, trang 1, 2"
+        }
+      ]
+    },
+    {
+      "app": "word",
+      "description": "Phần Word theo đề gốc.",
+      "resourcesFolder": "Resources",
+      "sourceReference": "Luyen_De03.pdf",
+      "template": "Resources/Mẫu/Luyen_De03.docx",
+      "tasks": [
+        {
+          "title": "Nội dung và yêu cầu phần Word",
+          "text": "II. Phần Microsoft Word (3 điểm)\nKhởi động Word 2013. Nhập vào văn bản sau và lưu văn bản với tên WORD2.docx (Hình được lấy\ntrong file Excel DE2.xlsx).\n\n\n\n\n\nTTO - Giá các bộ sách giáo khoa lớp 1 mới của Nhà xuất bản Giáo dục Việt\nNam triển khai cho năm học 2020-2021 có mức từ 179.000 đồng đến\n194.000 đồng/bộ.Mỗi bộ gồm 9-10 cuốn.\n\n    ộ sách giáo khoa lớp 1 hiện hành gồm      gồm 2 tập) sử dụng cho 8 môn học bắt buộc\n                                                        (tiếng Việt, toán, đạo đức, tự nhiên và xã hội,                 : tiếng Việt (hai tập), toán, tự nhiênB\n                                   âm nhạc,\nvà xã hội, tập viết (hai  tập). Nhưng theo\n                                         mĩ   thuật,    Việc biên soạn sách giáo khoa\nchương trình giáo dục phổ thông 2018, bộ       hoạt động     lần này thực hiện hoàn toàn\n                                                                 trải          bằng  nguồn  vốn  doanh\nsách giáo khoa lớp 1 bao gồm 9 hoặc 10 cuốn      nghiệm,                                                          nghiệp và vay ngân hàng\n                                                  giáo  dục\n(sách giáo khoa toán, tiếng Việt                                                     thể  chất).\n                                             nhiều hơn bộ sách giáo khoa hiện hành từ 3\n                                          đến 4 cuốn.\n\n\n 1. Bộ sách giáo khoa Kết nối tri thức với cuộc sống, gồm 10cuốn……………………179.000 ₫\n 2. Bộ sách giáo khoa Chân trời sáng tạo, gồm 9 cuốn………………………………...186.000 ₫\n 3. Bộ sách giáo khoa Cùng học để phát triển năng lực, gồm 10 cuốn………………..194.000 ₫\n 4. Bộ sách giáo khoa Vì sự bình đẳng và dân chủ trong giáo dục, gồm 9 cuốn……...189.000 ₫",
+          "hint": "",
+          "checks": [],
+          "images": [
+            "Images/word-01.png"
+          ],
+          "sourceReference": "Luyen_De03.pdf, trang 2"
+        }
+      ]
+    },
+    {
+      "app": "excel",
+      "description": "Phần Excel theo đề gốc.",
+      "resourcesFolder": "Resources",
+      "sourceReference": "Luyen_De03.pdf",
+      "template": "Resources/Mẫu/Bảng tính không có tiêu đề.xlsx",
+      "tasks": [
+        {
+          "title": "Nội dung và yêu cầu phần Excel",
+          "text": "III. Phần Microsoft Excel (4 điểm)\nMở tập tin DE2.xlsx. Thực hiện các câu hỏi sau và ghi vào đĩa với tên cũ.\n  Câu 1: Điền dữ liệu cho cột Tên Hàng dựa vào 3 ký tự cuối cùng của Mã hàng và tìm kiếm\n    trong Bảng đơn giá .\n  Câu 2: Điền dữ liệu cho cột Đơn giá dựa vào 3 ký tự cuối cùng của Mã hàng và tìm kiếm trong\n   Bảng đơn giá.\n      o  Trong đó: Nếu kí tự đầu tiên của Mã hàng là \"L\" thì lấy Đơn giá thương lái, ngược lại\n           lấy Đơn giá tại chợ .\n  Câu 3: Dùng biểu thức điền cột Số lượng (giá trị là số) là các kí tự số ở giữa trong cột Mã hàng.\n  Câu 4: Tính cột Thành tiền: Thành tiền = Số lượng * Đơn giá * (1 - Giảm giá)\n      o  Trong đó: Nếu mặt hàng là bán (kí tự đầu tiên của Mã hàng là \"C\"), có Số lượng >= 100\n          và Ngày mua bán là ngày 15/10/2020 thì Giảm giá = 10%, ngược lại thì Giảm giá = 0 .\n  Câu 5: Trong Bảng thống kê, hãy thống kê Tổng Số lượng theo 3 kí tự cuối cùng của Mã hàng\n   có kí tự đầu tiên là \"C\".\n\n  Câu 6: Từ dữ liệu Bảng thống kê, vẽ biểu đồ (như hình) để biểu diễn Tổng Số lượng theo 3 kí\n    tự cuối cùng của Mã hàng có kí tự đầu tiên là \"C\". Trang trí đồ thị giống như hình bên .",
+          "hint": "",
+          "checks": [],
+          "images": [
+            "Images/excel-01.png",
+            "Images/excel-02.png"
+          ],
+          "sourceReference": "Luyen_De03.pdf, trang 2, 3"
+        }
+      ]
+    },
+    {
+      "app": "powerpoint",
+      "description": "Phần PowerPoint theo đề gốc.",
+      "resourcesFolder": "Resources",
+      "sourceReference": "Luyen_De03.pdf",
+      "template": "Resources/Mẫu/Luyen_De03.pptx",
+      "tasks": [
+        {
+          "title": "Nội dung và yêu cầu phần PowerPoint",
+          "text": "IV. Phần Microsoft Powerpoint (1.5 điểm)\nKhởi động Microsoft Powerpoint 2013. Tạo mới một tập tin trình chiếu, lưu vào đĩa với tên\nPP2.pptx với các qui định sau: (Hình được lấy trong file Excel DE2.xlsx)\n    1.  Slide Master: định dạng Font chữ cho các thành phần đều là Time New Roman, chữ màu\n      xanh (Blue) cho 2 kiểu Slide: Title Slide và Title and Content .\n    2. Tạo 2 Slide có nội dung và trang trí giống như hình bên dưới:\n         o  Slide 1: Tiêu đề \"Cách Phát Âm ED Trong Tiếng Anh\".\n         o  Slide 2: Tiêu đề \"Phát âm /ed/\". Vẽ sơ đồ tư duy gồm hình tròn trung tâm \"CÁCH\n         PHÁT ÂM ĐUÔI ED\" và 3 nhánh:\n                    1.  Đuôi /ed/ được phát âm là /t/\n                    2.  Đuôi /ed/ được phát âm là /id/\n                    3.  Đuôi /ed/ được phát âm là /d/ .\n    3. Tạo hiệu ứng hoạt hình (Animation) tùy chọn cho các đối tượng trong các Slide.\n    4. Tạo hiệu ứng chuyển Slide (Transition) cho Slide 2 tự động xuất hiện sau Slide 1 là 7 giây.",
+          "hint": "",
+          "checks": [],
+          "images": [
+            "Images/powerpoint-01.png"
+          ],
+          "sourceReference": "Luyen_De03.pdf, trang 3"
+        }
+      ]
+    }
+  ]
+}

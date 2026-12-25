@@ -1,0 +1,30 @@
+BỐ CỤC LÀM BÀI CHUNG CHO MOS VÀ CNTT
+
+- MOS Office 365, MOS 2019, CNTT cơ bản, CNTT nâng cao đều dùng vùng thực hành
+  phía trên và thanh đề phía dưới.
+- Chọn thẻ đề không tự mở bài; Mở bài mẫu xem trong app; Làm bài mới khởi động.
+- CNTT cơ bản có Windows/Word/Excel/PowerPoint; nâng cao chỉ có ba phần Office.
+- Explorer mở thư mục làm bài phía trên, dùng lại đúng cửa sổ khi mở lại.
+- Word/Excel/PowerPoint mở bản sao riêng; chuyển phần giữ thay đổi chưa lưu.
+- Ảnh PDF nguồn vẫn có chọn trang, phóng to và cuộn; thêm Phóng to đề/Cỡ thường
+  để tăng vùng đọc, cùng Thu gọn/Hiện đề.
+- Bố cục PowerPoint của các bài MOS Office 365 dùng API cửa sổ ứng dụng,
+  không phụ thuộc thuộc tính HWND không có trong mô hình COM của PowerPoint.
+- Giữ nguyên câu hỏi, file nguồn, bộ chấm và cách phân nhóm hiện có.
+
+Kiểm thử:
+Luồng chọn đề, xem mẫu, mở bài, thanh MOS/CNTT, ảnh và phóng to: 217/217 đạt.
+Bộ đề CNTT và chuyển phần: 113/113 đạt.
+Giao diện, lịch sử/kết quả: 59/59 đạt.
+Phân nhóm/phiên bản: 83/83 đạt.
+Giáo trình MOS 2019: 86/86 đạt.
+Bộ lọc và kết quả trong cửa sổ chính: 99/99 đạt.
+CNTT cơ bản/nâng cao với Explorer và Word/Excel/PowerPoint thật: 24/24 đạt.
+MOS 2019 với Office thật: 15/15 đạt.
+MOS Office 365 có chấm điểm, bố cục Office thật: 9/9 đạt; không nộp điểm thử.
+Tổng: 705/705 đạt. Build 0 cảnh báo, 0 lỗi.
+
+Ảnh: artifacts/study-launch-tests/cntt-dock-cntt-basic.png,
+cntt-dock-cntt-advanced.png và mos-dock-*.png.
+Chi tiết: ui-results.json, cntt-office-results.json, mos-office-results.json,
+graded-office-results.json trong artifacts/study-launch-tests.

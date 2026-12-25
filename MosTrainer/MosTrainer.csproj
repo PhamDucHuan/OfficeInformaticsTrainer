@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <AssemblyName>MosTrainer</AssemblyName>
+    <RootNamespace>MosTrainer</RootNamespace>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationVisualStyles>true</ApplicationVisualStyles>
+    <ApplicationIcon>Assets\tin-hoc-can-tho.ico</ApplicationIcon>
+    <!-- Cho phép build thử trên macOS/Linux; chạy thì vẫn cần Windows + Office -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\tin-hoc-can-tho.png" />
+    <EmbeddedResource Include="Assets\tin-hoc-can-tho-symbol.png" />
+    <EmbeddedResource Include="Assets\tin-hoc-can-tho.ico" />
+    <EmbeddedResource Include="Assets\office-*.png" LogicalName="MosTrainer.Assets.%(Filename)%(Extension)" />
+    <None Include="Exams\**\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

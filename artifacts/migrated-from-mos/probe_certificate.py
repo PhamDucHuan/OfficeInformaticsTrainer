@@ -1,0 +1,2 @@
+from pathlib import Path
+r=Path('D:/UNITY/APPMOSTrainer');p=r/'tools/CertificateTests/Program.cs';s=p.read_text('utf-8').replace('Grade(doc,7,false,"Original awarded to fails");','Console.WriteLine("BEFOREXML="+Find(doc,"awarded to").WordOpenXML);Grade(doc,7,false,"Original awarded to fails");').replace('Grade(doc,7,true,"Actual Clear All Formatting passes");r.Font.Color=255;', 'Console.WriteLine("AFTERXML="+r.WordOpenXML);Grade(doc,7,true,"Actual Clear All Formatting passes");r.Font.Color=65280;');p.write_text(s,'utf-8')

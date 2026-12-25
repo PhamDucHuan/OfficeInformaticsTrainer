@@ -1,0 +1,134 @@
+[mos-2019-excel-mock-1-01 Q1] Nhập (Import) tập tin Accessories.csv có dấu phẩy phân cách nằm trong thư mục GMetrixTemplates vào trang tính mới. Thêm tập tin nhập này vào mô hình dữ liệu (data model) và chấp nhận tất cả các mặc định khác.
+[mos-2019-excel-mock-1-01 Q2] Xóa định dạng trong phạm vi ô A4:D4 trên trang tính Rental Rates.
+[mos-2019-excel-mock-1-01 Q3] Đổi tên bảng Table1 thành Rates.
+[mos-2019-excel-mock-1-01 Q4] Thay đổi hướng (orientation) của trang tính Rental Rates thành hướng landscape.
+[mos-2019-excel-mock-1-01 Q5] Kiểm tra (Inspect) sổ tính (workbook) để phát hiện các vấn đề tương thích.(compatibility). Sao chép kết quả vào trang tính (worksheet) mới.
+[mos-2019-excel-mock-1-02 Q1] Nối (Join) các ô A1:E1 của trang tính Fishing. Không thay đổi căn chỉnh (alignment) nội dung.
+[mos-2019-excel-mock-1-02 Q2] Trên trang tính Tents, liên kết nội dung ở ô B13 với ô A4 trên trang tính Fishing.
+[mos-2019-excel-mock-1-02 Q3] Trên trang tính Tents, áp dụng Conditional Formatting bằng cách sử dụng 3 Flags Icon Set cho các giá trị trong cột Inventory.
+[mos-2019-excel-mock-1-02 Q4] Trên trang tính Tents, mở rộng phạm vi dữ liệu biểu đồ để bao gồm cả Giant Truck Bed Tent tại ô B7.
+[mos-2019-excel-mock-1-02 Q5] Áp dụng Style 4 cho biểu đồ trên trang tính Tents.
+[mos-2019-excel-mock-1-03 Q1] Thay thế đồng thời tất cả các lần xuất hiện của từ Choco bằng Chocolate trong sổ tính (workbook).
+[mos-2019-excel-mock-1-03 Q2] Trên trang tính Costs, hãy lặp lại các hàng chứa company logo và column headings để chúng xuất hiện trên tất cả các trang in.
+[mos-2019-excel-mock-1-03 Q3] Áp dụng một các đồng thời định dạng Number cho các cột từ B đến E trên trang tính Costs.
+[mos-2019-excel-mock-1-03 Q4] Hiệu chỉnh biểu đồ trên trang tính Profits để các Flavors được hiển thị dưới dạng Horizontal Axis Labels và để Expense và Income là Legend Series.
+[mos-2019-excel-mock-1-03 Q5] Hiệu chỉnh biểu đồ trên trang tính Profits để Legend xuất hiện ở trên cùng (Top).
+[mos-2019-excel-mock-1-04 Q1] Tạo một phạm vi được đặt tên từ các phạm vi ô D5:D15 và D18:D26. Đặt tên cho phạm vi là Prices.
+[mos-2019-excel-mock-1-04 Q2] Trong ô H5, nhập công thức tham chiếu đến các phạm vi được đặt tên là Price_10G, Install_10G và Support_10G để hiển thị tổng giá trị của 10 Gbps Routers.
+[mos-2019-excel-mock-1-04 Q3] Xóa tất cả conditional formatting trên trang tính.
+[mos-2019-excel-mock-1-04 Q4] Trên trang tính Price List, xoay một cách đồng thời các văn bản Port Size, Band Size, Price, Install và Support trong cả hai bảng theo Angle Counterclockwise.
+[mos-2019-excel-mock-1-04 Q5] Thực hiện sắp xếp (sort) nhiều cột trên dữ liệu trong bảng Wired Equipment. Đầu tiên, sắp xếp theo thứ tự bảng chữ cái theo Wired Equipment (từ A đến Z), sau đó sắp xếp theo Port Size (từ A đến Z).
+[mos-2019-excel-mock-1-05 Q1] Cấu hình trang tính Catalog sao cho các hàng từ 1 đến 3 vẫn hiển thị khi bạn cuộn theo chiều dọc (scroll vertically).
+[mos-2019-excel-mock-1-05 Q2] Thêm Draft vào thuộc tính (properties) Status của tài liệu.
+[mos-2019-excel-mock-1-05 Q3] Cấu hình Excel để luôn in phạm vi ô A1:F17 trên trang tính Q1 Sales.
+[mos-2019-excel-mock-1-05 Q4] Trên trang tính Q1 Sales, chèn hàm vào ô B19 để tính toán toàn bộ doanh số từ cột Total.
+[mos-2019-excel-mock-1-05 Q5] Trong ô B4 trên trang tính Q1 Sales, hãy chèn một hàm nối Description và Style nằm trên trang tính Catalog. Phân tách Description và Style bằng dấu gạch nối và khoảng cách ở cả hai bên dấu gạch nối (ví dụ: Cross Country - Hardtail).
+[mos-2019-excel-mock-1-06 Q1] Trên trang tính Qtr 1, thêm một hàng vào bảng để tự động tính Total Entries.
+[mos-2019-excel-mock-1-06 Q2] Trên trang tính Qtr 1, ở hàng Maximum, chèn công thức vào cột E để trả về số lượng lớn nhất của các mục công thức trong quý.
+[mos-2019-excel-mock-1-06 Q3] Trên trang tính Qtr 1, hãy sử dụng dữ liệu chỉ có trong các cột Entries và Total để tạo biểu đồ 2D Pie. Đặt biểu đồ mới bên dưới bảng.
+[mos-2019-excel-mock-1-06 Q4] Trên trang tính Qtr 2, chuyển đổi phạm vi ô A2:E10 thành bảng có tiêu đề. Áp dụng Red, Table Style Light 14.
+[mos-2019-excel-mock-1-06 Q5] Áp dụng Layout 2 vào biểu đồ thanh (bar chart) trên trang tính Qtr 1.
+[mos-2019-excel-mock-1-07 Q1] Trên trang tính Employee Bonuses, hãy chèn tham chiếu hỗn hợp vào ô F4 để công thức tính toán chính xác tiền hoa hồng khi sao chép từ F4 đến F11. Sao chép tham chiếu xuống cột để xác minh tính toán chính xác.
+[mos-2019-excel-mock-1-07 Q2] Trên trang tính Employee Bonuses, sử dụng Autofill để sao chép công thức trong ô G4 để tính Total Compensation cho mỗi nhân viên.
+[mos-2019-excel-mock-1-07 Q3] Trên trang tính Parts, xóa hàng có chứa nhân viên bán hàng tên Allen.
+[mos-2019-excel-mock-1-07 Q4] Trên trang tính Parts, hãy đổi kiểu bảng thành White, Table Style Medium 1.
+[mos-2019-excel-mock-1-07 Q5] Trên trang tính Parts, chèn biểu đồ Line Sparkline vào ô F4 để biểu diễn xu hướng bán hàng từ Jan đến Mar.
+[mos-2019-excel-mock-2-01 Q1] Điều hướng đến phạm vi ô được đặt tên là AppHeading2 và chỉ xóa nội dung, để lại các ô trống.
+[mos-2019-excel-mock-2-01 Q2] Trên trang tính Downloads, điều chỉnh chiều cao của hàng 27 thành 78.
+[mos-2019-excel-mock-2-01 Q3] Áp dụng kiểu ô Light Blue, 40% - Accent 2 vào ô A27.
+[mos-2019-excel-mock-2-01 Q4] Tạo bảng có tiêu đề từ phạm vi ô A3:B24 bằng cách áp dụng Blue, Table Style Light 10.
+[mos-2019-excel-mock-2-01 Q5] Chèn Footer hiển thị ngày hôm nay (today's date) ở bên phải, sau đó trở về chế độ xem Normal.
+[mos-2019-excel-mock-2-02 Q1] Nhập (Import) PetFoods.txt nằm trong thư mục GMetrixTemplates dưới dạng bảng trên một trang tính mới.
+[mos-2019-excel-mock-2-02 Q2] Trên trang tính Feed Inventory, hãy xóa chức năng siêu liên kết nhưng giữ nguyên văn bản trong ô C27.
+[mos-2019-excel-mock-2-02 Q3] Xóa định dạng có điều kiện (conditional formatting) khỏi cột Inventory trên trang tính Feed Inventory.
+[mos-2019-excel-mock-2-02 Q4] Trên trang tính Organic Feed, định dạng phạm vi dữ liệu A3:F10 thành bảng có tiêu đề. Áp dụng định dạng Dark Red, Table Style Medium 7.
+[mos-2019-excel-mock-2-02 Q5] Trên trang tính Feed Inventory, áp dụng Style 11 vào biểu đồ.
+[mos-2019-excel-mock-2-03 Q1] Hiển thị trang tính Costs trong chế độ xem Page Layout. Sau đó chèn ngắt trang giữa hàng 20 Cracker Jacker và hàng 21 Raspberry Chocolate.
+[mos-2019-excel-mock-2-03 Q2] Sử dụng tính năng tích hợp sẵn (built-in) của Excel để sao chép toàn bộ định dạng của ô A2:G2 nằm trong trang tính Profits và áp dụng định dạng đó vào ô A2 trên trang tính Costs.
+[mos-2019-excel-mock-2-03 Q3] Trên trang tính Profits, nhập công thức vào ô A29 sử dụng hàm Excel để trả về chi phí trung bình của các loại bột bánh quy (cookie dough flavors) dựa trên các giá trị trong cột Cost.
+[mos-2019-excel-mock-2-03 Q4] Trên trang tính Profits, hãy bao gồm dữ liệu Total Profit trên biểu đồ Flavor Expenses, Income và Profit.
+[mos-2019-excel-mock-2-03 Q5] Lọc trang tính Profits để chỉ hiển thị các hương vị (flavors) có Cost là Above Average.
+[mos-2019-excel-mock-2-04 Q1] Thêm Open vào Quick Access Toolbar.
+[mos-2019-excel-mock-2-04 Q2] Thêm giá trị New Rates vào thuộc tính Title của tài liệu.
+[mos-2019-excel-mock-2-04 Q3] Đặt các ô A1:F10 sao cho đây là những ô duy nhất được in.
+[mos-2019-excel-mock-2-04 Q4] Lưu trang tính Rooms dưới dạng trang web có tên Rent_Prices.htm vào thư mục Gmetrix Templates.
+[mos-2019-excel-mock-2-04 Q5] Trên trang tính Rooms, hãy định cấu hình hàng tiêu đề trong bảng (row 2) sao cho các mục rộng hơn cột sẽ tự động ngắt thành nhiều dòng.
+[mos-2019-excel-mock-2-05 Q1] Trên trang tính Sold, chèn một cột mới trước cột A.
+[mos-2019-excel-mock-2-05 Q2] Tách chế độ xem của trang tính Sold sao cho chỉ các hàng từ 1 đến 6 xuất hiện ở ngăn trên cùng và các hàng còn lại xuất hiện ở ngăn dưới cùng.
+[mos-2019-excel-mock-2-05 Q3] Cấu hình trang tính Vehicles để các hàng từ 1 đến 3 vẫn hiển thị khi bạn cuộn theo chiều dọc.
+[mos-2019-excel-mock-2-05 Q4] Trên trang tính Sold, định dạng bảng sao cho mỗi hàng khác được tô bóng (shaded) tương tự như bảng trên trang tính Vehicles. Sử dụng kỹ thuật tự động cập nhật định dạng nếu bạn chèn một hàng mới.
+[mos-2019-excel-mock-2-05 Q5] Trên trang tính Vehicles, chèn một hàm vào ô B4 của cột Code để trích xuất hai chữ cái ngoài cùng bên trái của vehicle style được hiển thị trong ô D4.
+[mos-2019-excel-mock-2-06 Q1] Trên trang tính Qtr 2, trong ô F10, chèn một biểu đồ column sparkline hiển thị xu hướng bán hàng từ Apr đến Jun. Áp dụng Gold, Sparkline Style Accent 2, Darker 25% vào biểu đồ sparkline. Sao chép biểu đồ column sparkline vào các ô còn lại trong cột (F11:F14).
+[mos-2019-excel-mock-2-06 Q2] Sử dụng tính năng Move Chart, di chuyển biểu đồ hình tròn (pie chart) trên trang tính Qtr 2 sang trang tính biểu đồ riêng có tên là Qtr 2 Chart.
+[mos-2019-excel-mock-2-06 Q3] Trên trang tính Qtr 1, áp dụng định dạng số để hiển thị các số trong cột B đến E đến hai chữ số thập phân (two decimal places) với ký hiệu US Dollar ($) căn trái và các dấu thập phân được căn chỉnh.
+[mos-2019-excel-mock-2-06 Q4] Trong trang tính Qtr 1, hãy thay đổi cấu hình của biểu đồ Qtr 1 Location Revenue để hiển thị các months (tháng) trên trục x và revenue (doanh thu) trên trục y.
+[mos-2019-excel-mock-2-06 Q5] Hiển thị tất cả các công thức trên trang tính Qtr 2.
+[mos-2019-excel-mock-2-07 Q1] Trên trang tính Average Call Time, hãy sử dụng tính năng Excel để sao chép biểu đồ sparkline vào tất cả các ô trống của cột Trend.
+[mos-2019-excel-mock-2-07 Q2] Trên trang tính Employee Hours, hãy thêm một hàng vào bảng để tự động tính tổng số giờ làm việc của tất cả nhân viên.
+[mos-2019-excel-mock-2-07 Q3] Thêm một hàm vào cột Overtime trong ô H4 trên trang tính Employee Hours để hiển thị từ Yes nếu giá trị trong ô J4 cao hơn 40. Nếu không, hiển thị từ No.
+[mos-2019-excel-mock-2-07 Q4] Trong ô I4 của trang Employee Hours, hãy sử dụng hàm để sao chép tên từ ô A4 và định dạng tên sao cho tất cả các chữ cái đều viết hoa.
+[mos-2019-excel-mock-2-07 Q5] Trên trang tính Average Call Time, hãy tạo biểu đồ 3-D Clustered Column chỉ hiển thị Call Time vào Friday của mỗi Salesperson. Đặt biểu đồ mới ở bên phải bảng và đổi màu của biểu đồ thành Colorful Palette 4.
+[mos-2019-excel-practice-01 Q1] Đặt vùng in của Exam Bookings chỉ là A7:I46.
+[mos-2019-excel-practice-01 Q2] Trong Weekly Summary, lọc dữ liệu chỉ hiển thị Exam có Certiport ID = 90039921.
+[mos-2019-excel-practice-01 Q3] Trong Suppliers – Discount, dùng hàm: Quantity in Stock > 6000 → Yes Ngược lại → No
+[mos-2019-excel-practice-01 Q4] Sắp xếp nhiều cấp: Toy Category A → Z Supplier Name A → Z
+[mos-2019-excel-practice-01 Q5] Dùng hàm tạo Email Address từ First Name + @tinhoccantho.vn.
+[mos-2019-excel-practice-01 Q6] Thiết lập Table Style để tự động tô xen kẽ các dòng.
+[mos-2019-excel-practice-01 Q7] Di chuyển Chart thành Chart Sheet tên Fee Chart.
+[mos-2019-excel-practice-01 Q8] Xóa toàn bộ Conditional Formatting Rules trong Suppliers.
+[mos-2019-excel-practice-02 Q1] Import dữ liệu từ file Instructors vào worksheet bắt đầu tại A1 và dùng dòng đầu làm Header.
+[mos-2019-excel-practice-02 Q2] Đặt độ rộng cột B:G = 12.
+[mos-2019-excel-practice-02 Q3] Chèn Column Sparklines để so sánh giá trị các kỳ.
+[mos-2019-excel-practice-02 Q4] Freeze Rows 1 và 2.
+[mos-2019-excel-practice-02 Q5] Tại L10, dùng tên vùng Total1, Total2, Total3 để tính tổng.
+[mos-2019-excel-practice-02 Q6] Thêm Alt Text Yearly Revenue cho Chart.
+[mos-2019-excel-practice-02 Q7] Trong cột Price, áp dụng Conditional Formatting 3 Traffic Lights (Unrimmed).
+[mos-2019-excel-practice-02 Q8] Áp dụng Table Style White, Table Style Medium 1.
+[mos-2019-excel-practice-03 Q1] Điều hướng đến Named Range Convertible và xóa nội dung.
+[mos-2019-excel-practice-03 Q2] Định dạng F2:G11 hiển thị 2 chữ số thập phân.
+[mos-2019-excel-practice-03 Q3] Xóa Table Row chứa dữ liệu IELTS mà không ảnh hưởng nội dung ngoài bảng.
+[mos-2019-excel-practice-03 Q4] Trong Monthly Average, tính trung bình số lượng Exam từ tháng 1 đến tháng 4.
+[mos-2019-excel-practice-03 Q5] Đổi tiêu đề Primary Vertical Axis thành Account.
+[mos-2019-excel-practice-03 Q6] Căn trái nội dung ô A2.
+[mos-2019-excel-practice-03 Q7] Fill công thức từ I6 xuống cuối Table Column.
+[mos-2019-excel-practice-03 Q8] Dùng hàm tìm giá trị lớn nhất trong cột Stock Value.
+[mos-2019-excel-practice-04 Q1] Trong Chart Toys Category, hoán đổi dữ liệu trên trục.
+[mos-2019-excel-practice-04 Q2] Sao chép định dạng Title và Subtitle từ Used Car Sales sang New Car Sales.
+[mos-2019-excel-practice-04 Q3] Trong Chart Sheet Informatics Exam, xóa Legend và chỉ hiển thị Values làm Data Labels.
+[mos-2019-excel-practice-04 Q4] Chuyển Table trong New Car Sales thành Cell Range nhưng giữ nguyên Formatting.
+[mos-2019-excel-practice-04 Q5] Tạo Clustered Column Chart thể hiện Quantity theo từng tháng.
+[mos-2019-excel-practice-04 Q6] Trong cột TTC, dùng hàm lấy 2 ký tự đầu tiên của Category.
+[mos-2019-excel-practice-04 Q7] Tại B10, nối Lastname và Firstname theo dạng: Lastname, Firstname
+[mos-2019-excel-practice-04 Q8] Chèn Page Number ở giữa Footer theo dạng Page 1 of ?
+[mos-2019-excel-practice-05 Q1] Thêm Hyperlink vào QR Image đến website được yêu cầu.
+[mos-2019-excel-practice-05 Q2] Đặt tên Table trong worksheet Informatics là Informatics.
+[mos-2019-excel-practice-05 Q3] Hiển thị Data Table cho Chart Revenue over the year, không có Legend Keys.
+[mos-2019-excel-practice-05 Q4] Chuyển Table thành Range nhưng giữ Font và Cell Formatting.
+[mos-2019-excel-practice-05 Q5] Trong Total, tính: Quantity × Fee sử dụng Named Range Fee.
+[mos-2019-excel-practice-05 Q6] Thiết lập Table Style để tô xen kẽ các dòng.
+[mos-2019-excel-practice-05 Q7] Merge Across: K3:L3 K11:L11 K19:L19
+[mos-2019-excel-practice-05 Q8] Áp dụng: Heading 4 cho K3, K11, K19 Explanatory Text cho K4:L4, K12:L12, K20:L20.
+[mos-2019-excel-practice-06 Q1] Áp dụng Colorful Palette 2 cho Chart.
+[mos-2019-excel-practice-06 Q2] Dùng hàm xác định số sinh viên không có kết quả PowerPoint.
+[mos-2019-excel-practice-06 Q3] Dùng Format Painter sao chép định dạng A32 sang A35:A37.
+[mos-2019-excel-practice-06 Q4] Thêm Version 20230328 vào Title Property của Workbook.
+[mos-2019-excel-practice-06 Q5] Chuyển A1:G30 thành Table có Header và áp dụng Orange, Table Style Medium 7.
+[mos-2019-excel-practice-06 Q6] Đặt độ rộng cột B:J thành 15.22.
+[mos-2019-excel-practice-06 Q7] Thiết lập Wrap Text cho cột Backup and Restore.
+[mos-2019-excel-practice-06 Q8] Di chuyển Chart thành Chart Sheet tên Living Online Chart.
+[mos-2019-excel-practice-07 Q1] Hiển thị Formula thay vì Values trong worksheet Sales by Exam.
+[mos-2019-excel-practice-07 Q2] Xóa E7:F7 để dịch E8:F23 lên trên.
+[mos-2019-excel-practice-07 Q3] Áp dụng Chart Style 7 và Monochromatic Palette cho Chart.
+[mos-2019-excel-practice-07 Q4] Xóa Hidden Properties và Personal Information nhưng không xóa nội dung khác.
+[mos-2019-excel-practice-07 Q5] Tạo Clustered Column Chart hiển thị Course và Average Cost per Student.
+[mos-2019-excel-practice-07 Q6] Chuyển A7:F11 thành Table có Header và áp dụng Green, Table Style Light 14.
+[mos-2019-excel-practice-07 Q7] Trong Total Notice: Total Level < 15% → Low Ngược lại → để trống.
+[mos-2019-excel-practice-07 Q8] Đặt tên vùng A3:B7 là Registration.
+[mos-2019-excel-practice-08 Q1] Trong Quarter 2, tính Quarter 1 × Named Range Q2_Increase.
+[mos-2019-excel-practice-08 Q2] Xóa Table Row chứa Wooden Toys.
+[mos-2019-excel-practice-08 Q3] Căn trái và Indent = 1 cho tên Test Site.
+[mos-2019-excel-practice-08 Q4] Chèn Win/Loss Sparklines để so sánh January → June.
+[mos-2019-excel-practice-08 Q5] Thêm Total Row và hiển thị số New Policies theo từng tháng và tổng 6 tháng.
+[mos-2019-excel-practice-08 Q6] Trong Inactive, đếm số tháng không có New Policies theo từng Test Site.
+[mos-2019-excel-practice-08 Q7] Sort nhiều cấp: Toys A → Z Total Sales Largest → Smallest.
+[mos-2019-excel-practice-08 Q8] Đổi Chart Layout thành Layout 3.

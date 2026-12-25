@@ -1,0 +1,85 @@
+{
+  "failures": 3,
+  "results": [
+    {
+      "name": "Original resource remains byte-for-byte unchanged",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "All original package parts retained",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "Only document and numbering parts changed",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "Text, layout, runs and all other paragraph properties retained",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "Exam selects the adapted starter",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "New attempt starts from adapted file",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "Starter is 1,2,3 in both columns",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "Unchanged starter does not pass question 2",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Danh s\u00E1ch ch\u01B0a \u0111\u00E1nh s\u1ED1 li\u00EAn ti\u1EBFp \u0111\u00FAng \u0111i\u1EC3m b\u1EAFt \u0111\u1EA7u."
+    },
+    {
+      "name": "Every page rendered with Word\u0027s own layout",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "Continue Numbering produces exactly 1 through 6",
+      "passed": false,
+      "message": "1,2,3,1,4,5"
+    },
+    {
+      "name": "Correct continuation passes question 2",
+      "passed": false,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Danh s\u00E1ch ch\u01B0a \u0111\u00E1nh s\u1ED1 li\u00EAn ti\u1EBFp \u0111\u00FAng \u0111i\u1EC3m b\u1EAFt \u0111\u1EA7u."
+    },
+    {
+      "name": "Numbering edit preserves page count",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "Saved answer also passes read-only grading",
+      "passed": false,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Danh s\u00E1ch ch\u01B0a \u0111\u00E1nh s\u1ED1 li\u00EAn ti\u1EBFp \u0111\u00FAng \u0111i\u1EC3m b\u1EAFt \u0111\u1EA7u."
+    },
+    {
+      "name": "Reset creates another copy of the incorrect starter",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "Reset restores right column to 1,2,3",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "Reset answer does not pass before editing",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Danh s\u00E1ch ch\u01B0a \u0111\u00E1nh s\u1ED1 li\u00EAn ti\u1EBFp \u0111\u00FAng \u0111i\u1EC3m b\u1EAFt \u0111\u1EA7u."
+    }
+  ]
+}

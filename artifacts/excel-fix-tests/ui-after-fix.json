@@ -1,0 +1,17 @@
+[
+  {
+    "time": "2026-12-03T11:10:49.343Z",
+    "label": "Sau sửa: Number có 2 số thập phân bị chấm Sai, cần 0 chữ số thập phân",
+    "tree": "Window: \"MOS Trainer – Dự án 1 – Báo cáo doanh thu khóa học\", App: MosTrainer.exe.\n\t0 window MOS Trainer – Dự án 1 – Báo cáo doanh thu khóa học Secondary Actions: Raise\n\t\t1 pane\n\t\t\t2 text Định dạng vùng D4:E12 kiểu Number, có dấu phân cách hàng nghìn, 0 chữ số thập phân.\n\t\t\t3 text ✘ Chưa đúng: Ô D4 cần 0 chữ số thập phân (đang dùng \"#,##0.00\").\n\t\t\t4 text Câu 4/7: Định dạng số\n\t\t5 list Câu 4/7: Định dạng số\n\t\t\t6 scroll bar (settable, float) Vertical Value: 0 ID: NonClientVerticalScrollBar\n\t\t\t\t7 button Line up ID: UpButton\n\t\t\t\t8 thumb Position ID: ScrollbarThumb\n\t\t\t\t9 button Page down ID: DownPageButton\n\t\t\t\t10 button Line down ID: DownButton\n\t\t\t11 list item (selectable) Câu 1\n\t\t\t12 list item (selectable) Câu 2\n\t\t\t13 list item (selectable) Câu 3\n\t\t\t14 list item (selectable) Câu 4\n\t\t\t15 list item (selectable) Câu 5\n\t\t\t16 list item (selectable) Câu 6\n\t\t\t17 list item (selectable) Câu 7\n\t\t18 pane\n\t\t\t19 button ◀ Câu trước\n\t\t\t20 button Câu tiếp ▶\n\t\t\t21 button ⚑ Đánh dấu xem lại\n\t\t\t22 button ✔ Kiểm tra câu này\n\t\t\t23 button Gợi ý\n\t\t\t24 button ↺ Làm lại dự án\n\t\t\t25 button Nộp bài\n\t\t\t26 button Thoát\n\t\t27 pane\n\t\t\t28 text Excel · Dự án 1 – Báo cáo doanh thu khóa học | Học viên: KIEM THU SUA EXCEL | Luyện tập\n\t\t\t29 text Thời gian: 02:17\n\nThe focused UI element is 0 window MOS Trainer – Dự án 1 – Báo cáo doanh thu khóa học Secondary Actions: Raise."
+  },
+  {
+    "time": "2026-12-03T11:11:58.552Z",
+    "label": "Sau sửa: đặt Number, có dấu hàng nghìn, 0 chữ số thập phân cho cả D4:E12 qua Format Cells",
+    "tree": ""
+  },
+  {
+    "time": "2026-12-03T11:13:29.334Z",
+    "label": "Sau sửa: Number 0 chữ số thập phân và dấu hàng nghìn trên toàn D4:E12 được chấm Đúng trong MOS",
+    "tree": "Window: \"MOS Trainer – Dự án 1 – Báo cáo doanh thu khóa học\", App: MosTrainer.exe.\n\t0 window MOS Trainer – Dự án 1 – Báo cáo doanh thu khóa học Secondary Actions: Raise\n\t\t1 pane\n\t\t\t2 text Định dạng vùng D4:E12 kiểu Number, có dấu phân cách hàng nghìn, 0 chữ số thập phân.\n\t\t\t3 text ✔ Câu này đã làm đúng.\n\t\t\t4 text Câu 4/7: Định dạng số\n\t\t5 list Câu 4/7: Định dạng số\n\t\t\t6 scroll bar (settable, float) Vertical Value: 0 ID: NonClientVerticalScrollBar\n\t\t\t\t7 button Line up ID: UpButton\n\t\t\t\t8 thumb Position ID: ScrollbarThumb\n\t\t\t\t9 button Page down ID: DownPageButton\n\t\t\t\t10 button Line down ID: DownButton\n\t\t\t11 list item (selectable) Câu 1\n\t\t\t12 list item (selectable) Câu 2\n\t\t\t13 list item (selectable) Câu 3\n\t\t\t14 list item (selectable) Câu 4\n\t\t\t15 list item (selectable) Câu 5\n\t\t\t16 list item (selectable) Câu 6\n\t\t\t17 list item (selectable) Câu 7\n\t\t18 pane\n\t\t\t19 button ◀ Câu trước\n\t\t\t20 button Câu tiếp ▶\n\t\t\t21 button ⚑ Đánh dấu xem lại\n\t\t\t22 button ✔ Kiểm tra câu này\n\t\t\t23 button Gợi ý\n\t\t\t24 button ↺ Làm lại dự án\n\t\t\t25 button Nộp bài\n\t\t\t26 button Thoát\n\t\t27 pane\n\t\t\t28 text Excel · Dự án 1 – Báo cáo doanh thu khóa học | Học viên: KIEM THU SUA EXCEL | Luyện tập\n\t\t\t29 text Thời gian: 03:56\n\nThe focused UI element is 0 window MOS Trainer – Dự án 1 – Báo cáo doanh thu khóa học Secondary Actions: Raise."
+  }
+]

@@ -1,0 +1,100 @@
+=== TRANG 1 ===
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          lOMoARcPSD|23904500
+
+
+
+
+
+    0.5 đ
+
+    0.5 đ
+
+
+
+
+
+    0.5 đ
+                                                                  Họ tên trên
+                                                                                     Header: 0.06
+
+
+             Lưu đúng tên: 0.06                                           Văn bản + trang trí: 0.21
+
+
+
+
+
+ WordArt:
+ 0.21
+
+                                                                                                  Hình:
+                                                                                                                      0.3
+
+                  Số thứ
+                    tự 0.18
+
+ DropCap:
+    0.15
+
+                                             Chia cột: 0.18
+                  Văn bản + trang trí: 0.15                  Văn bản + trang trí: 0.15
+Văn bản:
+0.09
+Văn bản:                                                                             Tô màu
+                                                                                                                    ô: 0.06 0.09
+
+
+
+
+                 Văn bản+trang trí: 0.15
+
+  Khung                   Bullet                                    Văn bản+trang trí: 0.15   bảng:                                                      Bullet                  0.15             Kẻ khung: 0.21
+   0.3                                                       0.15
+
+
+
+
+                                         Downloaded by Nguyen Tam ItO (nguyentamito@gmail.com)
+
+=== TRANG 2 ===
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        lOMoARcPSD|23904500
+
+
+
+
+
+   (1 đ)
+
+
+   (1 đ)
+   (1 đ)
+
+
+
+(0.25 đ)
+(0.75 đ)
+
+
+
+
+
+ (0.3 đ)
+ (0.3 đ)
+
+
+
+
+
+       Slide 1:                                                            Slide 2:
+       -nội dung: 0.2                                                    -smartart: 0.2
+       -Bullet: 0.05                                                        -nội dung: 0.1
+       -trang trí: 0.1                                                    -trang trí văn bản: 0.1
+                                                                       -trang trí smartart: 0.15
+
+                       Điểm tổng 02 slides: 0.9
+
+
+
+
+
+                                       Downloaded by Nguyen Tam ItO (nguyentamito@gmail.com)

@@ -1,0 +1,135 @@
+{
+  "id": "mos-2019-excel-mock-2-07",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "excel",
+  "category": "mock-2",
+  "projectNumber": 7,
+  "studyOnly": true,
+  "title": "Project 7",
+  "description": "Excel 2019. Bài thi thử 2. 5 câu theo Giao_trinh_MOS_2019.docx, mục E7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "E7, Bài thi thử 2, Project 7",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trên trang tính Average Call Time, hãy sử dụng tính năng Excel để sao chép …",
+      "text": "Trên trang tính Average Call Time, hãy sử dụng tính năng Excel để sao chép biểu đồ sparkline vào tất cả các ô trống của cột Trend.",
+      "hint": "Trên Average Call Time, chọn ô có sparkline sẵn trong Trend → kéo fill handle đến các ô trống còn lại của cột. Kiểm tra nguồn dữ liệu đổi theo từng hàng, không dùng cùng một hàng cho mọi sparkline.",
+      "sourceReference": "E7, Bài thi thử 2, Project 7, Câu 1",
+      "checks": [
+        {
+          "type": "excel.sparkline_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.column",
+            "sheet": "Average Call Time",
+            "column": "Trend"
+          }
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Cần workbook gốc để đối chiếu loại sparkline và nguồn dữ liệu từng hàng khi sao chép."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trên trang tính Employee Hours, hãy thêm một hàng vào bảng để tự động tính …",
+      "text": "Trên trang tính Employee Hours, hãy thêm một hàng vào bảng để tự động tính tổng số giờ làm việc của tất cả nhân viên.",
+      "hint": "Chọn ô trong bảng Employee Hours → Table Design → bật Total Row. Ở ô tổng dưới cột tổng giờ làm, mở danh sách → Sum. Không tự chèn một hàng thường rồi gõ số tổng.",
+      "sourceReference": "E7, Bài thi thử 2, Project 7, Câu 2",
+      "checks": [
+        {
+          "type": "excel.total_rule",
+          "mosRequirement": true,
+          "sheet": "Employee Hours",
+          "column": "Total Hours",
+          "calculation": 1
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Thêm một hàm vào cột Overtime trong ô H4 trên trang tính Employee Hours để …",
+      "text": "Thêm một hàm vào cột Overtime trong ô H4 trên trang tính Employee Hours để hiển thị từ Yes nếu giá trị trong ô J4 cao hơn 40. Nếu không, hiển thị từ No.",
+      "hint": "Tại Employee Hours!H4, nhập =IF(J4>40,\"Yes\",\"No\"). Giá trị đúng bằng 40 trả No vì điều kiện là lớn hơn 40.",
+      "sourceReference": "E7, Bài thi thử 2, Project 7, Câu 3",
+      "checks": [
+        {
+          "type": "excel.formula_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Employee Hours",
+            "range": "H4"
+          },
+          "operation": "if",
+          "function": "IF",
+          "source_cell": "J4",
+          "threshold": 40,
+          "operator": ">",
+          "true": "Yes",
+          "false": "No"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trong ô I4 của trang Employee Hours, hãy sử dụng hàm để sao chép tên từ ô A…",
+      "text": "Trong ô I4 của trang Employee Hours, hãy sử dụng hàm để sao chép tên từ ô A4 và định dạng tên sao cho tất cả các chữ cái đều viết hoa.",
+      "hint": "Tại Employee Hours!I4, nhập =UPPER(A4). Hàm tạo bản sao tên ở dạng chữ hoa; ô A4 vẫn giữ dữ liệu ban đầu.",
+      "sourceReference": "E7, Bài thi thử 2, Project 7, Câu 4",
+      "checks": [
+        {
+          "type": "excel.formula_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Employee Hours",
+            "range": "I4"
+          },
+          "operation": "upper",
+          "function": "UPPER",
+          "source_cell": "A4"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trên trang tính Average Call Time, hãy tạo biểu đồ 3-D Clustered Column chỉ…",
+      "text": "Trên trang tính Average Call Time, hãy tạo biểu đồ 3-D Clustered Column chỉ hiển thị Call Time vào Friday của mỗi Salesperson. Đặt biểu đồ mới ở bên phải bảng và đổi màu của biểu đồ thành Colorful Palette 4.",
+      "hint": "Trên Average Call Time, chọn cột Salesperson và cột Call Time của Friday, gồm tiêu đề; giữ Ctrl nếu hai vùng rời nhau. Insert → Column → 3-D Clustered Column. Kéo chart sang phải bảng → Chart Design → Change Colors → Colorful Palette 4. Select Data phải chỉ có series Friday và nhãn là từng Salesperson.",
+      "sourceReference": "E7, Bài thi thử 2, Project 7, Câu 5",
+      "checks": [
+        {
+          "type": "excel.chart_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.chart",
+            "sheet": "Average Call Time"
+          },
+          "chart_type": 54,
+          "color": 4,
+          "series": [
+            "Friday"
+          ],
+          "only_series": true
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu Salesperson là nhãn nhóm, số liệu Friday đúng nguồn và biểu đồ nằm bên phải bảng."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    }
+  ]
+}

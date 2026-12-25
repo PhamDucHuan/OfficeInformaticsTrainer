@@ -1,0 +1,130 @@
+{
+  "id": "mos-2019-word-mock-1-02",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "word",
+  "category": "mock-1",
+  "projectNumber": 2,
+  "studyOnly": true,
+  "title": "Project 2",
+  "description": "Word 2019. Bài thi thử 1. 5 câu theo Giao_trinh_MOS_2019.docx, mục W8. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "W8, Bài thi thử 1, Project 2",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Đặt đoạn văn cuối cùng bắt đầu bằng Note: vào hộp văn bản ở cuối trang.",
+      "text": "Đặt đoạn văn cuối cùng bắt đầu bằng Note: vào hộp văn bản ở cuối trang.",
+      "hint": "Đưa Note vào hộp: chọn đoạn cuối bắt đầu Note: → Cut → bấm trong Text Box cuối trang → Paste. Kiểm tra đoạn không còn ở ngoài hộp và không bị nhân đôi; W5 1.",
+      "sourceReference": "W8, Bài thi thử 1, Project 2, Câu 1",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.shape",
+            "shape": "textbox",
+            "contains": "Note:"
+          },
+          "assert": [
+            {
+              "path": "TextFrame.TextRange.Text",
+              "contains": "Note:"
+            }
+          ]
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu toàn bộ đoạn Note được di chuyển vào textbox ở cuối trang và không còn bản sao ngoài textbox."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Chỉnh sửa toàn bộ tài liệu sao cho lề trên và dưới là 1.0\" (2.54 cm) và lề …",
+      "text": "Chỉnh sửa toàn bộ tài liệu sao cho lề trên và dưới là 1.0\" (2.54 cm) và lề trái và phải là 1.5\" (3.81 cm).",
+      "hint": "Lề toàn tài liệu: Custom Margins, Top/Bottom 1 inch, Left/Right 1.5 inch, Whole document. Đây là 2.54 cm và 3.81 cm; cùng phương pháp W7 Project 8 câu 2.",
+      "sourceReference": "W8, Bài thi thử 1, Project 2, Câu 2",
+      "checks": [
+        {
+          "type": "word.margins",
+          "mosRequirement": true,
+          "top": 2.54,
+          "bottom": 2.54,
+          "left": 3.81,
+          "right": 3.81
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Áp dụng kiểu Lines (Simple) được thiết lập cho tài liệu.",
+      "text": "Áp dụng kiểu Lines (Simple) được thiết lập cho tài liệu.",
+      "hint": "Style Set: Design → Document Formatting → Lines (Simple). Không dùng Lines (Stylish) của W7 Project 1 câu 1; W1 4.",
+      "sourceReference": "W8, Bài thi thử 1, Project 2, Câu 3",
+      "checks": [
+        {
+          "type": "word.style_set",
+          "mosRequirement": true,
+          "preset": "linessimple",
+          "label": "Lines (Simple)"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Áp dụng đường viền Box xung quanh toàn bộ tài liệu là đường liền, 1 1/2 pt …",
+      "text": "Áp dụng đường viền Box xung quanh toàn bộ tài liệu là đường liền, 1 1/2 pt wide (rộng), Light Blue color (màu). Chấp nhận tất cả các mặc định khác.",
+      "hint": "Viền trang: Page Borders → Box → nét liền → Width 1½ pt → Color Light Blue → Whole document. Giữ các lựa chọn khác; kiểm tra đúng độ dày, không phải 1.5 inch.",
+      "sourceReference": "W8, Bài thi thử 1, Project 2, Câu 4",
+      "checks": [
+        {
+          "type": "word.border_rule",
+          "mosRequirement": true,
+          "width": 12
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu màu Light Blue với bảng màu của theme tài liệu gốc."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Chèn tệp Apps.jpg, từ thư mục GmetrixTemplates, giữa tiêu đề và đoạn văn đầ…",
+      "text": "Chèn tệp Apps.jpg, từ thư mục GmetrixTemplates, giữa tiêu đề và đoạn văn đầu tiên. Áp dụng chế độ ngắt dòng văn bản Tight.",
+      "hint": "Ảnh Apps.jpg: chèn ảnh vào giữa heading và đoạn đầu → Wrap Text → Tight. Dùng đúng ảnh trong GMetrixTemplates, không thay bằng ảnh có tên gần giống; W5 1–2.",
+      "sourceReference": "W8, Bài thi thử 1, Project 2, Câu 5",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.shape",
+            "shape": "picture"
+          },
+          "assert": [
+            {
+              "path": "WrapFormat.Type",
+              "equals": 1
+            }
+          ]
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu đúng ảnh Apps.jpg được chèn giữa tiêu đề và đoạn đầu; thiếu file đầu vào và ảnh nguồn."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    }
+  ]
+}

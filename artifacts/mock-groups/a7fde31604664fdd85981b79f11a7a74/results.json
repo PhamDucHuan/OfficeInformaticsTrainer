@@ -1,0 +1,278 @@
+{
+  "checks": 68,
+  "failures": 0,
+  "results": [
+    {
+      "name": "Source bank loads",
+      "pass": true
+    },
+    {
+      "name": "Grouping leaves all 66 raw projects and 402 original questions intact",
+      "pass": true
+    },
+    {
+      "name": "Six mock exams replace 42 project cards",
+      "pass": true
+    },
+    {
+      "name": "All 24 practice projects remain independent",
+      "pass": true
+    },
+    {
+      "name": "Original three Office 365 exams stay independent",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-mock-1: seven ordered projects / 35 questions in one module",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-mock-2: seven ordered projects / 35 questions in one module",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-mock-1: seven ordered projects / 35 questions in one module",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-mock-2: seven ordered projects / 35 questions in one module",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-mock-1: seven ordered projects / 35 questions in one module",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-mock-2: seven ordered projects / 35 questions in one module",
+      "pass": true
+    },
+    {
+      "name": "Unsaved mock has no continue option",
+      "pass": true
+    },
+    {
+      "name": "Switching back retains the first live answer and file",
+      "pass": true
+    },
+    {
+      "name": "One save closes every opened project",
+      "pass": true
+    },
+    {
+      "name": "Saved mock becomes resumable with the last active project",
+      "pass": true
+    },
+    {
+      "name": "Both saved projects restore their exact files",
+      "pass": true
+    },
+    {
+      "name": "Saving a resumed exam preserves its unopened saved project",
+      "pass": true
+    },
+    {
+      "name": "New exam starts another first-project file",
+      "pass": true
+    },
+    {
+      "name": "Resuming a new exam cannot revive an old unvisited project",
+      "pass": true
+    },
+    {
+      "name": "Starting a new exam never overwrites old saved files",
+      "pass": true
+    },
+    {
+      "name": "Previously saved individual mock projects remain discoverable",
+      "pass": true
+    },
+    {
+      "name": "Grouped exam can continue an individual legacy save",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-mock-1: visible project selector with seven choices",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-mock-1: all projects show their own five questions",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-mock-1: question, mark, feedback and live file survive switching",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-mock-1: selector and header fit at 960",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-mock-1: selector and header fit at 1180",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-mock-1: selector and header fit at 1600",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-mock-1: Save project saves all seven live projects",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-mock-2: visible project selector with seven choices",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-mock-2: all projects show their own five questions",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-mock-2: question, mark, feedback and live file survive switching",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-mock-2: selector and header fit at 960",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-mock-2: selector and header fit at 1180",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-mock-2: selector and header fit at 1600",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-excel-mock-2: Save project saves all seven live projects",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-mock-1: visible project selector with seven choices",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-mock-1: all projects show their own five questions",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-mock-1: question, mark, feedback and live file survive switching",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-mock-1: selector and header fit at 960",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-mock-1: selector and header fit at 1180",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-mock-1: selector and header fit at 1600",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-mock-1: Save project saves all seven live projects",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-mock-2: visible project selector with seven choices",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-mock-2: all projects show their own five questions",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-mock-2: question, mark, feedback and live file survive switching",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-mock-2: selector and header fit at 960",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-mock-2: selector and header fit at 1180",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-mock-2: selector and header fit at 1600",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-powerpoint-mock-2: Save project saves all seven live projects",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-mock-1: visible project selector with seven choices",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-mock-1: all projects show their own five questions",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-mock-1: question, mark, feedback and live file survive switching",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-mock-1: selector and header fit at 960",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-mock-1: selector and header fit at 1180",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-mock-1: selector and header fit at 1600",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-mock-1: Save project saves all seven live projects",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-mock-2: visible project selector with seven choices",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-mock-2: all projects show their own five questions",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-mock-2: question, mark, feedback and live file survive switching",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-mock-2: selector and header fit at 960",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-mock-2: selector and header fit at 1180",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-mock-2: selector and header fit at 1600",
+      "pass": true
+    },
+    {
+      "name": "mos-2019-word-mock-2: Save project saves all seven live projects",
+      "pass": true
+    },
+    {
+      "name": "Catalog shows three mock-1 exams for all applications",
+      "pass": true
+    },
+    {
+      "name": "Word mock filter shows one grouped exam",
+      "pass": true
+    },
+    {
+      "name": "Saved exam offers resume or start new at catalog",
+      "pass": true
+    },
+    {
+      "name": "Resume opens the last active project",
+      "pass": true
+    }
+  ]
+}

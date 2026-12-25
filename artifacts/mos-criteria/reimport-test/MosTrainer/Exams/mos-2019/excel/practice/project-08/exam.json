@@ -1,0 +1,216 @@
+{
+  "id": "mos-2019-excel-practice-08",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 8,
+  "studyOnly": true,
+  "title": "Project 8 – Annual Sales",
+  "description": "Excel 2019. Ôn luyện. 8 câu theo Giao_trinh_MOS_2019.docx, mục E8. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "E8, Ôn luyện, Project 8",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trong Quarter 2, tính Quarter 1 × Named Range Q2_Increase.",
+      "text": "Trong Quarter 2, tính Quarter 1 × Named Range Q2_Increase.",
+      "hint": "Trong Quarter 2 nhập =[@[Quarter 1]]*Q2_Increase nếu là table; nếu range thường, dùng ô Quarter 1 cùng dòng nhân tên Q2_Increase. Không thêm (1+...) vì đề hiện có yêu cầu trực tiếp phép nhân. Kiểm tra tên Q2_Increase chứa hệ số hay tỷ lệ để hiểu kết quả, nhưng không thay phép tính đã được chỉ định.",
+      "sourceReference": "E8, Ôn luyện, Project 8, Câu 1",
+      "checks": [
+        {
+          "type": "excel.formula_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.column",
+            "sheet": "Forecast",
+            "column": "Quarter 2"
+          },
+          "operation": "multiply",
+          "sources": [
+            "Quarter 1"
+          ],
+          "names": [
+            "Q2_Increase"
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Xóa Table Row chứa Wooden Toys.",
+      "text": "Xóa Table Row chứa Wooden Toys.",
+      "hint": "Tìm Wooden Toys trong table > chọn một ô ở dòng > Delete > Table Rows. Kiểm tra bản ghi bị loại và dữ liệu ngoài table không bị dịch. Nếu có nhiều dòng cùng tên, đọc phạm vi đề gốc trước khi xóa tất cả.",
+      "sourceReference": "E8, Ôn luyện, Project 8, Câu 2",
+      "checks": [
+        {
+          "type": "excel.data_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.column",
+            "sheet": "Top Toys Category",
+            "column": "Toys"
+          },
+          "not_contains": "Wooden Toys"
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu giữ nguyên dữ liệu ngoài table khi xóa Table Row."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Căn trái và Indent = 1 cho tên Test Site.",
+      "text": "Căn trái và Indent = 1 cho tên Test Site.",
+      "hint": "Chọn các ô tên Test Site > Ctrl+1 > Alignment > Horizontal: Left (Indent), Indent: 1. Đây là một mức thụt lề, không phải thêm một dấu cách vào tên. Formula Bar phải giữ nguyên chuỗi gốc.",
+      "sourceReference": "E8, Ôn luyện, Project 8, Câu 3",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.column",
+            "sheet": "First half of the year",
+            "column": "Test site"
+          },
+          "assert": [
+            {
+              "path": "HorizontalAlignment",
+              "equals": -4131
+            },
+            {
+              "path": "IndentLevel",
+              "equals": 1
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Chèn Win/Loss Sparklines để so sánh January → June.",
+      "text": "Chèn Win/Loss Sparklines để so sánh January → June.",
+      "hint": "Chọn ô/vùng đích theo đề > Insert > Sparklines > Win/Loss. Data Range là các tháng January–June, cùng hàng với mỗi Test Site. Không thêm Total 6 months vào chuỗi. Win/Loss chỉ thể hiện dấu, nên các số dương khác nhau vẫn cùng chiều cao.",
+      "sourceReference": "E8, Ôn luyện, Project 8, Câu 4",
+      "checks": [
+        {
+          "type": "excel.sparkline_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.column",
+            "sheet": "First half of the year",
+            "column": "Trend"
+          },
+          "spark_type": 3,
+          "source_columns": "B:G"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Thêm Total Row và hiển thị số New Policies theo từng tháng và tổng 6 tháng.",
+      "text": "Thêm Total Row và hiển thị số New Policies theo từng tháng và tổng 6 tháng.",
+      "hint": "Chọn table > Table Design > Total Row. Tại mỗi cột tháng và cột tổng sáu tháng, chọn Sum trong danh sách ô tổng. “Số New Policies” ở đây là tổng lượng hợp đồng, không mặc định là Count số ô. Kiểm tra tổng sáu tháng bằng tổng sáu ô tổng tháng khi dữ liệu đầy đủ và không có bộ lọc khác.",
+      "sourceReference": "E8, Ôn luyện, Project 8, Câu 5",
+      "checks": [
+        {
+          "type": "excel.total_rule",
+          "mosRequirement": true,
+          "sheet": "First half of the year",
+          "table": "Q1_Sales",
+          "columns": [
+            "January",
+            "February",
+            "March",
+            "April",
+            "May",
+            "June",
+            "Total"
+          ],
+          "calculation": 1
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trong Inactive, đếm số tháng không có New Policies theo từng Test Site.",
+      "text": "Trong Inactive, đếm số tháng không có New Policies theo từng Test Site.",
+      "hint": "Trong Inactive, nếu các tháng không có hợp đồng ghi số 0, dùng =COUNTIF([@[January]:[June]],0). Nếu quy ước tệp là để trống, dùng =COUNTBLANK([@[January]:[June]]). Chọn vùng trực tiếp để Excel tạo cú pháp chính xác. Hai hàm cho kết quả khác khi vừa có 0 vừa có ô thiếu dữ liệu; không thể chốt chỉ từ câu tóm tắt.",
+      "sourceReference": "E8, Ôn luyện, Project 8, Câu 6",
+      "checks": [
+        {
+          "type": "excel.formula_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.column",
+            "sheet": "First half of the year",
+            "column": "Inactive"
+          },
+          "operation": "countzero",
+          "function": "COUNTIF",
+          "sources": [
+            "January",
+            "February",
+            "March",
+            "April",
+            "May",
+            "June"
+          ],
+          "per_row": true
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Sort nhiều cấp: Toys A → Z Total Sales Largest → Smallest.",
+      "text": "Sort nhiều cấp: Toys A → Z Total Sales Largest → Smallest.",
+      "hint": "Data > Sort, cấp một Toys A to Z; Add Level > Total Sales > Largest to Smallest. Chọn nguyên table, có header. Kiểm tra trong cùng nhóm Toys, giá trị Total Sales đi từ cao xuống thấp.",
+      "sourceReference": "E8, Ôn luyện, Project 8, Câu 7",
+      "checks": [
+        {
+          "type": "excel.sort_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.table",
+            "sheet": "Top Toys Category"
+          },
+          "keys": [
+            {
+              "column": "Toys"
+            },
+            {
+              "column": "Total Sales",
+              "descending": true
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Đổi Chart Layout thành Layout 3.",
+      "text": "Đổi Chart Layout thành Layout 3.",
+      "hint": "Chọn chart được chỉ định > Chart Design > Quick Layout > Layout 3. Không chọn Style 3. Kiểm tra tooltip trước khi áp dụng và xác nhận đúng biểu đồ đang được chọn.",
+      "sourceReference": "E8, Ôn luyện, Project 8, Câu 8",
+      "checks": [
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Quick Layout 3 cần đối chiếu cấu trúc biểu đồ với preset và đúng biểu đồ đích; đề không chỉ rõ biểu đồ."
+        }
+      ],
+      "gradingStatus": "review",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    }
+  ]
+}

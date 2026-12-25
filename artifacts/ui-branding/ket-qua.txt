@@ -1,0 +1,20 @@
+CẬP NHẬT NHÃN CNTT VÀ LOGO APP
+
+- Thẻ đề cơ bản ghi CNTT / Cơ bản, nâng cao ghi CNTT / Nâng cao.
+- Ô số 4 hoặc 3 trên thẻ được thay bằng logo do người dùng cung cấp.
+- Tệp PNG sao chép nguyên byte từ logoWeb-removebg-preview (1).png.
+- Biểu tượng cửa sổ và MosTrainer.exe dùng cùng logo, đóng gói các cỡ
+  16, 20, 24, 32, 40, 48, 64, 128 và 256 pixel trong ICO.
+- Thẻ MOS giữ ký hiệu W, E, P. Luồng chọn đề, Mở bài mẫu và Làm bài được giữ.
+
+Xác minh:
+- Build 0 cảnh báo, 0 lỗi.
+- Giao diện: 59/59 đạt.
+- Cấu trúc, dữ liệu và luồng CNTT: 113/113 đạt.
+- Chọn đề, xem mẫu, làm bài và chuyển phần: 119/119 đạt.
+Tổng: 291/291 đạt.
+- Đã xem ảnh render CNTT cơ bản 1180px và nâng cao 960px: logo đúng,
+  nhãn cấp độ hiển thị đầy đủ; đã trích icon từ EXE để kiểm tra logo thực tế.
+
+Ảnh thẻ: artifacts/study-launch-tests/selection-cntt-*.png.
+Icon trích từ EXE: executable-icon.png.

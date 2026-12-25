@@ -1,0 +1,10 @@
+{
+  "created": "2026-12-15T16:45:16",
+  "folder": "D:\\UNITY\\APPMOSTrainer\\dist\\MosTrainer_Windows8_8.1",
+  "zip": "D:\\UNITY\\APPMOSTrainer\\dist\\MosTrainer_Windows8_8.1.zip",
+  "files": 504,
+  "bytes": 149856432,
+  "sha256": "a559cd5dd2028349455c6706b0a8dd30cef66e26dee9041f3e0fd8780b7be200",
+  "target": ".NET Framework 4.6.1 / AnyCPU",
+  "os_tested": "development host only; Windows 8 / 8.1 not directly tested"
+}

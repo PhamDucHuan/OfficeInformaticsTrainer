@@ -1,0 +1,151 @@
+using System.Security.Cryptography;
+using System.Text.Json;
+using MosTrainer.Grading;
+using MosTrainer.Models;
+using MosTrainer.Office;
+using MosTrainer.UI;
+
+internal static class Program
+{
+    static string Root, Output;
+    static readonly List<object> Rows = new();
+    static int Failures;
+    [STAThread] static int Main(string[] args)
+    {
+        Console.OutputEncoding = System.Text.Encoding.UTF8;
+        Application.SetHighDpiMode(HighDpiMode.PerMonitorV2); Application.EnableVisualStyles();
+        Root = Path.GetFullPath(args[0]); Output = Path.Combine(Root, "artifacts", "completion", Guid.NewGuid().ToString("N")); Directory.CreateDirectory(Output);
+        try { if (args.Contains("--view-only")) NativeView(); else if (args.Contains("--office")) Native(); else { Scoring(); Submission(); Ui(); } }
+        catch (Exception ex) { Check("Run completes: " + ex, false); }
+        File.WriteAllText(Path.Combine(Output, "results.json"), JsonSerializer.Serialize(new { checks = Rows.Count, failures = Failures, results = Rows }, new JsonSerializerOptions { WriteIndented = true }));
+        Console.WriteLine($"DONE {Rows.Count} checks, {Failures} failures. {Output}"); return Failures == 0 ? 0 : 1;
+    }
+    static void Check(string name, bool pass) { Rows.Add(new { name, pass }); if (!pass) Failures++; Console.WriteLine((pass ? "OK " : "FAIL ") + name); }
+    static ExamTask Question(object check) => new() { Title = "Yêu cầu kiểm thử", Text = "Đặt đáp án theo yêu cầu kiểm thử.", Hint = "Hướng dẫn kiểm thử.", Checks = new() { JsonSerializer.SerializeToElement(check) } };
+    static Exam Fixture(string app, string category, int project, int count = 8, bool native = false, string template = "") => new()
+    {
+        Id = $"fixture-{app}-{category}-{project}", Program = "mos", OfficeVersion = "2019", App = app, Category = category, ProjectNumber = project, StudyOnly = true, Title = "Project " + project,
+        Template = template, Tasks = Enumerable.Range(1, count).Select(i => native
+            ? Question(app == "word" ? new { type = "word.text_exists", text = "COMPLETE" + i } : app == "excel" ? (object)new { type = "excel.cell_value", sheet = 1, cell = ((char)('A' + i - 1)).ToString() + "1", value = "COMPLETE" + i } : new { type = "ppt.text_on_slide", slide = 1, text = "COMPLETE" + i })
+            : Question(new { type = "office.properties", target = new { kind = "root" }, assert = new[] { new { path = "Answer", equals = "correct" } } })).ToList()
+    };
+    static List<TaskResult> Results(int correct, int failed, int pending) => Enumerable.Range(0, correct + failed + pending).Select(i => new TaskResult { Index = i, Task = Question(new { type = "manual.review", reason = "Fixture" }), Passed = i < correct, RequiresReview = i >= correct + failed, HasAutomaticFailure = i >= correct && i < correct + failed }).ToList();
+    static void Scoring()
+    {
+        var practice = Fixture("word", "practice", 1); var mock = Fixture("word", "mock-1", 1);
+        foreach (var test in new[] { (7, 3, 0, 70, (bool?)true), (6, 4, 0, 60, (bool?)false), (5, 2, 1, 63, (bool?)null), (6, 1, 1, 75, (bool?)true), (4, 3, 1, 50, (bool?)false) })
+        {
+            var s = ExamScoring.Evaluate(practice, Results(test.Item1, test.Item2, test.Item3));
+            Check($"Practice {test.Item1}/{test.Item1+test.Item2+test.Item3} pending={test.Item3}: score and 70% decision", s.Maximum == 100 && s.Threshold == 70 && s.Score == test.Item4 && s.Passed == test.Item5);
+        }
+        Check("Mock exactly 70% passes at 700/1000", ExamScoring.Evaluate(mock, Results(7,3,0)) is { Score:700, Maximum:1000, Threshold:700, Passed:true });
+        Check("24/35 questions stays below the mock threshold", ExamScoring.Evaluate(mock, Results(24,11,0)) is { Score:686, Passed:false });
+        Check("25/35 questions exceeds the mock threshold", ExamScoring.Evaluate(mock, Results(25,10,0)) is { Score:714, Passed:true });
+        Check("Rounding 69.95 to 70 cannot award a pass", ExamScoring.Evaluate(practice, Results(1399,601,0)) is { Score:70, Passed:false });
+        Check("Unverified questions do not fabricate a full score or failure", ExamScoring.Evaluate(mock, Results(0,0,35)) is { Score:0, Pending:35, Passed:null });
+        Check("Empty result is not a pass", ExamScoring.Evaluate(practice, Results(0,0,0)).Passed == false);
+        Check("Missing result rows cannot reduce the exam denominator", ExamScoring.Evaluate(practice, Results(5,0,0)) is { Total:8, Score:63, Passed:false });
+    }
+    static StudyLaunchOptions Options(string name, Func<IStudyApplicationLauncher> launcher, Func<ISubmissionDocumentReader> reader) => new() { WorkspaceRoot = Path.Combine(Output,name,"work"), CheckpointRoot = Path.Combine(Output,name,"saved"), HistoryPath = Path.Combine(Output,name,"history.csv"), LauncherFactory = launcher, SubmissionReaderFactory = reader };
+    static void Submission()
+    {
+        var projects = Enumerable.Range(1,7).Select(i => Fixture("word","mock-1",i,5)).ToList(); var group = MosMockExams.ForCatalog(projects).Single(); var fake = new Fake(); int reads=0;
+        var options = Options("core", () => fake, () => new Reader(() => { Check("Grading reads only after all practice files close", fake.Closed); reads++; }));
+        StudySubmission submission;
+        using (var session = new StudyPracticeSession(group, options, startFresh:true)) { session.Open(projects[0]); fake.Answers[fake.Last]="correct"; session.Open(projects[6]); fake.Answers[fake.Last]="correct"; submission = session.Submit(group,TimeSpan.FromMinutes(3)); }
+        Check("Submission saves and closes all live answers before grading", fake.Closed && submission.Projects.Count==7 && submission.Projects.Count(p=>p.Path!=null)==2);
+        var results=submission.Grade(); var score=ExamScoring.Evaluate(group,results);
+        Check("All seven projects count toward the final score", results.Count==35 && score.Score==286 && score.Correct==10 && score.Total==35 && reads==2);
+        Check("Unopened projects get zero without launching Office", results.Count(r=>r.HasAutomaticFailure && r.Messages.Any(m=>m.Contains("chưa được mở")))==25);
+        Check("Result rows retain project and local question identity", results[30].ProjectNumber==7 && results[30].LocalIndex==0 && results[30].Index==30);
+        ResultStore.Save(group,"Kiểm thử",false,results,submission.Elapsed,options.HistoryPath);
+        Check("History includes the 1000-point scale and project detail", File.ReadAllText(options.HistoryPath).Contains("286 / 1000") && File.ReadAllText(options.HistoryPath).Contains("P7.C5"));
+        var practice=Fixture("word","practice",1); ResultStore.Save(practice,"Kiểm thử",true,Results(6,2,0),TimeSpan.Zero,options.HistoryPath);
+        Check("Practice history records 75/100 with pass status", File.ReadAllText(options.HistoryPath).Contains("75 / 100"));
+        using var form=new ResultForm(group,"Kiểm thử",results,submission.Elapsed); form.Show(); Application.DoEvents();
+        var list=All(form).OfType<ListView>().Single();
+        Check("Grouped result shows all 35 questions and their project numbers", list.Items.Count==35 && list.Items[30].Text=="P7.C1" && All(form).Any(c=>c.Text=="286 / 1000"));
+        using var image=new Bitmap(form.Width,form.Height);form.DrawToBitmap(image,new Rectangle(Point.Empty,form.Size));image.Save(Path.Combine(Output,"mock-result.png"));form.Close();
+        using var pending=new ResultForm(practice,"Kiểm thử",Results(5,2,1),TimeSpan.Zero);pending.Show();Application.DoEvents();
+        Check("Pending result stays neutral and explains the incomplete score", All(pending).Any(c=>c.Text=="CẦN ĐỐI CHIẾU") && All(pending).Any(c=>c.Text.Contains("Còn 1 câu cần đối chiếu")));pending.Close();
+    }
+    static IEnumerable<Control> All(Control root) { foreach(Control c in root.Controls) { yield return c; foreach(var child in All(c)) yield return child; } }
+    static Button Button(Control root,string name)=>All(root).OfType<Button>().Single(b=>b.AccessibleName==name||b.Text==name);
+    static void Modal(Button action,Action<StudyProjectForm> inspect)
+    {
+        using var timer=new System.Windows.Forms.Timer { Interval=50 };int ticks=0;Exception failure=null;
+        timer.Tick+=(_,_)=> {var form=Application.OpenForms.OfType<StudyProjectForm>().FirstOrDefault(f=>f.Visible);if(++ticks>100){timer.Stop();failure=new TimeoutException();form?.Close();return;}if(form==null||!Button(form,"Chấm câu này").Visible)return;timer.Stop();try{inspect(form);}catch(Exception ex){failure=ex;form.Close();}};
+        timer.Start();action.PerformClick();if(failure!=null)throw failure;
+    }
+    static void Ui()
+    {
+        string bank=Path.Combine(Output,"bank");Directory.CreateDirectory(bank);
+        foreach(var exam in new[]{Fixture("word","practice",1)}.Concat(Enumerable.Range(1,7).Select(i=>Fixture("word","mock-1",i,5)))) {string dir=Path.Combine(bank,exam.Id);Directory.CreateDirectory(dir);File.WriteAllText(Path.Combine(dir,"exam.json"),JsonSerializer.Serialize(exam));}
+        Fake fake=null;int reads=0;var options=Options("ui",()=>fake=new Fake(),()=>new Reader(()=>{if(!fake.Closed)throw new InvalidOperationException("Live files were not closed.");reads++;}));
+        using var main=new MainForm(bank,initialOfficeVersion:"2019",studyLaunchOptions:options);main.Show();Application.DoEvents();
+        Modal(Button(main,"Làm bài"),form=>{Check("Training shows the Complete button",Button(form,"Hoàn thành").Visible&&Button(form,"Hoàn thành").Enabled);fake.Answers[fake.Last]="correct";Button(form,"Hoàn thành").PerformClick();});
+        WaitResult(main);
+        Check("Complete exits practice, closes files and shows the embedded 100-point result", fake.Closed&&reads==1&&!Application.OpenForms.OfType<StudyProjectForm>().Any()&&All(main).OfType<ResultView>().Single().FindForm()==main&&All(main).Any(c=>c.Text=="100 / 100"));
+        Check("Completed practice is written to the isolated history",File.ReadAllText(options.HistoryPath).Contains("100 / 100"));
+        All(main).OfType<ResultView>().Single().ReturnButton.PerformClick();All(main).OfType<Button>().Single(b=>(string)b.Tag=="mock-1").PerformClick();
+        Modal(Button(main,"Làm bài"),form=>{fake.Answers[fake.Last]="correct";All(form).OfType<ComboBox>().Single().SelectedIndex=6;fake.Answers[fake.Last]="correct";Button(form,"Hoàn thành").PerformClick();});
+        WaitResult(main);
+        Check("Complete grades the entire mock, including unopened projects",All(main).Any(c=>c.Text=="286 / 1000")&&All(main).OfType<ListView>().Single().Items.Count==35&&main.Enabled);
+        using var image=new Bitmap(main.Width,main.Height);main.DrawToBitmap(image,new Rectangle(Point.Empty,main.Size));image.Save(Path.Combine(Output,"embedded-result.png"));main.Close();
+    }
+    static void WaitResult(Control main) { for(int i=0;i<1000&&!All(main).OfType<ResultView>().Any();i++){Application.DoEvents();Thread.Sleep(10);}Application.DoEvents();if(!All(main).OfType<ResultView>().Any())throw new TimeoutException("No completion result."); }
+    static void Native()
+    {
+        var errors=new List<string>();var bank=ExamLoader.LoadAll(Path.Combine(Root,"MosTrainer","Exams"),errors);
+        foreach(string app in new[]{"word","excel","powerpoint"})
+        {
+            var source=bank.Single(e=>e.Id==(app=="word"?"word-01":app=="excel"?"excel-01":"ppt-01"));string sourceHash=Hash(source.TemplatePath);
+            foreach(bool mock in new[]{false,true})
+            {
+                var projects=Enumerable.Range(1,mock?7:1).Select(i=>Fixture(app,mock?"mock-1":"practice",i,mock?5:8,true,source.TemplatePath)).ToList();var exam=mock?MosMockExams.ForCatalog(projects).Single():projects[0];using var launcher=new OfficeStudyApplicationLauncher();var options=Options(app+mock,()=>launcher,()=>new OfficeSubmissionReader());StudySubmission submission;
+                using(var session=new StudyPracticeSession(exam,options,startFresh:true))
+                {
+                    foreach(var part in projects.Take(mock?2:1)) {session.Open(part);dynamic doc=launcher.GetDocument(part,session.FilesFor(part).Document);Put(app,doc,mock?5:8);}
+                    submission=session.Submit(exam,TimeSpan.FromMinutes(2));Check(app+mock+": Complete saves and closes the owned documents",launcher.OpenedDocuments.Count==0);
+                }
+                var hashes=submission.Projects.Where(p=>p.Path!=null).ToDictionary(p=>p.Path,p=>Hash(p.Path));var results=submission.Grade();var score=ExamScoring.Evaluate(exam,results);
+                Check(app+mock+": saved answers are graded correctly after Office closes",mock?score.Score==286&&score.Total==35&&score.Correct==10:score.Score==100&&score.Maximum==100&&score.Passed==true);
+                Check(app+mock+": grading does not save changes to submitted files",hashes.All(pair=>Hash(pair.Key)==pair.Value));
+            }
+            Check(app+": original starter remains unchanged",Hash(source.TemplatePath)==sourceHash);
+        }
+    }
+    static string Hash(string path)=>Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(path)));
+    static void NativeView()
+    {
+        var errors=new List<string>();var source=ExamLoader.LoadAll(Path.Combine(Root,"MosTrainer","Exams"),errors).Single(e=>e.Id=="excel-01");
+        var exam=Fixture("excel","practice",1,1,true,source.TemplatePath);
+        exam.Tasks=new(){Question(new{type="excel.view_rule",sheet="ViewTarget",freeze_rows=2,freeze_cols=0})};
+        using var launcher=new OfficeStudyApplicationLauncher();var options=Options("native-view",()=>launcher,()=>new OfficeSubmissionReader());
+        using var session=new StudyPracticeSession(exam,options,startFresh:true);session.Open(exam);dynamic book=launcher.GetDocument(exam,session.FilesFor(exam).Document);
+        dynamic target=book.Worksheets.Add();target.Name="ViewTarget";target.Activate();book.Windows[1].FreezePanes=false;book.Windows[1].SplitRow=2;book.Windows[1].SplitColumn=0;book.Windows[1].FreezePanes=true;
+        dynamic other=book.Worksheets.Add();other.Name="ViewOther";other.Activate();
+        var submission=session.Submit(exam,TimeSpan.Zero);string path=submission.Projects[0].Path,hash=Hash(path);
+        var results=submission.Grade();
+        Check("Excel submission checks the requested sheet even when saved on another sheet",results[0].Passed&&ExamScoring.Evaluate(exam,results).Score==100);
+        Check("Inspecting a different worksheet leaves the submitted workbook unchanged",Hash(path)==hash);
+    }
+    static void Put(string app,dynamic doc,int count)
+    {
+        string text=string.Join(" ",Enumerable.Range(1,count).Select(i=>"COMPLETE"+i));
+        if(app=="word")doc.Content.Text=text;
+        else if(app=="excel")for(int i=1;i<=count;i++)doc.Worksheets[1].Cells[1,i].Value2="COMPLETE"+i;
+        else doc.Slides[1].Shapes.AddTextbox(1,10,10,400,100).TextFrame.TextRange.Text=text;
+    }
+    sealed class Fake:IStudyApplicationLauncher
+    {
+        public Dictionary<string,string> Answers=new();public bool Closed;public string Last;
+        public IReadOnlyList<string> OpenDocumentPaths=>Answers.Keys.ToList();
+        public void Open(Exam exam,string folder,string document){Last=document;if(!Answers.ContainsKey(document)){if(!File.Exists(document))File.WriteAllText(document,"wrong");Answers[document]=File.ReadAllText(document);}}
+        public void SaveDocuments(IReadOnlyDictionary<string,string> paths){foreach(var pair in paths)if(Answers.TryGetValue(pair.Key,out string text))File.WriteAllText(pair.Value,text);}
+        public void CloseDocuments(){Closed=true;Answers.Clear();}public void Dispose(){}
+    }
+    public class AnswerDocument { public string Answer {get;set;} }
+    sealed class Reader(Action onOpen):ISubmissionDocumentReader
+    {public object Open(Exam project,string path){onOpen();return new AnswerDocument{Answer=File.ReadAllText(path)};}public void Dispose(){} }
+}

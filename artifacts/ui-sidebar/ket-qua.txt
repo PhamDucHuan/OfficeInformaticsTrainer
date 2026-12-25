@@ -1,0 +1,12 @@
+ĐỒNG BỘ DANH SÁCH CỘT TRÁI CNTT VỚI MOS
+
+- Bỏ số thứ tự 1/2/3/4 trong Cấu trúc bộ đề.
+- Dùng W Microsoft Word, E Microsoft Excel, P PowerPoint cùng nhãn MOS.
+- Cơ bản có thêm hàng Windows; nâng cao chỉ có ba phần Office.
+- Font, kích thước hàng, padding, khoảng cách, căn chữ và màu lấy trực tiếp
+  từ kiểu hàng Ứng dụng của MOS. Bỏ phần thụt lề riêng của danh sách CNTT.
+- Khung danh sách co lại đúng số phần khi đổi từ cơ bản sang nâng cao.
+
+Kiểm tra hiện có: CNTT 113/113, giao diện 65/65, phân nhóm 83/83; tổng 261/261 đạt.
+Build 0 cảnh báo, 0 lỗi. Đã xem ảnh render hai nhóm CNTT tại cửa sổ 1180px.
+Ảnh: artifacts/cntt-import/catalog-cntt-basic-1180.png và catalog-cntt-advanced-1180.png.

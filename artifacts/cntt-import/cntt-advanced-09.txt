@@ -1,0 +1,101 @@
+=== TRANG 1 ===
+ TRUNG TÂM TIN HỌC ĐẠI HỌC KHOA HỌC TỰ NHIÊN TP. HỒ CHÍ MINH
+
+
+Đề thi:
+
+   ỨNG DỤNG CÔNG NGHỆ THÔNG TIN NÂNG CAO
+
+                                           Thời gian: 120 phút
+
+                               Ngày thi: 16/07/2017
+
+                    *** Các kết quả lưu vào đĩa làm việc để chấm điểm ***
+
+                  ** Lưu ý: Bài thi gồm: PowerPoint, WinWord và Excel
+
+
+
+A. PowerPoint (2 điểm)
+
+    Thiết kế tập tin BAITHIPP.PPTX trong thư mục đang làm việc với yêu cầu:
+
+          Ban đầu khi trình chiếu chỉ hiển thị dòng chữ TRUNG TÂM TIN HỌC. Khi click vào dòng chữ này thì
+
+            hiển thị dòng chữ NGÀNH TIN HỌC ỨNG DỤNG.
+
+           Khi click vào dòng chữ NGÀNH TIN HỌC ỨNG DỤNG thì hiển thị thông tin: Các thông tin còn lại.
+
+          Tạo liên kết cho chữ Tại Đây đến trang web www.t3h.vn.
+
+
+
+
+
+B. Word (4 điểm)
+
+   Dựa vào dữ liệu cho sẵn (tập tin Dulieu.Docx) thực hiên các yêu cầu sau:
+
+
+
+
+
+SC_UDNC_0551_0066_201512_346.docx                                          Trang 1/2
+
+=== TRANG 2 ===
+ TRUNG TÂM TIN HỌC ĐẠI HỌC KHOA HỌC TỰ NHIÊN TP. HỒ CHÍ MINH
+
+
+     -   Tạo Styles theo mẫu.
+
+     -   Phân chương cho cấp đề mục màu đỏ.
+
+     -   Tạo tiêu đề đầu trang theo chương và đánh số trang bên phải.
+
+     -   Tạo Watermark với dòng chữ “Hệ tuần hoàn máu” cho tài liệu.
+
+     -   Xuất mục lục cuối tài liệu gồm 3 cấp theo đúng màu của Style. Khi cập nhật không thay đổi định dạng.
+
+C. Excel (4 điểm)
+
+   Từ dữ liệu cho sẵn (Du_lieu_excel.xlsx) Trình bày bảng tính, lập công thức tính theo yêu cầu và lưu
+
+   bảng tính vào thư mục làm bài.
+
+    Sheet Chitiet
+
+
+
+
+
+    1.  Loại: Cho phép chọn những loại hàng có trong bảng danh mục (không nhập trực tiếp).
+
+    2. Mã hàng: Cho phép chọn ứng với từng loại hàng.
+
+    3.  Tên hàng: Dựa vào mã hàng sử dụng hàm dò tìm kết hợp với Indirect để lấy tên hàng tương ứng (sử
+
+       dụng công thức mảng).
+
+    4.  Ngày bán cho phép nhập trong 6 tháng đầu năm 2012. Số lượng nhập kiểu số nguyên từ 1  50.
+
+    5.  Đơn giá: Sử dụng hàm Index kết hợp với Indirect tra tìm lấy đơn giá (sử dụng công thức mảng).
+
+    6.  Thành tiền = Số lượng * Đơn giá. Nếu Loại KSKIDS bán với số lượng từ 10 trở lên thì được giảm 5% trên
+
+       thành tiền (sử dụng công thức mảng).
+
+    7.  Tính tổng thành tiền và dựa vào hàm VND trong tập tin Doiso.Xla hãy đổi Thành tiền ra dạng chữ .
+
+    8.  Thực hiện thống kê theo mẫu sau:
+
+
+
+
+
+    9.  Sử dụng Conditional Formatting tô màu nền cho những dòng sản phẩm được giảm giá thành tiền.
+
+
+
+
+
+SC_UDNC_0551_0066_201512_346.docx                                          Trang 2/2

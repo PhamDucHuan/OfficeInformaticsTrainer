@@ -1,0 +1,51 @@
+MOS TRAINER — GIAO DIỆN THEO BỐ CỤC GMETRIX SMS
+Ngày kiểm tra: 03/12/2026 (Asia/Saigon)
+
+Các thay đổi:
+- Màn hình chính có menu trái, bộ lọc ứng dụng, thẻ Word/Excel/PowerPoint,
+  thông tin dự án, tên học viên và lựa chọn Training/Testing.
+- Thanh đề dưới Office có thanh xanh, đồng hồ ở giữa, Tổng quan và tab câu hỏi,
+  đánh dấu hoàn thành, xem lại, câu trước/câu tiếp, làm lại và nộp bài.
+- Gợi ý hiển thị ngay trong nội dung, tự mở rộng thanh đề; đổi câu sẽ thu lại.
+- Dấu hoàn thành là tiến độ tự đánh dấu, tách biệt với kết quả bộ chấm.
+- Bảng điểm hiển thị điểm /1000, mức đạt, thời gian, số câu đúng và nhận xét.
+  Chữ điểm co giãn để hiển thị đủ cả 1000 / 1000 trên cửa sổ hẹp.
+- Lịch sử CSV hiển thị trong ứng dụng, có tìm kiếm và mở CSV.
+- Có cuộn cho nội dung dài và điều chỉnh bố cục theo DPI.
+
+Build:
+- Thành công; 0 cảnh báo, 0 lỗi.
+- Bản chạy: MosTrainer/bin/Debug/net8.0-windows/MosTrainer.exe
+
+Kiểm thử tự động:
+- 59/59 kiểm tra đạt, 0 lỗi.
+- Kích thước cửa sổ: 1000×680, 1180×760 và 1366×768.
+- DPI trên máy kiểm tra: 120 (125%).
+- Kiểm tra thẻ dự án, ô tên/nút bắt đầu, nhãn menu, các tab và nút,
+  điều khiển đúng chế độ, vùng cuộn, số liệu bảng điểm và chữ điểm tối đa.
+- Kiểm tra lịch sử trống và CSV có tiếng Việt, dấu phẩy, dấu nháy kép.
+- Kết quả máy đọc được: layout-results.json.
+
+Kiểm thử trực tiếp bằng giao diện:
+- Chọn dự án Word, mở Office thật ở chế độ Training.
+- Chuyển câu, đánh dấu hoàn thành/xem lại và kiểm tra từng câu hoạt động.
+- Câu chưa làm vẫn báo chưa đúng dù đã đánh dấu hoàn thành.
+- Làm lại dự án xóa phản hồi, dấu hoàn thành và xem lại cũ.
+- Gợi ý mở rộng hiển thị đầy đủ; chuyển câu thu thanh đề về chiều cao thường.
+- Mở PowerPoint thật ở chế độ Testing: đồng hồ giảm từ 00:29:42 xuống 00:29:25,
+  không có nút Gợi ý hoặc Kiểm tra câu này; các tab chuyển đúng nội dung.
+- Tìm PowerPoint trong lịch sử lọc từ 3 kết quả xuống 1 kết quả phù hợp.
+- Bảng điểm mẫu hiển thị 714/1000, 5/7 câu đúng; chọn câu 6 hiện đúng yêu cầu
+  và nhận xét chi tiết. Dữ liệu mẫu không ghi vào lịch sử học viên.
+- Bằng chứng văn bản: ui-verification.json.
+
+Ảnh giao diện để xem lại:
+- main.png: màn hình chính.
+- taskbar.png: thanh đề và gợi ý mở rộng.
+- result.png: bảng kết quả với dữ liệu mẫu.
+
+Tham khảo bố cục:
+https://elearning.iigvietnam.com/cong-cu/de-thi-thu-mos
+https://support.gmetrix.net/support/solutions/articles/67000736982-home-view
+
+Mã nguồn trước sửa nằm trong before-src/ để đối chiếu.

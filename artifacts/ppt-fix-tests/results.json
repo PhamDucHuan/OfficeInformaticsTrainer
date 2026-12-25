@@ -1,0 +1,538 @@
+﻿{
+  "Timestamp": "2026-12-03T18:48:53.0140477+07:00",
+  "Runtime": "8.0.17",
+  "OfficeVersions": {
+    "ppt-01": "16.0"
+  },
+  "Observations": 47,
+  "Matched": 47,
+  "Mismatches": 0,
+  "InfrastructureErrors": [],
+  "Results": [
+    {
+      "Exam": "ppt-01",
+      "Task": 1,
+      "Title": "Thêm slide Title Only",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Bài có 4 slide, yêu cầu 5.",
+        "Slide 3 có tiêu đề \"Lịch học\", yêu cầu \"Lợi ích chứng chỉ MOS\"."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 3,
+      "Title": "Chèn bảng",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Lịch học\" chưa có bảng."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 4,
+      "Title": "Hiệu ứng chuyển trang",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Các slide chưa có hiệu ứng chuyển trang: 1, 2, 3, 4."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 5,
+      "Title": "Ẩn slide",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Liên hệ\" chưa được ẩn."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 6,
+      "Title": "Ghi chú cho người trình bày",
+      "Scenario": "File mẫu chưa làm bài",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ghi chú (Notes) của slide 1 chưa có \"Chào mừng các bạn học viên\"."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 1,
+      "Title": "Thêm slide Title Only",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 3,
+      "Title": "Chèn bảng",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 4,
+      "Title": "Hiệu ứng chuyển trang",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 5,
+      "Title": "Ẩn slide",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 6,
+      "Title": "Ghi chú cho người trình bày",
+      "Scenario": "Hoàn thành đầy đủ yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Không có animation trên slide yêu cầu",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": "MainSequence.Count=0"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Entrance Appear trên đúng khung nội dung",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": "MainSequence.Count=1 | EffectType=1; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Exit trên đúng khung nội dung, sai nhóm Entrance",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": "MainSequence.Count=1 | EffectType=1; Exit=-1; Shape=Content Placeholder 2; PlaceholderType=7"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Entrance trên tiêu đề, sai khung nội dung",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": "MainSequence.Count=1 | EffectType=1; Exit=0; Shape=Title 1; PlaceholderType=1"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Entrance trên hình chữ nhật, sai khung nội dung",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": "MainSequence.Count=1 | EffectType=1; Exit=0; Shape=Rectangle 3; PlaceholderType=0"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Entrance chỉ có trên slide khác",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": "MainSequence.Count=0"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Entrance khác Appear, EffectType=10",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": "MainSequence.Count=1 | EffectType=10; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Entrance khác Appear, EffectType=2",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": "MainSequence.Count=1 | EffectType=2; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Entrance khác Appear, EffectType=48",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": "MainSequence.Count=1 | EffectType=48; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Emphasis/Motion Path không phải Entrance, EffectType=61",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": "MainSequence.Count=1 | EffectType=61; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Emphasis/Motion Path không phải Entrance, EffectType=52",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": "MainSequence.Count=1 | EffectType=52; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7"
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Emphasis/Motion Path không phải Entrance, EffectType=86",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": "MainSequence.Count=1 | EffectType=86; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7"
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Đề chỉ yêu cầu có animation vẫn chấp nhận Motion Path",
+      "Scenario": "Đề chỉ yêu cầu có animation vẫn chấp nhận Motion Path",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Chỉ yêu cầu đúng khung nội dung, không yêu cầu nhóm hiệu ứng",
+      "Scenario": "Chỉ yêu cầu đúng khung nội dung, không yêu cầu nhóm hiệu ứng",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Entrance ở tiêu đề và Emphasis ở nội dung không được ghép thành đạt",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": "MainSequence.Count=2 | EffectType=61; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7 | EffectType=1; Exit=0; Shape=Title 1; PlaceholderType=1"
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Chỉ yêu cầu nhóm Entrance, không giới hạn đối tượng",
+      "Scenario": "Chỉ yêu cầu nhóm Entrance, không giới hạn đối tượng",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Nhóm animation không hợp lệ phải báo sai",
+      "Scenario": "Nhóm animation không hợp lệ phải báo sai",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Nhóm animation không hợp lệ: unknown."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Đối tượng animation không hợp lệ phải báo sai",
+      "Scenario": "Đối tượng animation không hợp lệ phải báo sai",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Đối tượng animation không hợp lệ: unknown."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "min chỉ đếm các hiệu ứng trên đúng khung nội dung",
+      "Scenario": "min chỉ đếm các hiệu ứng trên đúng khung nội dung",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide 2 có 1 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 2."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Đủ hai Entrance trên đúng khung nội dung",
+      "Scenario": "Đủ hai Entrance trên đúng khung nội dung",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Có thể giới hạn animation theo tên đối tượng",
+      "Scenario": "Có thể giới hạn animation theo tên đối tượng",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Tên đối tượng không tồn tại phải báo sai",
+      "Scenario": "Tên đối tượng không tồn tại phải báo sai",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide 2 có 0 hiệu ứng thuộc nhóm entrance trên đối tượng \"missing\", yêu cầu ít nhất 1."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Có Entrance trên tiêu đề khi đề yêu cầu title",
+      "Scenario": "Có Entrance trên tiêu đề khi đề yêu cầu title",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "min=0 không được tự động đạt",
+      "Scenario": "min=0 không được tự động đạt",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Số animation tối thiểu phải lớn hơn 0."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Nhận đúng nhóm exit khi đề khai báo",
+      "Scenario": "Nhận đúng nhóm exit khi đề khai báo",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Nhận đúng nhóm emphasis khi đề khai báo",
+      "Scenario": "Nhận đúng nhóm emphasis khi đề khai báo",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Nhận đúng nhóm motion_path khi đề khai báo",
+      "Scenario": "Nhận đúng nhóm motion_path khi đề khai báo",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Entrance kích hoạt bằng Trigger vẫn đúng yêu cầu",
+      "Expected": true,
+      "Actual": true,
+      "Messages": [],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 2,
+      "Title": "Hiệu ứng động",
+      "Scenario": "Ưu tiên đúng tiêu đề, không nhận animation của slide có tiêu đề dài hơn",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Slide \"Nội dung khóa học\" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Tiêu đề tìm kiếm khớp nhiều slide phải báo không xác định",
+      "Scenario": "Tiêu đề tìm kiếm khớp nhiều slide phải báo không xác định",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Không tìm thấy slide \"Nội dung\"."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 6,
+      "Title": "Ghi chú cho người trình bày",
+      "Scenario": "Chữ nằm ngoài vùng ghi chú người trình bày không được nhận là Notes",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ghi chú (Notes) của slide 1 chưa có \"Chào mừng các bạn học viên\"."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Tiêu chí Notes thiếu nội dung phải báo sai",
+      "Scenario": "Tiêu chí Notes thiếu nội dung phải báo sai",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Tiêu chí Notes chưa có nội dung cần tìm."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-01",
+      "Task": 6,
+      "Title": "Ghi chú cho người trình bày",
+      "Scenario": "Có Notes nhưng sai nội dung vẫn không đạt",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Ghi chú (Notes) của slide 1 chưa có \"Chào mừng các bạn học viên\"."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Chỉ số slide 0 phải báo sai",
+      "Scenario": "Chỉ số slide 0 phải báo sai",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Bài có 5 slide, chỉ số slide 0 không hợp lệ."
+      ],
+      "Evidence": ""
+    },
+    {
+      "Exam": "ppt-regression",
+      "Task": 1,
+      "Title": "Không có slide không được đạt Transition cho tất cả",
+      "Scenario": "Không có slide không được đạt Transition cho tất cả",
+      "Expected": false,
+      "Actual": false,
+      "Messages": [
+        "Bài chưa có slide để kiểm tra chuyển trang."
+      ],
+      "Evidence": ""
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+=== TRANG 1 ===
+ TRUNG TAÂM TIN HOÏC ÑAÏI HOÏC KHOA HOÏC TÖÏ NHIEÂN TP. HOÀ CHÍ MINH
+
+
+Đề thi:
+
+   ỨNG DỤNG CÔNG NGHỆ THÔNG TIN NÂNG CAO
+
+                                           Thời gian: 120 phút
+
+                                  Đợt thi: Khóa 229
+
+                    *** Các kết quả lưu vào đĩa làm việc để chấm điểm ***
+
+                  ** Lưu ý: Bài thi gồm: PowerPoint, WinWord và Excel
+
+
+
+A. PowerPoint (2 điểm)
+
+    Thiết kế bài trình chiếu lưu với tên BaiThiPPT.PPTX theo yêu cầu sau:
+
+         a.  Tạo hiệu ứng động cho hình hai con rồng chạy qua lại liên tục cho tới khi nhấp chuột (lưu ý:hai con
+
+           chạy qua lại không được đụng nhau và tự động chạy khi slide mở)
+
+        b.  Tạo hiệu ứng đổi màu liên tục cho hình chữ nhật bên dưới.
+
+          c.  Khi click vào hình chữ nhật này thì “Họ tên học viên” hiện lên.
+
+
+
+
+
+B. Word (4 điểm)
+
+   Dựa vào dữ liệu cho sẵn(tập tin Dulieu.doc) định dạng văn bản với yêu cầu sau:
+
+        1.  Tạo 4 style theo mẫu
+
+        2.  Tạo Watermark là Họ tên của học viên
+
+        3.  Đánh số trang theo dạng trang chẵn bên trái trang lẻ bên phải
+
+        4.  Xuất mục lục ở cuối tài liệu với 2 cấp độ
+
+                     Cấp 1: màu đỏ
+
+                     Cấp 2: màu xanh dương
+
+
+
+
+
+SC_UDNC_0142_0066_201509_178.docx                                          Trang 1/2
+
+=== TRANG 2 ===
+ TRUNG TAÂM TIN HOÏC ÑAÏI HOÏC KHOA HOÏC TÖÏ NHIEÂN TP. HOÀ CHÍ MINH
+
+
+
+
+
+C. Excel (4 điểm)
+
+   Từ dữ liệu cho sẵn (Du_lieu_excel.xlsx) Trình bày bảng tính, lập công thức tính theo yêu cầu và lưu
+
+   bảng tính vào thư mục làm bài.
+
+   Sheet Chitiet
+
+         1.  Nhà sản xuất: Từ DM_NSX cho trước ở Sheet DanhMuc hãy tạo list thể hiện các Nhà sản xuất (cho
+
+          phép cập nhật thêm nhà sản xuất mới )
+
+         2.  Tên hàng Từ DMMH cho trước ở Sheet DanhMuc hãy tạo list lưu trữ các tên hàng (cho phép cập nhật
+
+          thêm tên hàng mới )
+
+         3.  Số lượng: >0 và chỉ cho phép nhập khi có tên hàng
+
+         4.  Đơn giá: tự xuất hiện khi Nhà sản xuất và Tên hàng được chọn
+
+         5.  Thành tiền = Số lượng * Đơn giá. Giảm 3% nếu tên hàng là Bánh qui kem của nhà sản xuất Kinh đô
+
+          hoặc Bibica (sử dụng công thức mảng)
+
+         6.  Tính Tổng thành tiền (sử dụng công thức mảng)
+
+         7.  Tô màu cam cho những dòng có Số lượng >=50 và <=100
+
+   Sheet Thongke
+
+         8.  Rút trích các sản phẩm được giảm giá.
+
+         9.  Dùng Data Table 2 biến thống kê Thành tiền các mặt hàng tương ứng các nhà sản xuất
+
+
+
+
+
+SC_UDNC_0142_0066_201509_178.docx                                          Trang 2/2

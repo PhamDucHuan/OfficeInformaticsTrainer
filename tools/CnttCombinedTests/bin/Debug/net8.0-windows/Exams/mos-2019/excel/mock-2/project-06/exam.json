@@ -1,0 +1,52 @@
+{
+  "id": "mos-2019-excel-mock-2-06",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "excel",
+  "category": "mock-2",
+  "projectNumber": 6,
+  "studyOnly": true,
+  "title": "Project 6",
+  "description": "Excel 2019. Bài thi thử 2. 5 câu theo Giao_trinh_MOS_2019.docx, mục E7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "E7, Bài thi thử 2, Project 6",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trên trang tính Qtr 2, trong ô F10, chèn một biểu đồ column sparkline hiển …",
+      "text": "Trên trang tính Qtr 2, trong ô F10, chèn một biểu đồ column sparkline hiển thị xu hướng bán hàng từ Apr đến Jun. Áp dụng Gold, Sparkline Style Accent 2, Darker 25% vào biểu đồ sparkline. Sao chép biểu đồ column sparkline vào các ô còn lại trong cột (F11:F14).",
+      "hint": "Trên Qtr 2, chọn F10 → Insert → Sparklines → Column. Data Range: ba ô Apr–Jun ở hàng 10; Location Range: F10. Sparkline Design → Styles → Gold, Sparkline Style Accent 2, Darker 25%. Kéo fill handle từ F10 xuống F14; kiểm tra mỗi sparkline dùng dữ liệu của hàng tương ứng.",
+      "sourceReference": "E7, Bài thi thử 2, Project 6, Câu 1",
+      "checks": []
+    },
+    {
+      "title": "Sử dụng tính năng Move Chart, di chuyển biểu đồ hình tròn (pie chart) trên …",
+      "text": "Sử dụng tính năng Move Chart, di chuyển biểu đồ hình tròn (pie chart) trên trang tính Qtr 2 sang trang tính biểu đồ riêng có tên là Qtr 2 Chart.",
+      "hint": "Chọn pie chart trên Qtr 2 → Chart Design → Move Chart → New sheet → nhập Qtr 2 Chart → OK. Tab mới là chart sheet; không tạo worksheet trống rồi dán chart vào đó.",
+      "sourceReference": "E7, Bài thi thử 2, Project 6, Câu 2",
+      "checks": []
+    },
+    {
+      "title": "Trên trang tính Qtr 1, áp dụng định dạng số để hiển thị các số trong cột B …",
+      "text": "Trên trang tính Qtr 1, áp dụng định dạng số để hiển thị các số trong cột B đến E đến hai chữ số thập phân (two decimal places) với ký hiệu US Dollar ($) căn trái và các dấu thập phân được căn chỉnh.",
+      "hint": "Trên Qtr 1, chọn các cột B:E → Ctrl+1 → Number → Accounting. Decimal places: 2; Symbol: $ English (United States) → OK. Accounting căn ký hiệu tiền về trái và căn các dấu thập phân theo cột.",
+      "sourceReference": "E7, Bài thi thử 2, Project 6, Câu 3",
+      "checks": []
+    },
+    {
+      "title": "Trong trang tính Qtr 1, hãy thay đổi cấu hình của biểu đồ Qtr 1 Location Re…",
+      "text": "Trong trang tính Qtr 1, hãy thay đổi cấu hình của biểu đồ Qtr 1 Location Revenue để hiển thị các months (tháng) trên trục x và revenue (doanh thu) trên trục y.",
+      "hint": "Chọn Qtr 1 Location Revenue → Chart Design → Switch Row/Column. Mở Select Data kiểm tra Horizontal Axis Labels là các tháng và Series values là doanh thu. Nếu chưa đúng, sửa vùng nhãn/series theo dữ liệu thật; không chỉ đổi chữ Axis Title.",
+      "sourceReference": "E7, Bài thi thử 2, Project 6, Câu 4",
+      "checks": []
+    },
+    {
+      "title": "Hiển thị tất cả các công thức trên trang tính Qtr 2.",
+      "text": "Hiển thị tất cả các công thức trên trang tính Qtr 2.",
+      "hint": "Mở Qtr 2 → Formulas → nhóm Formula Auditing → Show Formulas. Các ô công thức hiển thị biểu thức thay cho kết quả; đây là chế độ xem, không đổi dữ liệu.",
+      "sourceReference": "E7, Bài thi thử 2, Project 6, Câu 5",
+      "checks": []
+    }
+  ]
+}

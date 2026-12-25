@@ -1,0 +1,121 @@
+{
+  "id": "mos-2019-word-mock-1-06",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "word",
+  "category": "mock-1",
+  "projectNumber": 6,
+  "studyOnly": true,
+  "title": "Project 6",
+  "description": "Word 2019. Bài thi thử 1. 5 câu theo Giao_trinh_MOS_2019.docx, mục W8. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "W8, Bài thi thử 1, Project 6",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Hiển thị paragraph marks trên tài liệu.",
+      "text": "Hiển thị paragraph marks trên tài liệu.",
+      "hint": "Hiện ký tự đoạn: Home → Show/Hide ¶ hoặc Ctrl+Shift+8. Có ký hiệu ¶ nhưng không thêm ký tự ¶ vào văn bản; W1 1.",
+      "sourceReference": "W8, Bài thi thử 1, Project 6, Câu 1",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root",
+            "path": "ActiveWindow.View"
+          },
+          "assert": [
+            {
+              "path": "ShowParagraphs",
+              "equals": true
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Sử dụng Document Inspector để xóa tất cả Headers, Footers, và Watermarks kh…",
+      "text": "Sử dụng Document Inspector để xóa tất cả Headers, Footers, và Watermarks khỏi tờ rơi. Giữ nguyên tất cả các thuộc tính ẩn khác.",
+      "hint": "Inspector: Inspect Document → chỉ Remove All nhóm Headers, Footers, and Watermarks. Giữ các thuộc tính ẩn khác; cùng W7 Project 5 câu 8.",
+      "sourceReference": "W8, Bài thi thử 1, Project 6, Câu 2",
+      "checks": [
+        {
+          "type": "word.header_rule",
+          "mosRequirement": true,
+          "absent": true
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu các thuộc tính ẩn khác được giữ nguyên so với bản gốc."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trả lời bình luận bằng cách nhập Green.",
+      "text": "Trả lời bình luận bằng cách nhập Green.",
+      "hint": "Trả lời: chọn bình luận → Reply → gõ Green. Không tạo New Comment; W6 1.",
+      "sourceReference": "W8, Bài thi thử 1, Project 6, Câu 3",
+      "checks": [
+        {
+          "type": "word.comment_rule",
+          "mosRequirement": true,
+          "action": "reply",
+          "text": "Green"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Ở trang đầu tiên, áp dụng kiểu Heading 2 cho tiêu đề Preventing Fleas and T…",
+      "text": "Ở trang đầu tiên, áp dụng kiểu Heading 2 cho tiêu đề Preventing Fleas and Ticks.",
+      "hint": "Heading 2: chọn heading Preventing Fleas and Ticks trang đầu → Home → Styles → Heading 2. Không chỉ làm chữ giống mẫu bằng phông và cỡ; W2 2.",
+      "sourceReference": "W8, Bài thi thử 1, Project 6, Câu 4",
+      "checks": [
+        {
+          "type": "word.paragraph_style",
+          "mosRequirement": true,
+          "text": "Preventing Fleas and Ticks",
+          "style": "Heading2"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Thay đổi kích thước bảng để tự động vừa với nội dung của bảng.",
+      "text": "Thay đổi kích thước bảng để tự động vừa với nội dung của bảng.",
+      "hint": "Bảng vừa nội dung: chọn bảng → Table Layout → AutoFit → AutoFit Contents. Không dùng AutoFit Window; W3 2.",
+      "sourceReference": "W8, Bài thi thử 1, Project 6, Câu 5",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.table"
+          },
+          "assert": [
+            {
+              "path": "AllowAutoFit",
+              "equals": true
+            }
+          ]
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu bảng dùng AutoFit Contents, không phải AutoFit Window; cần dữ liệu bảng gốc."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    }
+  ]
+}

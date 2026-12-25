@@ -1,0 +1,13 @@
+from pathlib import Path
+r=Path('D:/UNITY/APPMOSTrainer')
+p=r/'MosTrainer/UI/StudyProjectForm.Mos.cs';s=p.read_text('utf-8').replace('        var duration =', '        if (Current == null || _mosClock == null) return;\n        var duration =')
+s=s.replace('Tool("Làm lại project", (_, _) => _reset.PerformClick(), 118);','Tool("Làm lại project", (_, _) => { }, 118);')
+s=s.replace('        var oldActions =', '        Controls.Add(_finish); _finish.Hide();\n        var oldActions =')
+s=s.replace('_mosClock.Text = Theme.Clock(time < TimeSpan.Zero ? TimeSpan.Zero : time);','if (time < TimeSpan.Zero) time = TimeSpan.Zero;\n        _mosClock.Text = $"{(int)time.TotalHours:00}:{time.Minutes:00}:{time.Seconds:00}";')
+s=s.replace('        _hint.Visible = _training; _check.Visible = _training;', '        _hint.Visible = _training; _check.Visible = _training;\n        _questionLayout.RowStyles[0].Height = 0;')
+p.write_text(s,'utf-8')
+p=r/'MosTrainer/UI/MainForm.cs';s=p.read_text('utf-8');s=s.replace('        if (_selected.StudyOnly)\n', '        if (_selected.StudyOnly || _selected.ProgramKey == ExamPrograms.Mos)\n')
+s=s.replace('            var projects = _exams.Where(e => e.StudyOnly', '            var projects = _selected.StudyOnly ? _exams.Where(e => e.StudyOnly')
+s=s.replace('                .OrderBy(e => e.ProjectNumber).ToList();\n            using var study', '                .OrderBy(e => e.ProjectNumber).ToList() : new List<Exam> { _selected };\n            using var study')
+p.write_text(s,'utf-8')
+p=r/'MosTrainer/UI/Theme.cs';s=p.read_text('utf-8').replace('0x24, 0x36, 0x4B','0x05, 0x2F, 0x5B').replace('0x3E, 0x5B, 0x97','0x2B, 0x54, 0x93');p.write_text(s,'utf-8')

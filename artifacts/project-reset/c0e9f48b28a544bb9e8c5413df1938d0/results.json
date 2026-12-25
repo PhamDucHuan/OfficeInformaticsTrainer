@@ -1,0 +1,46 @@
+{
+  "observations": 10,
+  "failures": 0,
+  "results": [
+    {
+      "name": "Bank loads",
+      "pass": true
+    },
+    {
+      "name": "word: native reset opens a clean document and retains prior unsaved work",
+      "pass": true
+    },
+    {
+      "name": "word: previous Office application connection remains usable",
+      "pass": true
+    },
+    {
+      "name": "word: native reset preserves source and copies resources",
+      "pass": true
+    },
+    {
+      "name": "excel: native reset opens a clean document and retains prior unsaved work",
+      "pass": true
+    },
+    {
+      "name": "excel: previous Office application connection remains usable",
+      "pass": true
+    },
+    {
+      "name": "excel: native reset preserves source and copies resources",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: native reset opens a clean document and retains prior unsaved work",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: previous Office application connection remains usable",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: native reset preserves source and copies resources",
+      "pass": true
+    }
+  ]
+}

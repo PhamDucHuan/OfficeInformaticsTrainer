@@ -1,0 +1,124 @@
+{
+  "id": "mos-2019-excel-mock-2-05",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "excel",
+  "category": "mock-2",
+  "projectNumber": 5,
+  "studyOnly": true,
+  "title": "Project 5",
+  "description": "Excel 2019. Bài thi thử 2. 5 câu theo Giao_trinh_MOS_2019.docx, mục E7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "E7, Bài thi thử 2, Project 5",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trên trang tính Sold, chèn một cột mới trước cột A.",
+      "text": "Trên trang tính Sold, chèn một cột mới trước cột A.",
+      "hint": "Trên Sold, nhấp tiêu đề cột A → Home → Insert → Insert Sheet Columns. Cột mới xuất hiện trước A, dữ liệu cũ dịch sang phải.",
+      "sourceReference": "E7, Bài thi thử 2, Project 5, Câu 1",
+      "checks": [
+        {
+          "type": "excel.data_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Sold",
+            "range": "A:A"
+          },
+          "empty": true
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Cần workbook gốc để kiểm tra dữ liệu cột A cũ đã dịch sang B, không chỉ có cột trống."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Tách chế độ xem của trang tính Sold sao cho chỉ các hàng từ 1 đến 6 xuất hi…",
+      "text": "Tách chế độ xem của trang tính Sold sao cho chỉ các hàng từ 1 đến 6 xuất hiện ở ngăn trên cùng và các hàng còn lại xuất hiện ở ngăn dưới cùng.",
+      "hint": "Trên Sold, chọn A7 → View → Split. Đường tách ngang nằm sau hàng 6; dùng A7 để không tạo thêm ngăn dọc. Nếu hàng đầu không hiện trong ngăn trên, cuộn ngăn trên về hàng 1.",
+      "sourceReference": "E7, Bài thi thử 2, Project 5, Câu 2",
+      "checks": [
+        {
+          "type": "excel.view_rule",
+          "mosRequirement": true,
+          "sheet": "Sold",
+          "split_row": 6,
+          "split_column": 0,
+          "frozen": false
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Cấu hình trang tính Vehicles để các hàng từ 1 đến 3 vẫn hiển thị khi bạn cu…",
+      "text": "Cấu hình trang tính Vehicles để các hàng từ 1 đến 3 vẫn hiển thị khi bạn cuộn theo chiều dọc.",
+      "hint": "Trên Vehicles, chọn A4 → View → Freeze Panes → Freeze Panes. Nếu đã cố định sai, Unfreeze Panes trước. Cuộn xuống để kiểm tra hàng 1–3 vẫn hiện.",
+      "sourceReference": "E7, Bài thi thử 2, Project 5, Câu 3",
+      "checks": [
+        {
+          "type": "excel.view_rule",
+          "mosRequirement": true,
+          "sheet": "Vehicles",
+          "freeze_rows": 3,
+          "freeze_cols": 0
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trên trang tính Sold, định dạng bảng sao cho mỗi hàng khác được tô bóng (sh…",
+      "text": "Trên trang tính Sold, định dạng bảng sao cho mỗi hàng khác được tô bóng (shaded) tương tự như bảng trên trang tính Vehicles. Sử dụng kỹ thuật tự động cập nhật định dạng nếu bạn chèn một hàng mới.",
+      "hint": "Xem Table Style của bảng trên Vehicles. Chọn bảng Sold → Table Design → áp cùng kiểu phù hợp và bật Banded Rows. Nếu Sold chưa là table, chuyển vùng có tiêu đề thành table trước. Kiểu hàng xen kẽ sẽ tự cập nhật khi thêm bản ghi.",
+      "sourceReference": "E7, Bài thi thử 2, Project 5, Câu 4",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.table",
+            "sheet": "Sold"
+          },
+          "assert": [
+            {
+              "path": "ShowTableStyleRowStripes",
+              "equals": true
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trên trang tính Vehicles, chèn một hàm vào ô B4 của cột Code để trích xuất …",
+      "text": "Trên trang tính Vehicles, chèn một hàm vào ô B4 của cột Code để trích xuất hai chữ cái ngoài cùng bên trái của vehicle style được hiển thị trong ô D4.",
+      "hint": "Tại Vehicles!B4, nhập =LEFT(D4,2). Hàm lấy đúng hai ký tự đầu của ô D4; không dùng thao tác cắt hoặc nhập lại mã bằng tay.",
+      "sourceReference": "E7, Bài thi thử 2, Project 5, Câu 5",
+      "checks": [
+        {
+          "type": "excel.formula_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Vehicles",
+            "range": "B4"
+          },
+          "operation": "left",
+          "function": "LEFT",
+          "source_cell": "D4",
+          "characters": 2
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    }
+  ]
+}

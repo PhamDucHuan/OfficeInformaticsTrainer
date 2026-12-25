@@ -1,0 +1,145 @@
+{
+  "id": "mos-2019-word-mock-1-07",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "word",
+  "category": "mock-1",
+  "projectNumber": 7,
+  "studyOnly": true,
+  "title": "Project 7",
+  "description": "Word 2019. Bài thi thử 1. 5 câu theo Giao_trinh_MOS_2019.docx, mục W8. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "W8, Bài thi thử 1, Project 7",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Thay đổi thuộc tính Status của tài liệu thành Draft.",
+      "text": "Thay đổi thuộc tính Status của tài liệu thành Draft.",
+      "hint": "Status Draft: File → Info → Show All Properties → Status → Draft; nếu chưa có, mở Advanced Properties và tìm trường đúng. Không nhập vào Title.",
+      "sourceReference": "W8, Bài thi thử 1, Project 7, Câu 1",
+      "checks": [
+        {
+          "type": "word.doc_property",
+          "mosRequirement": true,
+          "name": "Content status",
+          "value": "Draft"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Đặt biểu tượng nhãn hiệu đã đăng ký (®) sau tiêu đề Registered.",
+      "text": "Đặt biểu tượng nhãn hiệu đã đăng ký (®) sau tiêu đề Registered.",
+      "hint": "Biểu tượng đăng ký: sau heading Registered → Insert → Symbol → Registered sign ®. Có thể dùng Special Characters; không gõ chữ R trong vòng tròn bằng Shape.",
+      "sourceReference": "W8, Bài thi thử 1, Project 7, Câu 2",
+      "checks": [
+        {
+          "type": "word.text_exists",
+          "mosRequirement": true,
+          "text": "Registered®"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Áp dụng hiệu ứng Small Caps cho ba tiêu đề đoạn văn (Trademark, Registered,…",
+      "text": "Áp dụng hiệu ứng Small Caps cho ba tiêu đề đoạn văn (Trademark, Registered, và Copyright).",
+      "hint": "Small Caps: chọn chữ của ba heading Trademark, Registered, Copyright → Font dialog → Small caps. Có thể giữ Ctrl để chọn các vùng rời nhau hoặc làm lần lượt; không đổi nội dung chữ bằng UPPERCASE.",
+      "sourceReference": "W8, Bài thi thử 1, Project 7, Câu 3",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Trademark"
+          },
+          "assert": [
+            {
+              "path": "Font.SmallCaps",
+              "equals": true
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Registered"
+          },
+          "assert": [
+            {
+              "path": "Font.SmallCaps",
+              "equals": true
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Copyright"
+          },
+          "assert": [
+            {
+              "path": "Font.SmallCaps",
+              "equals": true
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Bật theo dõi thay đổi trên tài liệu này và khóa nó bằng mật khẩu Legal.",
+      "text": "Bật theo dõi thay đổi trên tài liệu này và khóa nó bằng mật khẩu Legal.",
+      "hint": "Khóa Track Changes: Review → Track Changes bật → Lock Tracking → mật khẩu Legal hai lần. Kiểm tra tracking vẫn bật; W6 3.",
+      "sourceReference": "W8, Bài thi thử 1, Project 7, Câu 4",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "TrackRevisions",
+              "equals": true
+            }
+          ]
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu Track Changes được khóa bằng mật khẩu Legal; không thử thay đổi bảo vệ trong lúc chấm."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Ở cuối trang, thêm bình luận vào Fair Use Law ở cuối câu cuối cùng có nội d…",
+      "text": "Ở cuối trang, thêm bình luận vào Fair Use Law ở cuối câu cuối cùng có nội dung như sau Should we explain Fair Use Law?",
+      "hint": "Thêm comment: chọn Fair Use Law ở câu cuối → New Comment → nhập Should we explain Fair Use Law?. Dấu hỏi thuộc nội dung nhận xét; W6 1.",
+      "sourceReference": "W8, Bài thi thử 1, Project 7, Câu 5",
+      "checks": [
+        {
+          "type": "word.comment_rule",
+          "mosRequirement": true,
+          "action": "add",
+          "anchor": "Fair Use Law",
+          "text": "Should we explain Fair Use Law?"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    }
+  ]
+}

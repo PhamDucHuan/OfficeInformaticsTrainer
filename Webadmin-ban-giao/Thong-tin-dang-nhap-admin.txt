@@ -1,0 +1,6 @@
+﻿Trang quản trị: https://phamduchuan.name.vn/Webadmin/public/
+Tên đăng nhập: admin
+Mật khẩu: 3uvN0UgeR8RKecfS71LV_QmkjxJp5F2p
+
+Dùng sau khi giải nén Webadmin-co-san-admin.zip vào thư mục Webadmin trên hosting.
+Đổi mật khẩu trong mục Đổi mật khẩu sau lần đăng nhập đầu tiên.

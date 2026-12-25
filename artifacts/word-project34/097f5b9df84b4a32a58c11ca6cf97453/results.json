@@ -1,0 +1,85 @@
+{
+  "failures": 0,
+  "results": [
+    {
+      "name": "UI: grading does not change task-panel bounds",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: grading does not shrink the Office window",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: grading does not rearrange the Office window",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: grading feedback is visible within fixed panel",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: grading does not consume any prompt space",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: feedback is plain text in the existing status line",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: question remains visible with scrolling",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: title, prompt and feedback do not overlap first check",
+      "passed": true,
+      "message": "title={X=20,Y=804,Width=1880,Height=27}; prompt={X=20,Y=831,Width=1880,Height=94}; feedback={X=18,Y=930,Width=1884,Height=30}"
+    },
+    {
+      "name": "UI: prompt has at least two lines first check",
+      "passed": true,
+      "message": "prompt height=94; font height=25"
+    },
+    {
+      "name": "UI: title, prompt and feedback do not overlap after switching and grading repeatedly",
+      "passed": true,
+      "message": "title={X=20,Y=804,Width=1880,Height=27}; prompt={X=20,Y=831,Width=1880,Height=94}; feedback={X=18,Y=930,Width=1884,Height=30}"
+    },
+    {
+      "name": "UI: prompt has at least two lines after switching and grading repeatedly",
+      "passed": true,
+      "message": "prompt height=94; font height=25"
+    },
+    {
+      "name": "UI: showing the guide keeps panel height",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: title, prompt and feedback do not overlap with a long result in a narrow window",
+      "passed": true,
+      "message": "title={X=20,Y=804,Width=1326,Height=27}; prompt={X=20,Y=831,Width=1305,Height=94}; feedback={X=18,Y=930,Width=1330,Height=30}"
+    },
+    {
+      "name": "UI: prompt has at least two lines with a long result in a narrow window",
+      "passed": true,
+      "message": "prompt height=94; font height=25"
+    },
+    {
+      "name": "UI: long result keeps window bounds",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: long result preserves all prompt space",
+      "passed": true,
+      "message": ""
+    }
+  ]
+}

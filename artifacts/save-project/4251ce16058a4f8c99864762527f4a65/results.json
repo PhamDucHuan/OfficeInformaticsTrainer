@@ -1,0 +1,70 @@
+{
+  "checks": 16,
+  "failures": 0,
+  "results": [
+    {
+      "name": "Bank loads",
+      "pass": true
+    },
+    {
+      "name": "word: unsaved edits survive in a valid saved Office file",
+      "pass": true
+    },
+    {
+      "name": "word: session Office documents are closed after saving",
+      "pass": true
+    },
+    {
+      "name": "word: original exercise template is preserved",
+      "pass": true
+    },
+    {
+      "name": "Word reset\u0027s earlier unsaved file is also archived",
+      "pass": true
+    },
+    {
+      "name": "Other documents in the same Word instance remain open and unsaved",
+      "pass": true
+    },
+    {
+      "name": "word: reopening the project uses its saved temporary file",
+      "pass": true
+    },
+    {
+      "name": "Accessibility fixes survive Save project and reopen",
+      "pass": true
+    },
+    {
+      "name": "excel: unsaved edits survive in a valid saved Office file",
+      "pass": true
+    },
+    {
+      "name": "excel: session Office documents are closed after saving",
+      "pass": true
+    },
+    {
+      "name": "excel: original exercise template is preserved",
+      "pass": true
+    },
+    {
+      "name": "excel: reopening the project uses its saved temporary file",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: unsaved edits survive in a valid saved Office file",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: session Office documents are closed after saving",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: original exercise template is preserved",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: reopening the project uses its saved temporary file",
+      "pass": true
+    }
+  ]
+}

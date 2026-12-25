@@ -1,0 +1,215 @@
+{
+  "id": "mos-2019-word-practice-05",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 5,
+  "studyOnly": true,
+  "title": "Project 5 – Purpose",
+  "description": "Word 2019. Ôn luyện. 8 câu theo Giao_trinh_MOS_2019.docx, mục W7. Có chấm tự động; riêng vị trí hiển thị Shape ở cuối trang 2 cần đối chiếu thêm. File luyện tập riêng chưa hoàn thành sẵn các yêu cầu.",
+  "sourceReference": "W7, Ôn luyện, Project 5",
+  "template": "Starter/Word - Project 05.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Đặt Line Spacing của toàn bộ tài liệu thành 1.4 lines.",
+      "text": "Đặt Line Spacing của toàn bộ tài liệu thành 1.4 lines.",
+      "hint": "Đặt con trỏ trong thân bài → Ctrl+A → Home → Paragraph dialog → Line spacing: Multiple → At: 1.4. Kiểm tra không nhập 1.4 pt vào Exactly. Nếu tài liệu có vùng header hoặc text box riêng, Ctrl+A trong thân bài không luôn chọn nội dung những vùng đó; xét phạm vi “whole document” theo cấu trúc và bài gốc.",
+      "sourceReference": "W7, Ôn luyện, Project 5, Câu 1",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.LineSpacingRule",
+              "equals": 5,
+              "message": "Chọn toàn bộ nội dung thân tài liệu → Paragraph → Line spacing: Multiple → At: 1.4."
+            },
+            {
+              "path": "ParagraphFormat.LineSpacing",
+              "equals": 16.8,
+              "tolerance": 0.1,
+              "message": "Line Spacing của toàn bộ nội dung thân tài liệu phải là 1.4 lines."
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trong phần Categories, tiếp tục đánh số cột thứ hai thành 4, 5, 6 để toàn b…",
+      "text": "Trong phần Categories, tiếp tục đánh số danh sách ở đầu cột thứ hai từ 1 đến 6.",
+      "hint": "Xem số cuối cột đầu của Categories. Nhấp phải số đầu danh sách cột hai → Continue Numbering. Kết quả toàn danh sách phải là 1, 2, 3, 4, 5, 6; nếu cột đầu có ba mục thì cột hai bắt đầu 4. Nếu Word nối nhầm danh sách xa hơn, dùng Set Numbering Value để chỉ định giá trị kế tiếp đúng.",
+      "sourceReference": "W7, Ôn luyện, Project 5, Câu 2",
+      "checks": [
+        {
+          "type": "word.list_rule",
+          "mosRequirement": true,
+          "text": "Informatics Technology",
+          "count": 6,
+          "list": "number",
+          "start": 1
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có.",
+      "displayText": "Trong phần Categories, tiếp tục đánh số cột thứ hai thành 4, 5, 6 để toàn bộ danh sách liên tiếp từ 1 đến 6.",
+      "displayHint": "File luyện tập có hai cột đều đang đánh số 1, 2, 3. Nhấp phải số 1 trước Multimedia ở cột thứ hai → Continue Numbering. Nếu Word chưa nối đúng qua ô bảng, chọn Set Numbering Value → đặt giá trị bắt đầu là 4. Giữ cột đầu là 1, 2, 3; cột thứ hai phải thành 4, 5, 6. Không gõ số bằng tay vào nội dung."
+    },
+    {
+      "title": "Chia 4 đoạn văn trước hình ảnh thành 2 cột, khoảng cách cột 0.4\".",
+      "text": "Chia 4 đoạn văn trước hình ảnh thành 2 cột, khoảng cách cột 0.4\".",
+      "hint": "Chọn bốn đoạn trước ảnh, không chọn ảnh → Layout → Columns → More Columns → Two → Spacing: 0.4\" → Apply to: Selected text. Xem lại hai ranh giới section và phần sau vẫn đúng số cột.",
+      "sourceReference": "W7, Ôn luyện, Project 5, Câu 3",
+      "checks": [
+        {
+          "type": "word.columns_rule",
+          "mosRequirement": true,
+          "scope": {
+            "text": "Welcome to website",
+            "through": "The website contains"
+          },
+          "paragraph_starts": [
+            "Welcome to website",
+            "Moreover, students",
+            "With the vision",
+            "The website contains"
+          ],
+          "count": 2,
+          "spacing": 28.8,
+          "exclusive": true
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có.",
+      "displayHint": "Chọn đủ bốn đoạn từ Welcome to website đến hết đoạn The website contains, trước hình logo; không chọn tiêu đề hoặc hình. Layout → Columns → More Columns → Two → Spacing: 0.4 inch (1.016 cm) → Apply to: Selected text. Chỉ bốn đoạn này dùng hai cột, tiêu đề, hình ảnh và phần còn lại giữ một cột."
+    },
+    {
+      "title": "Thiết lập Paragraph để tiêu đề Founder Information và đoạn văn tiếp theo lu…",
+      "text": "Thiết lập Paragraph để tiêu đề Founder Information và đoạn văn tiếp theo luôn nằm cùng một trang.",
+      "hint": "Đặt con trỏ trong heading Founder Information → Paragraph dialog → Line and Page Breaks → Keep with next. Nếu yêu cầu toàn đoạn theo sau cùng trang và đoạn có thể bị tách, bật Keep lines together cho đoạn đó. Kiểm tra bằng cách thêm rồi Undo một vài dòng phía trước trong bản luyện, hoặc xem Print Preview, để hiểu khả năng giữ khối.",
+      "sourceReference": "W7, Ôn luyện, Project 5, Câu 4",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Founder Information",
+            "paragraph": true
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.KeepWithNext",
+              "equals": true,
+              "message": "Tiêu đề Founder Information chưa bật Keep with next trong Paragraph → Line and Page Breaks."
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có.",
+      "displayHint": "Đặt con trỏ trong tiêu đề Founder Information → Paragraph → Line and Page Breaks → bật Keep with next. File luyện tập đã tắt thuộc tính này riêng tại tiêu đề. Chỉ đưa tiêu đề và đoạn sau về cùng trang bằng dòng trống hay ngắt trang chưa đáp ứng yêu cầu."
+    },
+    {
+      "title": "Chèn Placeholder Citation tên Signature1 sau cụm Signature by:.",
+      "text": "Chèn Placeholder Citation tên Signature1 sau cụm Signature by:.",
+      "hint": "Đặt con trỏ ngay sau Signature by: → References → Insert Citation → Add New Placeholder → Signature1. Dấu hai chấm vẫn là nội dung văn bản, không phải một phần tên placeholder.",
+      "sourceReference": "W7, Ôn luyện, Project 5, Câu 5",
+      "checks": [
+        {
+          "type": "word.citation_rule",
+          "mosRequirement": true,
+          "tag": "Signature1",
+          "anchor": "Signature by:",
+          "placeholder": true
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có.",
+      "displayHint": "Đặt con trỏ ngay sau Signature by: → References → Insert Citation → Add New Placeholder → nhập Signature1. Không gõ (Signature1) bằng tay và không dùng Add New Source có thông tin tác giả/tiêu đề."
+    },
+    {
+      "title": "Resolve Comment trong phần Founder Information.",
+      "text": "Resolve Comment trong phần Founder Information.",
+      "hint": "Chọn bình luận trong Founder Information → Resolve. Nếu giao diện dùng menu ba chấm, chọn Resolve Thread tương ứng. Kiểm tra bình luận được đánh dấu đã xử lý và còn trong lịch sử; không dùng Delete.",
+      "sourceReference": "W7, Ôn luyện, Project 5, Câu 6",
+      "checks": [
+        {
+          "type": "word.comment_rule",
+          "mosRequirement": true,
+          "action": "resolved",
+          "after": "Founder Information",
+          "until": "Signature by:"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Ở cuối trang 2, chèn Shape Horizontal Scroll, nhập Congratulation!, đặt Wra…",
+      "text": "Ở cuối trang 2, chèn Shape Horizontal Scroll, nhập Congratulation!, đặt Wrap Text là Square.",
+      "hint": "Ở khoảng trống cuối trang 2, Insert → Shapes → Scroll: Horizontal → vẽ hình → Add Text → Congratulation!. Chọn Wrap Text → Square; bố trí ở giữa phía dưới trang. Đề không đòi kích thước chính xác, nên không tự đặt số đo làm chuẩn chấm.",
+      "sourceReference": "W7, Ôn luyện, Project 5, Câu 7",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.shape",
+            "contains": "Congratulation!",
+            "page": 2
+          },
+          "assert": [
+            {
+              "path": "AutoShapeType",
+              "equals": 102,
+              "message": "Hãy chèn đúng Shape Horizontal Scroll (Scroll: Horizontal)."
+            },
+            {
+              "path": "TextFrame.TextRange.Text",
+              "equals": "Congratulation!",
+              "message": "Nội dung Shape phải là Congratulation!."
+            },
+            {
+              "path": "WrapFormat.Type",
+              "equals": 0,
+              "message": "Wrap Text của Shape chưa là Square. Chọn Shape → Shape Format → Wrap Text → Square."
+            }
+          ],
+          "label": "Shape chứa Congratulation! có điểm neo trên trang 2"
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu vị trí hiển thị Shape ở cuối trang 2; loại Shape, nội dung, Square và điểm neo trang 2 được chấm tự động."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có.",
+      "displayHint": "Ở cuối trang 2, Insert → Shapes → Scroll: Horizontal → vẽ hình và nhập đúng Congratulation!. Chọn Shape → Shape Format → Wrap Text → Square. In Front of Text không phải Square. Bộ chấm kiểm tra loại Shape, nội dung, Square và điểm neo trang 2; cần đối chiếu thêm vị trí hiển thị ở cuối trang, không yêu cầu kích thước chính xác."
+    },
+    {
+      "title": "Kiểm tra tài liệu và xóa toàn bộ Header, Footer và Watermark.",
+      "text": "Kiểm tra tài liệu và xóa toàn bộ Header, Footer và Watermark.",
+      "hint": "File → Info → Check for Issues → Inspect Document → Inspect → chỉ bấm Remove All cạnh Headers, Footers, and Watermarks. Đóng và kiểm tra các vùng đầu, chân trang. Không xóa bình luận, thuộc tính và sửa đổi của nhóm khác.",
+      "sourceReference": "W7, Ôn luyện, Project 5, Câu 8",
+      "checks": [
+        {
+          "type": "word.header_rule",
+          "mosRequirement": true,
+          "absent": true
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    }
+  ]
+}

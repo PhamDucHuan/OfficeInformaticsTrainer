@@ -1,0 +1,170 @@
+﻿MOS TRAINER — KẾT QUẢ KIỂM THỬ OFFICE THẬT
+Thời điểm: 2026-12-03 18:48:53 +07:00
+Nạp đề exam.json và bộ chấm đang build; không thay đổi đề trong quá trình chạy.
+Các ca *-regression dùng tiêu chí JSON riêng để kiểm tra tính tương thích và lỗi của từng môn.
+Kỳ vọng dựa trên nội dung yêu cầu của đề/ca thử; Actual là kết quả Grader trả về.
+
+Office ppt-01: 16.0
+
+ppt-01 — File mẫu chưa làm bài
+  C1 Thêm slide Title Only: kỳ vọng SAI, thực tế SAI — KHỚP
+    Bài có 4 slide, yêu cầu 5. | Slide 3 có tiêu đề "Lịch học", yêu cầu "Lợi ích chứng chỉ MOS".
+  C2 Hiệu ứng động: kỳ vọng SAI, thực tế SAI — KHỚP
+    Slide "Nội dung khóa học" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1.
+  C3 Chèn bảng: kỳ vọng SAI, thực tế SAI — KHỚP
+    Slide "Lịch học" chưa có bảng.
+  C4 Hiệu ứng chuyển trang: kỳ vọng SAI, thực tế SAI — KHỚP
+    Các slide chưa có hiệu ứng chuyển trang: 1, 2, 3, 4.
+  C5 Ẩn slide: kỳ vọng SAI, thực tế SAI — KHỚP
+    Slide "Liên hệ" chưa được ẩn.
+  C6 Ghi chú cho người trình bày: kỳ vọng SAI, thực tế SAI — KHỚP
+    Ghi chú (Notes) của slide 1 chưa có "Chào mừng các bạn học viên".
+
+ppt-01 — Hoàn thành đầy đủ yêu cầu
+  C1 Thêm slide Title Only: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+  C2 Hiệu ứng động: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+  C3 Chèn bảng: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+  C4 Hiệu ứng chuyển trang: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+  C5 Ẩn slide: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+  C6 Ghi chú cho người trình bày: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+ppt-01 — Không có animation trên slide yêu cầu
+  C2 Hiệu ứng động: kỳ vọng SAI, thực tế SAI — KHỚP
+    Slide "Nội dung khóa học" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1.
+    MainSequence.Count=0
+
+ppt-01 — Entrance Appear trên đúng khung nội dung
+  C2 Hiệu ứng động: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+    MainSequence.Count=1 | EffectType=1; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7
+
+ppt-01 — Exit trên đúng khung nội dung, sai nhóm Entrance
+  C2 Hiệu ứng động: kỳ vọng SAI, thực tế SAI — KHỚP
+    Slide "Nội dung khóa học" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1.
+    MainSequence.Count=1 | EffectType=1; Exit=-1; Shape=Content Placeholder 2; PlaceholderType=7
+
+ppt-01 — Entrance trên tiêu đề, sai khung nội dung
+  C2 Hiệu ứng động: kỳ vọng SAI, thực tế SAI — KHỚP
+    Slide "Nội dung khóa học" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1.
+    MainSequence.Count=1 | EffectType=1; Exit=0; Shape=Title 1; PlaceholderType=1
+
+ppt-01 — Entrance trên hình chữ nhật, sai khung nội dung
+  C2 Hiệu ứng động: kỳ vọng SAI, thực tế SAI — KHỚP
+    Slide "Nội dung khóa học" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1.
+    MainSequence.Count=1 | EffectType=1; Exit=0; Shape=Rectangle 3; PlaceholderType=0
+
+ppt-01 — Entrance chỉ có trên slide khác
+  C2 Hiệu ứng động: kỳ vọng SAI, thực tế SAI — KHỚP
+    Slide "Nội dung khóa học" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1.
+    MainSequence.Count=0
+
+ppt-01 — Entrance khác Appear, EffectType=10
+  C2 Hiệu ứng động: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+    MainSequence.Count=1 | EffectType=10; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7
+
+ppt-01 — Entrance khác Appear, EffectType=2
+  C2 Hiệu ứng động: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+    MainSequence.Count=1 | EffectType=2; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7
+
+ppt-01 — Entrance khác Appear, EffectType=48
+  C2 Hiệu ứng động: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+    MainSequence.Count=1 | EffectType=48; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7
+
+ppt-01 — Emphasis/Motion Path không phải Entrance, EffectType=61
+  C2 Hiệu ứng động: kỳ vọng SAI, thực tế SAI — KHỚP
+    Slide "Nội dung khóa học" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1.
+    MainSequence.Count=1 | EffectType=61; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7
+
+ppt-01 — Emphasis/Motion Path không phải Entrance, EffectType=52
+  C2 Hiệu ứng động: kỳ vọng SAI, thực tế SAI — KHỚP
+    Slide "Nội dung khóa học" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1.
+    MainSequence.Count=1 | EffectType=52; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7
+
+ppt-01 — Emphasis/Motion Path không phải Entrance, EffectType=86
+  C2 Hiệu ứng động: kỳ vọng SAI, thực tế SAI — KHỚP
+    Slide "Nội dung khóa học" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1.
+    MainSequence.Count=1 | EffectType=86; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7
+
+ppt-regression — Đề chỉ yêu cầu có animation vẫn chấp nhận Motion Path
+  C1 Đề chỉ yêu cầu có animation vẫn chấp nhận Motion Path: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+ppt-regression — Chỉ yêu cầu đúng khung nội dung, không yêu cầu nhóm hiệu ứng
+  C1 Chỉ yêu cầu đúng khung nội dung, không yêu cầu nhóm hiệu ứng: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+ppt-01 — Entrance ở tiêu đề và Emphasis ở nội dung không được ghép thành đạt
+  C2 Hiệu ứng động: kỳ vọng SAI, thực tế SAI — KHỚP
+    Slide "Nội dung khóa học" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1.
+    MainSequence.Count=2 | EffectType=61; Exit=0; Shape=Content Placeholder 2; PlaceholderType=7 | EffectType=1; Exit=0; Shape=Title 1; PlaceholderType=1
+
+ppt-regression — Chỉ yêu cầu nhóm Entrance, không giới hạn đối tượng
+  C1 Chỉ yêu cầu nhóm Entrance, không giới hạn đối tượng: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+ppt-regression — Nhóm animation không hợp lệ phải báo sai
+  C1 Nhóm animation không hợp lệ phải báo sai: kỳ vọng SAI, thực tế SAI — KHỚP
+    Nhóm animation không hợp lệ: unknown.
+
+ppt-regression — Đối tượng animation không hợp lệ phải báo sai
+  C1 Đối tượng animation không hợp lệ phải báo sai: kỳ vọng SAI, thực tế SAI — KHỚP
+    Đối tượng animation không hợp lệ: unknown.
+
+ppt-regression — min chỉ đếm các hiệu ứng trên đúng khung nội dung
+  C1 min chỉ đếm các hiệu ứng trên đúng khung nội dung: kỳ vọng SAI, thực tế SAI — KHỚP
+    Slide 2 có 1 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 2.
+
+ppt-regression — Đủ hai Entrance trên đúng khung nội dung
+  C1 Đủ hai Entrance trên đúng khung nội dung: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+ppt-regression — Có thể giới hạn animation theo tên đối tượng
+  C1 Có thể giới hạn animation theo tên đối tượng: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+ppt-regression — Tên đối tượng không tồn tại phải báo sai
+  C1 Tên đối tượng không tồn tại phải báo sai: kỳ vọng SAI, thực tế SAI — KHỚP
+    Slide 2 có 0 hiệu ứng thuộc nhóm entrance trên đối tượng "missing", yêu cầu ít nhất 1.
+
+ppt-regression — Có Entrance trên tiêu đề khi đề yêu cầu title
+  C1 Có Entrance trên tiêu đề khi đề yêu cầu title: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+ppt-regression — min=0 không được tự động đạt
+  C1 min=0 không được tự động đạt: kỳ vọng SAI, thực tế SAI — KHỚP
+    Số animation tối thiểu phải lớn hơn 0.
+
+ppt-regression — Nhận đúng nhóm exit khi đề khai báo
+  C1 Nhận đúng nhóm exit khi đề khai báo: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+ppt-regression — Nhận đúng nhóm emphasis khi đề khai báo
+  C1 Nhận đúng nhóm emphasis khi đề khai báo: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+ppt-regression — Nhận đúng nhóm motion_path khi đề khai báo
+  C1 Nhận đúng nhóm motion_path khi đề khai báo: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+ppt-01 — Entrance kích hoạt bằng Trigger vẫn đúng yêu cầu
+  C2 Hiệu ứng động: kỳ vọng ĐẠT, thực tế ĐẠT — KHỚP
+
+ppt-01 — Ưu tiên đúng tiêu đề, không nhận animation của slide có tiêu đề dài hơn
+  C2 Hiệu ứng động: kỳ vọng SAI, thực tế SAI — KHỚP
+    Slide "Nội dung khóa học" có 0 hiệu ứng thuộc nhóm entrance trên khung nội dung, yêu cầu ít nhất 1.
+
+ppt-regression — Tiêu đề tìm kiếm khớp nhiều slide phải báo không xác định
+  C1 Tiêu đề tìm kiếm khớp nhiều slide phải báo không xác định: kỳ vọng SAI, thực tế SAI — KHỚP
+    Không tìm thấy slide "Nội dung".
+
+ppt-01 — Chữ nằm ngoài vùng ghi chú người trình bày không được nhận là Notes
+  C6 Ghi chú cho người trình bày: kỳ vọng SAI, thực tế SAI — KHỚP
+    Ghi chú (Notes) của slide 1 chưa có "Chào mừng các bạn học viên".
+
+ppt-regression — Tiêu chí Notes thiếu nội dung phải báo sai
+  C1 Tiêu chí Notes thiếu nội dung phải báo sai: kỳ vọng SAI, thực tế SAI — KHỚP
+    Tiêu chí Notes chưa có nội dung cần tìm.
+
+ppt-01 — Có Notes nhưng sai nội dung vẫn không đạt
+  C6 Ghi chú cho người trình bày: kỳ vọng SAI, thực tế SAI — KHỚP
+    Ghi chú (Notes) của slide 1 chưa có "Chào mừng các bạn học viên".
+
+ppt-regression — Chỉ số slide 0 phải báo sai
+  C1 Chỉ số slide 0 phải báo sai: kỳ vọng SAI, thực tế SAI — KHỚP
+    Bài có 5 slide, chỉ số slide 0 không hợp lệ.
+
+ppt-regression — Không có slide không được đạt Transition cho tất cả
+  C1 Không có slide không được đạt Transition cho tất cả: kỳ vọng SAI, thực tế SAI — KHỚP
+    Bài chưa có slide để kiểm tra chuyển trang.
+
+Tổng: 47 lượt chấm, 47 khớp kỳ vọng, 0 lệch kỳ vọng, 0 lỗi chạy kiểm thử.

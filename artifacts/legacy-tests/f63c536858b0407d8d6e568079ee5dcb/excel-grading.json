@@ -1,0 +1,110 @@
+{
+  "live": [
+    {
+      "question": 1,
+      "Passed": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Thu\u1ED9c t\u00EDnh PageSetup.PrintArea ch\u01B0a \u0111\u00FAng y\u00EAu c\u1EA7u (\u0111ang l\u00E0 )."
+    },
+    {
+      "question": 2,
+      "Passed": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: C\u00E1c d\u00F2ng \u0111ang hi\u1EC3n th\u1ECB ch\u01B0a th\u1ECFa \u0111i\u1EC1u ki\u1EC7n l\u1ECDc."
+    },
+    {
+      "question": 3,
+      "Passed": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: \u00D4 $H$2 ch\u01B0a d\u00F9ng c\u00F4ng th\u1EE9c."
+    },
+    {
+      "question": 4,
+      "Passed": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Th\u1EE9 t\u1EF1 s\u1EAFp x\u1EBFp nhi\u1EC1u c\u1EA5p ch\u01B0a \u0111\u00FAng."
+    },
+    {
+      "question": 5,
+      "Passed": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: \u00D4 $E$2 ch\u01B0a d\u00F9ng c\u00F4ng th\u1EE9c."
+    },
+    {
+      "question": 6,
+      "Passed": null,
+      "Message": "\u0110\u1EA1t 1 ti\u00EAu ch\u00ED t\u1EF1 \u0111\u1ED9ng. C\u1EA7n \u0111\u1ED1i chi\u1EBFu th\u00EAm: \u0110\u1EC1 ch\u01B0a ch\u1EC9 r\u00F5 t\u00EAn table c\u1EA7n t\u00F4 xen k\u1EBD d\u00F2ng; c\u1EA7n x\u00E1c \u0111\u1ECBnh t\u1EEB \u0111\u1EC1/t\u1EC7p \u0111\u1EA7y \u0111\u1EE7 \u0111\u1EC3 tr\u00E1nh ch\u1EA5m nh\u1EA7m \u0111\u1ED1i t\u01B0\u1EE3ng."
+    },
+    {
+      "question": 7,
+      "Passed": null,
+      "Message": "C\u1EA7n \u0111\u1ED1i chi\u1EBFu th\u00EAm: C\u00F3 nhi\u1EC1u bi\u1EC3u \u0111\u1ED3 c\u1EA7n ch\u1EA5m; c\u1EA7n x\u00E1c \u0111\u1ECBnh \u0111\u00FAng \u0111\u1ED1i t\u01B0\u1EE3ng c\u1EE7a c\u00E2u h\u1ECFi."
+    },
+    {
+      "question": 8,
+      "Passed": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Quy t\u1EAFc Conditional Formatting v\u1EABn c\u00F2n."
+    }
+  ],
+  "submitted": [
+    {
+      "question": 1,
+      "Passed": false,
+      "RequiresReview": false,
+      "Messages": [
+        "Thu\u1ED9c t\u00EDnh PageSetup.PrintArea ch\u01B0a \u0111\u00FAng y\u00EAu c\u1EA7u (\u0111ang l\u00E0 )."
+      ]
+    },
+    {
+      "question": 2,
+      "Passed": false,
+      "RequiresReview": false,
+      "Messages": [
+        "C\u00E1c d\u00F2ng \u0111ang hi\u1EC3n th\u1ECB ch\u01B0a th\u1ECFa \u0111i\u1EC1u ki\u1EC7n l\u1ECDc."
+      ]
+    },
+    {
+      "question": 3,
+      "Passed": false,
+      "RequiresReview": false,
+      "Messages": [
+        "\u00D4 $H$2 ch\u01B0a d\u00F9ng c\u00F4ng th\u1EE9c."
+      ]
+    },
+    {
+      "question": 4,
+      "Passed": false,
+      "RequiresReview": false,
+      "Messages": [
+        "Th\u1EE9 t\u1EF1 s\u1EAFp x\u1EBFp nhi\u1EC1u c\u1EA5p ch\u01B0a \u0111\u00FAng."
+      ]
+    },
+    {
+      "question": 5,
+      "Passed": false,
+      "RequiresReview": false,
+      "Messages": [
+        "\u00D4 $E$2 ch\u01B0a d\u00F9ng c\u00F4ng th\u1EE9c."
+      ]
+    },
+    {
+      "question": 6,
+      "Passed": false,
+      "RequiresReview": true,
+      "Messages": [
+        "\u0110\u1EC1 ch\u01B0a ch\u1EC9 r\u00F5 t\u00EAn table c\u1EA7n t\u00F4 xen k\u1EBD d\u00F2ng; c\u1EA7n x\u00E1c \u0111\u1ECBnh t\u1EEB \u0111\u1EC1/t\u1EC7p \u0111\u1EA7y \u0111\u1EE7 \u0111\u1EC3 tr\u00E1nh ch\u1EA5m nh\u1EA7m \u0111\u1ED1i t\u01B0\u1EE3ng."
+      ]
+    },
+    {
+      "question": 7,
+      "Passed": false,
+      "RequiresReview": true,
+      "Messages": [
+        "C\u00F3 nhi\u1EC1u bi\u1EC3u \u0111\u1ED3 c\u1EA7n ch\u1EA5m; c\u1EA7n x\u00E1c \u0111\u1ECBnh \u0111\u00FAng \u0111\u1ED1i t\u01B0\u1EE3ng c\u1EE7a c\u00E2u h\u1ECFi."
+      ]
+    },
+    {
+      "question": 8,
+      "Passed": false,
+      "RequiresReview": false,
+      "Messages": [
+        "Quy t\u1EAFc Conditional Formatting v\u1EABn c\u00F2n."
+      ]
+    }
+  ]
+}

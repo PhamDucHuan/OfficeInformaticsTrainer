@@ -1,0 +1,58 @@
+{
+  "checks": 13,
+  "failures": 0,
+  "results": [
+    {
+      "name": "Source bank loads",
+      "pass": true
+    },
+    {
+      "name": "word: switching retains the original live document and unsaved work",
+      "pass": true
+    },
+    {
+      "name": "word: save closes owned documents for both projects",
+      "pass": true
+    },
+    {
+      "name": "word: saved second project reopens with its answer",
+      "pass": true
+    },
+    {
+      "name": "word: save while visiting project 2 retains unopened project 1",
+      "pass": true
+    },
+    {
+      "name": "excel: switching retains the original live document and unsaved work",
+      "pass": true
+    },
+    {
+      "name": "excel: save closes owned documents for both projects",
+      "pass": true
+    },
+    {
+      "name": "excel: saved second project reopens with its answer",
+      "pass": true
+    },
+    {
+      "name": "excel: save while visiting project 2 retains unopened project 1",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: switching retains the original live document and unsaved work",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: save closes owned documents for both projects",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: saved second project reopens with its answer",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: save while visiting project 2 retains unopened project 1",
+      "pass": true
+    }
+  ]
+}

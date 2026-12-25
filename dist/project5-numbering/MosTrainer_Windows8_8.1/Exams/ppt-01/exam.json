@@ -1,0 +1,61 @@
+{
+  "id": "ppt-01",
+  "program": "mos",
+  "officeVersion": "365",
+  "app": "powerpoint",
+  "title": "Dự án 1 – Giới thiệu khóa học MOS",
+  "description": "Hoàn thiện bài trình chiếu giới thiệu khóa học.",
+  "template": "GioiThieu.pptx",
+  "timeMinutes": 30,
+  "tasks": [
+    {
+      "title": "Thêm slide Title Only",
+      "text": "Chèn một slide mới dùng bố cục Title Only ngay sau slide \"Nội dung khóa học\", nhập tiêu đề \"Lợi ích chứng chỉ MOS\".",
+      "hint": "Chọn slide 2 → Home › New Slide › Title Only → gõ tiêu đề.",
+      "checks": [
+        { "type": "ppt.slide_count", "count": 5 },
+        { "type": "ppt.slide_at", "index": 3, "title": "Lợi ích chứng chỉ MOS", "layout": 11, "layout_names": ["Title Only", "Chỉ Tiêu đề"] }
+      ]
+    },
+    {
+      "title": "Hiệu ứng động",
+      "text": "Áp dụng một hiệu ứng xuất hiện (Entrance) bất kỳ cho khung nội dung trên slide \"Nội dung khóa học\".",
+      "hint": "Chọn khung nội dung → Animations › chọn Fade hoặc Fly In.",
+      "checks": [
+        { "type": "ppt.animation", "slide_title": "Nội dung khóa học", "min": 1, "category": "entrance", "target": "content" }
+      ]
+    },
+    {
+      "title": "Chèn bảng",
+      "text": "Trên slide \"Lịch học\", chèn một bảng 2 cột, 3 dòng.",
+      "hint": "Insert › Table › kéo chọn 2×3.",
+      "checks": [
+        { "type": "ppt.table", "slide_title": "Lịch học", "rows": 3, "cols": 2 }
+      ]
+    },
+    {
+      "title": "Hiệu ứng chuyển trang",
+      "text": "Áp dụng hiệu ứng chuyển trang (Transition) cho tất cả các slide.",
+      "hint": "Transitions › chọn một hiệu ứng → Apply To All.",
+      "checks": [
+        { "type": "ppt.transition", "all": true }
+      ]
+    },
+    {
+      "title": "Ẩn slide",
+      "text": "Ẩn slide \"Liên hệ\" để slide này không hiển thị khi trình chiếu.",
+      "hint": "Chuột phải vào slide trong khung bên trái → Hide Slide.",
+      "checks": [
+        { "type": "ppt.hidden", "slide_title": "Liên hệ" }
+      ]
+    },
+    {
+      "title": "Ghi chú cho người trình bày",
+      "text": "Thêm ghi chú \"Chào mừng các bạn học viên\" vào phần Notes của slide 1.",
+      "hint": "Chọn slide 1 → bấm Notes ở thanh trạng thái → gõ nội dung.",
+      "checks": [
+        { "type": "ppt.notes", "slide": 1, "text": "Chào mừng các bạn học viên" }
+      ]
+    }
+  ]
+}

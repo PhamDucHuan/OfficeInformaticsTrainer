@@ -1,0 +1,559 @@
+{
+  "failures": 0,
+  "observations": 82,
+  "results": [
+    {
+      "name": "Bank loads",
+      "passed": true
+    },
+    {
+      "name": "All 402 questions have criteria",
+      "passed": true
+    },
+    {
+      "name": "Every criterion is registered",
+      "passed": true
+    },
+    {
+      "name": "Original Office 365 stays graded",
+      "passed": true
+    },
+    {
+      "name": "Incomplete bank cannot produce a full score",
+      "passed": true
+    },
+    {
+      "name": "Manual criteria need no Office document",
+      "passed": true
+    },
+    {
+      "name": "Manual criterion is neutral",
+      "expected": null,
+      "actual": null,
+      "passed": true,
+      "Message": "C\u1EA7n \u0111\u1ED1i chi\u1EBFu th\u00EAm: Thi\u1EBFu \u0111\u1ECBa ch\u1EC9 \u0111\u00EDch"
+    },
+    {
+      "name": "Wrong with a remaining review stays wrong",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Thu\u1ED9c t\u00EDnh Count ch\u01B0a \u0111\u00FAng y\u00EAu c\u1EA7u (\u0111ang l\u00E0 2). \u00B7 C\u00F2n m\u1ED9t ph\u1EA7n"
+    },
+    {
+      "name": "Correct with a remaining review stays neutral",
+      "expected": null,
+      "actual": null,
+      "passed": true,
+      "Message": "\u0110\u1EA1t 1 ti\u00EAu ch\u00ED t\u1EF1 \u0111\u1ED9ng. C\u1EA7n \u0111\u1ED1i chi\u1EBFu th\u00EAm: C\u00F2n m\u1ED9t ph\u1EA7n"
+    },
+    {
+      "name": "Numeric properties respect Vietnamese locale",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Mixed Word property cannot equal true",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Thu\u1ED9c t\u00EDnh Count ch\u01B0a \u0111\u00FAng y\u00EAu c\u1EA7u (\u0111ang l\u00E0 9999999)."
+    },
+    {
+      "name": "Word note absent",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Ch\u01B0a c\u00F3 ch\u00FA th\u00EDch \u0111\u00FAng n\u1ED9i dung v\u00E0 \u0111\u00FAng \u0111i\u1EC3m neo."
+    },
+    {
+      "name": "Word same note at wrong anchor",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Ch\u01B0a c\u00F3 ch\u00FA th\u00EDch \u0111\u00FAng n\u1ED9i dung v\u00E0 \u0111\u00FAng \u0111i\u1EC3m neo."
+    },
+    {
+      "name": "Word correct note on unsaved document",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Word unformatted list",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: C\u00E1c \u0111o\u1EA1n ch\u01B0a d\u00F9ng danh s\u00E1ch d\u1EA5u \u0111\u1EA7u d\u00F2ng."
+    },
+    {
+      "name": "Word all five list items",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Word one item missing bullet",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: C\u00E1c \u0111o\u1EA1n ch\u01B0a d\u00F9ng danh s\u00E1ch d\u1EA5u \u0111\u1EA7u d\u00F2ng."
+    },
+    {
+      "name": "Word keep with next absent",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Thu\u1ED9c t\u00EDnh ParagraphFormat.KeepWithNext ch\u01B0a \u0111\u00FAng y\u00EAu c\u1EA7u (\u0111ang l\u00E0 0)."
+    },
+    {
+      "name": "Word keep with next correct heading",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Word bookmark wrong target",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Bookmark ch\u01B0a \u0111\u1EB7t \u0111\u00FAng \u0111\u1EA7u \u0111o\u1EA1n."
+    },
+    {
+      "name": "Word bookmark correct target",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Word empty headers and footers",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Word footer still present",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Header, Footer ho\u1EB7c Watermark v\u1EABn c\u00F2n."
+    },
+    {
+      "name": "Word repeat header absent",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: H\u00E0ng \u0111\u1EA7u ch\u01B0a \u0111\u1EB7t Repeat Header Rows."
+    },
+    {
+      "name": "Word correct table header",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Word assigned bank margins",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Word one incorrect margin",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: section 1: l\u1EC1 ph\u1EA3i \u0111ang l\u00E0 2.54 cm, y\u00EAu c\u1EA7u 1.27 cm."
+    },
+    {
+      "name": "Word inline picture is not Square",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Thu\u1ED9c t\u00EDnh WrapFormat.Type ch\u01B0a \u0111\u00FAng y\u00EAu c\u1EA7u (\u0111ang l\u00E0 7)."
+    },
+    {
+      "name": "Word floating picture Square",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Word original picture is not Pencil Sketch",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Artistic Effect c\u1EE7a \u1EA3nh ch\u01B0a \u0111\u00FAng y\u00EAu c\u1EA7u."
+    },
+    {
+      "name": "Word exact artistic effect on target picture",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Word section comment unresolved",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: B\u00ECnh lu\u1EADn ch\u01B0a c\u00F3 n\u1ED9i dung ho\u1EB7c tr\u1EA1ng th\u00E1i \u0111\u01B0\u1EE3c y\u00EAu c\u1EA7u."
+    },
+    {
+      "name": "Word resolved source comment under correct section",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Word wrong symbol font",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: K\u00FD hi\u1EC7u ch\u01B0a \u0111\u00FAng font, m\u00E3 k\u00FD t\u1EF1 ho\u1EB7c \u0111i\u1EC3m ch\u00E8n."
+    },
+    {
+      "name": "Word exact symbol font code and location",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Excel incorrect IF boundary",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: To\u00E1n t\u1EED ho\u1EB7c ng\u01B0\u1EE1ng IF ch\u01B0a \u0111\u00FAng."
+    },
+    {
+      "name": "Excel correct IF every row",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Excel hardcoded matching answer rejected",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: \u00D4 $B$4 ch\u01B0a d\u00F9ng c\u00F4ng th\u1EE9c."
+    },
+    {
+      "name": "Excel correct CONCAT sources",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Excel unwanted space rejected",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: K\u1EBFt qu\u1EA3 c\u00F4ng th\u1EE9c t\u1EA1i $D$2 ch\u01B0a \u0111\u00FAng d\u1EEF li\u1EC7u ngu\u1ED3n."
+    },
+    {
+      "name": "Excel AVERAGE contiguous reference",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Excel omitted April rejected",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: C\u00F4ng th\u1EE9c ch\u01B0a tham chi\u1EBFu \u0111\u00FAng c\u1ED9t April c\u00F9ng h\u00E0ng."
+    },
+    {
+      "name": "Excel disjoint named range",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Excel incorrect contiguous named range",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: T\u00EAn v\u00F9ng ch\u01B0a tham chi\u1EBFu \u0111\u00FAng c\u00E1c v\u00F9ng \u00F4 y\u00EAu c\u1EA7u."
+    },
+    {
+      "name": "Excel two frozen rows",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Excel only first row frozen",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Freeze Panes ch\u01B0a gi\u1EEF \u0111\u00FAng s\u1ED1 h\u00E0ng/c\u1ED9t."
+    },
+    {
+      "name": "Excel sparkline row source and type",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Excel wrong sparkline type",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Sparkline ch\u01B0a \u0111\u00FAng ki\u1EC3u, \u00F4 \u0111\u00EDch ho\u1EB7c ngu\u1ED3n d\u1EEF li\u1EC7u."
+    },
+    {
+      "name": "Excel total row absent",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Ch\u01B0a b\u1EADt Total Row."
+    },
+    {
+      "name": "Excel Sum in Total Row",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Excel exact ID filter",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Excel wrong ID filter",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: B\u1ED9 l\u1ECDc \u0111ang \u1EA9n c\u1EA3 d\u00F2ng th\u1ECFa \u0111i\u1EC1u ki\u1EC7n."
+    },
+    {
+      "name": "Excel structured reference span",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Excel other table with coincidentally equal values rejected",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: C\u00F4ng th\u1EE9c ch\u01B0a tham chi\u1EBFu \u0111\u00FAng c\u1ED9t January c\u00F9ng h\u00E0ng."
+    },
+    {
+      "name": "Excel named multiplier every row",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Excel extra one in named multiplier rejected",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: K\u1EBFt qu\u1EA3 c\u00F4ng th\u1EE9c t\u1EA1i $L$4 ch\u01B0a \u0111\u00FAng d\u1EEF li\u1EC7u ngu\u1ED3n."
+    },
+    {
+      "name": "Excel exact icon set and range",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Excel flags are not traffic lights",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Ch\u01B0a c\u00F3 \u0111\u00FAng b\u1ED9 bi\u1EC3u t\u01B0\u1EE3ng ho\u1EB7c ph\u1EA1m vi \u00E1p d\u1EE5ng."
+    },
+    {
+      "name": "Excel chart data table without legend keys",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Excel unexpected legend keys",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Legend Keys c\u1EE7a Data Table ch\u01B0a \u0111\u00FAng."
+    },
+    {
+      "name": "PowerPoint effect on wrong shape",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Ch\u01B0a c\u00F3 hi\u1EC7u \u1EE9ng \u0111\u00FAng lo\u1EA1i, h\u01B0\u1EDBng, th\u1EDDi l\u01B0\u1EE3ng v\u00E0 \u0111\u00FAng \u0111\u1ED1i t\u01B0\u1EE3ng."
+    },
+    {
+      "name": "PowerPoint correct entrance and shape",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "PowerPoint exit Swivel rejected",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Ch\u01B0a c\u00F3 hi\u1EC7u \u1EE9ng \u0111\u00FAng lo\u1EA1i, h\u01B0\u1EDBng, th\u1EDDi l\u01B0\u1EE3ng v\u00E0 \u0111\u00FAng \u0111\u1ED1i t\u01B0\u1EE3ng."
+    },
+    {
+      "name": "PowerPoint wrong Fly In direction",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Ch\u01B0a c\u00F3 hi\u1EC7u \u1EE9ng \u0111\u00FAng lo\u1EA1i, h\u01B0\u1EDBng, th\u1EDDi l\u01B0\u1EE3ng v\u00E0 \u0111\u00FAng \u0111\u1ED1i t\u01B0\u1EE3ng."
+    },
+    {
+      "name": "PowerPoint From Top Left and duration",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "PowerPoint wrong duration",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Ch\u01B0a c\u00F3 hi\u1EC7u \u1EE9ng \u0111\u00FAng lo\u1EA1i, h\u01B0\u1EDBng, th\u1EDDi l\u01B0\u1EE3ng v\u00E0 \u0111\u00FAng \u0111\u1ED1i t\u01B0\u1EE3ng."
+    },
+    {
+      "name": "PowerPoint every transition duration",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "PowerPoint one wrong transition",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Th\u1EDDi l\u01B0\u1EE3ng chuy\u1EC3n ti\u1EBFp ch\u01B0a \u0111\u00FAng."
+    },
+    {
+      "name": "PowerPoint aligned shapes",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "PowerPoint one misaligned shape",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: C\u00E1c \u0111\u1ED1i t\u01B0\u1EE3ng ch\u01B0a \u0111\u01B0\u1EE3c c\u0103n ch\u1EC9nh/c\u00E2n k\u00EDch th\u01B0\u1EDBc theo Top."
+    },
+    {
+      "name": "PowerPoint exact section range",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "PowerPoint incomplete section",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Section ch\u01B0a ch\u1EE9a \u0111\u00FAng s\u1ED1 slide."
+    },
+    {
+      "name": "PowerPoint custom show slide IDs",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "PowerPoint reversed custom show",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Custom Show ch\u01B0a d\u00F9ng \u0111\u00FAng c\u00E1c slide v\u00E0 th\u1EE9 t\u1EF1."
+    },
+    {
+      "name": "PowerPoint widescreen",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "PowerPoint wrong aspect",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: T\u1EF7 l\u1EC7 slide ch\u01B0a \u0111\u00FAng y\u00EAu c\u1EA7u."
+    },
+    {
+      "name": "PowerPoint original picture is not Paint Brush",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Artistic Effect ch\u01B0a \u0111\u00FAng tr\u00EAn h\u00ECnh \u1EA3nh y\u00EAu c\u1EA7u."
+    },
+    {
+      "name": "PowerPoint artistic effect reads unsaved snapshot",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "PowerPoint snapshot preserves path and Saved flag",
+      "passed": true
+    },
+    {
+      "name": "PowerPoint exact SmartArt layout and count",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "PowerPoint missing SmartArt node text",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: SmartArt ch\u01B0a c\u00F3 n\u1ED9i dung Required."
+    },
+    {
+      "name": "PowerPoint required SmartArt node text",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    }
+  ]
+}

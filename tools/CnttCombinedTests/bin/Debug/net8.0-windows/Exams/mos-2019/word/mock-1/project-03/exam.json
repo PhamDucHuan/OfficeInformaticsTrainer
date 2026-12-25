@@ -1,0 +1,52 @@
+{
+  "id": "mos-2019-word-mock-1-03",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "word",
+  "category": "mock-1",
+  "projectNumber": 3,
+  "studyOnly": true,
+  "title": "Project 3",
+  "description": "Word 2019. Bài thi thử 1. 5 câu theo Giao_trinh_MOS_2019.docx, mục W8. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "W8, Bài thi thử 1, Project 3",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Ở trang đầu tiên, sắp xếp bảng theo thứ tự bảng chữ cái theo Flavor vị từ A…",
+      "text": "Ở trang đầu tiên, sắp xếp bảng theo thứ tự bảng chữ cái theo Flavor vị từ A đến Z.",
+      "hint": "Sort theo Flavor: chọn bảng trang đầu → Layout → Sort → Header row → Flavor, Text, Ascending. Xem cả hàng dịch cùng nhau; W3 3.",
+      "sourceReference": "W8, Bài thi thử 1, Project 3, Câu 1",
+      "checks": []
+    },
+    {
+      "title": "Ở trang thứ hai, bên dưới tiêu đề Key Clients, hãy chuyển đổi văn bản The P…",
+      "text": "Ở trang thứ hai, bên dưới tiêu đề Key Clients, hãy chuyển đổi văn bản The Party People . . . I Scream, U Scream thành danh sách có dấu đầu dòng mặc định.",
+      "hint": "Danh sách Key Clients: chọn các đoạn từ The Party People đến I Scream, U Scream → Home → Bullets mặc định. Không chọn heading Key Clients; W3 4.",
+      "sourceReference": "W8, Bài thi thử 1, Project 3, Câu 2",
+      "checks": []
+    },
+    {
+      "title": "Ở trang đầu tiên, ngay trước câu trích dẫn “We love the unique . . . Salt L…",
+      "text": "Ở trang đầu tiên, ngay trước câu trích dẫn “We love the unique . . . Salt Lake City, hãy chèn hộp văn bản Austin Quote. Di chuyển câu trích dẫn vào hộp văn bản.",
+      "hint": "Austin Quote: đặt con trỏ ngay trước câu trích dẫn → Insert → Text Box → Austin Quote; cắt câu từ We love the unique đến Salt Lake City và thay nội dung giữ chỗ trong hộp. Kiểm tra chỉ còn một bản câu trích dẫn.",
+      "sourceReference": "W8, Bài thi thử 1, Project 3, Câu 3",
+      "checks": []
+    },
+    {
+      "title": "Áp dụng Paint Brush Artistic Effect (Hiệu ứng nghệ thuật) cho hình ảnh Ice …",
+      "text": "Áp dụng Paint Brush Artistic Effect (Hiệu ứng nghệ thuật) cho hình ảnh Ice Cream.",
+      "hint": "Paint Brush: chọn ảnh Ice Cream → Artistic Effects → Paint Brush. Hiệu ứng này khác Pencil Sketch trong các mục W7 Project 1 câu 6, W7 Project 4 câu 4, W7 Project 6 câu 1.",
+      "sourceReference": "W8, Bài thi thử 1, Project 3, Câu 4",
+      "checks": []
+    },
+    {
+      "title": "Áp dụng 3-D Rotation, Parallel, Off Axis 1: Right Picture Effect cho hình ả…",
+      "text": "Áp dụng 3-D Rotation, Parallel, Off Axis 1: Right Picture Effect cho hình ảnh Ice Cream.",
+      "hint": "Xoay ảnh 3D: vẫn chọn ảnh Ice Cream → Picture Effects → 3 D Rotation → nhóm Parallel → Off Axis 1: Right. Đây là hiệu ứng trên ảnh 2D, không phải chèn một 3D Model.",
+      "sourceReference": "W8, Bài thi thử 1, Project 3, Câu 5",
+      "checks": []
+    }
+  ]
+}

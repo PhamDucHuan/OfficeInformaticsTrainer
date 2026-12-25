@@ -1,0 +1,130 @@
+[
+  {
+    "Kind": "grading",
+    "Id": "mos-2019-excel-practice-01",
+    "Question": 7,
+    "Scenario": "Correct named chart sheet with unrelated embedded charts retained",
+    "ExpectedPassed": true,
+    "ActualPassed": null,
+    "Message": "Cần đối chiếu thêm: Có nhiều biểu đồ cần chấm; cần xác định đúng đối tượng của câu hỏi.",
+    "EmbeddedChartsRemaining": 3,
+    "ActualChartSheet": "Fee Chart",
+    "ExactTargetControlPassed": true,
+    "ControlMessage": "✔ Câu này đã làm đúng.",
+    "Mismatch": true
+  },
+  {
+    "Kind": "grading",
+    "Id": "mos-2019-excel-practice-04",
+    "Question": 3,
+    "Scenario": "Correct named chart sheet with unrelated embedded charts retained",
+    "ExpectedPassed": true,
+    "ActualPassed": null,
+    "Message": "Cần đối chiếu thêm: Có nhiều biểu đồ cần chấm; cần xác định đúng đối tượng của câu hỏi.",
+    "EmbeddedChartsRemaining": 1,
+    "ActualChartSheet": "Informatics Exam",
+    "ExactTargetControlPassed": true,
+    "ControlMessage": "✔ Câu này đã làm đúng.",
+    "Mismatch": true
+  },
+  {
+    "Kind": "grading",
+    "Id": "mos-2019-excel-practice-06",
+    "Question": 8,
+    "Scenario": "Correct named chart sheet with unrelated embedded charts retained",
+    "ExpectedPassed": true,
+    "ActualPassed": null,
+    "Message": "Cần đối chiếu thêm: Có nhiều biểu đồ cần chấm; cần xác định đúng đối tượng của câu hỏi.",
+    "EmbeddedChartsRemaining": 2,
+    "ActualChartSheet": "Living Online Chart",
+    "ExactTargetControlPassed": true,
+    "ControlMessage": "✔ Câu này đã làm đúng.",
+    "Mismatch": true
+  },
+  {
+    "Kind": "grading",
+    "Id": "mos-2019-word-practice-02",
+    "Question": 2,
+    "Scenario": "Delete original text and append replacement at document end",
+    "CorrectReplaceAllPassed": true,
+    "ReplacementStillAtOriginalLocation": false,
+    "ExpectedPassed": false,
+    "ActualPassed": true,
+    "Message": "✔ Câu này đã làm đúng.",
+    "Mismatch": true
+  },
+  {
+    "Kind": "grading",
+    "Id": "mos-2019-word-practice-06",
+    "Question": 5,
+    "Scenario": "Delete original text and append replacement at document end",
+    "CorrectReplaceAllPassed": true,
+    "ReplacementStillAtOriginalLocation": false,
+    "ExpectedPassed": false,
+    "ActualPassed": true,
+    "Message": "✔ Câu này đã làm đúng.",
+    "Mismatch": true
+  },
+  {
+    "Kind": "grading",
+    "Id": "mos-2019-word-practice-07",
+    "Question": 6,
+    "Scenario": "Delete original text and append replacement at document end",
+    "CorrectReplaceAllPassed": true,
+    "ReplacementStillAtOriginalLocation": false,
+    "ExpectedPassed": false,
+    "ActualPassed": true,
+    "Message": "✔ Câu này đã làm đúng.",
+    "Mismatch": true
+  },
+  {
+    "Kind": "starter",
+    "Id": "mos-2019-word-practice-04",
+    "Question": 5,
+    "AlreadyCorrect": true,
+    "IndependentlyConfirmed": true,
+    "HeadingStart": 763,
+    "Sections": [
+      {
+        "Start": 0,
+        "Type": 0
+      },
+      {
+        "Start": 420,
+        "Type": 0
+      },
+      {
+        "Start": 533,
+        "Type": 0
+      },
+      {
+        "Start": 763,
+        "Type": 0
+      }
+    ]
+  },
+  {
+    "Kind": "starter",
+    "Id": "mos-2019-word-practice-05",
+    "Question": 2,
+    "AlreadyCorrect": true,
+    "IndependentlyConfirmed": true,
+    "ListValues": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "Kind": "starter",
+    "Id": "mos-2019-word-practice-05",
+    "Question": 4,
+    "AlreadyCorrect": true,
+    "IndependentlyConfirmed": true,
+    "KeepWithNext": true,
+    "AfterRemovingFlag": false
+  }
+]

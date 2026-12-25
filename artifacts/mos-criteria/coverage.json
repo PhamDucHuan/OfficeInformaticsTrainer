@@ -1,0 +1,4899 @@
+{
+  "counts": {
+    "review": 38,
+    "partial": 123,
+    "automatic": 241
+  },
+  "questions": [
+    {
+      "exam": "mos-2019-excel-mock-1-01",
+      "question": 1,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Nhập (Import) tập tin Accessories.csv có dấu phẩy phân cách nằm trong thư mục GMetrixTemplates vào trang tính mới. Thêm tập tin nhập này vào mô hình dữ liệu (data model) và chấp nhận tất cả các mặc định khác.",
+      "checks": [
+        "excel.import_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Cần Accessories.csv để đối chiếu toàn bộ dữ liệu nhập, delimiter và việc thêm vào Data Model."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-01",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Xóa định dạng trong phạm vi ô A4:D4 trên trang tính Rental Rates.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Clear Formats toàn bộ font, border, fill và number format với mặc định; giữ dữ liệu."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-01",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Đổi tên bảng Table1 thành Rates.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-01",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thay đổi hướng (orientation) của trang tính Rental Rates thành hướng landscape.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-01",
+      "question": 5,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Kiểm tra (Inspect) sổ tính (workbook) để phát hiện các vấn đề tương thích.(compatibility). Sao chép kết quả vào trang tính (worksheet) mới.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Cần đối chiếu báo cáo Compatibility Checker trên worksheet mới với workbook nguồn; chỉ có sheet mới không chứng minh đã kiểm tra."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-02",
+      "question": 1,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Nối (Join) các ô A1:E1 của trang tính Fishing. Không thay đổi căn chỉnh (alignment) nội dung.",
+      "checks": [
+        "excel.merged",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu alignment được giữ nguyên so với file gốc."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-02",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang tính Tents, liên kết nội dung ở ô B13 với ô A4 trên trang tính Fishing.",
+      "checks": [
+        "excel.hyperlink_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-02",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang tính Tents, áp dụng Conditional Formatting bằng cách sử dụng 3 Flags Icon Set cho các giá trị trong cột Inventory.",
+      "checks": [
+        "excel.conditional_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-02",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên trang tính Tents, mở rộng phạm vi dữ liệu biểu đồ để bao gồm cả Giant Truck Bed Tent tại ô B7.",
+      "checks": [
+        "excel.chart_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu nguồn biểu đồ mở rộng bao gồm ô B7 và giữ các dữ liệu khác."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-02",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Áp dụng Style 4 cho biểu đồ trên trang tính Tents.",
+      "checks": [
+        "excel.chart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-03",
+      "question": 1,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Thay thế đồng thời tất cả các lần xuất hiện của từ Choco bằng Chocolate trong sổ tính (workbook).",
+      "checks": [
+        "excel.replace_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Cần workbook gốc để kiểm tra số lần thay thế và dữ liệu khác giữ nguyên."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-03",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên trang tính Costs, hãy lặp lại các hàng chứa company logo và column headings để chúng xuất hiện trên tất cả các trang in.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Cần workbook gốc để xác định hàng logo và column headings phải lặp lại."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-03",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Áp dụng một các đồng thời định dạng Number cho các cột từ B đến E trên trang tính Costs.",
+      "checks": [
+        "excel.number_format"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-03",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Hiệu chỉnh biểu đồ trên trang tính Profits để các Flavors được hiển thị dưới dạng Horizontal Axis Labels và để Expense và Income là Legend Series.",
+      "checks": [
+        "excel.chart_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Flavors làm nhãn trục ngang và nguồn dữ liệu gốc."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-03",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Hiệu chỉnh biểu đồ trên trang tính Profits để Legend xuất hiện ở trên cùng (Top).",
+      "checks": [
+        "excel.chart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-04",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Tạo một phạm vi được đặt tên từ các phạm vi ô D5:D15 và D18:D26. Đặt tên cho phạm vi là Prices.",
+      "checks": [
+        "excel.named_range_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-04",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trong ô H5, nhập công thức tham chiếu đến các phạm vi được đặt tên là Price_10G, Install_10G và Support_10G để hiển thị tổng giá trị của 10 Gbps Routers.",
+      "checks": [
+        "excel.formula_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-04",
+      "question": 3,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Xóa tất cả conditional formatting trên trang tính.",
+      "checks": [
+        "excel.conditional_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ worksheet cần xóa toàn bộ Conditional Formatting; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-04",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên trang tính Price List, xoay một cách đồng thời các văn bản Port Size, Band Size, Price, Install và Support trong cả hai bảng theo Angle Counterclockwise.",
+      "checks": [
+        "excel.header_rotation_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu đủ hai bảng trong file gốc."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-04",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thực hiện sắp xếp (sort) nhiều cột trên dữ liệu trong bảng Wired Equipment. Đầu tiên, sắp xếp theo thứ tự bảng chữ cái theo Wired Equipment (từ A đến Z), sau đó sắp xếp theo Port Size (từ A đến Z).",
+      "checks": [
+        "excel.sort_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-05",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Cấu hình trang tính Catalog sao cho các hàng từ 1 đến 3 vẫn hiển thị khi bạn cuộn theo chiều dọc (scroll vertically).",
+      "checks": [
+        "excel.view_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-05",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thêm Draft vào thuộc tính (properties) Status của tài liệu.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-05",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Cấu hình Excel để luôn in phạm vi ô A1:F17 trên trang tính Q1 Sales.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-05",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang tính Q1 Sales, chèn hàm vào ô B19 để tính toán toàn bộ doanh số từ cột Total.",
+      "checks": [
+        "excel.formula_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-05",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trong ô B4 trên trang tính Q1 Sales, hãy chèn một hàm nối Description và Style nằm trên trang tính Catalog. Phân tách Description và Style bằng dấu gạch nối và khoảng cách ở cả hai bên dấu gạch nối (ví dụ: Cross Country - Hardtail).",
+      "checks": [
+        "excel.formula_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Cần workbook gốc để xác định hàng Description/Style thuộc sản phẩm tương ứng trên Catalog."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-06",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang tính Qtr 1, thêm một hàng vào bảng để tự động tính Total Entries.",
+      "checks": [
+        "excel.total_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-06",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên trang tính Qtr 1, ở hàng Maximum, chèn công thức vào cột E để trả về số lượng lớn nhất của các mục công thức trong quý.",
+      "checks": [
+        "excel.aggregate_find_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu ô kết quả ở hàng Maximum với file nguồn."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-06",
+      "question": 3,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên trang tính Qtr 1, hãy sử dụng dữ liệu chỉ có trong các cột Entries và Total để tạo biểu đồ 2D Pie. Đặt biểu đồ mới bên dưới bảng.",
+      "checks": [
+        "excel.chart_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Entries là nhãn nhóm, dữ liệu chỉ Entries và Total, biểu đồ nằm dưới bảng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-06",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang tính Qtr 2, chuyển đổi phạm vi ô A2:E10 thành bảng có tiêu đề. Áp dụng Red, Table Style Light 14.",
+      "checks": [
+        "excel.table"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-06",
+      "question": 5,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Áp dụng Layout 2 vào biểu đồ thanh (bar chart) trên trang tính Qtr 1.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Quick Layout 2 trên đúng biểu đồ thanh Qtr 1; preset layout không được lưu dưới dạng số layout."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-07",
+      "question": 1,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên trang tính Employee Bonuses, hãy chèn tham chiếu hỗn hợp vào ô F4 để công thức tính toán chính xác tiền hoa hồng khi sao chép từ F4 đến F11. Sao chép tham chiếu xuống cột để xác minh tính toán chính xác.",
+      "checks": [
+        "excel.fill_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Cần workbook gốc để xác định công thức Commission và tỷ lệ phải cố định; không chỉ kiểm tra có dấu $."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-07",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên trang tính Employee Bonuses, sử dụng Autofill để sao chép công thức trong ô G4 để tính Total Compensation cho mỗi nhân viên.",
+      "checks": [
+        "excel.fill_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu công thức G4 ban đầu với file nguồn để tránh sao chép một công thức sai."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-07",
+      "question": 3,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên trang tính Parts, xóa hàng có chứa nhân viên bán hàng tên Allen.",
+      "checks": [
+        "excel.data_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Allen đã xóa đúng hàng và dữ liệu khác giữ nguyên."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-07",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang tính Parts, hãy đổi kiểu bảng thành White, Table Style Medium 1.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-1-07",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang tính Parts, chèn biểu đồ Line Sparkline vào ô F4 để biểu diễn xu hướng bán hàng từ Jan đến Mar.",
+      "checks": [
+        "excel.sparkline_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-01",
+      "question": 1,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Điều hướng đến phạm vi ô được đặt tên là AppHeading2 và chỉ xóa nội dung, để lại các ô trống.",
+      "checks": [
+        "excel.named_range_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Cần workbook gốc để xác nhận named range vẫn trỏ đúng ô và định dạng giữ nguyên."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-01",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang tính Downloads, điều chỉnh chiều cao của hàng 27 thành 78.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-01",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Áp dụng kiểu ô Light Blue, 40% - Accent 2 vào ô A27.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-01",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Tạo bảng có tiêu đề từ phạm vi ô A3:B24 bằng cách áp dụng Blue, Table Style Light 10.",
+      "checks": [
+        "excel.table"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-01",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Chèn Footer hiển thị ngày hôm nay (today's date) ở bên phải, sau đó trở về chế độ xem Normal.",
+      "checks": [
+        "office.properties",
+        "excel.view_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-02",
+      "question": 1,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Nhập (Import) PetFoods.txt nằm trong thư mục GMetrixTemplates dưới dạng bảng trên một trang tính mới.",
+      "checks": [
+        "excel.import_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Cần PetFoods.txt để đối chiếu toàn bộ dữ liệu và dòng header nhập vào sheet mới."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-02",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên trang tính Feed Inventory, hãy xóa chức năng siêu liên kết nhưng giữ nguyên văn bản trong ô C27.",
+      "checks": [
+        "excel.hyperlink_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Cần workbook gốc để đối chiếu văn bản C27 được giữ nguyên."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-02",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Xóa định dạng có điều kiện (conditional formatting) khỏi cột Inventory trên trang tính Feed Inventory.",
+      "checks": [
+        "excel.conditional_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-02",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang tính Organic Feed, định dạng phạm vi dữ liệu A3:F10 thành bảng có tiêu đề. Áp dụng định dạng Dark Red, Table Style Medium 7.",
+      "checks": [
+        "excel.table"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-02",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang tính Feed Inventory, áp dụng Style 11 vào biểu đồ.",
+      "checks": [
+        "excel.chart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-03",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Hiển thị trang tính Costs trong chế độ xem Page Layout. Sau đó chèn ngắt trang giữa hàng 20 Cracker Jacker và hàng 21 Raspberry Chocolate.",
+      "checks": [
+        "excel.view_rule",
+        "excel.page_break_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-03",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Sử dụng tính năng tích hợp sẵn (built-in) của Excel để sao chép toàn bộ định dạng của ô A2:G2 nằm trong trang tính Profits và áp dụng định dạng đó vào ô A2 trên trang tính Costs.",
+      "checks": [
+        "excel.format_match"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-03",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang tính Profits, nhập công thức vào ô A29 sử dụng hàm Excel để trả về chi phí trung bình của các loại bột bánh quy (cookie dough flavors) dựa trên các giá trị trong cột Cost.",
+      "checks": [
+        "excel.formula_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-03",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang tính Profits, hãy bao gồm dữ liệu Total Profit trên biểu đồ Flavor Expenses, Income và Profit.",
+      "checks": [
+        "excel.chart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-03",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Lọc trang tính Profits để chỉ hiển thị các hương vị (flavors) có Cost là Above Average.",
+      "checks": [
+        "excel.filter_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-04",
+      "question": 1,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Thêm Open vào Quick Access Toolbar.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Quick Access Toolbar là thiết lập giao diện theo tài khoản Office; cần kiểm tra nút Open trong giao diện, không suy ra từ workbook."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-04",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thêm giá trị New Rates vào thuộc tính Title của tài liệu.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-04",
+      "question": 3,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Đặt các ô A1:F10 sao cho đây là những ô duy nhất được in.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ worksheet cần vùng in A1:F10; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-04",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Lưu trang tính Rooms dưới dạng trang web có tên Rent_Prices.htm vào thư mục Gmetrix Templates.",
+      "checks": [
+        "office.export",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu nội dung trang web đúng worksheet Rooms và định dạng HTML, không chỉ tên file."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-04",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang tính Rooms, hãy định cấu hình hàng tiêu đề trong bảng (row 2) sao cho các mục rộng hơn cột sẽ tự động ngắt thành nhiều dòng.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-05",
+      "question": 1,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên trang tính Sold, chèn một cột mới trước cột A.",
+      "checks": [
+        "excel.data_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Cần workbook gốc để kiểm tra dữ liệu cột A cũ đã dịch sang B, không chỉ có cột trống."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-05",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Tách chế độ xem của trang tính Sold sao cho chỉ các hàng từ 1 đến 6 xuất hiện ở ngăn trên cùng và các hàng còn lại xuất hiện ở ngăn dưới cùng.",
+      "checks": [
+        "excel.view_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-05",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Cấu hình trang tính Vehicles để các hàng từ 1 đến 3 vẫn hiển thị khi bạn cuộn theo chiều dọc.",
+      "checks": [
+        "excel.view_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-05",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang tính Sold, định dạng bảng sao cho mỗi hàng khác được tô bóng (shaded) tương tự như bảng trên trang tính Vehicles. Sử dụng kỹ thuật tự động cập nhật định dạng nếu bạn chèn một hàng mới.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-05",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang tính Vehicles, chèn một hàm vào ô B4 của cột Code để trích xuất hai chữ cái ngoài cùng bên trái của vehicle style được hiển thị trong ô D4.",
+      "checks": [
+        "excel.formula_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-06",
+      "question": 1,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên trang tính Qtr 2, trong ô F10, chèn một biểu đồ column sparkline hiển thị xu hướng bán hàng từ Apr đến Jun. Áp dụng Gold, Sparkline Style Accent 2, Darker 25% vào biểu đồ sparkline. Sao chép biểu đồ column sparkline vào các ô còn lại trong cột (F11:F14).",
+      "checks": [
+        "excel.sparkline_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu nguồn Apr–Jun và Gold, Sparkline Style Accent 2, Darker 25% với file gốc."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-06",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Sử dụng tính năng Move Chart, di chuyển biểu đồ hình tròn (pie chart) trên trang tính Qtr 2 sang trang tính biểu đồ riêng có tên là Qtr 2 Chart.",
+      "checks": [
+        "excel.chart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-06",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang tính Qtr 1, áp dụng định dạng số để hiển thị các số trong cột B đến E đến hai chữ số thập phân (two decimal places) với ký hiệu US Dollar ($) căn trái và các dấu thập phân được căn chỉnh.",
+      "checks": [
+        "excel.number_format"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-06",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trong trang tính Qtr 1, hãy thay đổi cấu hình của biểu đồ Qtr 1 Location Revenue để hiển thị các months (tháng) trên trục x và revenue (doanh thu) trên trục y.",
+      "checks": [
+        "excel.chart_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu các months trên trục x, revenue trên trục y và đúng toàn bộ dữ liệu từ file gốc."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-06",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Hiển thị tất cả các công thức trên trang tính Qtr 2.",
+      "checks": [
+        "excel.view_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-07",
+      "question": 1,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên trang tính Average Call Time, hãy sử dụng tính năng Excel để sao chép biểu đồ sparkline vào tất cả các ô trống của cột Trend.",
+      "checks": [
+        "excel.sparkline_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Cần workbook gốc để đối chiếu loại sparkline và nguồn dữ liệu từng hàng khi sao chép."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-07",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang tính Employee Hours, hãy thêm một hàng vào bảng để tự động tính tổng số giờ làm việc của tất cả nhân viên.",
+      "checks": [
+        "excel.total_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-07",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thêm một hàm vào cột Overtime trong ô H4 trên trang tính Employee Hours để hiển thị từ Yes nếu giá trị trong ô J4 cao hơn 40. Nếu không, hiển thị từ No.",
+      "checks": [
+        "excel.formula_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-07",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trong ô I4 của trang Employee Hours, hãy sử dụng hàm để sao chép tên từ ô A4 và định dạng tên sao cho tất cả các chữ cái đều viết hoa.",
+      "checks": [
+        "excel.formula_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-mock-2-07",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên trang tính Average Call Time, hãy tạo biểu đồ 3-D Clustered Column chỉ hiển thị Call Time vào Friday của mỗi Salesperson. Đặt biểu đồ mới ở bên phải bảng và đổi màu của biểu đồ thành Colorful Palette 4.",
+      "checks": [
+        "excel.chart_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Salesperson là nhãn nhóm, số liệu Friday đúng nguồn và biểu đồ nằm bên phải bảng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-01",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Đặt vùng in của Exam Bookings chỉ là A7:I46.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-01",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong Weekly Summary, lọc dữ liệu chỉ hiển thị Exam có Certiport ID = 90039921.",
+      "checks": [
+        "excel.filter_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-01",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong Suppliers – Discount, dùng hàm: Quantity in Stock > 6000 → Yes Ngược lại → No",
+      "checks": [
+        "excel.formula_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-01",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Sắp xếp nhiều cấp: Toy Category A → Z Supplier Name A → Z",
+      "checks": [
+        "excel.sort_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-01",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Dùng hàm tạo Email Address từ First Name + @tinhoccantho.vn.",
+      "checks": [
+        "excel.formula_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-01",
+      "question": 6,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Thiết lập Table Style để tự động tô xen kẽ các dòng.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ tên table cần tô xen kẽ dòng; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-01",
+      "question": 7,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Di chuyển Chart thành Chart Sheet tên Fee Chart.",
+      "checks": [
+        "excel.chart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-01",
+      "question": 8,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Xóa toàn bộ Conditional Formatting Rules trong Suppliers.",
+      "checks": [
+        "excel.conditional_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-02",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Import dữ liệu từ file Instructors vào worksheet bắt đầu tại A1 và dùng dòng đầu làm Header.",
+      "checks": [
+        "excel.import_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-02",
+      "question": 2,
+      "status": "review",
+      "hasStarter": true,
+      "text": "Đặt độ rộng cột B:G = 12.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ worksheet của độ rộng B:G = 12; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-02",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Chèn Column Sparklines để so sánh giá trị các kỳ.",
+      "checks": [
+        "excel.sparkline_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-02",
+      "question": 4,
+      "status": "review",
+      "hasStarter": true,
+      "text": "Freeze Rows 1 và 2.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ worksheet cần Freeze hai hàng đầu; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-02",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Tại L10, dùng tên vùng Total1, Total2, Total3 để tính tổng.",
+      "checks": [
+        "excel.formula_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-02",
+      "question": 6,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Thêm Alt Text Yearly Revenue cho Chart.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ biểu đồ cần đặt Alt Text Yearly Revenue; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-02",
+      "question": 7,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong cột Price, áp dụng Conditional Formatting 3 Traffic Lights (Unrimmed).",
+      "checks": [
+        "excel.conditional_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-02",
+      "question": 8,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Áp dụng Table Style White, Table Style Medium 1.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ tên table cần áp dụng Medium 1; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-03",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Điều hướng đến Named Range Convertible và xóa nội dung.",
+      "checks": [
+        "excel.named_range_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-03",
+      "question": 2,
+      "status": "review",
+      "hasStarter": true,
+      "text": "Định dạng F2:G11 hiển thị 2 chữ số thập phân.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ worksheet của vùng F2:G11 cần hiển thị hai chữ số thập phân; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-03",
+      "question": 3,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Xóa Table Row chứa dữ liệu IELTS mà không ảnh hưởng nội dung ngoài bảng.",
+      "checks": [
+        "excel.data_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu dữ liệu ngoài table giữ nguyên; không xóa cả hàng worksheet."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-03",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong Monthly Average, tính trung bình số lượng Exam từ tháng 1 đến tháng 4.",
+      "checks": [
+        "excel.formula_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-03",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Đổi tiêu đề Primary Vertical Axis thành Account.",
+      "checks": [
+        "excel.chart_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ biểu đồ cần đổi tên trục đứng; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-03",
+      "question": 6,
+      "status": "review",
+      "hasStarter": true,
+      "text": "Căn trái nội dung ô A2.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ worksheet chứa ô A2 cần căn trái; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-03",
+      "question": 7,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Fill công thức từ I6 xuống cuối Table Column.",
+      "checks": [
+        "excel.fill_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-03",
+      "question": 8,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Dùng hàm tìm giá trị lớn nhất trong cột Stock Value.",
+      "checks": [
+        "excel.formula_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Ô kết quả MAX được suy ra từ nhãn Maximum Stock Value tại K2 trong file mẫu; đối chiếu đề đầy đủ nếu yêu cầu vị trí khác."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-04",
+      "question": 1,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Trong Chart Toys Category, hoán đổi dữ liệu trên trục.",
+      "checks": [
+        "excel.chart_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Switch Row/Column và toàn bộ nguồn dữ liệu của Toys Category với mẫu gốc."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-04",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Sao chép định dạng Title và Subtitle từ Used Car Sales sang New Car Sales.",
+      "checks": [
+        "excel.format_match"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-04",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong Chart Sheet Informatics Exam, xóa Legend và chỉ hiển thị Values làm Data Labels.",
+      "checks": [
+        "excel.chart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-04",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Chuyển Table trong New Car Sales thành Cell Range nhưng giữ nguyên Formatting.",
+      "checks": [
+        "excel.data_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu giữ nguyên toàn bộ định dạng sau Convert to Range."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-04",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Tạo Clustered Column Chart thể hiện Quantity theo từng tháng.",
+      "checks": [
+        "excel.chart_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ biểu đồ và vùng tháng/Quantity cần tạo; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-04",
+      "question": 6,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Trong cột TTC, dùng hàm lấy 2 ký tự đầu tiên của Category.",
+      "checks": [
+        "excel.formula_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đề ghi TTC nhưng file mẫu ghi TCC. Đang kiểm tra cột TCC theo cùng yêu cầu lấy hai ký tự đầu Category."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-04",
+      "question": 7,
+      "status": "review",
+      "hasStarter": true,
+      "text": "Tại B10, nối Lastname và Firstname theo dạng: Lastname, Firstname",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ worksheet và hai ô nguồn Lastname/Firstname cho công thức B10; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-04",
+      "question": 8,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Chèn Page Number ở giữa Footer theo dạng Page 1 of ?",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ worksheet cần chân trang Page 1 of tổng số trang; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-05",
+      "question": 1,
+      "status": "review",
+      "hasStarter": true,
+      "text": "Thêm Hyperlink vào QR Image đến website được yêu cầu.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Đề không cung cấp URL đích của QR Image. Cần URL chính xác để chấm đúng ảnh và địa chỉ."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-05",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Đặt tên Table trong worksheet Informatics là Informatics.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-05",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Hiển thị Data Table cho Chart Revenue over the year, không có Legend Keys.",
+      "checks": [
+        "excel.chart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-05",
+      "question": 4,
+      "status": "review",
+      "hasStarter": true,
+      "text": "Chuyển Table thành Range nhưng giữ Font và Cell Formatting.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ table cần Convert to Range, vì workbook có nhiều table và các câu sau vẫn cần table khác; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-05",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong Total, tính: Quantity × Fee sử dụng Named Range Fee.",
+      "checks": [
+        "excel.formula_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-05",
+      "question": 6,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Thiết lập Table Style để tô xen kẽ các dòng.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ table cần Banded Rows sau khi chuyển một table khác thành range; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-05",
+      "question": 7,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Merge Across: K3:L3 K11:L11 K19:L19",
+      "checks": [
+        "excel.merged",
+        "excel.merged",
+        "excel.merged",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu đúng worksheet Figure theo file mẫu; đề tóm tắt không nêu tên worksheet."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-05",
+      "question": 8,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Áp dụng: Heading 4 cho K3, K11, K19 Explanatory Text cho K4:L4, K12:L12, K20:L20.",
+      "checks": [
+        "office.properties",
+        "office.properties",
+        "office.properties",
+        "office.properties",
+        "office.properties",
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu worksheet Figure theo file mẫu."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-06",
+      "question": 1,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Áp dụng Colorful Palette 2 cho Chart.",
+      "checks": [
+        "excel.chart_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ biểu đồ cần Colorful Palette 2; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-06",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Dùng hàm xác định số sinh viên không có kết quả PowerPoint.",
+      "checks": [
+        "excel.aggregate_find_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ ô đích chứa hàm đếm sinh viên thiếu kết quả PowerPoint; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-06",
+      "question": 3,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Dùng Format Painter sao chép định dạng A32 sang A35:A37.",
+      "checks": [
+        "excel.format_match",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ worksheet của vùng A32 và A35:A37; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-06",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Thêm Version 20230328 vào Title Property của Workbook.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-06",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Chuyển A1:G30 thành Table có Header và áp dụng Orange, Table Style Medium 7.",
+      "checks": [
+        "excel.table",
+        "manual.review"
+      ],
+      "review": [
+        "Đề không chỉ rõ worksheet; Living Online là vùng A1:G30 tương ứng trong file mẫu. Đối chiếu worksheet và màu Orange theo theme."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-06",
+      "question": 6,
+      "status": "review",
+      "hasStarter": true,
+      "text": "Đặt độ rộng cột B:J thành 15.22.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ worksheet cần độ rộng B:J = 15.22; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-06",
+      "question": 7,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Thiết lập Wrap Text cho cột Backup and Restore.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-06",
+      "question": 8,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Di chuyển Chart thành Chart Sheet tên Living Online Chart.",
+      "checks": [
+        "excel.chart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-07",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Hiển thị Formula thay vì Values trong worksheet Sales by Exam.",
+      "checks": [
+        "excel.view_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-07",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Xóa E7:F7 để dịch E8:F23 lên trên.",
+      "checks": [
+        "excel.shift_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ worksheet của thao tác xóa E7:F7 dịch lên; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-07",
+      "question": 3,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Áp dụng Chart Style 7 và Monochromatic Palette cho Chart.",
+      "checks": [
+        "excel.chart_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ biểu đồ cần Style 7 và palette Monochromatic; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-07",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Xóa Hidden Properties và Personal Information nhưng không xóa nội dung khác.",
+      "checks": [
+        "office.personal_info_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu giữ nguyên những thuộc tính ẩn và nội dung khác không thuộc Document Properties/Personal Information."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-07",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Tạo Clustered Column Chart hiển thị Course và Average Cost per Student.",
+      "checks": [
+        "excel.chart_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu nhãn nhóm Course và toàn bộ số liệu với bảng nguồn Next Period."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-07",
+      "question": 6,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Chuyển A7:F11 thành Table có Header và áp dụng Green, Table Style Light 14.",
+      "checks": [
+        "excel.table",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ worksheet cần table A7:F11 và màu Green theo theme; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-07",
+      "question": 7,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Trong Total Notice: Total Level < 15% → Low Ngược lại → để trống.",
+      "checks": [
+        "excel.formula_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đề ghi Total Level nhưng dùng ngưỡng 15%; file mẫu có cả Total Level và Total Level %. Cần xác nhận cột phần trăm là cột đích của yêu cầu."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-07",
+      "question": 8,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Đặt tên vùng A3:B7 là Registration.",
+      "checks": [
+        "excel.named_range_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ worksheet của named range Registration; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-08",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong Quarter 2, tính Quarter 1 × Named Range Q2_Increase.",
+      "checks": [
+        "excel.formula_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-08",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Xóa Table Row chứa Wooden Toys.",
+      "checks": [
+        "excel.data_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu giữ nguyên dữ liệu ngoài table khi xóa Table Row."
+      ]
+    },
+    {
+      "exam": "mos-2019-excel-practice-08",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Căn trái và Indent = 1 cho tên Test Site.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-08",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Chèn Win/Loss Sparklines để so sánh January → June.",
+      "checks": [
+        "excel.sparkline_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-08",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Thêm Total Row và hiển thị số New Policies theo từng tháng và tổng 6 tháng.",
+      "checks": [
+        "excel.total_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-08",
+      "question": 6,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong Inactive, đếm số tháng không có New Policies theo từng Test Site.",
+      "checks": [
+        "excel.formula_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-08",
+      "question": 7,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Sort nhiều cấp: Toys A → Z Total Sales Largest → Smallest.",
+      "checks": [
+        "excel.sort_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-excel-practice-08",
+      "question": 8,
+      "status": "review",
+      "hasStarter": true,
+      "text": "Đổi Chart Layout thành Layout 3.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Quick Layout 3 cần đối chiếu cấu trúc biểu đồ với preset và đúng biểu đồ đích; đề không chỉ rõ biểu đồ."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-01",
+      "question": 1,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Trong Slide Master, đổi theme colors thành màu xanh dương (Blue).",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu theme colors Blue của Slide Master; cần bảng theme nguồn để không nhầm tên theme với chỉ một màu xanh."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-01",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Ở Slide 2, tạo một danh sách dấu đầu dòng (a bulleted list) cho đoạn văn bản: Leading . . . recognition. Đối với dấu đầu dòng, hãy sử dụng hình ảnh TomoLogo.png nằm trong thư mục GMetrixTemplates.",
+      "checks": [
+        "ppt.picture_bullet_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Cần TomoLogo.png gốc để đối chiếu ảnh bullet trên toàn bộ đoạn Leading…recognition."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-01",
+      "question": 3,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Chèn vào một slide mới ở vị trí thứ 3 (a new slide 3), sử dụng lại bài trình chiếu có tiêu đề Board of Directors của tập tin FT_Draft.pptx nằm trong thư mục GMetrixTemplates.",
+      "checks": [
+        "ppt.slide_at",
+        "manual.review"
+      ],
+      "review": [
+        "Cần FT_Draft.pptx để đối chiếu đúng nội dung slide được tái sử dụng, không chỉ trùng tiêu đề."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-01",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Ở ngăn bên phải của slide tiêu đề FusionTomo, chèn thêm video FusionTomo.mp4 nằm trong thư mục Gmetrix Templates.",
+      "checks": [
+        "ppt.geometry_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu FusionTomo.mp4 đúng tệp và nằm trong ngăn phải của title slide."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-01",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Kiểm tra bài trình chiếu này và chỉ xóa Document Properties và Personal Information.",
+      "checks": [
+        "office.personal_info_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu giữ nguyên các nhóm khác ngoài Document Properties and Personal Information."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-02",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Luyện tập lại thời gian trình chiếu và dành ít nhất một giây cho mỗi slide cũng như mọi chuyển tiếp trong slide. Lưu lại thời gian",
+      "checks": [
+        "ppt.transition_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-02",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên Slide 3, thay đổi chế độ phát lại video để tự động bắt đầu khi tải slide và hiển thị lại màn hình tiêu đề sau khi phát lại hoàn tất.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-02",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Áp dụng Style 9 cho đồ thị (chart) IEEE Wireless Network Standards trong Slide 4.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-02",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Sửa đổi thiết kế (design) của bảng trên Slide 5 thành Medium Style 4 - Accent 6.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Accent 6 đúng theme của bảng, không chỉ số style."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-02",
+      "question": 5,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Thay đổi màu của đồ họa trên slide 6 thành Colored Fill - Accent 6.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Colored Fill - Accent 6 trên đúng SmartArt slide 6 với theme nguồn."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-03",
+      "question": 1,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Nhân bản (Duplicate) slide có tiêu đề Most Popular.",
+      "checks": [
+        "ppt.slides_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu bản duplicate giữ nguyên nội dung và thiết kế của slide nguồn."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-03",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Hiển thị lại (visible) slide có tiêu đề Other Activities.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-03",
+      "question": 3,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Hiển thị ngày ở góc trên bên phải của handouts được tạo từ bài trình chiếu này.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu vị trí Date ở góc trên bên phải Handout Master."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-03",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Sắp xếp lại bài trình chiếu sao cho slide cuối cùng có tiêu đề Adventurous Trails là slide 3.",
+      "checks": [
+        "ppt.slide_at"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-03",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thay đổi cài đặt của handout để in 3 slides trên mỗi trang (3 slides per page).",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-04",
+      "question": 1,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên slide tiêu đề, chèn một hình bầu dục (oval shape) có định dạng Colored Outline - Purple, Accent 6 ​​​​​, có chiều cao 2\"(5.08 cm) và chiều rộng 3.5\" (8.89 cm). Định vị hình bầu dục này ở phía sau hình ảnh của người đi xe đạp.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Colored Outline - Purple, Accent 6 và Oval nằm sau ảnh người đi xe đạp."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-04",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Thay đổi kiểu hiển thị mô hình 3D (3D Model) trên slide 4 thành Above Front Left.",
+      "checks": [
+        "ppt.geometry_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu 3D Model View Above Front Left trên model của slide 4."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-04",
+      "question": 3,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên slide 3, tạo một bảng trong placeholder ở bên phải với 3 cột (3 columns) và 6 hàng (6 rows). Chấp nhận kiểu mặc định.",
+      "checks": [
+        "ppt.table_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu bảng nằm trong placeholder bên phải, dùng style mặc định."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-04",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Tạo trình chiếu tùy chỉnh có tên Discounted Bikes bằng cách sử dụng các slide 1, 2, 4 và 6.",
+      "checks": [
+        "ppt.custom_show_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-04",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Tắt Slide Show options cho narrations, timings, and media controls.",
+      "checks": [
+        "office.properties",
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-05",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thêm văn bản Summer Success vào thuộc tính Subject của tập tin này.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-05",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên slide 2, áp dụng màu Yellow cho văn bản 10%, 12% và 60% và cân bằng chiều cao ký tự. Giữ nguyên tất cả các văn bản khác.",
+      "checks": [
+        "ppt.text_format_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Cần file gốc để xác nhận các văn bản khác giữ nguyên."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-05",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên slide 2, áp dụng hiệu ứng đổ bóng Inside: Bottom Right cho hình minh họa mặt trời.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-05",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên slide 5, cắt xén hình ảnh thành hình Oval.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-05",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Ở trang chiếu cuối cùng, hãy sử dụng danh sách để tạo sơ đồ SmartArt về Basic Process.",
+      "checks": [
+        "ppt.smartart_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Thiếu presentation nguồn để đối chiếu toàn bộ nội dung danh sách được chuyển thành SmartArt."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-06",
+      "question": 1,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Xác định vị trí trung tâm của slide bằng cách hiển thị alignment guides.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Alignment guides là trạng thái giao diện PowerPoint; cần kiểm tra guides dọc/ngang ở tâm slide, không suy ra từ presentation."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-06",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thay đổi biểu đồ trên slide 3 thành Clustered Bar.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-06",
+      "question": 3,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Ở trang chiếu cuối cùng, sắp xếp lại các hình dạng sao cho sơ đồ có nội dung Quality Ingredients + Exciting Flavors → Amazing Ice Cream.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu sơ đồ ở slide cuối có thứ tự và mũi tên Quality Ingredients + Exciting Flavors → Amazing Ice Cream; thiếu file nguồn."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-06",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Áp dụng thời lượng hiệu ứng chuyển tiếp là 1,50 cho tất cả các slide trong bản trình chiếu.",
+      "checks": [
+        "ppt.transition_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-06",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Chỉ nhúng font characters used được sử dụng trong bài trình chiếu này. Lưu bài trình chiếu.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu chỉ nhúng font characters used và bài đã lưu; không chỉ bật Embed fonts."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-07",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Áp dụng hiệu ứng chuyển tiếp Ripple cho tất cả các slide.",
+      "checks": [
+        "ppt.transition_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-07",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên slide 2, hãy sửa đổi hình ảnh động (animation) để tất cả các mục danh sách đều vào From Bottom-Right.",
+      "checks": [
+        "ppt.animation_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-07",
+      "question": 3,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên slide 3, bên cạnh mục danh sách Pay $75, hãy chèn bình luận (comment) có nội dung Update the fee to $90.",
+      "checks": [
+        "ppt.comment_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu comment nằm cạnh Pay $75, không chỉ đúng slide."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-07",
+      "question": 4,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Trên slide 5, hãy sửa đổi hình ảnh động (animation) để các mục danh sách xuất hiện theo thứ tự Theory, Skills, Ocean Dive.",
+      "checks": [
+        "ppt.animation_order_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu từng mục danh sách theo đúng thứ tự và giữ các hiệu ứng khác."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-1-07",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Thêm hoạt ảnh Turntable vào 3D Model trên slide 5. Cấu hình để phát sau hoạt ảnh trước đó (previous animation).",
+      "checks": [
+        "ppt.animation_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu hiệu ứng 3D Turntable trên đúng model; enum Office 2019 interop không mô tả ổn định hiệu ứng 3D này."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-01",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên slide 4, cắt xén hình ảnh thành hình Oval và thay đổi kích thước thành Height là 3,5\" (8,9 cm) và Width là 4,5\" (11,43 cm).",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-01",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Căn giữa (Center) các hình bằng nhau (=) trên trang chiếu 5 với hình trên cùng, sau đó nhóm các hình lại.",
+      "checks": [
+        "ppt.geometry_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu các hình dấu = đã Align Center theo hình trên cùng và được nhóm đúng các thành phần."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-01",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Chèn cước chú (legend) phía trên biểu đồ ở slide 6.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-01",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Chuyển đổi văn bản trên slide 7 thành Target List graphic.",
+      "checks": [
+        "ppt.smartart_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Thiếu presentation nguồn để đối chiếu toàn bộ văn bản được chuyển thành Target List."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-01",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Điều hướng đến bình luận (comment) của Thor Christensen có nội dung Should we show price ranges? và xóa bình luận đó.",
+      "checks": [
+        "ppt.comment_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-02",
+      "question": 1,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Nhập (Import) Marketing.rtf nằm trong thư mục GmetrixTemplates để tạo hai slide mới ngay sau slide tiêu đề.",
+      "checks": [
+        "ppt.import_slides_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-02",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên Summary slide, chèn Screen Recording của video từ bài trình chiếu Investing in Internet Technologies. Loại trừ Record Pointer và Audio. Chỉ chọn vùng video không có viền đen. Bắt đầu ghi màn hình ở bất kỳ thời điểm nào giữa 00:06:30 và 00:07:00 giây và kết thúc giữa 00:13:00 và 00:14:50.",
+      "checks": [
+        "ppt.geometry_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Cần video nguồn và đối chiếu Screen Recording: vùng không viền đen, tắt Audio/Record Pointer, bắt đầu 00:06:30–00:07:00 và kết thúc 00:13:00–00:14:50. Không suy ra lịch sử ghi từ sự tồn tại của video."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-02",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Xóa hàng Word of Mouth khỏi bảng trên slide Generating Income.",
+      "checks": [
+        "ppt.table_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-02",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên slide Investing in Internet Technologies, hãy chỉnh sửa End Time của video để dừng đúng ở giây thứ 14 trong video.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-02",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên silde Investing in Internet Technologies, hãy điều chỉnh kích thước cửa sổ phương tiện (media) thành chiều cao 4,7\" (11,9 cm). Chấp nhận chiều rộng điều chỉnh mặc định.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-03",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Đổi tên Untitled Section thành Intro.",
+      "checks": [
+        "ppt.section_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-03",
+      "question": 2,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Áp dụng kiểu Bevel Rectangle cho hình ảnh trên Backpacking Trips slide.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Picture Style Bevel Rectangle đúng ảnh trên Backpacking Trips; cần các thuộc tính preset từ ảnh nguồn."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-03",
+      "question": 3,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Đặt lại vị trí hình ảnh ở giữa trong Our Rock Crawling adventures...slide đến Align Middle và đặt nó ở phía trước hai hình ảnh còn lại.",
+      "checks": [
+        "ppt.middle_picture_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu đúng ảnh giữa theo vị trí gốc; thiếu presentation nguồn."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-03",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Chèn slide Summary Zoom giữa slide 1 và 2. Bao gồm tất cả các slide ngoại trừ slide tiêu đề. Chấp nhận tất cả các thiết lập mặc định khác.",
+      "checks": [
+        "ppt.zoom_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-03",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Tạo PDF bằng cách sử dụng tính năng trong PowerPoint. Đặt tên cho tài liệu là Backcountry.pdf và lưu vào thư mục GMetrixTemplates. Không mở tập tin sau khi xuất bản.",
+      "checks": [
+        "office.export",
+        "manual.review"
+      ],
+      "review": [
+        "Không thể xác nhận thao tác không mở PDF từ trạng thái bài; đối chiếu nội dung PDF với presentation."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-04",
+      "question": 1,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Thêm hình ảnh Badge.png nằm trong thư mục GMetrixTemplates vào góc dưới bên phải của trang chiếu chính (slide master).",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Cần ảnh Badge.png gốc để đối chiếu đúng ảnh trên Slide Master ở góc dưới bên phải."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-04",
+      "question": 2,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Áp dụng hiệu ứng chuyển tiếp Smoothly cho tất cả các slide trong bài trình chiếu này.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Tên chuyển tiếp Smoothly chưa xác định duy nhất hiệu ứng/biến thể trong Office 2019. Cần mẫu hoặc tên tiếng Anh chính xác để tránh gán sai hiệu ứng."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-04",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Tạo hiệu ứng chuyển động cho mục danh sách ở trang chiếu cuối cùng bằng hiệu ứng Fly In.",
+      "checks": [
+        "ppt.animation_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-04",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thay đổi thời lượng chuyển tiếp (duration) thành .75 và áp dụng cho tất cả các slide trong bài trình chiếu này/",
+      "checks": [
+        "ppt.transition_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-04",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Hạn chế chỉnh sửa (Restrict editing) bằng cách đánh dấu bài trình chiếu này là Final.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-05",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Cấu hình tùy chọn in để in các slide 1, 3 và 4 dưới dạng trang chiếu toàn trang (full-page).",
+      "checks": [
+        "ppt.print_range_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-05",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Chuẩn bị bài trình chiếu này để in ở chế độ Grayscale.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-05",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Định dạng văn bản trên slide 4 thành hai cột với khoảng cách giữa các cột là 0,5\" (1,27 cm).",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-05",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên slide 5, thêm một hình dạng mới vào đồ họa SmartArt giữa Invite Students from Course và Get Accepted to Camp. Chèn văn bản Enroll Students vào hình dạng mới.",
+      "checks": [
+        "ppt.smartart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-05",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Ở slide cuối cùng, hãy thay đổi đường dẫn hoạt ảnh (animation path) cho MOS Certificate thành Square.\\",
+      "checks": [
+        "ppt.animation_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-06",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Xóa Header and Footer khỏi Notes Master.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-06",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Thay đổi bài trình chiếu này để xem ở chế độ Widescreen (16:9) và ensure the fit.",
+      "checks": [
+        "ppt.aspect_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Ensure Fit với nội dung nguồn; chỉ tỷ lệ 16:9 chưa xác nhận nội dung được co vừa."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-06",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Cấu hình cài đặt in để in Notes Pages cho bài trình chiếu.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-06",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên slide 5, thêm biểu đồ Pareto Histogram bằng cách sử dụng dữ liệu và cài đặt mặc định.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu dữ liệu và thiết lập biểu đồ mặc định, không chỉ loại Pareto."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-06",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Tạo đồ họa Upward Arrow Process SmartArt trên trang chiếu cuối cùng.",
+      "checks": [
+        "ppt.smartart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-07",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thêm Alt Text có nội dung Sick Computer vào đồ họa trên Slide 2.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-07",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Ở slide cuối cùng, liên kết văn bản computerstore.gmetrix.com tới http://www.computerstore.gmetrix.com.",
+      "checks": [
+        "ppt.hyperlink_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-07",
+      "question": 3,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Ở slide cuối cùng, chèn một hộp văn bản vào góc dưới bên phải của slide. Thay đổi kích thước chiều rộng của hộp văn bản thành 2,5\" (6,35 cm) và chèn văn bản Questions? Feel free to contact us.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Text Box ở góc dưới bên phải slide cuối."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-07",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Thay đổi bố cục của slide 3 thành Two Content. Áp dụng hiệu ứng Intense Effect - Blue-Gray, Accent 1 cho hình dạng.",
+      "checks": [
+        "ppt.slide_at",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Intense Effect - Blue-Gray, Accent 1 trên đúng shape; thiếu file nguồn để xác định đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-mock-2-07",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Áp dụng nền Blue, Solid Fill cho slide 2.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-01",
+      "question": 1,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Thêm Alt Text Tin Hoc Sao Viet cho hình ảnh phía trên bên phải Slide 6.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Thiếu file đầu vào Project 1 để xác định đúng ảnh góc trên phải khi có nhiều ảnh."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-01",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Slide 5: chèn SmartArt Vertical Box List gồm: Good Knowledge Strong Skills Professional Attitude.",
+      "checks": [
+        "ppt.smartart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-01",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Slide 1: chèn Slide Zoom đến slide Instructors.",
+      "checks": [
+        "ppt.zoom_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-01",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Slide 3: Align Top các hình ảnh nhưng không thay đổi vị trí ngang.",
+      "checks": [
+        "ppt.geometry_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Cần file gốc để đối chiếu tọa độ ngang của từng ảnh không bị thay đổi."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-01",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Slide 8: chỉnh Chart để hiển thị Data Table có Legend Keys.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-01",
+      "question": 6,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Group 4 hình ảnh trên Slide 6.",
+      "checks": [
+        "ppt.geometry_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-01",
+      "question": 7,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Phóng to ngôi sao nhỏ nhất để bằng kích thước các ngôi sao còn lại.",
+      "checks": [
+        "ppt.geometry_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ slide và các ngôi sao cần so kích thước; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-01",
+      "question": 8,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Slide 5: đổi 3D Model View thành Above Front Right và Height = 5.2\".",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu 3D Model View Above Front Right; cần thông số camera của model nguồn."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-02",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Tạo Section Office 2019 chứa Slide 12–14.",
+      "checks": [
+        "ppt.section_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-02",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Slide 4: tạo Heart Motion Path cho hình ngôi sao.",
+      "checks": [
+        "ppt.animation_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-02",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong slide Exam Lengths, xóa cột Note.",
+      "checks": [
+        "ppt.table_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-02",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Hide Slide 7.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-02",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Chuyển Bulleted List thành SmartArt Basic Block List.",
+      "checks": [
+        "ppt.smartart_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ slide chứa danh sách cần chuyển thành Basic Block List; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-02",
+      "question": 6,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Slide 8: áp dụng Picture Style Bevel Perspective và Artistic Effect Paint Strokes.",
+      "checks": [
+        "ppt.artistic_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Picture Style Bevel Perspective, không chỉ Artistic Effect."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-02",
+      "question": 7,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Slide 3: áp dụng Shadow Inside: Bottom Left, Distance = 6 pt cho 2 mũi tên.",
+      "checks": [
+        "office.properties",
+        "ppt.geometry_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-02",
+      "question": 8,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Khóa Aspect Ratio của Cloud Shape và tăng gấp đôi Height.",
+      "checks": [
+        "office.properties",
+        "ppt.baseline_geometry_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-03",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Slide 8: Animation cho Bulleted List theo hướng From Left, Duration = 1.5 giây.",
+      "checks": [
+        "ppt.animation_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-03",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Slide 9: chèn Video Office và đặt bên phải hình ảnh.",
+      "checks": [
+        "ppt.geometry_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu video Office đúng tệp nguồn và vị trí bên phải hình ảnh."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-03",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Slide 18: tạo Line with Markers Chart từ dữ liệu bảng.",
+      "checks": [
+        "office.properties",
+        "ppt.chart_source_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-03",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Slide MOSWC 2023: áp dụng Bevel Perspective Left, White và Paint Brush cho hình ảnh.",
+      "checks": [
+        "ppt.artistic_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Picture Style Bevel Perspective Left, White."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-03",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Slide 2: chèn Section Zoom đến 3 Section được yêu cầu.",
+      "checks": [
+        "ppt.zoom_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ tên ba section đích của Section Zoom; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-03",
+      "question": 6,
+      "status": "review",
+      "hasStarter": true,
+      "text": "Slide 12: dùng Draw → Highlighter Yellow, 6 mm để highlight nội dung yêu cầu.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Đề thiếu vùng cần highlight. Cần đối chiếu nét mực Draw Highlighter Yellow 6 mm đúng nội dung, không suy ra từ một hình màu vàng."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-03",
+      "question": 7,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Slide 14: đổi Chart thành Clustered Bar Chart.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-03",
+      "question": 8,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Toàn bộ Slides: đặt Transition Variation = Strip Out.",
+      "checks": [
+        "ppt.transition_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-04",
+      "question": 1,
+      "status": "review",
+      "hasStarter": true,
+      "text": "Chèn các slide từ presentation Logistics Services vào cuối bài.",
+      "checks": [
+        "ppt.import_slides_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-04",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Slide 3: chèn một 3D Model và đặt: Height = 1.66\" Width = 2.8\".",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-04",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Thêm Footer gồm Slide Number và LAIP-Draft, áp dụng cho tất cả trừ Title Slide.",
+      "checks": [
+        "ppt.footer_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-04",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Sau slide Logistics Services, tạo Summary Zoom liên kết đến 4 slide được yêu cầu.",
+      "checks": [
+        "ppt.zoom_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ bốn slide đích cần liên kết trong Summary Zoom; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-04",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Slide 2: áp dụng Shadow Inside: Top Left, Distance = 3 pt cho 4 mũi tên.",
+      "checks": [
+        "office.properties",
+        "ppt.geometry_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-04",
+      "question": 6,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Chuyển URL thành Hyperlink và đổi Display Text thành Contact Us.",
+      "checks": [
+        "ppt.hyperlink_rule",
+        "manual.review"
+      ],
+      "review": [
+        "File gốc hiển thị www.longanport.com, chưa chỉ rõ giao thức http/https; đối chiếu địa chỉ đích nguyên bản trước khi xác nhận đúng."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-04",
+      "question": 7,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Thiết lập in 3 bản Notes Pages, đảm bảo tất cả bản sao trang 1 in trước trang 2.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-04",
+      "question": 8,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Xóa Hidden Properties và Personal Information của presentation.",
+      "checks": [
+        "office.personal_info_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu nội dung và các thuộc tính ẩn khác được giữ nguyên."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-05",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Thiết lập in 5 bản Notes Pages, Portrait Orientation.",
+      "checks": [
+        "office.properties",
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-05",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Slide 1: Crop hình xe sao cho cạnh phải trùng cạnh phải Slide nhưng không đổi Scale.",
+      "checks": [
+        "ppt.geometry_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu crop và Scale của ảnh xe không đổi so với file mẫu."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-05",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Slide 3: đưa Bulleted List thành 2 columns.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-05",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Slide 4: chèn SmartArt Vertical Curved List gồm Person và Travel.",
+      "checks": [
+        "ppt.smartart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-05",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Thêm Footer gồm Slide Number và website được yêu cầu, trừ Title Slide.",
+      "checks": [
+        "ppt.footer_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đề không cung cấp nội dung website chân trang. Cần website chính xác để kiểm tra cả nội dung."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-05",
+      "question": 6,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Slide 3: áp dụng Animation Swivel cho hình xe.",
+      "checks": [
+        "ppt.animation_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-05",
+      "question": 7,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Slide 1: đổi 3D Model View thành Above Front Right, Height = 4.5\".",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu 3D Model View Above Front Right và camera của model."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-05",
+      "question": 8,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Toàn bộ Slides: Transition Duration = 2 seconds.",
+      "checks": [
+        "ppt.transition_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-06",
+      "question": 1,
+      "status": "review",
+      "hasStarter": true,
+      "text": "Trong Handout Master, đổi Header bên trái và Footer bên trái theo nội dung yêu cầu.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa có nội dung Header/Footer bên trái Handout Master. Cần chuỗi chính xác để chấm nội dung và vị trí."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-06",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Slide Good Learning Environment: đặt hình Shaking Hands làm Background và Transparency = 75%.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu ảnh nền Shaking Hands đúng tệp nguồn."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-06",
+      "question": 3,
+      "status": "review",
+      "hasStarter": true,
+      "text": "Sau slide Lecturers, tạo Slides bằng cách Import Outline từ tài liệu Lecturers.",
+      "checks": [
+        "ppt.import_slides_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-06",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Slide 1: thiết lập Audio Fade In 2 giây và tiếp tục phát qua nhiều Slide nhưng chỉ phát một lần.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-06",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Đổi màu Text Fill của nội dung Facebook thành Blue-Gray, Accent 1.",
+      "checks": [
+        "ppt.text_format_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-06",
+      "question": 6,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Slide Master: duplicate Blank Layout và đặt tên Pictures with Text, thêm Image Placeholder bên trái và Text Placeholder bên phải.",
+      "checks": [
+        "ppt.master_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-06",
+      "question": 7,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Slide Overview: áp dụng Bevel Perspective Left, White và Paint Brush cho hình ảnh.",
+      "checks": [
+        "ppt.artistic_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Picture Style Bevel Perspective Left, White."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-06",
+      "question": 8,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Toàn bộ Slides: áp dụng Transition Rotate, Variation From Left.",
+      "checks": [
+        "ppt.transition_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-07",
+      "question": 1,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Slide 2: tạo Animation Fly In cho hình PowerPoint từ góc trên bên trái, Duration = 2 giây.",
+      "checks": [
+        "ppt.animation_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Picture 9 là ảnh biểu tượng PowerPoint trong file gốc; cần xác nhận nhận diện ảnh trước khi chấm đạt toàn bộ."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-07",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Slide 3: chia Bulleted List thành 2 columns.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-07",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Slide 1: chèn SmartArt Vertical Curved List gồm For Windows và For MacOS.",
+      "checks": [
+        "ppt.smartart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-07",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "File Properties: thêm Office 2019 vào Subject.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-07",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Slide 8: áp dụng Entrance Animation Swivel cho Heart Shape.",
+      "checks": [
+        "ppt.animation_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-07",
+      "question": 6,
+      "status": "partial",
+      "hasStarter": true,
+      "text": "Slide 4: thêm một hàng vào cuối bảng và nhập dữ liệu được yêu cầu.",
+      "checks": [
+        "ppt.table_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đề chưa chỉ rõ nội dung dữ liệu cần nhập vào hàng mới của bảng; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-07",
+      "question": 7,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Slide Microsoft PowerPoint 2019: chuyển Bulleted List thành Segmented Cycle SmartArt.",
+      "checks": [
+        "ppt.smartart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-07",
+      "question": 8,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Toàn bộ Slides: Transition Variation = Wedge.",
+      "checks": [
+        "ppt.transition_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-08",
+      "question": 1,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Trong Slide Master, thay Bullet Level 1 bằng hình CheckBox.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Cần file Slide Master và ảnh CheckBox nguồn để đối chiếu đúng Picture Bullet cho Level 1."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-08",
+      "question": 2,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Chèn các Slide từ presentation Achievements vào cuối bài.",
+      "checks": [
+        "ppt.import_slides_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-08",
+      "question": 3,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Slide 7: sắp xếp thứ tự Shape: Orange phía trước Green ở giữa Blue phía sau.",
+      "checks": [
+        "ppt.zorder_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Thiếu file Project 8 để nhận diện các shape Orange/Green/Blue khi tên đối tượng chưa đặt theo màu."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-08",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Slide 3: Animation Bulleted List → From Left, Duration = 1.5 giây.",
+      "checks": [
+        "ppt.animation_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-08",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Slide Our Team: tạo 3-D Clustered Column Chart chỉ hiển thị dữ liệu bảng.",
+      "checks": [
+        "office.properties",
+        "ppt.chart_source_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-08",
+      "question": 6,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thiết lập Slide Show để người xem phải chuyển Slide thủ công.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-08",
+      "question": 7,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Slide 3: áp dụng Animation Jump and Turn cho 3D Model.",
+      "checks": [
+        "ppt.geometry_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Jump and Turn của đúng mô hình 3D; hiệu ứng 3D mới không có enum ổn định trong Office 2019 interop."
+      ]
+    },
+    {
+      "exam": "mos-2019-powerpoint-practice-08",
+      "question": 8,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Slide 7: tạo Down Motion Path cho Shape Rectangle: Folded Corner.",
+      "checks": [
+        "ppt.animation_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-01",
+      "question": 1,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên trang cuối cùng dưới tiêu đề Weekly Rental, chuyển đổi bảng thành văn bản. Tách dữ liệu bằng tabs.",
+      "checks": [
+        "word.convert_table_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Thiếu file đầu vào: cần đối chiếu giữ nguyên mọi ô dữ liệu và định dạng sau chuyển bảng thành văn bản."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-1-01",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trong câu thứ hai ở trang đầu tiên, hãy liên kết văn bản log cabin với trang web này: https://en.wikipedia.org/wiki/Log_cabin",
+      "checks": [
+        "word.hyperlink"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-01",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Chèn Continuous Section Break vào trang thứ hai ngay trước tiêu đề Affordable Pricing.",
+      "checks": [
+        "word.section_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-01",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trong danh sách đầu tiên, hãy thay thế các dấu đầu dòng cho văn bản Living area . . . dryer bằng tệp Trees.png nằm trong thư mục GMetrixTemplates.",
+      "checks": [
+        "word.list_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Picture Bullet Trees.png cho toàn bộ danh sách Living area đến dryer; cần ảnh nguồn và tài liệu gốc."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-1-01",
+      "question": 5,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Áp dụng kiểu Simple Frame, Black cho sơ đồ mặt bằng ở trang đầu tiên.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu đúng sơ đồ mặt bằng ở trang 1 và preset Simple Frame, Black; chưa có file nguồn để xác định ảnh và các thuộc tính của preset."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-1-02",
+      "question": 1,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Đặt đoạn văn cuối cùng bắt đầu bằng Note: vào hộp văn bản ở cuối trang.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu toàn bộ đoạn Note được di chuyển vào textbox ở cuối trang và không còn bản sao ngoài textbox."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-1-02",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Chỉnh sửa toàn bộ tài liệu sao cho lề trên và dưới là 1.0\" (2.54 cm) và lề trái và phải là 1.5\" (3.81 cm).",
+      "checks": [
+        "word.margins"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-02",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Áp dụng kiểu Lines (Simple) được thiết lập cho tài liệu.",
+      "checks": [
+        "word.style_set"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-02",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Áp dụng đường viền Box xung quanh toàn bộ tài liệu là đường liền, 1 1/2 pt wide (rộng), Light Blue color (màu). Chấp nhận tất cả các mặc định khác.",
+      "checks": [
+        "word.border_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu màu Light Blue với bảng màu của theme tài liệu gốc."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-1-02",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Chèn tệp Apps.jpg, từ thư mục GmetrixTemplates, giữa tiêu đề và đoạn văn đầu tiên. Áp dụng chế độ ngắt dòng văn bản Tight.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu đúng ảnh Apps.jpg được chèn giữa tiêu đề và đoạn đầu; thiếu file đầu vào và ảnh nguồn."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-1-03",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Ở trang đầu tiên, sắp xếp bảng theo thứ tự bảng chữ cái theo Flavor vị từ A đến Z.",
+      "checks": [
+        "word.table_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-03",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Ở trang thứ hai, bên dưới tiêu đề Key Clients, hãy chuyển đổi văn bản The Party People . . . I Scream, U Scream thành danh sách có dấu đầu dòng mặc định.",
+      "checks": [
+        "word.list_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-03",
+      "question": 3,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Ở trang đầu tiên, ngay trước câu trích dẫn “We love the unique . . . Salt Lake City, hãy chèn hộp văn bản Austin Quote. Di chuyển câu trích dẫn vào hộp văn bản.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu preset Austin Quote và vị trí ngay trước câu trích dẫn."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-1-03",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Áp dụng Paint Brush Artistic Effect (Hiệu ứng nghệ thuật) cho hình ảnh Ice Cream.",
+      "checks": [
+        "word.artistic_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-03",
+      "question": 5,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Áp dụng 3-D Rotation, Parallel, Off Axis 1: Right Picture Effect cho hình ảnh Ice Cream.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu đúng hình Ice Cream và 3-D Rotation Parallel, Off Axis 1: Right; thiếu file gốc để nhận diện ảnh."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-1-04",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Ở trang cuối, hãy đánh dấu tiêu đề WORLD-CLASS SKI RESORTS. Đặt tên cho dấu trang là Resorts.",
+      "checks": [
+        "word.bookmark_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-04",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Ngay bên dưới tiêu đề TABLE OF CONTENTS,hãy chèn một mục lục tùy chỉnh được hiển thị theo định dạng Formal chỉ hiển thị các kiểu sau ở các cấp độ liên quan: Caption: 4 Heading 1: 2 Heading 2: 3 Title: 1",
+      "checks": [
+        "word.field_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu định dạng Formal và vị trí dưới TABLE OF CONTENTS."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-1-04",
+      "question": 3,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Ở cuối trang cuối cùng, tạo một bảng từ văn bản Resort Name đến cuối tài liệu. Tạo bảng có 5 cột với Fixed Column Width tự động, được phân tách bởi Tabs. Áp dụng kiểu bảng Grid Table 5 Dark - Accent 1.",
+      "checks": [
+        "word.table_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu toàn bộ văn bản Resort Name đến cuối tài liệu được chuyển thành bảng theo Tabs, cột Auto."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-1-04",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trong thanh bên ở trang 3, hãy đổi các dấu đầu dòng của danh sách SKI RESORTS hành hình vuông đậm để khớp với các danh sách khác.",
+      "checks": [
+        "word.list_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu danh sách trong sidebar trang 3 và dấu vuông đậm khớp các danh sách khác."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-1-04",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Giải quyết (Resolve) bình luận ở trang cuối.",
+      "checks": [
+        "word.comment_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-05",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Định dạng tài liệu thành hai cột bắt đầu bằng tiêu đề 1.1 SEEK TRUTH AND REPORT IT cho đến khi kết thúc tài liệu. Chấp nhận tất cả các mặc định.",
+      "checks": [
+        "word.columns_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-05",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Change the endnote number format to 1,2,3 … At the end of the subtitle Improving and protecting journalism since 1909, insert an endnote that reads http://www.spj.org/index.asp. Thay đổi định dạng số chú thích cuối trang thành 1,2,3 … Ở cuối phụ đề Improving and protecting journalism since 1909, chèn chú thích cuối trang có nội dung http://www.spj.org/index.asp.",
+      "checks": [
+        "word.note_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-05",
+      "question": 3,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Ở trang thứ hai, thay đổi đồ họa bằng cách áp dụng màu sắc Colorful Range - Accent Colors 5 to 6.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu SmartArt ở trang 2 có Colorful Range - Accent Colors 5 to 6; cần theme và đồ họa nguồn."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-1-05",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thêm hình dạng thứ tư vào sơ đồ nằm ở cuối tài liệu và thêm văn bản Be Accountable and Transparent vào hình dạng mới.",
+      "checks": [
+        "word.smartart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-05",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Di chuyển SmartArt từ trang thứ hai đến trang đầu tiên. Đặt nó giữa tiêu đề và 1 Code of Ethics.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu đúng SmartArt đã di chuyển từ trang 2, nằm giữa tiêu đề và 1 Code of Ethics."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-1-06",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Hiển thị paragraph marks trên tài liệu.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-06",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Sử dụng Document Inspector để xóa tất cả Headers, Footers, và Watermarks khỏi tờ rơi. Giữ nguyên tất cả các thuộc tính ẩn khác.",
+      "checks": [
+        "word.header_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu các thuộc tính ẩn khác được giữ nguyên so với bản gốc."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-1-06",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trả lời bình luận bằng cách nhập Green.",
+      "checks": [
+        "word.comment_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-06",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Ở trang đầu tiên, áp dụng kiểu Heading 2 cho tiêu đề Preventing Fleas and Ticks.",
+      "checks": [
+        "word.paragraph_style"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-06",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Thay đổi kích thước bảng để tự động vừa với nội dung của bảng.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu bảng dùng AutoFit Contents, không phải AutoFit Window; cần dữ liệu bảng gốc."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-1-07",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thay đổi thuộc tính Status của tài liệu thành Draft.",
+      "checks": [
+        "word.doc_property"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-07",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Đặt biểu tượng nhãn hiệu đã đăng ký (®) sau tiêu đề Registered.",
+      "checks": [
+        "word.text_exists"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-07",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Áp dụng hiệu ứng Small Caps cho ba tiêu đề đoạn văn (Trademark, Registered, và Copyright).",
+      "checks": [
+        "office.properties",
+        "office.properties",
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-1-07",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Bật theo dõi thay đổi trên tài liệu này và khóa nó bằng mật khẩu Legal.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Track Changes được khóa bằng mật khẩu Legal; không thử thay đổi bảo vệ trong lúc chấm."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-1-07",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Ở cuối trang, thêm bình luận vào Fair Use Law ở cuối câu cuối cùng có nội dung như sau Should we explain Fair Use Law?",
+      "checks": [
+        "word.comment_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-2-01",
+      "question": 1,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Thêm số trang vào cuối tất cả các trang theo định dạng Accent Bar 4.",
+      "checks": [
+        "word.page_number",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu mẫu Accent Bar 4 trên mọi trang; chỉ có trường PAGE chưa đủ xác nhận preset."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-01",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thêm thẻ Course vào tài liệu.",
+      "checks": [
+        "word.doc_property"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-2-01",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Hiển thị các dấu phân đoạn (paragraph marks) trên tài liệu.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-2-01",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Xóa đồng thời tất cả các bình luận.",
+      "checks": [
+        "word.comment_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-2-01",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thêm một bảng có 6 hàng và 2 cột ở trang cuối giữa các tiêu đề GRADING và COURSE LENGTH.",
+      "checks": [
+        "word.table_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-2-02",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Bật tính năng theo dõi sửa đổi tài liệu (track change).",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-2-02",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Xóa bảng trong khi vẫn giữ lại dữ liệu. Giữ nguyên định dạng phông chữ và phân tách dữ liệu bằng dấu phân đoạn.",
+      "checks": [
+        "word.convert_table_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu dữ liệu và định dạng font được giữ nguyên so với bảng nguồn."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-02",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Đổi danh sách được đánh số bên dưới tiêu đề What is Regular Maintenance? thành số từ 1 đến 5.",
+      "checks": [
+        "word.list_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-2-02",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Thêm hình Heart với blue shape fill (có phần tô màu xanh) bên dưới dòng văn bản cuối cùng trong tài liệu.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Heart nằm dưới dòng cuối tài liệu; thiếu tài liệu nguồn."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-02",
+      "question": 5,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Di chuyển hình ảnh ở đầu tài liệu sao cho cạnh trái của hình ảnh được căn chỉnh theo lề trái và phần trên của hình ảnh được căn chỉnh theo câu đầu tiên bắt đầu bằng Does your computer...",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Cần tài liệu gốc để xác định ảnh đầu tiên và vị trí căn theo lề trái, ngang câu Does your computer..."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-03",
+      "question": 1,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trong ô màu xám ở đầu trang thứ hai, chèn 3D Model Visor.glb nằm trong thư mục GMetrixTemplates. Đặt ở Middle Center with Square Text Wrapping.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Visor.glb ở ô xám trang 2, Middle Center; thiếu mô hình và tài liệu nguồn."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-03",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thêm nhãn Trademark (™) ngay sau tiêu đề Game Over.",
+      "checks": [
+        "word.text_exists"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-2-03",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang thứ hai, hợp nhất tất cả các ô trong bảng More of Our Most Popular Games! vào trong 1 ô.",
+      "checks": [
+        "word.table_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-2-03",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Trên trang thứ hai, hãy chuyển đổi văn bản bên dưới More of Our Most Popular Games! vào một danh sách được đánh số. Tiếp tục đánh số thứ tự từ danh sách ở trang đầu tiên.",
+      "checks": [
+        "word.list_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu số bắt đầu nối tiếp danh sách trang 1; thiếu tài liệu nguồn."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-03",
+      "question": 5,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Xóa nền khỏi hình minh họa các nhân vật trong trò chơi nằm ở góc dưới bên phải của trang đầu tiên.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu Remove Background đúng hình các nhân vật góc dưới phải trang 1 và vùng giữ/xóa của ảnh nguồn."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-04",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Trên trang cuối cùng, chèn một Bibliography bên dưới tiêu đề Bibliography.",
+      "checks": [
+        "word.field_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-2-04",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Sử dụng tính năng Go To để điều hướng đến dấu trang của sites và xóa cả tiêu đề và đoạn văn bắt đầu từ Where to find…",
+      "checks": [
+        "word.text_not_exists",
+        "manual.review"
+      ],
+      "review": [
+        "Thiếu tài liệu gốc để đối chiếu đã xóa đủ cả tiêu đề và đoạn tại bookmark sites."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-04",
+      "question": 3,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Thêm chân trang Blank có văn bản Ancient Cultures. Không hiển thị footer trên trang bìa.",
+      "checks": [
+        "word.header_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu preset Blank; không chỉ có chữ chân trang."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-04",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Chèn trích dẫn cho David Greywolfe ở trang 3, ở cuối đoạn thứ hai ngay sau …created rock art.",
+      "checks": [
+        "word.field_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu nguồn Citation David Greywolfe trên trang 3 với danh mục nguồn gốc."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-04",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Thêm mục lục Automatic Table 2 vào trang đánh số 1, thay thế dòng chữ <Insert Table of Contents Here>.",
+      "checks": [
+        "word.field_rule",
+        "word.text_not_exists",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu preset Automatic Table 2 và vị trí ở trang đánh số 1."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-05",
+      "question": 1,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Sao chép định dạng của Vol 5 Issue 1 nằm ở góc trên bên phải của trang đầu tiên và áp dụng cho ngày ở góc đối diện.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Thiếu tài liệu gốc để nhận diện chính xác văn bản ngày ở góc đối diện Vol 5 Issue 1 và so toàn bộ định dạng."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-05",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Kiểm tra tài liệu để biết các vấn đề về khả năng truy cập. Đối với ảnh đầu tiên thiếu văn bản thay thế, hãy thêm văn bản New Logo.",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu đúng ảnh đầu tiên thiếu Alt Text theo kết quả Accessibility, không mặc định là ảnh đầu tài liệu."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-05",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thay đổi độ rộng của cột trong bảng Month thành 1.0\" (2.54 cm).",
+      "checks": [
+        "word.table_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-2-05",
+      "question": 4,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Chèn hình minh họa Hiker.png, nằm trong thư mục GMetrixTemplates, phía trên tiêu đề Don't Forget Your Permit. Tạo bao quanh văn bản Top and Bottom, và đặt kích thước hình minh họa cao 1.5\" (3.81 cm).",
+      "checks": [
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu đúng Hiker.png nằm phía trên tiêu đề; thiếu ảnh nguồn."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-05",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Ở cuối trang cuối cùng phía trên câu For more information..., thêm SmartArt Basic Process với kích thước rộng 6\" (15.24 cm) và cao 0.5\" (1.27 cm). Thay đổi màu thành Colored Fill - Accent 5.",
+      "checks": [
+        "office.properties",
+        "word.smartart_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu vị trí trên For more information và Colored Fill - Accent 5."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-06",
+      "question": 1,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Bên dưới tiêu đề Landscaping Made Easy, chèn một đoạn cắt (chụp) màn hình của ảnh hiển thị trên tài liệu Project.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Cần ảnh/tài liệu Project để đối chiếu đúng vùng Screen Clipping dưới Landscaping Made Easy."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-06",
+      "question": 2,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Chuyển đổi chú thích cuối trang (footnote) liên quan đến tiêu đề Designing Your Yard thành chú thích cuối (endnote).",
+      "checks": [
+        "word.note_rule",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu giữ đúng nội dung Footnote nguồn khi chuyển sang Endnote."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-06",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Bên dưới tiêu đề Choosing a Tree, bắt đầu bằng tiêu đề General Appearance... và kết thúc bằng văn bản ...height of the tree., định dạng tất cả danh sách thành 2 cột có chiều rộng 3.1\" (7.874 cm) và đường thẳng tách các cột. Chấp nhận tất cả các giá trị mặc định khác.",
+      "checks": [
+        "word.columns_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-2-06",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Chèn Column Break ngay trước mục dấu đầu dòng cuối cùng trong danh sách Trunk: The bigger the root ball, the better.",
+      "checks": [
+        "word.xml"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-2-06",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thêm tiêu đề văn bản thay thế Office Hours vào bảng trong tài liệu.",
+      "checks": [
+        "word.table_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-2-07",
+      "question": 1,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Ba lần chỉnh sửa đã được thực hiện đối với tài liệu này. Mở ngăn Review. Chấp nhận việc chèn Hey, Teachers! và thay thế Camp bằng Workshop, nhưng từ chối thay thế Saturday bằng Friday.",
+      "checks": [
+        "word.text_exists",
+        "word.text_exists",
+        "word.text_exists",
+        "word.text_not_exists",
+        "office.properties",
+        "manual.review"
+      ],
+      "review": [
+        "Đối chiếu ba sửa đổi với bản gốc để xác nhận đúng phần Camp → Workshop và Saturday giữ nguyên."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-07",
+      "question": 2,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Đặt khoảng cách dòng của danh sách thành 1.0.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Thiếu tài liệu gốc để xác định danh sách cần đặt Single Line Spacing 1.0."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-07",
+      "question": 3,
+      "status": "review",
+      "hasStarter": false,
+      "text": "Tăng cấp độ danh sách của danh sách lên Level 2.",
+      "checks": [
+        "manual.review"
+      ],
+      "review": [
+        "Thiếu tài liệu gốc để xác định toàn bộ danh sách cần tăng lên Level 2."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-mock-2-07",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": false,
+      "text": "Thêm hiệu ứng hình dạng Bevel, Relaxed Inset vào ba hình dạng của đồ họa SmartArt.",
+      "checks": [
+        "word.smartart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-mock-2-07",
+      "question": 5,
+      "status": "partial",
+      "hasStarter": false,
+      "text": "Lưu tài liệu vào thư mục GMetrixTemplates ở định dạng file .pdf với tên MSWorkshop. Không mở pdf.",
+      "checks": [
+        "office.export",
+        "manual.review"
+      ],
+      "review": [
+        "Không thể xác nhận thao tác không mở PDF từ trạng thái tài liệu; đối chiếu thêm nếu cần lịch sử thao tác."
+      ]
+    },
+    {
+      "exam": "mos-2019-word-practice-01",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Áp dụng bộ kiểu dáng Lines (Stylish) cho toàn bộ tài liệu.",
+      "checks": [
+        "word.style_set"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-01",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong phần Rosa, chuyển 5 đoạn văn bắt đầu bằng Banksianae thành danh sách Bullets và căn dấu đầu dòng theo lề trái.",
+      "checks": [
+        "word.list_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-01",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong phần Contact Us, chèn Footnote bên phải tiêu đề với nội dung \"includes Address\".",
+      "checks": [
+        "word.note_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-01",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Hiển thị Header kiểu Integral trên tất cả các trang ngoại trừ trang 1.",
+      "checks": [
+        "word.header_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-01",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong phần About Us, chèn biểu tượng tia chớp trước cụm With the vision of sharing our knowledge..., sử dụng font Webdings, mã ký tự 126.",
+      "checks": [
+        "word.symbol_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-01",
+      "question": 6,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong phần Rosa, áp dụng hiệu ứng nghệ thuật Pencil Sketch cho hình ảnh hoa.",
+      "checks": [
+        "word.artistic_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-01",
+      "question": 7,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Ở cuối trang đầu tiên, gộp các ô trong dòng đầu tiên của bảng.",
+      "checks": [
+        "word.table_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-01",
+      "question": 8,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong phần Contact Us, đặt chế độ Wrap Text của hình ảnh thành Square.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-02",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Tìm từ automatic và xóa khỏi tài liệu.",
+      "checks": [
+        "word.text_not_exists"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-02",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Thay thế toàn bộ Informatics Technology bằng Basic Informatics.",
+      "checks": [
+        "word.text_not_exists",
+        "word.text_exists"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-02",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong phần Lecturers, chuyển văn bản được phân cách bằng Tab thành bảng 2 cột.",
+      "checks": [
+        "word.table_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-02",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Sau tiêu đề tài liệu, chèn Table of Contents – Automatic Table 1.",
+      "checks": [
+        "word.toc_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-02",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong phần Contact Us, thêm nội dung Anytime Account Access. vào Text Box màu xanh đậm.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-02",
+      "question": 6,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Xóa Comment gắn với từ proud.",
+      "checks": [
+        "word.comment_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-02",
+      "question": 7,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong phần Overview, đặt Line Spacing của 2 đoạn văn thành Exactly 14 pt.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-02",
+      "question": 8,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Áp dụng Style Intense Emphasis cho đoạn văn ngay sau tiêu đề Lecturers.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-03",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Kiểm tra tài liệu về các vấn đề Accessibility và sửa lỗi liên quan đến bảng bằng hành động được đề xuất đầu tiên.",
+      "checks": [
+        "word.table_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-03",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Chỉ thay đổi Orientation của trang 3 thành Landscape.",
+      "checks": [
+        "word.page_orientation_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-03",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong phần Introduce, đặt độ rộng mỗi cột của bảng là 1.57\" (3.98 cm).",
+      "checks": [
+        "word.table_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-03",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong phần Microsoft Office Specialist, chèn Placeholder Citation tên MOS ở cuối đoạn văn thứ hai.",
+      "checks": [
+        "word.citation_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-03",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Thay đổi nội dung hiển thị của SmartArt để liệt kê các phiên bản Office từ trái sang phải.",
+      "checks": [
+        "word.smartart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-03",
+      "question": 6,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong phần MOS Version, đặt Alt Text cho SmartArt là Process flow.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-03",
+      "question": 7,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong File Properties, thêm tinhoccantho.vn vào Category.",
+      "checks": [
+        "word.doc_property"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-03",
+      "question": 8,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Sao chép định dạng của đoạn văn thứ nhất trong phần Microsoft Office Specialist sang đoạn văn thứ hai.",
+      "checks": [
+        "word.format_match"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-04",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong phần MOS 2019, sắp xếp bảng theo Date tăng dần, sau đó theo Score tăng dần.",
+      "checks": [
+        "word.table_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-04",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong phần IC3 Certification, chuyển mục Internet Computing Core Certification - Global Standard 5 sang List Level 3.",
+      "checks": [
+        "word.list_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-04",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Chèn mô hình 3D Glasses từ thư mục 3D Objects và đặt Wrap Text là In Line with Text.",
+      "checks": [
+        "word.model_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-04",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Áp dụng hiệu ứng nghệ thuật Pencil Sketch cho hình ảnh chứng chỉ.",
+      "checks": [
+        "word.artistic_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-04",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Chèn Continuous Section Break trước tiêu đề MOS 2019.",
+      "checks": [
+        "word.section_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-04",
+      "question": 6,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Thiết lập để dòng đầu tiên của bảng tự động lặp lại ở đầu mỗi trang.",
+      "checks": [
+        "word.table_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-04",
+      "question": 7,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong phần MOS Level, áp dụng hiệu ứng Soft Round Bevel cho SmartArt.",
+      "checks": [
+        "word.smartart_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-04",
+      "question": 8,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong phần MOS Certification, đặt Wrap Text của hình ảnh thành Square.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-05",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Đặt Line Spacing của toàn bộ tài liệu thành 1.4 lines.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-05",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong phần Categories, tiếp tục đánh số danh sách ở đầu cột thứ hai từ 1 đến 6.",
+      "checks": [
+        "word.list_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-05",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Chia 4 đoạn văn trước hình ảnh thành 2 cột, khoảng cách cột 0.4\".",
+      "checks": [
+        "word.columns_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-05",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Thiết lập Paragraph để tiêu đề Founder Information và đoạn văn tiếp theo luôn nằm cùng một trang.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-05",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Chèn Placeholder Citation tên Signature1 sau cụm Signature by:.",
+      "checks": [
+        "word.citation_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-05",
+      "question": 6,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Resolve Comment trong phần Founder Information.",
+      "checks": [
+        "word.comment_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-05",
+      "question": 7,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Ở cuối trang 2, chèn Shape Horizontal Scroll, nhập Congratulation!, đặt Wrap Text là Square.",
+      "checks": [
+        "office.properties",
+        "word.shape_placement_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-05",
+      "question": 8,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Kiểm tra tài liệu và xóa toàn bộ Header, Footer và Watermark.",
+      "checks": [
+        "word.header_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-06",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Áp dụng Pencil Sketch cho logo ở góc trên bên phải.",
+      "checks": [
+        "word.artistic_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-06",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Thêm Page Border 3 pt Red, Accent 1 Box cho toàn bộ tài liệu.",
+      "checks": [
+        "word.border_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-06",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Chỉnh Bullets bằng font Segoe UI Emoji, mã ký tự 25B8 – RIGHT-POINTING BLACK TRIANGLE.",
+      "checks": [
+        "word.list_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-06",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Thêm bikes vào Category trong File Properties.",
+      "checks": [
+        "word.doc_property"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-06",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Thay thế toàn bộ community bằng connectivity.",
+      "checks": [
+        "word.text_not_exists",
+        "word.text_exists"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-06",
+      "question": 6,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Thêm Hyperlink vào logo, liên kết đến trang Facebook được yêu cầu trong tài liệu.",
+      "checks": [
+        "word.logo_link_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-06",
+      "question": 7,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Xóa toàn bộ Formatting khỏi cụm từ awarded to.",
+      "checks": [
+        "word.clear_format_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-06",
+      "question": 8,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Lưu một bản sao thành Word 2019 Template tên Cert, không hỗ trợ Macro.",
+      "checks": [
+        "office.export"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-07",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Đưa tài liệu ra khỏi Compatibility Mode.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-07",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong Header, áp dụng Text Effect Fill: Blue, Accent 1; Shadow.",
+      "checks": [
+        "word.title_text_effect"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-07",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong phần Author, đặt Wrap Text của hình ảnh thành Square.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-07",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Tạo Bookmark tên Ico ở đầu đoạn bắt đầu bằng Internal use refers to items for use in a project.",
+      "checks": [
+        "word.bookmark_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-07",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Cập nhật Table of Contents để chỉ hiển thị Level 1 headings.",
+      "checks": [
+        "word.toc_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-07",
+      "question": 6,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Thay thế toàn bộ TinHocCanTho bằng THSV.",
+      "checks": [
+        "word.text_not_exists",
+        "word.text_exists"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-07",
+      "question": 7,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Chuyển toàn bộ Footnotes thành Endnotes.",
+      "checks": [
+        "word.note_rule",
+        "word.note_rule",
+        "word.note_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-07",
+      "question": 8,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Lưu bản sao thành Word 2019 Template tên Notes, không hỗ trợ Macro.",
+      "checks": [
+        "office.export"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-08",
+      "question": 1,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Sau từ sources trong đoạn đầu tiên dưới Overview, chèn Footnote Free resources.",
+      "checks": [
+        "word.note_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-08",
+      "question": 2,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Đặt lề: Top/Bottom: 0.75\" Left/Right: 0.5\"",
+      "checks": [
+        "word.margins"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-08",
+      "question": 3,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Kiểm tra Accessibility và sửa các lỗi bằng hành động đề xuất đầu tiên.",
+      "checks": [
+        "word.table_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-08",
+      "question": 4,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Xóa toàn bộ Formatting của đoạn bắt đầu bằng MOS is the only justification.",
+      "checks": [
+        "word.clear_format_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-08",
+      "question": 5,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trong bảng đầu tiên, đặt Cell Spacing thành 0.02\".",
+      "checks": [
+        "word.table_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-08",
+      "question": 6,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Resolve Comment trong phần MOS Version.",
+      "checks": [
+        "word.comment_rule"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-08",
+      "question": 7,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Trên trang 1, đổi màu Border của hình ảnh thành Blue, Accent 1, Darker 25%.",
+      "checks": [
+        "office.properties"
+      ],
+      "review": []
+    },
+    {
+      "exam": "mos-2019-word-practice-08",
+      "question": 8,
+      "status": "automatic",
+      "hasStarter": true,
+      "text": "Accept toàn bộ Insertions/Deletions và Reject toàn bộ Layout Changes.",
+      "checks": [
+        "word.revisions_rule"
+      ],
+      "review": []
+    }
+  ]
+}

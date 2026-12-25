@@ -1,0 +1,52 @@
+{
+  "id": "mos-2019-powerpoint-mock-1-02",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "powerpoint",
+  "category": "mock-1",
+  "projectNumber": 2,
+  "studyOnly": true,
+  "title": "Project 2",
+  "description": "PowerPoint 2019. Bài thi thử 1. 5 câu theo Giao_trinh_MOS_2019.docx, mục P7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "P7, Bài thi thử 1, Project 2",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Luyện tập lại thời gian trình chiếu và dành ít nhất một giây cho mỗi slide …",
+      "text": "Luyện tập lại thời gian trình chiếu và dành ít nhất một giây cho mỗi slide cũng như mọi chuyển tiếp trong slide. Lưu lại thời gian",
+      "hint": "Slide Show → Rehearse Timings. Đi qua toàn bộ slide và các bước hiệu ứng, dành ít nhất một giây cho mỗi bước; kết thúc → Yes để giữ thời gian. Lưu bài trình chiếu.",
+      "sourceReference": "P7, Bài thi thử 1, Project 2, Câu 1",
+      "checks": []
+    },
+    {
+      "title": "Trên Slide 3, thay đổi chế độ phát lại video để tự động bắt đầu khi tải sli…",
+      "text": "Trên Slide 3, thay đổi chế độ phát lại video để tự động bắt đầu khi tải slide và hiển thị lại màn hình tiêu đề sau khi phát lại hoàn tất.",
+      "hint": "Chọn video trên slide 3 → Playback → Start: Automatically; bật Rewind after Playing. Chạy slide show để kiểm tra tự phát và quay về khung đầu khi kết thúc.",
+      "sourceReference": "P7, Bài thi thử 1, Project 2, Câu 2",
+      "checks": []
+    },
+    {
+      "title": "Áp dụng Style 9 cho đồ thị (chart) IEEE Wireless Network Standards trong Sl…",
+      "text": "Áp dụng Style 9 cho đồ thị (chart) IEEE Wireless Network Standards trong Slide 4.",
+      "hint": "Chọn biểu đồ IEEE Wireless Network Standards trên slide 4 → Chart Design → Chart Styles → mở gallery → chọn Style 9 theo tooltip.",
+      "sourceReference": "P7, Bài thi thử 1, Project 2, Câu 3",
+      "checks": []
+    },
+    {
+      "title": "Sửa đổi thiết kế (design) của bảng trên Slide 5 thành Medium Style 4 - Acce…",
+      "text": "Sửa đổi thiết kế (design) của bảng trên Slide 5 thành Medium Style 4 - Accent 6.",
+      "hint": "Chọn bảng trên slide 5 → Table Design → Table Styles → mở gallery → chọn Medium Style 4 - Accent 6.",
+      "sourceReference": "P7, Bài thi thử 1, Project 2, Câu 4",
+      "checks": []
+    },
+    {
+      "title": "Thay đổi màu của đồ họa trên slide 6 thành Colored Fill - Accent 6.",
+      "text": "Thay đổi màu của đồ họa trên slide 6 thành Colored Fill - Accent 6.",
+      "hint": "Chọn khung ngoài SmartArt trên slide 6 → SmartArt Design → Change Colors → Colored Fill - Accent 6. Không đổi màu từng chữ hoặc từng hình riêng lẻ.",
+      "sourceReference": "P7, Bài thi thử 1, Project 2, Câu 5",
+      "checks": []
+    }
+  ]
+}

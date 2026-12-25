@@ -1,0 +1,458 @@
+{
+  "Total": 113,
+  "Failures": 0,
+  "Results": [
+    {
+      "name": "All exam sets load without errors",
+      "pass": true
+    },
+    {
+      "name": "MOS keeps its 69 projects",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic: expected combined-set count",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic: exact section order and no separate Office project",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic: no unsupported automatic score",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic: every supplied section has readable source text and existing image references",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced: expected combined-set count",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced: exact section order and no separate Office project",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced: no unsupported automatic score",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced: every supplied section has readable source text and existing image references",
+      "pass": true
+    },
+    {
+      "name": "Basic test without Windows source marks that section empty",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic-de-01: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic-de-02: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic-de-03: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic-de-04: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic-de-05: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-01: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-02: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-03: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-04: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-05: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-06: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-07: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-08: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-09: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-10: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-11: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-12: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-13: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-14: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-15: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-16: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-17: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-18: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-19: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-20: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-21: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-22: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-23: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced-de-24: original PDF copy is byte-for-byte identical",
+      "pass": true
+    },
+    {
+      "name": "Advanced supplementary scanned PDFs are preserved",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-basic: catalog lists complete sets",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-basic: individual application and version filters are hidden",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-basic: Windows appears only for Basic",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-basic: one set opens all required sections together",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-basic/windows: section switch changes the actual requirements",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-basic/windows: authoritative source image is shown",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-basic/windows: image reading viewport has usable height",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}: Windows does not launch an Office application",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-basic/word: section switch changes the actual requirements",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-basic/word: authoritative source image is shown",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-basic/word: image reading viewport has usable height",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-basic/excel: section switch changes the actual requirements",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-basic/excel: authoritative source image is shown",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-basic/excel: image reading viewport has usable height",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-basic/powerpoint: section switch changes the actual requirements",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-basic/powerpoint: authoritative source image is shown",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-basic/powerpoint: image reading viewport has usable height",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-basic: action buttons remain inside their containers",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-basic: progress survives section switching",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-advanced: catalog lists complete sets",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-advanced: individual application and version filters are hidden",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-advanced: Windows appears only for Basic",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-advanced: one set opens all required sections together",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-advanced/word: section switch changes the actual requirements",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-advanced/word: authoritative source image is shown",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-advanced/word: image reading viewport has usable height",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-advanced/excel: section switch changes the actual requirements",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-advanced/excel: authoritative source image is shown",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-advanced/excel: image reading viewport has usable height",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-advanced/powerpoint: section switch changes the actual requirements",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-advanced/powerpoint: authoritative source image is shown",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-advanced/powerpoint: image reading viewport has usable height",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-advanced: action buttons remain inside their containers",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/cntt-advanced: progress survives section switching",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-basic: catalog lists complete sets",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-basic: individual application and version filters are hidden",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-basic: Windows appears only for Basic",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-basic: one set opens all required sections together",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-basic/windows: section switch changes the actual requirements",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-basic/windows: authoritative source image is shown",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-basic/windows: image reading viewport has usable height",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}: Windows does not launch an Office application",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-basic/word: section switch changes the actual requirements",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-basic/word: authoritative source image is shown",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-basic/word: image reading viewport has usable height",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-basic/excel: section switch changes the actual requirements",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-basic/excel: authoritative source image is shown",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-basic/excel: image reading viewport has usable height",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-basic/powerpoint: section switch changes the actual requirements",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-basic/powerpoint: authoritative source image is shown",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-basic/powerpoint: image reading viewport has usable height",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-basic: action buttons remain inside their containers",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-basic: progress survives section switching",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-advanced: catalog lists complete sets",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-advanced: individual application and version filters are hidden",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-advanced: Windows appears only for Basic",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-advanced: one set opens all required sections together",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-advanced/word: section switch changes the actual requirements",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-advanced/word: authoritative source image is shown",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-advanced/word: image reading viewport has usable height",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-advanced/excel: section switch changes the actual requirements",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-advanced/excel: authoritative source image is shown",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-advanced/excel: image reading viewport has usable height",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-advanced/powerpoint: section switch changes the actual requirements",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-advanced/powerpoint: authoritative source image is shown",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-advanced/powerpoint: image reading viewport has usable height",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-advanced: action buttons remain inside their containers",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/cntt-advanced: progress survives section switching",
+      "pass": true
+    },
+    {
+      "name": "Missing Windows source has an honest empty state and no fake questions",
+      "pass": true
+    },
+    {
+      "name": "A missing section does not block the supplied Word section",
+      "pass": true
+    },
+    {
+      "name": "Legacy CNTT questions remain selectable through the last original question",
+      "pass": true
+    },
+    {
+      "name": "Legacy CNTT guides remain available in the combined reader",
+      "pass": true
+    }
+  ]
+}

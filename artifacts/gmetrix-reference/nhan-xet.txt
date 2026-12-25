@@ -1,0 +1,36 @@
+ĐỐI CHIẾU VIDEO GMETRIX.MP4
+
+Nguồn: C:\Users\ADMIN\Downloads\gmetrix.mp4 (giữ nguyên tệp nguồn).
+Video 1920x1080, 30 fps, dài 10 phút 51,88 giây.
+Đã trích 43 khung hình định kỳ 15 giây, xem các bảng tổng hợp và khung hình
+chi tiết để đối chiếu cách bố trí và chuyển câu.
+
+Quan sát:
+- Workbook thực hành Excel nằm phía trên.
+- Một vùng đề ở dưới có Overview và Task 1 đến Task 8.
+- Người làm chuyển tab câu hỏi và thao tác trực tiếp trong cùng workbook phía trên.
+- Video bắt đầu với các workbook đang mở; không dùng video này để suy ra
+  cách đăng nhập, tải đề hay cách chấm điểm chưa thể hiện trong video.
+
+Áp dụng vào MOS Trainer:
+- Chọn thẻ chỉ chọn đề. Mở bài mẫu xem đề trong app. Làm bài mới khởi động Office.
+- Các project MOS 2019 mở bản sao bằng Word, Excel hoặc PowerPoint tương ứng.
+- Office ở phía trên, thanh đề ở đáy màn hình, có Tổng quan và các tab câu hỏi.
+- Chuyển câu giữ nguyên tài liệu; chuyển project dùng thư mục riêng, quay lại
+  giữ bài đang làm và cả thay đổi chưa lưu.
+- Có thu gọn/hiện đề, hướng dẫn theo chế độ, đánh dấu và về danh sách.
+- Các file nguồn, câu hỏi và hướng dẫn giáo trình được giữ nguyên.
+- Project thiếu file đầu vào mở tài liệu trắng và báo rõ; không giả lập dữ liệu
+  mẫu. MOS 2019 vẫn tự luyện, chưa chấm điểm tự động.
+
+Kiểm thử:
+- Luồng chọn đề, xem mẫu, CNTT và thanh MOS: 203/203 đạt.
+- MOS 2019 với Word, Excel, PowerPoint thật: 15/15 đạt, gồm tự mở đúng bản sao,
+  Office nằm trên thanh đề, chuyển câu giữ tài liệu, quay lại project giữ nội
+  dung chưa lưu và hash tệp nguồn không đổi.
+- Hồi quy CNTT, giao diện, phân nhóm, giáo trình 2019, bộ lọc/kết quả: 440/440 đạt.
+Tổng: 658/658 đạt. Build 0 cảnh báo, 0 lỗi.
+Chỉ đóng các tài liệu do kiểm thử tạo trong thư mục riêng; không sửa lịch sử điểm.
+
+Chi tiết: artifacts/study-launch-tests/ui-results.json, mos-office-results.json.
+Ảnh thanh đề: artifacts/study-launch-tests/mos-dock-*.png và mos-real-*-question-bar.png.

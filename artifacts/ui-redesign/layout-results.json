@@ -1,0 +1,347 @@
+﻿{
+  "Timestamp": "2026-12-11T17:06:56.4037731+07:00",
+  "Total": 68,
+  "Failures": 0,
+  "Checks": [
+    {
+      "name": "Main {Width=1000, Height=680}: 3 project cards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Main {Width=1000, Height=680}: name and start remain usable",
+      "pass": true,
+      "detail": "Name={X=308,Y=99,Width=274,Height=30}, Start={X=169,Y=0,Width=113,Height=63}, StartParent={Width=282, Height=63}, DPI=120"
+    },
+    {
+      "name": "Main {Width=1000, Height=680}: logo loads and fits the upper left corner",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Main {Width=1000, Height=680}: navigation labels fit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Main {Width=1000, Height=680}: buttons fit their containers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Result {Width=1000, Height=680}: actual score and 7 rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Result {Width=1000, Height=680}: maximum score text fits",
+      "pass": true,
+      "detail": "Label=251, measured=227, font=27"
+    },
+    {
+      "name": "Result {Width=1000, Height=680}: details can scroll",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Result {Width=1000, Height=680}: all metric numbers fit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Result {Width=1000, Height=680}: advice text fits",
+      "pass": true,
+      "detail": "Advice height=52, font=22"
+    },
+    {
+      "name": "Result {Width=1000, Height=680}: buttons fit their containers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1000, Height=680}, training=True: scrollable instructions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1000, Height=680}, training=True: checking is available while hints follow the mode",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Training {Width=1000, Height=680}: first question and enabled marking button are immediately on screen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1000, Height=680}, training=True: tabs replace previous/next and file actions are removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1000, Height=680}, training=True: seven tabs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1000, Height=680}, training=True: buttons fit their containers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1000, Height=680}, training=False: scrollable instructions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1000, Height=680}, training=False: checking is available while hints follow the mode",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1000, Height=680}, training=False: tabs replace previous/next and file actions are removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1000, Height=680}, training=False: seven tabs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1000, Height=680}, training=False: buttons fit their containers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Main {Width=1180, Height=760}: 3 project cards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Main {Width=1180, Height=760}: name and start remain usable",
+      "pass": true,
+      "detail": "Name={X=402,Y=99,Width=360,Height=30}, Start={X=220,Y=0,Width=148,Height=63}, StartParent={Width=368, Height=63}, DPI=120"
+    },
+    {
+      "name": "Main {Width=1180, Height=760}: logo loads and fits the upper left corner",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Main {Width=1180, Height=760}: navigation labels fit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Main {Width=1180, Height=760}: buttons fit their containers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Result {Width=1180, Height=760}: actual score and 7 rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Result {Width=1180, Height=760}: maximum score text fits",
+      "pass": true,
+      "detail": "Label=314, measured=227, font=27"
+    },
+    {
+      "name": "Result {Width=1180, Height=760}: details can scroll",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Result {Width=1180, Height=760}: all metric numbers fit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Result {Width=1180, Height=760}: advice text fits",
+      "pass": true,
+      "detail": "Advice height=52, font=22"
+    },
+    {
+      "name": "Result {Width=1180, Height=760}: buttons fit their containers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1180, Height=760}, training=True: scrollable instructions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1180, Height=760}, training=True: checking is available while hints follow the mode",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Training {Width=1180, Height=760}: first question and enabled marking button are immediately on screen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1180, Height=760}, training=True: tabs replace previous/next and file actions are removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1180, Height=760}, training=True: seven tabs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1180, Height=760}, training=True: buttons fit their containers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1180, Height=760}, training=False: scrollable instructions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1180, Height=760}, training=False: checking is available while hints follow the mode",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1180, Height=760}, training=False: tabs replace previous/next and file actions are removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1180, Height=760}, training=False: seven tabs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1180, Height=760}, training=False: buttons fit their containers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Main {Width=1366, Height=768}: 3 project cards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Main {Width=1366, Height=768}: name and start remain usable",
+      "pass": true,
+      "detail": "Name={X=499,Y=99,Width=449,Height=30}, Start={X=274,Y=0,Width=183,Height=63}, StartParent={Width=457, Height=63}, DPI=120"
+    },
+    {
+      "name": "Main {Width=1366, Height=768}: logo loads and fits the upper left corner",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Main {Width=1366, Height=768}: navigation labels fit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Main {Width=1366, Height=768}: buttons fit their containers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Result {Width=1366, Height=768}: actual score and 7 rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Result {Width=1366, Height=768}: maximum score text fits",
+      "pass": true,
+      "detail": "Label=380, measured=227, font=27"
+    },
+    {
+      "name": "Result {Width=1366, Height=768}: details can scroll",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Result {Width=1366, Height=768}: all metric numbers fit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Result {Width=1366, Height=768}: advice text fits",
+      "pass": true,
+      "detail": "Advice height=52, font=22"
+    },
+    {
+      "name": "Result {Width=1366, Height=768}: buttons fit their containers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1366, Height=768}, training=True: scrollable instructions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1366, Height=768}, training=True: checking is available while hints follow the mode",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Training {Width=1366, Height=768}: first question and enabled marking button are immediately on screen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1366, Height=768}, training=True: tabs replace previous/next and file actions are removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1366, Height=768}, training=True: seven tabs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1366, Height=768}, training=True: buttons fit their containers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1366, Height=768}, training=False: scrollable instructions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1366, Height=768}, training=False: checking is available while hints follow the mode",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1366, Height=768}, training=False: tabs replace previous/next and file actions are removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1366, Height=768}, training=False: seven tabs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tasks {Width=1366, Height=768}, training=False: buttons fit their containers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "History: quoted comma and Unicode are parsed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "History: missing file has an empty state",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

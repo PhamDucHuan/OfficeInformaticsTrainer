@@ -1,0 +1,85 @@
+{
+  "failures": 4,
+  "results": [
+    {
+      "name": "Original resource remains byte-for-byte unchanged",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "All original package parts retained",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "Only document and numbering parts changed",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "Text, layout, runs and all other paragraph properties retained",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "Exam selects the adapted starter",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "New attempt starts from adapted file",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "Starter is 1,2,3 in both columns",
+      "passed": false,
+      "message": ""
+    },
+    {
+      "name": "Unchanged starter does not pass question 2",
+      "passed": false,
+      "message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Every page rendered with Word\u0027s own layout",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "Continue Numbering produces exactly 1 through 6",
+      "passed": true,
+      "message": "1,2,3,4,5,6"
+    },
+    {
+      "name": "Correct continuation passes question 2",
+      "passed": true,
+      "message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Numbering edit preserves page count",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "Saved answer also passes read-only grading",
+      "passed": true,
+      "message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Reset creates another copy of the incorrect starter",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "Reset restores right column to 1,2,3",
+      "passed": false,
+      "message": ""
+    },
+    {
+      "name": "Reset answer does not pass before editing",
+      "passed": false,
+      "message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    }
+  ]
+}

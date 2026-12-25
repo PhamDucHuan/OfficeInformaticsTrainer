@@ -1,0 +1,876 @@
+{
+  "sets": [
+    {
+      "id": "cntt-basic-de-01",
+      "program": "cntt-basic",
+      "title": "Đề 1 – Buoi 8_ Luyện Đề 01",
+      "source": "C:\\Users\\ADMIN\\OneDrive\\Máy tính\\Giao bài hệ thống\\Luyện đề\\Buoi 8_ Luyện Đề 01\\Luyen De 1.pdf",
+      "sourceSha256": "e89dafcca739281404f2b8eaf215faf4e8c90fc017c48299ae1b5db3152cc9fc",
+      "sourcePages": 2,
+      "rasterSource": true,
+      "sections": [
+        {
+          "app": "windows",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        },
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/Mẩu word Buoi8.docx",
+          "images": 1
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/Mẩu excel Buoi8.docx.xlsx",
+          "images": 1
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "Resources/Mẩu pp Buoi8.docx.pptx",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-basic-de-02",
+      "program": "cntt-basic",
+      "title": "Đề 2 – Buoi 9_ Luyện Đề 02",
+      "source": "C:\\Users\\ADMIN\\OneDrive\\Máy tính\\Giao bài hệ thống\\Luyện đề\\Buoi 9_ Luyện Đề 02\\LuyenDe2.pdf",
+      "sourceSha256": "4d73ea5ceaca506008aa3f996ae9957cf35de601be9c8e7e80ef0878c9e76076",
+      "sourcePages": 2,
+      "rasterSource": true,
+      "sections": [
+        {
+          "app": "windows",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        },
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/Mẫu/WORD34.docx",
+          "images": 1
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/Mẫu/DE34.xlsx",
+          "images": 1
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "Resources/Mẫu/PP34.pptx",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-basic-de-03",
+      "program": "cntt-basic",
+      "title": "Đề 3 – Buoi 10_ Luyện Đề 03",
+      "source": "C:\\Users\\ADMIN\\OneDrive\\Máy tính\\Giao bài hệ thống\\Luyện đề\\Buoi 10_ Luyện Đề 03\\Luyen_De03.pdf",
+      "sourceSha256": "37652f274e4e4d211bf42af1231151ddef91d716759da108867539c4cf1a7067",
+      "sourcePages": 3,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "windows",
+          "hasContent": true,
+          "template": "",
+          "images": 2
+        },
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/Mẫu/Luyen_De03.docx",
+          "images": 1
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/Mẫu/Bảng tính không có tiêu đề.xlsx",
+          "images": 2
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "Resources/Mẫu/Luyen_De03.pptx",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-basic-de-04",
+      "program": "cntt-basic",
+      "title": "Đề 4 – Buổi 11_ Luyện Đề 04",
+      "source": "C:\\Users\\ADMIN\\OneDrive\\Máy tính\\Giao bài hệ thống\\Luyện đề\\Buổi 11_ Luyện Đề 04\\De13.pdf",
+      "sourceSha256": "25ee05cc92817e15c4c3abb9e308fa5bbf58cdf705e09d4f8e435f2b3710d083",
+      "sourcePages": 3,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "windows",
+          "hasContent": true,
+          "template": "",
+          "images": 2
+        },
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/Mẫu/De13.docx",
+          "images": 1
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/Mẫu/DE8.xlsx",
+          "images": 2
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "Resources/Mẫu/De 13.pptx",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-basic-de-05",
+      "program": "cntt-basic",
+      "title": "Đề 5 – Buổi 12_ Thi Thử",
+      "source": "C:\\Users\\ADMIN\\OneDrive\\Máy tính\\Giao bài hệ thống\\Luyện đề\\Buổi 12_ Thi Thử\\DE_THI.pdf",
+      "sourceSha256": "868bc314ac321b89a66bef294bb02fbf8c59321bd35f7ca151c42083c4f7c50d",
+      "sourcePages": 4,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "windows",
+          "hasContent": false,
+          "template": "",
+          "images": 0
+        },
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/DE_THI/ThiThu.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/DE_THI/Data.xlsx",
+          "images": 2
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "Resources/DE_THI/PPThiThu.pptx",
+          "images": 2
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-01",
+      "program": "cntt-advanced",
+      "title": "Đề 1 – 27.11.2016 (De 1)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\2016.11.27 (2 de)\\27.11.2016 (De 1)\\27.11.2016 (De 1) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "d166f6ab28c09bc2e0cf52227bdcb2e39783fb644cfc010a28684f8e3eb7bbf4",
+      "sourcePages": 3,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/27.11.2016 (De 1) DLThiExcel.xlsx",
+          "images": 2
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-02",
+      "program": "cntt-advanced",
+      "title": "Đề 2 – 27.11.2016 (De 2)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\2016.11.27 (2 de)\\27.11.2016 (De 2)\\27.11.2016 (De 2) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "6f07112e5d026f82c8b70d1e5500b715684517f6f6c5e214559560ca841b50dc",
+      "sourcePages": 3,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/27.11.2016 (De 2) Dulieutronthu.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/27.11.2016 (De 2) DLThiExcel.xlsx",
+          "images": 2
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-03",
+      "program": "cntt-advanced",
+      "title": "Đề 3 – 16.4.2017 (De 1)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\2017.04.16 (2 de)\\16.4.2017 (De 1)\\16.4.2017 (De 1) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "920e072980e3023afde17f7cad14afce7044f893dce6dddc5d068641c1d2a0a8",
+      "sourcePages": 2,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/16.4.2017 (De 1) XuLyVanBan.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/16.4.2017 (De 1) DLThiExcel.xlsx",
+          "images": 1
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-04",
+      "program": "cntt-advanced",
+      "title": "Đề 4 – 16.4.2017 (De 2)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\2017.04.16 (2 de)\\16.4.2017 (De 2)\\16.4.2017 (De 2) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "0f9131126098936275ca464f44679a6a899f9b61a94616560db96ccdf2d83f77",
+      "sourcePages": 3,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/16.4.2017 (De 2) MucLuc.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/16.4.2017 (De 2) DuLieuThiExcel.xlsx",
+          "images": 2
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-05",
+      "program": "cntt-advanced",
+      "title": "Đề 5 – 4.6.2017 (De 1)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\2017.06.04 (2 de)\\4.6.2017 (De 1)\\4.6.2017 (De 1) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "bc37676490c77b488a894a4c9fb1be8175bfbac139cc00b9fe03d0fb726a47f2",
+      "sourcePages": 2,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/4.6.2017 (De 1) DuLieuWord.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/4.6.2017 (De 1) DuLieuExcel.xlsx",
+          "images": 1
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-06",
+      "program": "cntt-advanced",
+      "title": "Đề 6 – 4.6.2017 (De 2)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\2017.06.04 (2 de)\\4.6.2017 (De 2)\\4.6.2017 (De 2) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "5393de267f52c747cee1639ae759d2a60f6318582a9d646b87bf5814fa92814a",
+      "sourcePages": 2,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/4.6.2017 (De 2) DuLieuExcel - Copy.xlsx",
+          "images": 1
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-07",
+      "program": "cntt-advanced",
+      "title": "Đề 7 – 09.7.2017 (De 1)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\2017.07.09 (1 de)\\09.7.2017 (De 1)\\09.7.2017 (De 1) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "36cd441935aaf8657053cff2d05bc1ea155468724f50671ce3359624cea3fa37",
+      "sourcePages": 3,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/09.7.2017 (De 1) DuLieu.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/09.7.2017 (De 1) Dulieu.xlsx",
+          "images": 2
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-08",
+      "program": "cntt-advanced",
+      "title": "Đề 8 – 16.7.2017 (De 1)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\2017.07.16 (2 de)\\16.7.2017 (De 1)\\16.7.2017 (De 1) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "ee8252baf041072869e1bafe7ff33d359b54be7938eca64305d0d1f8c1ea8be5",
+      "sourcePages": 2,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/16.7.2017 (De 1) Danhsach.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/16.7.2017 (De 1) DuLieu_Excel.xlsx",
+          "images": 1
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-09",
+      "program": "cntt-advanced",
+      "title": "Đề 9 – 16.7.2017 (De 2)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\2017.07.16 (2 de)\\16.7.2017 (De 2)\\16.7.2017 (De 2) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "23ee58f96ea1e4ad3dc0e7886ddd70381c5986a549560f299b6b1ae1d9f8d5f3",
+      "sourcePages": 2,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/16.7.2017 (De 2) DuLieu_Word.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/16.7.2017 (De 2) Du_lieu_Excel.xlsx",
+          "images": 1
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-10",
+      "program": "cntt-advanced",
+      "title": "Đề 10 – 20.8.2017 (De 1)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\2017.08.20 (2 de)\\20.8.2017 (De 1)\\20.8.2017 (De 1) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "cd25272dda925efcce6ae766080236d0f2c41d181d7498223581719b39e4821c",
+      "sourcePages": 3,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/20.8.2017 (De 1) BaiThiWord.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/20.8.2017 (De 1) Dulieu_Excel.xlsx",
+          "images": 2
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-11",
+      "program": "cntt-advanced",
+      "title": "Đề 11 – 20.8.2017 (De 2)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\2017.08.20 (2 de)\\20.8.2017 (De 2)\\20.8.2017 (De 2) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "86a7f27d00327fe6d8924493273e021b1626a8228f99f6ad3f64389f1ad11a22",
+      "sourcePages": 3,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/20.8.2017 (De 2) DLMailMerge.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/20.8.2017 (De 2) Dulieu_Excel.xlsx",
+          "images": 2
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-12",
+      "program": "cntt-advanced",
+      "title": "Đề 12 – 06.12.2018 (De 5)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\2018.12.06 (4 de)\\06.12.2018 (De 5)\\06.12.2018 (De 5) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "da69adf961eda3895f8687b43ee789538720918df95b935469376e94d2717ae6",
+      "sourcePages": 3,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/06.12.2018 (De 5) Dulieu_Excel.xlsx",
+          "images": 2
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-13",
+      "program": "cntt-advanced",
+      "title": "Đề 13 – 06.12.2018 (De 6)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\2018.12.06 (4 de)\\06.12.2018 (De 6)\\06.12.2018 (De 6) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "0539074426c1592ece09c7a50eadfbfef83f833835f8427bd6bfa110eba72d56",
+      "sourcePages": 3,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "",
+          "images": 3
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/06.12.2018 (De 6) DLThiExcel.xlsx",
+          "images": 1
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-14",
+      "program": "cntt-advanced",
+      "title": "Đề 14 – 06.12.2018 (De 7)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\2018.12.06 (4 de)\\06.12.2018 (De 7)\\06.12.2018 (De 7) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "8ea13bafd8f8258b022659833372ea387d160992ff5b8e29758eed3e2f5da769",
+      "sourcePages": 2,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/06.12.2018 (De 7) Dulieu_Word.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/06.12.2018 (De 7) DLThiExcel.xlsx",
+          "images": 1
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-15",
+      "program": "cntt-advanced",
+      "title": "Đề 15 – 06.12.2018 (De 8)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\2018.12.06 (4 de)\\06.12.2018 (De 8)\\06.12.2018 (De 8) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "045216c51fb9903339cee621cc6a5d984a12dae3f0c29c840ba74c63c7df348f",
+      "sourcePages": 2,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/06.12.2018 (De 8) DLThiExcel.xlsx",
+          "images": 1
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-16",
+      "program": "cntt-advanced",
+      "title": "Đề 16 – 09.12.2018 (De 1)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\2018.12.09 (1 de)\\09.12.2018 (De 1)\\09.12.2018 (De 1) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "6f196862fc4cd83b9747cc2662e713d2b411f49224cdcce6c8c70bd0c552e641",
+      "sourcePages": 3,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/DanhSach.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/09.12.2018 (De 1) Du_Lieu_Excel.xlsx",
+          "images": 2
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-17",
+      "program": "cntt-advanced",
+      "title": "Đề 17 – Khoa 229 (De 1)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\Khoa 229 (8 de)\\Khoa 229 (De 1)\\Khoa 229 (De 1) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "df1208bd521201a0409982a37649e8e544b634daf1c13eb3b5d80a504c92f03b",
+      "sourcePages": 3,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/Khoa 229 (De 1) Dulieu_Excel.xlsx",
+          "images": 2
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-18",
+      "program": "cntt-advanced",
+      "title": "Đề 18 – Khoa 229 (De 2)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\Khoa 229 (8 de)\\Khoa 229 (De 2)\\Khoa 229 (De 2) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "5c8861a8dfbe2090d20ea88d5847382dd844ee5bae8e310d70920859d7660694",
+      "sourcePages": 3,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/Khoa 229 (De 2) Dulieu_Word.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/Khoa 229 (De 2) Dulieu_Excel.xlsx",
+          "images": 2
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-19",
+      "program": "cntt-advanced",
+      "title": "Đề 19 – Khoa 229 (De 3)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\Khoa 229 (8 de)\\Khoa 229 (De 3)\\Khoa 229 (De 3) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "e313ffa549b663fe7449a6966090fe6b902fade9c8e816883923f0473fe9db9a",
+      "sourcePages": 4,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/Khoa 229 (De 3) DuLieu.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/Khoa 229 (De 3) Dulieu.xlsx",
+          "images": 3
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-20",
+      "program": "cntt-advanced",
+      "title": "Đề 20 – Khoa 229 (De 4)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\Khoa 229 (8 de)\\Khoa 229 (De 4)\\Khoa 229 (De 4) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "1863ba8963ab98eb6e058c02bd43e46ed03fee216f5f9e946c2dacc4cc0e653e",
+      "sourcePages": 2,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/Khoa 229 (De 4) DuLieu_Word.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/Khoa 229 (De 4) Dulieu_Excel.xlsx",
+          "images": 1
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-21",
+      "program": "cntt-advanced",
+      "title": "Đề 21 – Khoa 229 (De 5)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\Khoa 229 (8 de)\\Khoa 229 (De 5)\\Khoa 229 (De 5) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "3f6b9aaf23bed39228f95c4486ea3b53a11fd8420389267042b453e94ef05507",
+      "sourcePages": 3,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/Khoa 229 (De 5) DanhSachKhachHang.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/Khoa 229 (De 5) Dulieu.xlsx",
+          "images": 2
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-22",
+      "program": "cntt-advanced",
+      "title": "Đề 22 – Khoa 229 (De 6)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\Khoa 229 (8 de)\\Khoa 229 (De 6)\\Khoa 229 (De 6) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "8622bc4ca97f247be7260ff45aaff208a2bb6a61a3aee6ded85c11421e290220",
+      "sourcePages": 2,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/Khoa 229 (De 6) DuLieu.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/Khoa 229 (De 6) Dulieu.xlsx",
+          "images": 1
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-23",
+      "program": "cntt-advanced",
+      "title": "Đề 23 – Khoa 229 (De 7)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\Khoa 229 (8 de)\\Khoa 229 (De 7)\\Khoa 229 (De 7) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "d733b1f366bf4d319fea618b356348eac3ed16201931f65b7e3ffc8133591f78",
+      "sourcePages": 2,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/Khoa 229 (De 7) Dulieu_Word.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/Khoa 229 (De 7) Dulieu_Excel.xlsx",
+          "images": 1
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    },
+    {
+      "id": "cntt-advanced-de-24",
+      "program": "cntt-advanced",
+      "title": "Đề 24 – Khoa 229 (De 8)",
+      "source": "C:\\Users\\ADMIN\\Downloads\\BO DE THI UNG DUNG CNTT NANG CAO\\Khoa 229 (8 de)\\Khoa 229 (De 8)\\Khoa 229 (De 8) De thi UD CNTT nang cao.pdf",
+      "sourceSha256": "e0abf1bace6c4d4544b9d410ef04ab24b945709502fa72bb030f0a6f4d612ee2",
+      "sourcePages": 3,
+      "rasterSource": false,
+      "sections": [
+        {
+          "app": "word",
+          "hasContent": true,
+          "template": "Resources/Khoa 229 (De 8) DuLieu_Word.docx",
+          "images": 2
+        },
+        {
+          "app": "excel",
+          "hasContent": true,
+          "template": "Resources/Khoa 229 (De 8) Dulieu_Excel.xlsx",
+          "images": 2
+        },
+        {
+          "app": "powerpoint",
+          "hasContent": true,
+          "template": "",
+          "images": 1
+        }
+      ]
+    }
+  ],
+  "supplementaryPdfs": 8
+}

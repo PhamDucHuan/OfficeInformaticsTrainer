@@ -1,0 +1,117 @@
+{
+  "id": "mos-2019-word-mock-2-03",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "word",
+  "category": "mock-2",
+  "projectNumber": 3,
+  "studyOnly": true,
+  "title": "Project 3",
+  "description": "Word 2019. Bài thi thử 2. 5 câu theo Giao_trinh_MOS_2019.docx, mục W8. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "W8, Bài thi thử 2, Project 3",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trong ô màu xám ở đầu trang thứ hai, chèn 3D Model Visor.glb nằm trong thư …",
+      "text": "Trong ô màu xám ở đầu trang thứ hai, chèn 3D Model Visor.glb nằm trong thư mục GMetrixTemplates. Đặt ở Middle Center with Square Text Wrapping.",
+      "hint": "Visor.glb: đặt con trỏ trong ô xám đầu trang 2 → Insert → 3D Models → From a File → Visor.glb → Position → Middle Center with Square Text Wrapping. Kiểm tra vẫn là mô hình 3D và đúng vị trí; W5 4.",
+      "sourceReference": "W8, Bài thi thử 2, Project 3, Câu 1",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.shape",
+            "shape": "model3d",
+            "page": 2
+          },
+          "assert": [
+            {
+              "path": "WrapFormat.Type",
+              "equals": 0
+            }
+          ]
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu Visor.glb ở ô xám trang 2, Middle Center; thiếu mô hình và tài liệu nguồn."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Thêm nhãn Trademark (™) ngay sau tiêu đề Game Over.",
+      "text": "Thêm nhãn Trademark (™) ngay sau tiêu đề Game Over.",
+      "hint": "Trademark: đặt con trỏ ngay sau Game Over → Insert Symbol → ™; W2 1.",
+      "sourceReference": "W8, Bài thi thử 2, Project 3, Câu 2",
+      "checks": [
+        {
+          "type": "word.text_exists",
+          "mosRequirement": true,
+          "text": "Game Over™"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trên trang thứ hai, hợp nhất tất cả các ô trong bảng More of Our Most Popul…",
+      "text": "Trên trang thứ hai, hợp nhất tất cả các ô trong bảng More of Our Most Popular Games! vào trong 1 ô.",
+      "hint": "Gộp toàn bảng: chọn toàn bộ bảng More of Our Most Popular Games! trên trang 2 → Merge Cells. Sau thao tác chỉ có một ô chứa nội dung cũ; W3 3.",
+      "sourceReference": "W8, Bài thi thử 2, Project 3, Câu 3",
+      "checks": [
+        {
+          "type": "word.table_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.table",
+            "contains": "More of Our Most Popular Games!"
+          },
+          "all_merged": true
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trên trang thứ hai, hãy chuyển đổi văn bản bên dưới More of Our Most Popula…",
+      "text": "Trên trang thứ hai, hãy chuyển đổi văn bản bên dưới More of Our Most Popular Games! vào một danh sách được đánh số. Tiếp tục đánh số thứ tự từ danh sách ở trang đầu tiên.",
+      "hint": "Nối danh sách số: chọn các đoạn dưới heading đó → Numbering → nhấp phải số đầu → Continue Numbering từ danh sách trang 1. Không khởi động lại từ 1; W3 4.",
+      "sourceReference": "W8, Bài thi thử 2, Project 3, Câu 4",
+      "checks": [
+        {
+          "type": "word.list_rule",
+          "mosRequirement": true,
+          "after": "More of Our Most Popular Games!",
+          "list": "number"
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu số bắt đầu nối tiếp danh sách trang 1; thiếu tài liệu nguồn."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Xóa nền khỏi hình minh họa các nhân vật trong trò chơi nằm ở góc dưới bên p…",
+      "text": "Xóa nền khỏi hình minh họa các nhân vật trong trò chơi nằm ở góc dưới bên phải của trang đầu tiên.",
+      "hint": "Xóa nền hình game: chọn ảnh nhân vật góc dưới phải trang 1 → Remove Background → chỉnh Keep/Remove → Keep Changes. Giữ nhân vật, loại nền; W5 3.",
+      "sourceReference": "W8, Bài thi thử 2, Project 3, Câu 5",
+      "checks": [
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu Remove Background đúng hình các nhân vật góc dưới phải trang 1 và vùng giữ/xóa của ảnh nguồn."
+        }
+      ],
+      "gradingStatus": "review",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    }
+  ]
+}

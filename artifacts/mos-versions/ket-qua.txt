@@ -1,0 +1,22 @@
+PHÂN PHIÊN BẢN OFFICE TRONG MOS
+
+Danh sách phiên bản: Office 365, Office 2019, Office 2016.
+Office 365 được chọn mặc định, gồm ba bài mẫu Word, Excel, PowerPoint hiện có.
+Office 2019 và Office 2016 chưa có đề; nút bắt đầu được ẩn khi không có đề.
+Bộ lọc ứng dụng giữ nguyên khi đổi phiên bản. Đổi nhóm CNTT/MOS giữ tên học viên
+và lựa chọn phiên bản MOS. Bộ lọc phiên bản không áp dụng cho hai nhóm CNTT.
+Tên phiên bản xuất hiện trong thiết lập, thanh làm bài và màn hình kết quả.
+
+Metadata: officeVersion trong exam.json nhận 365, 2019 hoặc 2016.
+Đề cũ thiếu officeVersion mặc định là 365. Phiên bản không hợp lệ trong đề MOS
+được báo lỗi khi nạp. Giữ nguyên đường dẫn và nội dung các file mẫu Office.
+Lựa chọn phiên bản phân loại bộ đề; ứng dụng sử dụng Office đang cài trên máy.
+
+Kiểm thử phân nhóm và phiên bản: 83/83 đạt.
+Kiểm thử hồi quy giao diện: 59/59 đạt.
+Build cuối: 0 cảnh báo, 0 lỗi.
+Không ghi kết quả thử vào lịch sử học viên.
+
+Ảnh dựng từ form: mos-office-365.png, mos-office-2019.png, mos-office-2016.png.
+Chi tiết kiểm thử: ../program-split-tests/results.json và ../ui-redesign/layout-results.json.
+Hướng dẫn bổ sung đề: README.md tại thư mục gốc dự án.

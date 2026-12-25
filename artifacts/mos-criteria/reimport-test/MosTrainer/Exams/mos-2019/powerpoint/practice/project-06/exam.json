@@ -1,0 +1,195 @@
+{
+  "id": "mos-2019-powerpoint-practice-06",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "powerpoint",
+  "category": "practice",
+  "projectNumber": 6,
+  "studyOnly": true,
+  "title": "Project 6 – TINHOCSAOVIET",
+  "description": "PowerPoint 2019. Ôn luyện. 8 câu theo Giao_trinh_MOS_2019.docx, mục P6. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "P6, Ôn luyện, Project 6",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Header và Footer trong Handout Master",
+      "text": "Trong Handout Master, đổi Header bên trái và Footer bên trái theo nội dung yêu cầu.",
+      "hint": "View > Handout Master. Bật Header/Footer nếu cần, chọn placeholder Header bên trái và Footer bên trái, sửa theo nguyên văn nội dung đề. Nếu nhiệm vụ yêu cầu đặt nội dung trường bản in, kiểm tra thêm Insert > Header & Footer > Notes and Handouts. Close Master View, File > Print > chọn một bố cục Handouts để kiểm tra. Nội dung phải nhập không có trong đề bài nên không tự điền.",
+      "sourceReference": "P6, Ôn luyện, Project 6, Câu 1",
+      "checks": [
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đề chưa có nội dung Header/Footer bên trái Handout Master. Cần chuỗi chính xác để chấm nội dung và vị trí."
+        }
+      ],
+      "gradingStatus": "review",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Nền ảnh trong suốt 75 phần trăm",
+      "text": "Slide Good Learning Environment: đặt hình Shaking Hands làm Background và Transparency = 75%.",
+      "hint": "Đến slide Good Learning Environment, nhấp phải vùng trống > Format Background > Picture or texture fill > Insert from File, chọn ảnh Shaking Hands. Đặt Transparency = 75%. Không bấm Apply to All. Kiểm tra ảnh là nền của đúng slide và các slide khác không thay đổi. Tệp ảnh chưa được gửi kèm; dùng đúng tài nguyên khi có project gốc.",
+      "sourceReference": "P6, Ôn luyện, Project 6, Câu 2",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "ppt.slide",
+            "slide_title": "good learning environment"
+          },
+          "assert": [
+            {
+              "path": "FollowMasterBackground",
+              "equals": false
+            },
+            {
+              "path": "Background.Fill.Transparency",
+              "equals": 0.75,
+              "tolerance": 0.01
+            }
+          ]
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu ảnh nền Shaking Hands đúng tệp nguồn."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Nhập outline sau Lecturers",
+      "text": "Sau slide Lecturers, tạo Slides bằng cách Import Outline từ tài liệu Lecturers.",
+      "hint": "Chọn slide Lecturers trong ngăn điều hướng. Home > New Slide > Slides from Outline, tìm tài liệu Lecturers đã đóng, chọn Insert. Kiểm tra các slide vừa tạo nằm ngay sau Lecturers và heading được chuyển đúng cấp. Không dùng Reuse Slides vì nguồn ở đây là outline tài liệu, không phải một presentation. Nếu không có tệp nguồn, chưa thể xác định số slide mới.",
+      "sourceReference": "P6, Ôn luyện, Project 6, Câu 3",
+      "checks": [
+        {
+          "type": "ppt.import_slides_rule",
+          "mosRequirement": true,
+          "filename": "Lecturers",
+          "after_title": "LECTURERs",
+          "outline": true
+        }
+      ],
+      "gradingStatus": "review",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Âm thanh qua nhiều slide và không lặp",
+      "text": "Slide 1: thiết lập Audio Fade In 2 giây và tiếp tục phát qua nhiều Slide nhưng chỉ phát một lần.",
+      "hint": "Trên slide 1, chọn biểu tượng audio. Audio Tools > Playback: Fade In = 2.00, bật Play Across Slides, bỏ Loop until Stopped. Giữ hoặc đặt Start theo đề đầy đủ; cụm “tiếp tục phát” tự nó chưa chỉ định Start tự động hay khi nhấp. Nếu dùng Play in Background, kiểm lại các ô sau áp dụng. Trình chiếu từ slide 1 rồi chuyển slide để nghe xem audio tiếp tục và kết thúc sau một lượt.",
+      "sourceReference": "P6, Ôn luyện, Project 6, Câu 4",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "ppt.shape",
+            "slide": 1,
+            "shape": "audio"
+          },
+          "assert": [
+            {
+              "path": "MediaFormat.FadeInDuration",
+              "equals": 2000
+            },
+            {
+              "path": "AnimationSettings.PlaySettings.PlayOnEntry",
+              "equals": true
+            },
+            {
+              "path": "AnimationSettings.PlaySettings.PauseAnimation",
+              "equals": false
+            },
+            {
+              "path": "AnimationSettings.PlaySettings.StopAfterSlides",
+              "min": 2
+            },
+            {
+              "path": "AnimationSettings.PlaySettings.LoopUntilStopped",
+              "equals": false
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Màu chữ Facebook",
+      "text": "Đổi màu Text Fill của nội dung Facebook thành Blue-Gray, Accent 1.",
+      "hint": "Bôi đen đúng nội dung Facebook. Drawing Tools > Format > Text Fill, chọn ô theme có tooltip Blue-Gray, Accent 1. Kiểm tra chữ đổi màu trong khi nền khung giữ nguyên. Nếu dùng Font Color ở Home cũng phải chọn đúng màu theme tương ứng; không lấy một màu xanh xám gần giống từ Standard Colors.",
+      "sourceReference": "P6, Ôn luyện, Project 6, Câu 5",
+      "checks": [
+        {
+          "type": "ppt.text_format_rule",
+          "mosRequirement": true,
+          "text": "Facebook",
+          "theme_color": 5
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Layout Pictures with Text",
+      "text": "Slide Master: duplicate Blank Layout và đặt tên Pictures with Text, thêm Image Placeholder bên trái và Text Placeholder bên phải.",
+      "hint": "View > Slide Master, nhấp phải Blank layout > Duplicate Layout. Chọn bản sao > Rename Layout, nhập Pictures with Text. Slide Master > Insert Placeholder > Picture, vẽ vùng bên trái; Insert Placeholder > Text, vẽ vùng bên phải. Close Master View, kiểm tra tên layout xuất hiện trong Home > Layout. Không chèn một ảnh thật vào bên trái, vì yêu cầu là vùng giữ chỗ dùng lại.",
+      "sourceReference": "P6, Ôn luyện, Project 6, Câu 6",
+      "checks": [
+        {
+          "type": "ppt.master_rule",
+          "mosRequirement": true,
+          "layout_name": "Pictures with Text"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Kiểu ảnh trên Overview",
+      "text": "Slide Overview: áp dụng Bevel Perspective Left, White và Paint Brush cho hình ảnh.",
+      "hint": "Chọn picture đích trên slide Overview. Picture Tools > Format > Picture Styles > Bevel Perspective Left, White; Artistic Effects > Paint Brush. Kiểm tra cả hai thuộc tính theo tên tooltip. Nếu có nhiều ảnh, dùng vị trí hoặc chỉ dẫn của project đầy đủ để chọn; không áp đại trà cho tất cả ảnh khi đề chỉ nói một hình.",
+      "sourceReference": "P6, Ôn luyện, Project 6, Câu 7",
+      "checks": [
+        {
+          "type": "ppt.artistic_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "ppt.shape",
+            "slide_title": "OVERVIEW",
+            "shape": "picture"
+          },
+          "effect": "artisticPaintBrush"
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu Picture Style Bevel Perspective Left, White."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Rotate từ trái cho toàn bài",
+      "text": "Toàn bộ Slides: áp dụng Transition Rotate, Variation From Left.",
+      "hint": "Chọn tất cả slide ở ngăn hình thu nhỏ. Transitions > chọn Rotate, Effect Options > From Left. Có thể áp trên một slide rồi Apply to All khi đề yêu cầu cùng transition cho toàn bài, nhưng kiểm tra Duration và Advance Slide không bị đổi ngoài yêu cầu. Preview vài slide để xác nhận hướng từ trái. Rotate là transition ở đây, không phải lệnh xoay shape.",
+      "sourceReference": "P6, Ôn luyện, Project 6, Câu 8",
+      "checks": [
+        {
+          "type": "ppt.transition_rule",
+          "mosRequirement": true,
+          "effect": 3918
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    }
+  ]
+}

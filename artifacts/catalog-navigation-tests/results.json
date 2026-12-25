@@ -1,0 +1,402 @@
+{
+  "Total": 99,
+  "Failures": 0,
+  "Results": [
+    {
+      "name": "{Width=1000, Height=680}/word/practice: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/word/practice: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/word/mock-1: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/word/mock-1: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/word/mock-2: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/word/mock-2: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/word/practice: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/word/practice: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/excel/practice: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/excel/practice: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/excel/mock-1: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/excel/mock-1: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/excel/mock-2: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/excel/mock-2: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/excel/practice: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/excel/practice: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/powerpoint/practice: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/powerpoint/practice: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/powerpoint/mock-1: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/powerpoint/mock-1: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/powerpoint/mock-2: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/powerpoint/mock-2: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/powerpoint/practice: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}/powerpoint/practice: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}: history navigation stays inside the main window",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}: history back restores the same filters",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}: embedded history reads existing scores",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}: history prioritizes visible score and pass status",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}: result replaces history without any new Form",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}: embedded score fits the available width",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}: result question list has room and the page can scroll",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}: result back restores catalog without closing the app",
+      "pass": true
+    },
+    {
+      "name": "{Width=1000, Height=680}: Lam bai opens selected mock projects with answers initially hidden",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/word/practice: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/word/practice: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/word/mock-1: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/word/mock-1: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/word/mock-2: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/word/mock-2: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/word/practice: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/word/practice: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/excel/practice: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/excel/practice: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/excel/mock-1: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/excel/mock-1: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/excel/mock-2: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/excel/mock-2: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/excel/practice: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/excel/practice: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/powerpoint/practice: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/powerpoint/practice: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/powerpoint/mock-1: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/powerpoint/mock-1: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/powerpoint/mock-2: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/powerpoint/mock-2: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/powerpoint/practice: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}/powerpoint/practice: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}: history navigation stays inside the main window",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}: history back restores the same filters",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}: embedded history reads existing scores",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}: history prioritizes visible score and pass status",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}: result replaces history without any new Form",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}: embedded score fits the available width",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}: result question list has room and the page can scroll",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}: result back restores catalog without closing the app",
+      "pass": true
+    },
+    {
+      "name": "{Width=1180, Height=760}: Lam bai opens selected mock projects with answers initially hidden",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/word/practice: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/word/practice: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/word/mock-1: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/word/mock-1: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/word/mock-2: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/word/mock-2: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/word/practice: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/word/practice: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/excel/practice: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/excel/practice: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/excel/mock-1: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/excel/mock-1: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/excel/mock-2: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/excel/mock-2: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/excel/practice: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/excel/practice: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/powerpoint/practice: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/powerpoint/practice: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/powerpoint/mock-1: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/powerpoint/mock-1: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/powerpoint/mock-2: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/powerpoint/mock-2: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/powerpoint/practice: clicking filter changes actual project IDs",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}/powerpoint/practice: numbered cards and visible group heading",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}: history navigation stays inside the main window",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}: history back restores the same filters",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}: embedded history reads existing scores",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}: history prioritizes visible score and pass status",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}: result replaces history without any new Form",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}: embedded score fits the available width",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}: result question list has room and the page can scroll",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}: result back restores catalog without closing the app",
+      "pass": true
+    },
+    {
+      "name": "{Width=1366, Height=768}: Lam bai opens selected mock projects with answers initially hidden",
+      "pass": true
+    }
+  ]
+}

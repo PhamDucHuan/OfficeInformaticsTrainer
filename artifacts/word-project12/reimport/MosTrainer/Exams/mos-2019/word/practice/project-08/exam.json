@@ -1,0 +1,197 @@
+{
+  "id": "mos-2019-word-practice-08",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 8,
+  "studyOnly": true,
+  "title": "Project 8 – Confidential",
+  "description": "Word 2019. Ôn luyện. 8 câu theo Giao_trinh_MOS_2019.docx, mục W7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "W7, Ôn luyện, Project 8",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Sau từ sources trong đoạn đầu tiên dưới Overview, chèn Footnote Free resour…",
+      "text": "Sau từ sources trong đoạn đầu tiên dưới Overview, chèn Footnote Free resources.",
+      "hint": "Trong đoạn đầu dưới Overview, đặt con trỏ ngay sau từ sources → References → Insert Footnote → gõ Free resources. Cần xác định đúng lần xuất hiện của sources; không chèn ở heading Overview hoặc ở đoạn khác.",
+      "sourceReference": "W7, Ôn luyện, Project 8, Câu 1",
+      "checks": [
+        {
+          "type": "word.note_rule",
+          "mosRequirement": true,
+          "anchor": "sources",
+          "text": "Free resources"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Đặt lề: Top/Bottom: 0.75\" Left/Right: 0.5\"",
+      "text": "Đặt lề: Top/Bottom: 0.75\" Left/Right: 0.5\"",
+      "hint": "Layout → Margins → Custom Margins → Top và Bottom: 0.75\"; Left và Right: 0.5\"; Apply to: Whole document. Các giá trị cm tương ứng là 1.905 và 1.27. Xem trang có nhiều section cũng được cập nhật.",
+      "sourceReference": "W7, Ôn luyện, Project 8, Câu 2",
+      "checks": [
+        {
+          "type": "word.margins",
+          "mosRequirement": true,
+          "top": 1.905,
+          "bottom": 1.905,
+          "left": 1.27,
+          "right": 1.27
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Kiểm tra Accessibility và sửa các lỗi bằng hành động đề xuất đầu tiên.",
+      "text": "Kiểm tra Accessibility và sửa các lỗi bằng hành động đề xuất đầu tiên.",
+      "hint": "Chạy Check Accessibility, lần lượt chọn lỗi và dùng hành động được đề xuất đầu tiên cho từng lỗi đúng phạm vi. Đọc đối tượng được chọn trước khi thực hiện, rồi chạy lại kiểm tra. Do chưa có tài liệu dự án, danh sách lỗi và hành động cụ thể không thể được khẳng định từ đề câu hỏi.",
+      "sourceReference": "W7, Ôn luyện, Project 8, Câu 3",
+      "checks": [
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đề không chỉ rõ lỗi Accessibility và các đề xuất. Cần đối chiếu kết quả kiểm tra Accessibility trên tài liệu."
+        }
+      ],
+      "gradingStatus": "review",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Xóa toàn bộ Formatting của đoạn bắt đầu bằng MOS is the only justification.",
+      "text": "Xóa toàn bộ Formatting của đoạn bắt đầu bằng MOS is the only justification.",
+      "hint": "Chọn đoạn bắt đầu MOS is the only justification kèm ¶ → Home → Clear All Formatting. Kiểm tra các chữ còn nguyên, các hiệu ứng và định dạng trực tiếp đã bỏ; không áp nhầm lệnh Clear Formatting cho toàn bộ tài liệu.",
+      "sourceReference": "W7, Ôn luyện, Project 8, Câu 4",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "MOS is the only justification",
+            "paragraph": true
+          },
+          "assert": [
+            {
+              "path": "Font.Bold",
+              "equals": false
+            },
+            {
+              "path": "Font.Italic",
+              "equals": false
+            },
+            {
+              "path": "Font.Underline",
+              "equals": 0
+            }
+          ]
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu toàn bộ Clear All Formatting với định dạng mặc định của tài liệu."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trong bảng đầu tiên, đặt Cell Spacing thành 0.02\".",
+      "text": "Trong bảng đầu tiên, đặt Cell Spacing thành 0.02\".",
+      "hint": "Chọn bảng đầu tiên → Table Properties → Table → Options → tích Allow spacing between cells → nhập 0.02\" → OK hai lần. Kiểm tra đây là cell spacing, không phải default cell margins. Giá trị tương ứng 0.0508 cm nên giao diện có thể làm tròn thành 0.05 cm.",
+      "sourceReference": "W7, Ôn luyện, Project 8, Câu 5",
+      "checks": [
+        {
+          "type": "word.table_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.table",
+            "index": 1
+          },
+          "spacing": 1.44
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Resolve Comment trong phần MOS Version.",
+      "text": "Resolve Comment trong phần MOS Version.",
+      "hint": "Đến nhận xét trong MOS Version → Resolve. Nếu có nhiều nhận xét trong vùng, chọn đúng nhận xét được nêu; không dùng Delete All Comments.",
+      "sourceReference": "W7, Ôn luyện, Project 8, Câu 6",
+      "checks": [
+        {
+          "type": "word.comment_rule",
+          "mosRequirement": true,
+          "action": "resolved",
+          "after": "MOS Version"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trên trang 1, đổi màu Border của hình ảnh thành Blue, Accent 1, Darker 25%.",
+      "text": "Trên trang 1, đổi màu Border của hình ảnh thành Blue, Accent 1, Darker 25%.",
+      "hint": "Chọn ảnh trang 1 → Picture Format → Picture Border → Theme Colors → Blue, Accent 1, Darker 25%. Không vào Design → Page Borders vì đề nói viền hình ảnh.",
+      "sourceReference": "W7, Ôn luyện, Project 8, Câu 7",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.shape",
+            "shape": "picture",
+            "name": "Picture 4"
+          },
+          "assert": [
+            {
+              "path": "Line.ForeColor.ObjectThemeColor",
+              "equals": 5
+            },
+            {
+              "path": "Line.ForeColor.Brightness",
+              "equals": -0.25
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Accept toàn bộ Insertions/Deletions và Reject toàn bộ Layout Changes.",
+      "text": "Accept toàn bộ Insertions/Deletions và Reject toàn bộ Layout Changes.",
+      "hint": "Mở Reviewing Pane và kiểm tra “Layout Changes” được ghi nhận dưới loại nào. Thực hiện hai lượt lọc: chỉ Insertions and Deletions → Accept All Changes Shown; chỉ Formatting của bố cục được nêu → Reject All Changes Shown. Hiện lại mọi loại và mọi tác giả để kiểm tra. Nếu còn thay đổi loại khác chưa được đề đề cập, không tự nhận hoặc từ chối chúng. Xem quy trình và giới hạn thuật ngữ ở W6 2.",
+      "sourceReference": "W7, Ôn luyện, Project 8, Câu 8",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root",
+            "path": "Revisions"
+          },
+          "assert": [
+            {
+              "path": "Count",
+              "equals": 0
+            }
+          ]
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu nội dung với bản gốc: Accept Insertions/Deletions và Reject Layout Changes; không chỉ xóa dấu theo dõi."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    }
+  ]
+}

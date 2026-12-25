@@ -1,0 +1,72 @@
+{
+  "id": "cntt-advanced-de-24",
+  "program": "cntt-advanced",
+  "app": "combined",
+  "title": "Đề 24 – Khoa 229 (De 8)",
+  "description": "Bộ đề CNTT nâng cao kết hợp Word, Excel, PowerPoint. Nội dung và hình mẫu giữ theo PDF nguồn; tự luyện, chưa chấm tự động.",
+  "studyOnly": true,
+  "timeMinutes": 120,
+  "sourceReference": "Khoa 229 (De 8) De thi UD CNTT nang cao.pdf",
+  "resourcesFolder": "Resources",
+  "sections": [
+    {
+      "app": "word",
+      "description": "Phần Word theo đề gốc.",
+      "resourcesFolder": "Resources",
+      "sourceReference": "Khoa 229 (De 8) De thi UD CNTT nang cao.pdf",
+      "template": "Resources/Khoa 229 (De 8) DuLieu_Word.docx",
+      "tasks": [
+        {
+          "title": "Nội dung và yêu cầu phần Word",
+          "text": "B. Word (4 điểm)\n\n   Dựa vào dữ liệu cho sẵn ( tập tin Dulieu_word.DOCX), thực hiện những yêu cầu sau:\n\n       1.  Tạo tiêu đề trang\n\n            Đầu trang là Họ tên của học viên\n\n               Cuối trang là số trang có dạng là : Trang 1/8 ( trang chẵn bên phải, trang lẻ bên trái)\n\n       2.  Thay đổi lề trang chẵn lẻ\n\n       3.  Tạo Style và mục lục như hình sau\n\n             Cấp 1: màu xanh lá cây\n\n             Cấp 2: màu đỏ\n\n             Cấp 3: màu xanh dương\n\n             Cấp 4: màu cam\n\nSC_UDNC_0164_0066_201509_180.docx                                          Trang 1/3\n\nTRUNG TAÂM TIN HOÏC ÑAÏI HOÏC KHOA HOÏC TÖÏ NHIEÂN TP. HOÀ CHÍ MINH",
+          "hint": "",
+          "checks": [],
+          "images": [
+            "Images/word-01.png",
+            "Images/word-02.png"
+          ],
+          "sourceReference": "Khoa 229 (De 8) De thi UD CNTT nang cao.pdf, trang 1, 2"
+        }
+      ]
+    },
+    {
+      "app": "excel",
+      "description": "Phần Excel theo đề gốc.",
+      "resourcesFolder": "Resources",
+      "sourceReference": "Khoa 229 (De 8) De thi UD CNTT nang cao.pdf",
+      "template": "Resources/Khoa 229 (De 8) Dulieu_Excel.xlsx",
+      "tasks": [
+        {
+          "title": "Nội dung và yêu cầu phần Excel",
+          "text": "C. Excel (4 điểm)\n\n   Dựa vào dữ liệu cho sẵn ( tập tin Dulieu_excel.xlsx) thực hiện các yêu cầu sau:\n\n                 PHIẾU NHẬP KHO\n\n STT  Tên hãng           Tên sản phẩm    Ngày nhập      Số lượng     Đơn giá      Thành tiền\n   1  ?                     ?                 ?                ?             ?             ?\n   2\n   3\n   4\n   5\n   6\n   7\n   8\n   9\n  10\n\n\n CHINSU                                         VIFON\n       Tên sản phẩm          Đơn giá                  Tên sản phẩm        Đơn giá\n Nước tương Tam Thái tử             12000             Mì thịt hầm Hoàng Gia            6000\n Nước tương nếp cái hoa vàng         15000             Mì bò sốt tiêu Phú Gia             5000\n Mì heo hầm ra củ                   4000           Bún canh chua Phú Gia            4000\n Mì gà hầm sữa                      5000           Hủ tiếu bò kho                   4000\n Nước mắm Nam Ngư                16000            Cháo ăn liền                     3500\n\n\n VINA ACECOOK\n       Tên sản phẩm          Đơn giá              Bảng thống kê\n Mì canh chua đệ nhất                4000                 Tên hãng        Tổng số lượng\n Mì xào kim chi tôm táo quân           4500           CHINSU\n Mì bò chua cay Hảo Hảo              3000           VIFON\n Mì Kim chi heo                      5000           VINA_ACECOOK\n\n\n    1.  Tên hãng: dựa vào danh sách để chọn (không nhập trực tiếp)\n\n    2.  Tên sản phẩm: là danh sách những sản phẩm của hãng được chọn (không nhập trực tiếp)\n\n    3.  Số lượng: chỉ cho phép nhập khi số lượng >0 và <=100 và tên sản phẩm đã được chọn\n\n    4.  Ngày nhập chỉ cho phép nhập ngày trong năm 2015 và ngày sau phải >=ngày trước\n\nSC_UDNC_0164_0066_201509_180.docx                                          Trang 2/3\n\nTRUNG TAÂM TIN HOÏC ÑAÏI HOÏC KHOA HOÏC TÖÏ NHIEÂN TP. HOÀ CHÍ MINH\n\n\n    5.  Đơn giá : tự có khi cột tên sản phẩm được chọn\n\n    6.  Thành tiền = Số lượng * Đơn giá. Giảm 10% nếu sản phẩm là của CHINSU hoặc VIFON (bắt buộc sử\n\n       dụng công thức mảng)\n\n    7.  Tô màu xanh lá cây cho những dòng của tên hãng là VIFON, có số lượng <=50\n\n    8.  Tính tổng số sản phấm của hãng CHINSU, có số lượng nhập từ 50 đến 100 (bắt buộc sử dụng công thức\n\n      mảng)\n\n    9.  Tính bảng thống kê (bắt buộc dùng Data Table 1 biến)\n\n\n\n\n\nSC_UDNC_0164_0066_201509_180.docx                                          Trang 3/3",
+          "hint": "",
+          "checks": [],
+          "images": [
+            "Images/excel-01.png",
+            "Images/excel-02.png"
+          ],
+          "sourceReference": "Khoa 229 (De 8) De thi UD CNTT nang cao.pdf, trang 2, 3"
+        }
+      ]
+    },
+    {
+      "app": "powerpoint",
+      "description": "Phần PowerPoint theo đề gốc.",
+      "resourcesFolder": "Resources",
+      "sourceReference": "Khoa 229 (De 8) De thi UD CNTT nang cao.pdf",
+      "template": "",
+      "tasks": [
+        {
+          "title": "Nội dung và yêu cầu phần PowerPoint",
+          "text": "A. PowerPoint (2 điểm)\n\n    Thiết kế bài trình chiếu lưu với tên BaiThiPPT.PPTX theo yêu cầu sau:\n\n         a.  Tạo hiệu ứng động cho hình hai con rồng chạy qua lại liên tục cho tới khi nhấp chuột (lưu ý: hai con\n\n           chạy qua lại không được đụng nhau và tự động chạy khi slide mở)\n\n        b.  Tạo hiệu ứng đổi màu liên tục cho hình chữ nhật bên dưới.\n\n          c.  Khi click vào hình chữ nhật này thì “Họ tên học viên” hiện lên.",
+          "hint": "",
+          "checks": [],
+          "images": [
+            "Images/powerpoint-01.png"
+          ],
+          "sourceReference": "Khoa 229 (De 8) De thi UD CNTT nang cao.pdf, trang 1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "mos-2019-powerpoint-mock-2-01",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "powerpoint",
+  "category": "mock-2",
+  "projectNumber": 1,
+  "studyOnly": true,
+  "title": "Project 1",
+  "description": "PowerPoint 2019. Bài thi thử 2. 5 câu theo Giao_trinh_MOS_2019.docx, mục P7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "P7, Bài thi thử 2, Project 1",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trên slide 4, cắt xén hình ảnh thành hình Oval và thay đổi kích thước thành…",
+      "text": "Trên slide 4, cắt xén hình ảnh thành hình Oval và thay đổi kích thước thành Height là 3,5\" (8,9 cm) và Width là 4,5\" (11,43 cm).",
+      "hint": "Chọn ảnh slide 4 → Picture Format → Crop → Crop to Shape → Oval. Trong Size, bỏ Lock aspect ratio nếu cần đặt riêng hai chiều; Height 3.5 in, Width 4.5 in. Dùng giá trị inch gốc để tránh sai do cm làm tròn.",
+      "sourceReference": "P7, Bài thi thử 2, Project 1, Câu 1",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "ppt.shape",
+            "slide": 4,
+            "shape": "picture"
+          },
+          "assert": [
+            {
+              "path": "AutoShapeType",
+              "equals": 9
+            },
+            {
+              "path": "Height",
+              "equals": 252,
+              "tolerance": 1
+            },
+            {
+              "path": "Width",
+              "equals": 324,
+              "tolerance": 1
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Căn giữa (Center) các hình bằng nhau (=) trên trang chiếu 5 với hình trên c…",
+      "text": "Căn giữa (Center) các hình bằng nhau (=) trên trang chiếu 5 với hình trên cùng, sau đó nhóm các hình lại.",
+      "hint": "Trên slide 5, xác định đường tâm dọc của hình trên cùng. Giữ Ctrl chọn các dấu = → Shape Format → Align → Align Selected Objects → Align Center; kéo cả nhóm dấu = đến đúng đường tâm của hình trên cùng bằng Guides. Chọn các hình cần nhóm → Group. Kiểm tra tâm các dấu = trùng tâm hình trên cùng.",
+      "sourceReference": "P7, Bài thi thử 2, Project 1, Câu 2",
+      "checks": [
+        {
+          "type": "ppt.geometry_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "ppt.shape",
+            "slide": 5,
+            "shape": "group"
+          },
+          "count": 1
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu các hình dấu = đã Align Center theo hình trên cùng và được nhóm đúng các thành phần."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Chèn cước chú (legend) phía trên biểu đồ ở slide 6.",
+      "text": "Chèn cước chú (legend) phía trên biểu đồ ở slide 6.",
+      "hint": "Chọn chart slide 6 → Chart Design → Add Chart Element → Legend → Top. Legend là chú giải các chuỗi dữ liệu của biểu đồ.",
+      "sourceReference": "P7, Bài thi thử 2, Project 1, Câu 3",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "ppt.chart",
+            "slide": 6
+          },
+          "assert": [
+            {
+              "path": "HasLegend",
+              "equals": true
+            },
+            {
+              "path": "Legend.Position",
+              "equals": -4160
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Chuyển đổi văn bản trên slide 7 thành Target List graphic.",
+      "text": "Chuyển đổi văn bản trên slide 7 thành Target List graphic.",
+      "hint": "Chọn văn bản slide 7 → Home → Convert to SmartArt → More SmartArt Graphics → List → Target List → OK. Giữ đủ các mục văn bản.",
+      "sourceReference": "P7, Bài thi thử 2, Project 1, Câu 4",
+      "checks": [
+        {
+          "type": "ppt.smartart_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "ppt.shape",
+            "slide": 7,
+            "shape": "smartart"
+          },
+          "layout": "Target List"
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Thiếu presentation nguồn để đối chiếu toàn bộ văn bản được chuyển thành Target List."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Điều hướng đến bình luận (comment) của Thor Christensen có nội dung Should …",
+      "text": "Điều hướng đến bình luận (comment) của Thor Christensen có nội dung Should we show price ranges? và xóa bình luận đó.",
+      "hint": "Review → Show Comments. Dùng Previous/Next tìm nhận xét của Thor Christensen có nội dung Should we show price ranges? → Delete nhận xét đang chọn; không dùng Delete All Comments.",
+      "sourceReference": "P7, Bài thi thử 2, Project 1, Câu 5",
+      "checks": [
+        {
+          "type": "ppt.comment_rule",
+          "mosRequirement": true,
+          "author": "Thor Christensen",
+          "text": "Should we show price ranges?",
+          "absent": true
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    }
+  ]
+}

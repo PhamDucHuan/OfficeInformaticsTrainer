@@ -1,0 +1,122 @@
+{
+  "checks": 29,
+  "failures": 1,
+  "results": [
+    {
+      "name": "Tests execute on .NET Framework CLR 4",
+      "pass": true
+    },
+    {
+      "name": "All exam files load on System.Text.Json 6",
+      "pass": true
+    },
+    {
+      "name": "Relative path preserves Unicode, spaces, # and literal percent",
+      "pass": false
+    },
+    {
+      "name": "Relative path handles parent and equal directories",
+      "pass": true
+    },
+    {
+      "name": "Atomic overwrite retains the new contents",
+      "pass": true
+    },
+    {
+      "name": "Reset clears arrays",
+      "pass": true
+    },
+    {
+      "name": "ReadExactly reads export file signatures",
+      "pass": true
+    },
+    {
+      "name": "Windows 8 cue text property is available",
+      "pass": true
+    },
+    {
+      "name": "Catalog renders all 24 practice projects",
+      "pass": true
+    },
+    {
+      "name": "Catalog groups the mock test into three subject cards",
+      "pass": true
+    },
+    {
+      "name": "Word mock card has 7 projects and 35 questions",
+      "pass": true
+    },
+    {
+      "name": "word: project selector, remembered question and Complete work",
+      "pass": true
+    },
+    {
+      "name": "word: header fits at 960",
+      "pass": true
+    },
+    {
+      "name": "word: header fits at 1180",
+      "pass": true
+    },
+    {
+      "name": "word: header fits at 1600",
+      "pass": true
+    },
+    {
+      "name": "excel: project selector, remembered question and Complete work",
+      "pass": true
+    },
+    {
+      "name": "excel: header fits at 960",
+      "pass": true
+    },
+    {
+      "name": "excel: header fits at 1180",
+      "pass": true
+    },
+    {
+      "name": "excel: header fits at 1600",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: project selector, remembered question and Complete work",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: header fits at 960",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: header fits at 1180",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: header fits at 1600",
+      "pass": true
+    },
+    {
+      "name": "Submission closes all managed documents before grading",
+      "pass": true
+    },
+    {
+      "name": "Framework grading produces 100/100 with the 70-point threshold",
+      "pass": true
+    },
+    {
+      "name": "History preserves Vietnamese and the 100-point scale",
+      "pass": true
+    },
+    {
+      "name": "Result view renders the completed exam",
+      "pass": true
+    },
+    {
+      "name": "Saved answer reopens under CLR 4",
+      "pass": true
+    },
+    {
+      "name": "Reset creates a fresh file",
+      "pass": true
+    }
+  ]
+}

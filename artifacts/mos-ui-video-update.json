@@ -1,0 +1,15 @@
+{
+  "reference_video": "D:/HocTap/2026-12-12 20-39-30.mkv",
+  "checks": 88,
+  "failures": 0,
+  "reports": [
+    "artifacts/mos-video-ui/7ee6982bc3094123ab7abab7b54d3511/results.json",
+    "artifacts/mos-video-ui/b2efc2a48e534e8fbf95a615eae309df/results.json",
+    "artifacts/mock-groups/745f4c48be6b4ff991e7a649bf5d8e37/results.json"
+  ],
+  "executable": "D:\\UNITY\\APPMOSTrainer\\dist\\MosTrainer_Windows8_8.1\\MosTrainer.exe",
+  "exe_sha256": "c5b44669846dacaa86af5c974565abe633d229a5d22cd17ffbf3a0837dfca714",
+  "archive": "D:\\UNITY\\APPMOSTrainer\\dist\\MosTrainer_Windows8_8.1.zip",
+  "zip_verified": true,
+  "ui_preview": "D:\\UNITY\\APPMOSTrainer\\artifacts\\mos-video-ui\\7ee6982bc3094123ab7abab7b54d3511\\dock.png"
+}

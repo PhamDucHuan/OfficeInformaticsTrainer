@@ -1,0 +1,104 @@
+=== TRANG 1 ===
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          lOMoARcPSD|23904500
+
+
+
+
+
+ 0.5 đ
+
+
+
+
+ Lưu đúng
+  tên và thư
+  mục: 0.2 đ
+
+
+
+ Mũi tên +
+  văn bản:                                                                   Hình+khung:
+                                                                                        0.3 đ  0.3 đ
+                                                                 khung: 0.2 đ
+
+
+
+             Lưu đúng                                                 Họ tên trên
+                  tên: 0.06                                                                Header: 0.06
+
+             Hình shape,
+              bóng mờ:                                                Văn bản: 0.09
+                                                                                        WordArt:
+                0.18                                                         +Trang trí
+                                                                                                                   0.3
+
+
+
+  Bullet
+  hai ô:                                      Văn bản+trang trí: 0.18
+  0.15                                                                            Kẻ
+                                                                                                 khung:
+Khung                                                                                                               0.3
+bảng:
+                                            Văn bản+trang trí: 0.18                         Tô màu0.3
+                                                                                                                      ô: 0.06
+
+
+
+
+
+DropCap:
+0.15
+
+
+
+                                           Hình:                                         Định dạng
+               Văn bản: 0.18                                       Văn bản: 0.18                                                   0.3             Chia cột: 0.18                    văn bản: 0.15
+
+
+
+
+
+                                         Downloaded by Nguyen Tam ItO (nguyentamito@gmail.com)
+
+=== TRANG 2 ===
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      lOMoARcPSD|23904500
+
+
+
+
+
+  (1 đ)
+
+
+  (1 đ)
+
+
+
+  (1 đ)
+
+
+
+(0.25 đ)
+(0.75 đ)
+
+
+
+
+
+ (0.3 đ)
+ (0.3 đ)
+
+
+
+
+
+   Slide 1:                                                            Slide 2:
+   -nội dung: 0.1                                                    -smartart: 0.2
+   -wordart: 0.1                                                       -nội dung: 0.1
+   -Bullet: 0.05                                                     -trang trí văn bản: 0.1
+   -trang trí: 0.1                                                    -trang trí smartart: 0.15
+                    Điểm tổng 02 slides: 0.9
+
+
+                                      Downloaded by Nguyen Tam ItO (nguyentamito@gmail.com)

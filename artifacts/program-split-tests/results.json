@@ -1,0 +1,339 @@
+﻿{
+  "Timestamp": "2026-12-04T16:26:04.0025582+07:00",
+  "Total": 83,
+  "Failures": 0,
+  "Results": [
+    {
+      "name": "Mixed bank loads all three groups",
+      "pass": true
+    },
+    {
+      "name": "Legacy exam without program remains MOS",
+      "pass": true
+    },
+    {
+      "name": "Legacy exam without version remains Office 365",
+      "pass": true
+    },
+    {
+      "name": "Basic program is normalized",
+      "pass": true
+    },
+    {
+      "name": "Advanced program is normalized",
+      "pass": true
+    },
+    {
+      "name": "Unknown program is rejected",
+      "pass": true
+    },
+    {
+      "name": "MOS retains legacy history path",
+      "pass": true
+    },
+    {
+      "name": "Basic results use a separate file",
+      "pass": true
+    },
+    {
+      "name": "All three history files are distinct",
+      "pass": true
+    },
+    {
+      "name": "Advanced history has the expected filename",
+      "pass": true
+    },
+    {
+      "name": "mos/{Width=1000, Height=680}: no exam leaks across groups",
+      "pass": true
+    },
+    {
+      "name": "mos/{Width=1000, Height=680}: heading identifies group",
+      "pass": true
+    },
+    {
+      "name": "mos/{Width=1000, Height=680}: all three group entries are visible",
+      "pass": true
+    },
+    {
+      "name": "mos/{Width=1000, Height=680}: group labels fit",
+      "pass": true
+    },
+    {
+      "name": "mos/{Width=1000, Height=680}: exam start is available",
+      "pass": true
+    },
+    {
+      "name": "mos/{Width=1000, Height=680}: switch to cntt-basic selects its own exam and retains student",
+      "pass": true
+    },
+    {
+      "name": "mos/{Width=1000, Height=680}: switch to cntt-advanced selects its own exam and retains student",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/{Width=1000, Height=680}: no exam leaks across groups",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/{Width=1000, Height=680}: heading identifies group",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/{Width=1000, Height=680}: all three group entries are visible",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/{Width=1000, Height=680}: group labels fit",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/{Width=1000, Height=680}: exam start is available",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/{Width=1000, Height=680}: switch to mos selects its own exam and retains student",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/{Width=1000, Height=680}: switch to cntt-advanced selects its own exam and retains student",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/{Width=1000, Height=680}: no exam leaks across groups",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/{Width=1000, Height=680}: heading identifies group",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/{Width=1000, Height=680}: all three group entries are visible",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/{Width=1000, Height=680}: group labels fit",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/{Width=1000, Height=680}: exam start is available",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/{Width=1000, Height=680}: switch to mos selects its own exam and retains student",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/{Width=1000, Height=680}: switch to cntt-basic selects its own exam and retains student",
+      "pass": true
+    },
+    {
+      "name": "mos/{Width=1180, Height=760}: no exam leaks across groups",
+      "pass": true
+    },
+    {
+      "name": "mos/{Width=1180, Height=760}: heading identifies group",
+      "pass": true
+    },
+    {
+      "name": "mos/{Width=1180, Height=760}: all three group entries are visible",
+      "pass": true
+    },
+    {
+      "name": "mos/{Width=1180, Height=760}: group labels fit",
+      "pass": true
+    },
+    {
+      "name": "mos/{Width=1180, Height=760}: exam start is available",
+      "pass": true
+    },
+    {
+      "name": "mos/{Width=1180, Height=760}: switch to cntt-basic selects its own exam and retains student",
+      "pass": true
+    },
+    {
+      "name": "mos/{Width=1180, Height=760}: switch to cntt-advanced selects its own exam and retains student",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/{Width=1180, Height=760}: no exam leaks across groups",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/{Width=1180, Height=760}: heading identifies group",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/{Width=1180, Height=760}: all three group entries are visible",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/{Width=1180, Height=760}: group labels fit",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/{Width=1180, Height=760}: exam start is available",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/{Width=1180, Height=760}: switch to mos selects its own exam and retains student",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic/{Width=1180, Height=760}: switch to cntt-advanced selects its own exam and retains student",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/{Width=1180, Height=760}: no exam leaks across groups",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/{Width=1180, Height=760}: heading identifies group",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/{Width=1180, Height=760}: all three group entries are visible",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/{Width=1180, Height=760}: group labels fit",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/{Width=1180, Height=760}: exam start is available",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/{Width=1180, Height=760}: switch to mos selects its own exam and retains student",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced/{Width=1180, Height=760}: switch to cntt-basic selects its own exam and retains student",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic bank shows combined sets with its required sections",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic bank does not expose MOS-only filters or exams",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced bank shows combined sets with its required sections",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced bank does not expose MOS-only filters or exams",
+      "pass": true
+    },
+    {
+      "name": "cntt-basic history is labelled separately",
+      "pass": true
+    },
+    {
+      "name": "cntt-advanced history is labelled separately",
+      "pass": true
+    },
+    {
+      "name": "Versions: mixed bank loads",
+      "pass": true
+    },
+    {
+      "name": "Versions: Office 2019 is normalized",
+      "pass": true
+    },
+    {
+      "name": "Versions: invalid MOS version is reported",
+      "pass": true
+    },
+    {
+      "name": "Versions/{Width=1000, Height=680}: three choices default to 365",
+      "pass": true
+    },
+    {
+      "name": "Versions/{Width=1000, Height=680}: 365 has only its own exam",
+      "pass": true
+    },
+    {
+      "name": "Versions/{Width=1000, Height=680}: Word 2019 does not show Word 365",
+      "pass": true
+    },
+    {
+      "name": "Versions/{Width=1000, Height=680}: missing Word 2016 cannot start Excel 2016",
+      "pass": true
+    },
+    {
+      "name": "Versions/{Width=1000, Height=680}: application filter finds Excel 2016",
+      "pass": true
+    },
+    {
+      "name": "Versions/{Width=1000, Height=680}: changing version retains application filter",
+      "pass": true
+    },
+    {
+      "name": "Versions/{Width=1000, Height=680}: all restores Office 365",
+      "pass": true
+    },
+    {
+      "name": "Versions/{Width=1000, Height=680}: CNTT ignores the MOS version selector",
+      "pass": true
+    },
+    {
+      "name": "Versions/{Width=1000, Height=680}: returning to MOS retains selected version",
+      "pass": true
+    },
+    {
+      "name": "Versions/{Width=1180, Height=760}: three choices default to 365",
+      "pass": true
+    },
+    {
+      "name": "Versions/{Width=1180, Height=760}: 365 has only its own exam",
+      "pass": true
+    },
+    {
+      "name": "Versions/{Width=1180, Height=760}: Word 2019 does not show Word 365",
+      "pass": true
+    },
+    {
+      "name": "Versions/{Width=1180, Height=760}: missing Word 2016 cannot start Excel 2016",
+      "pass": true
+    },
+    {
+      "name": "Versions/{Width=1180, Height=760}: application filter finds Excel 2016",
+      "pass": true
+    },
+    {
+      "name": "Versions/{Width=1180, Height=760}: changing version retains application filter",
+      "pass": true
+    },
+    {
+      "name": "Versions/{Width=1180, Height=760}: all restores Office 365",
+      "pass": true
+    },
+    {
+      "name": "Versions/{Width=1180, Height=760}: CNTT ignores the MOS version selector",
+      "pass": true
+    },
+    {
+      "name": "Versions/{Width=1180, Height=760}: returning to MOS retains selected version",
+      "pass": true
+    },
+    {
+      "name": "Versions: Office 365 retains its three original exams",
+      "pass": true
+    },
+    {
+      "name": "Versions: shipped Office 365 shows the expected bank",
+      "pass": true
+    },
+    {
+      "name": "Versions: shipped Office 2019 shows the expected bank",
+      "pass": true
+    },
+    {
+      "name": "Versions: shipped Office 2016 shows the expected bank",
+      "pass": true
+    }
+  ]
+}

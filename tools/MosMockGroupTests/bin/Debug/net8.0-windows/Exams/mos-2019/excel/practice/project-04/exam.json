@@ -1,0 +1,219 @@
+{
+  "id": "mos-2019-excel-practice-04",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 4,
+  "studyOnly": true,
+  "title": "Project 4 – Used Car Sales",
+  "description": "Excel 2019. Ôn luyện. 8 câu theo Giao_trinh_MOS_2019.docx, mục E8. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "E8, Ôn luyện, Project 4",
+  "template": "Resources/Excel - Project 04.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trong Chart Toys Category, hoán đổi dữ liệu trên trục.",
+      "text": "Trong Chart Toys Category, hoán đổi dữ liệu trên trục.",
+      "hint": "Chọn Chart Toys Category > Chart Design > Switch Row/Column. Xem Select Data để xác nhận các series cũ và nhãn nhóm đã đổi vai trò theo đề. Không đổi Primary Axis với Secondary Axis vì đó là thao tác khác.",
+      "sourceReference": "E8, Ôn luyện, Project 4, Câu 1",
+      "checks": [
+        {
+          "type": "excel.chart_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.chart",
+            "sheet": "Demographics",
+            "title": "Toys Category"
+          },
+          "series": [
+            "Mat",
+            "Play Houses",
+            "Playsets",
+            "Trains",
+            "Vehicles"
+          ]
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu Switch Row/Column và toàn bộ nguồn dữ liệu của Toys Category với mẫu gốc."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Sao chép định dạng Title và Subtitle từ Used Car Sales sang New Car Sales.",
+      "text": "Sao chép định dạng Title và Subtitle từ Used Car Sales sang New Car Sales.",
+      "hint": "Trên Used Car Sales, chọn ô Title > Format Painter rồi sang New Car Sales quét ô Title tương ứng. Làm riêng Subtitle nếu dùng định dạng khác. Xem văn bản tiêu đề đích còn nguyên và chỉ hình thức thay đổi.",
+      "sourceReference": "E8, Ôn luyện, Project 4, Câu 2",
+      "checks": [
+        {
+          "type": "excel.format_match",
+          "mosRequirement": true,
+          "source": {
+            "kind": "excel.range",
+            "sheet": "Used Car Sales",
+            "range": "A1:A2"
+          },
+          "destination": {
+            "kind": "excel.range",
+            "sheet": "New Car Sales",
+            "range": "A1:A2"
+          }
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trong Chart Sheet Informatics Exam, xóa Legend và chỉ hiển thị Values làm D…",
+      "text": "Trong Chart Sheet Informatics Exam, xóa Legend và chỉ hiển thị Values làm Data Labels.",
+      "hint": "Mở chart sheet Informatics Exam, chọn chart > Legend > None. Thêm Data Labels nếu chưa có, mở Format Data Labels > Label Options, chỉ giữ Value. Bỏ Series Name, Category Name, Percentage và Legend Key nếu đang bật. Kiểm tra không còn chú giải và nhãn chỉ là giá trị.",
+      "sourceReference": "E8, Ôn luyện, Project 4, Câu 3",
+      "checks": [
+        {
+          "type": "excel.chart_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.chart",
+            "chart_sheet": "Informatics Exam"
+          },
+          "chart_sheet": "Informatics Exam",
+          "legend": false,
+          "values_only": true
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Chuyển Table trong New Car Sales thành Cell Range nhưng giữ nguyên Formatting.",
+      "text": "Chuyển Table trong New Car Sales thành Cell Range nhưng giữ nguyên Formatting.",
+      "hint": "Chọn table trên New Car Sales > Table Design > Convert to Range > Yes. Xác nhận font, màu và border nhìn thấy vẫn còn, còn Table Design không hiện khi chọn vùng nữa. Không chọn Clear Formats.",
+      "sourceReference": "E8, Ôn luyện, Project 4, Câu 4",
+      "checks": [
+        {
+          "type": "excel.data_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "New Car Sales",
+            "range": "A4:J30"
+          },
+          "table_absent": true
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu giữ nguyên toàn bộ định dạng sau Convert to Range."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Tạo Clustered Column Chart thể hiện Quantity theo từng tháng.",
+      "text": "Tạo Clustered Column Chart thể hiện Quantity theo từng tháng.",
+      "hint": "Chọn nhãn tháng và Quantity cùng các hàng cần vẽ > Insert > Column or Bar Chart > 2-D Column > Clustered Column. Kiểm tra trục nhóm là tháng và series là Quantity. Không chọn Total làm thêm một tháng.",
+      "sourceReference": "E8, Ôn luyện, Project 4, Câu 5",
+      "checks": [
+        {
+          "type": "excel.chart_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.chart"
+          },
+          "chart_type": 51,
+          "series": [
+            "Quantity"
+          ],
+          "only_series": true
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đề chưa chỉ rõ biểu đồ và vùng tháng/Quantity cần tạo; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trong cột TTC, dùng hàm lấy 2 ký tự đầu tiên của Category.",
+      "text": "Trong cột TTC, dùng hàm lấy 2 ký tự đầu tiên của Category.",
+      "hint": "Trong TTC dùng =LEFT([@Category],2) hoặc LEFT của ô Category cùng dòng. Nếu Category = Wooden Toys thì kết quả Wo. Giữ chữ hoa/thường gốc trừ khi đề yêu cầu UPPER.",
+      "sourceReference": "E8, Ôn luyện, Project 4, Câu 6",
+      "checks": [
+        {
+          "type": "excel.formula_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.column",
+            "sheet": "Demographics",
+            "column": "TCC"
+          },
+          "operation": "left",
+          "function": "LEFT",
+          "sources": [
+            "Category"
+          ],
+          "characters": 2
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đề ghi TTC nhưng file mẫu ghi TCC. Đang kiểm tra cột TCC theo cùng yêu cầu lấy hai ký tự đầu Category."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Tại B10, nối Lastname và Firstname theo dạng: Lastname, Firstname",
+      "text": "Tại B10, nối Lastname và Firstname theo dạng: Lastname, Firstname",
+      "hint": "Tại B10 nối hai ô tên đúng người: =CONCAT(ô_Lastname,\", \",ô_Firstname). Giả định D10 là Nguyen và E10 là An thì mẫu =CONCAT(D10,\", \",E10) cho Nguyen, An. D10/E10 chỉ là giả định, phải thay bằng vị trí thật.",
+      "sourceReference": "E8, Ôn luyện, Project 4, Câu 7",
+      "checks": [
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đề chưa chỉ rõ worksheet và hai ô nguồn Lastname/Firstname cho công thức B10; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+        }
+      ],
+      "gradingStatus": "review",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Chèn Page Number ở giữa Footer theo dạng Page 1 of ?",
+      "text": "Chèn Page Number ở giữa Footer theo dạng Page 1 of ?",
+      "hint": "Insert > Header & Footer > bấm giữa Footer. Gõ Page, một khoảng trắng; chèn Page Number; gõ  of ; chèn Number of Pages. Xem Print Preview cho kết quả Page 1 of n, n là tổng trang thật. Không gõ dấu hỏi cố định thay trường tổng trang.",
+      "sourceReference": "E8, Ôn luyện, Project 4, Câu 8",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.CenterFooter",
+              "regex": "(?i)^Page\\s+&P\\s+of\\s+&N$"
+            }
+          ],
+          "match": "any"
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đề chưa chỉ rõ worksheet cần chân trang Page 1 of tổng số trang; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    }
+  ]
+}

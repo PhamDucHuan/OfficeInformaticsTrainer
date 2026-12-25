@@ -1,0 +1,55 @@
+{
+  "failures": 5,
+  "results": [
+    {
+      "name": "UI: grading does not change task-panel bounds",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: grading does not shrink the Office window",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: grading does not rearrange the Office window",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: grading feedback is visible within fixed panel",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: question remains visible with scrolling",
+      "passed": false,
+      "message": ""
+    },
+    {
+      "name": "UI: title, prompt and feedback do not overlap first check",
+      "passed": false,
+      "message": "title={X=16,Y=803,Width=1888,Height=40}; prompt={X=16,Y=843,Width=1888,Height=0}; feedback={X=16,Y=817,Width=1867,Height=101}"
+    },
+    {
+      "name": "UI: prompt has at least two lines first check",
+      "passed": false,
+      "message": "prompt height=0; font height=25"
+    },
+    {
+      "name": "UI: title, prompt and feedback do not overlap after switching and grading repeatedly",
+      "passed": false,
+      "message": "title={X=16,Y=803,Width=1888,Height=40}; prompt={X=16,Y=843,Width=1888,Height=0}; feedback={X=16,Y=817,Width=1867,Height=101}"
+    },
+    {
+      "name": "UI: prompt has at least two lines after switching and grading repeatedly",
+      "passed": false,
+      "message": "prompt height=0; font height=25"
+    },
+    {
+      "name": "UI: showing the guide keeps panel height",
+      "passed": true,
+      "message": ""
+    }
+  ]
+}

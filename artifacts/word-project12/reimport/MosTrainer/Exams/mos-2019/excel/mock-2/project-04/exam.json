@@ -1,0 +1,129 @@
+{
+  "id": "mos-2019-excel-mock-2-04",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "excel",
+  "category": "mock-2",
+  "projectNumber": 4,
+  "studyOnly": true,
+  "title": "Project 4",
+  "description": "Excel 2019. Bài thi thử 2. 5 câu theo Giao_trinh_MOS_2019.docx, mục E7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "E7, Bài thi thử 2, Project 4",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Thêm Open vào Quick Access Toolbar.",
+      "text": "Thêm Open vào Quick Access Toolbar.",
+      "hint": "Mở mũi tên Customize Quick Access Toolbar → chọn Open. Nếu không thấy, More Commands → chọn Open → Add → OK.",
+      "sourceReference": "E7, Bài thi thử 2, Project 4, Câu 1",
+      "checks": [
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Quick Access Toolbar là thiết lập giao diện theo tài khoản Office; cần kiểm tra nút Open trong giao diện, không suy ra từ workbook."
+        }
+      ],
+      "gradingStatus": "review",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Thêm giá trị New Rates vào thuộc tính Title của tài liệu.",
+      "text": "Thêm giá trị New Rates vào thuộc tính Title của tài liệu.",
+      "hint": "File → Info → Properties → Show All Properties → Title → nhập New Rates. Có thể dùng Advanced Properties → Summary → Title; không nhập vào Subject.",
+      "sourceReference": "E7, Bài thi thử 2, Project 4, Câu 2",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "BuiltinDocumentProperties['Title'].Value",
+              "equals": "New Rates"
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Đặt các ô A1:F10 sao cho đây là những ô duy nhất được in.",
+      "text": "Đặt các ô A1:F10 sao cho đây là những ô duy nhất được in.",
+      "hint": "Trên trang tính cần in, chọn A1:F10 → Page Layout → Print Area → Set Print Area. Kiểm tra File → Print chỉ gồm vùng này; không thay bằng Print Selection cho một lần in.",
+      "sourceReference": "E7, Bài thi thử 2, Project 4, Câu 3",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Rooms"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.PrintArea",
+              "equals": "$A$1:$F$10"
+            }
+          ]
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đề chưa chỉ rõ worksheet cần vùng in A1:F10; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Lưu trang tính Rooms dưới dạng trang web có tên Rent_Prices.htm vào thư mục…",
+      "text": "Lưu trang tính Rooms dưới dạng trang web có tên Rent_Prices.htm vào thư mục Gmetrix Templates.",
+      "hint": "Chọn Rooms → File → Save As → Browse → chọn thư mục Gmetrix Templates. Save as type: Web Page (*.htm; *.html), tên Rent_Prices.htm; chọn Selection: Sheet hoặc tùy chọn xuất riêng trang tính đang chọn → Save/Publish. Kiểm tra không xuất Entire Workbook. Giữ bản .xlsx để tiếp tục làm việc.",
+      "sourceReference": "E7, Bài thi thử 2, Project 4, Câu 4",
+      "checks": [
+        {
+          "type": "office.export",
+          "mosRequirement": true,
+          "filename": "Rent_Prices.htm"
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu nội dung trang web đúng worksheet Rooms và định dạng HTML, không chỉ tên file."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Trên trang tính Rooms, hãy định cấu hình hàng tiêu đề trong bảng (row 2) sa…",
+      "text": "Trên trang tính Rooms, hãy định cấu hình hàng tiêu đề trong bảng (row 2) sao cho các mục rộng hơn cột sẽ tự động ngắt thành nhiều dòng.",
+      "hint": "Trên Rooms, chọn các ô tiêu đề của bảng ở hàng 2 → Home → Wrap Text. Nếu chữ bị che, Home → Format → AutoFit Row Height. Không chèn ngắt dòng thủ công thay cho Wrap Text.",
+      "sourceReference": "E7, Bài thi thử 2, Project 4, Câu 5",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Rooms",
+            "range": "2:2"
+          },
+          "assert": [
+            {
+              "path": "WrapText",
+              "equals": true
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu, hướng dẫn và dữ liệu trong file thực hành đi kèm nếu có."
+    }
+  ]
+}

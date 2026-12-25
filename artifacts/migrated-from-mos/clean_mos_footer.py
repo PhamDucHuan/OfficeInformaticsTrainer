@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('D:/UNITY/APPMOSTrainer/MosTrainer/UI/MainForm.cs');s=p.read_text('utf-8').replace('        brandHeader.Controls.Add(sub);','        sub.Visible = false; logo.Dock = DockStyle.Fill;\n        brandHeader.Controls.Add(sub);').replace('"MOS Trainer Desktop\\nCNTT cơ bản · Nâng cao · MOS"','"MOS Trainer Desktop"').replace('footer.Height = 34;', 'footer.Height = 26;');p.write_text(s,'utf-8')

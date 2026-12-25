@@ -1,0 +1,99 @@
+=== TRANG 1 ===
+ TRUNG TAÂM TIN HOÏC ÑAÏI HOÏC KHOA HOÏC TÖÏ NHIEÂN TP. HOÀ CHÍ MINH
+
+Đề thi:
+  ỨNG DỤNG CÔNG NGHỆ THÔNG TIN NÂNG CAO
+                                          Thời gian: 120 phút
+                             Ngày thi: 09/12/2018
+
+                  ***Cáckếtquảlưuvàođĩalàmviệcđểchấmđiểm***
+
+                 ** Lưu ý: Bài thi gồm: PowerPoint, WinWord và Excel
+
+
+
+A. PowerPoint (2 điểm)
+
+    Thiết kế bài trình chiếu lưu với tên BaiThiPPT.PPTX theo yêu cầu sau:
+         a.  Ban đầu khi trình chiếu chỉ hiển thị dòng chữ Những tấm gương học tập đáng nể và dòng chữ
+           Học, học nữa học mãi luôn chạy từ trái sang phải.
+        b.  Khi click vào chữ Những tấm gương học tập đáng nể thì hiển thị các thông tin còn lại.
+
+
+
+
+
+B. Word (4 điểm)
+
+   Bài 1: Tạo sơ đồ tổ chức có dạng sau, lưu vào thư mục làm việc tên BaiThiWord_1.docx:
+
+
+
+
+
+SC_UDNC_0012_0066_201509_223                                            Trang 1/3
+
+=== TRANG 2 ===
+ TRUNG TAÂM TIN HOÏC ÑAÏI HOÏC KHOA HOÏC TÖÏ NHIEÂN TP. HOÀ CHÍ MINH
+
+
+
+
+
+   Bài 2: Từ tập tin DanhSach.Docx cho sẵn dùng MailMerge trình bày và thực hiện các yêu cầu sau:
+         a.  In Giấy đi đường đến những mẫu tin là Chuyen vien hoặc Tro ly không thuộc nhóm nào
+        b. Ngày… tháng… năm… : lấyngày hiện hành
+          c.  Lưu lại bài làm với tên GiayDiDuong.Docx.
+
+
+
+
+
+C. Excel (4 điểm)
+
+   Từ dữ liệu cho sẵn (Du_lieu_excel.xlsx) Trình bày bảng tính, lập công thức tính theo yêu cầu và
+    lưu bảng tính vào thư mục làm bài.
+
+Sheet ChiTiet:
+
+    1.  Khống chế dữ liệu tại cột Hãng SX: Gồm 3 hãng tại sheet DanhMuc (Nokia, Motorola, Samsung)
+
+
+SC_UDNC_0012_0066_201509_223                                            Trang 2/3
+
+=== TRANG 3 ===
+ TRUNG TAÂM TIN HOÏC ÑAÏI HOÏC KHOA HOÏC TÖÏ NHIEÂN TP. HOÀ CHÍ MINH
+
+    2.  Khống chế dữ liệu tại cột Tên hàng: Ứng với Hãng SX sẽ hiện lên tên hàng tương ứng.
+    3.  Khống chế dữ liệu nhập tại cột Ngày lập phiếu. Chỉ cho phép nhập trong 6 tháng cuối năm 2011,
+       ngày sau phải >= ngày trước và không được bỏ trống.
+    4.  Đơn giá: Dựa theo Tên hàng tra trong sheet DanhMuc để lấy giá tương. Yêu cầu dùng công thức
+      mảng
+    5.  Thành tiền: = Số Lượng * Đơn Giá. Tuy nhiên giảm 10% cho hàng của hãng Samsung, bán trước
+       tháng 10 hoặc hãng Motorola. Yêu cầu dùng công thức mảng
+    6.  Tô màu cho những dòng được Giảm giá
+    7.  Dùng công thức mảng tính Tổng thành tiền
+    8.  Dùng Pivot Table thống kê Tổng Số lượng, Tổng số phiếu bán của từng hãng theo như mẫu sau
+
+
+
+
+
+Sheet TongKet:
+
+    9.  Trình bày và lập công thức tính toán theo yêu cầu sau:
+
+
+
+
+
+      Khi click chọn Hãng sản xuất sẽ liệt kê hãng 3 hãng sản xuất đã cho. Khi click chọn Loại sản
+
+         phẩm sẽ hiện lên xe tương ứng của hãng đó.
+      Tổng Số Lượng: Hiện số lượng tương ứng của hãng sản xuất và loại sản phẩm tương ứng.
+
+
+
+
+
+SC_UDNC_0012_0066_201509_223                                            Trang 3/3

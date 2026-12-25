@@ -1,0 +1,73 @@
+{
+  "id": "mos-2019-word-practice-04",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 4,
+  "studyOnly": true,
+  "title": "Project 4 – International Certificate",
+  "description": "Word 2019. Ôn luyện. 8 câu theo Giao_trinh_MOS_2019.docx, mục W7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "W7, Ôn luyện, Project 4",
+  "template": "Resources/Word - Project 04.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trong phần MOS 2019, sắp xếp bảng theo Date tăng dần, sau đó theo Score tăn…",
+      "text": "Trong phần MOS 2019, sắp xếp bảng theo Date tăng dần, sau đó theo Score tăng dần.",
+      "hint": "Chọn bảng MOS 2019 → Table Layout → Sort → Header row → Sort by: Date, Type: Date, Ascending → Then by: Score, Type: Number, Ascending. Kiểm tra trong mỗi nhóm cùng ngày, điểm tăng dần. Khi giá trị ngày nhận sai do cách viết ngày tháng, đọc Options và mẫu dữ liệu trước khi xác nhận.",
+      "sourceReference": "W7, Ôn luyện, Project 4, Câu 1",
+      "checks": []
+    },
+    {
+      "title": "Trong phần IC3 Certification, chuyển mục Internet Computing Core Certificat…",
+      "text": "Trong phần IC3 Certification, chuyển mục Internet Computing Core Certification - Global Standard 5 sang List Level 3.",
+      "hint": "Đặt con trỏ trong mục Internet Computing Core Certification – Global Standard 5 → Home → danh sách → Change List Level → Level 3. Kiểm tra các mục trước/sau không bị nâng hoặc hạ cấp. Chọn cả danh sách rồi đổi sẽ sai phạm vi.",
+      "sourceReference": "W7, Ôn luyện, Project 4, Câu 2",
+      "checks": []
+    },
+    {
+      "title": "Chèn mô hình 3D Glasses từ thư mục 3D Objects và đặt Wrap Text là In Line w…",
+      "text": "Chèn mô hình 3D Glasses từ thư mục 3D Objects và đặt Wrap Text là In Line with Text.",
+      "hint": "Tại đoạn trống trong IC3 Certification, Insert → 3D Models → From a File → chọn đúng tệp Glasses trong thư mục 3D Objects được cung cấp. Chọn mô hình → 3D Model Format → Wrap Text → In Line with Text. Chưa có tệp gốc thì không thể thay bằng một ảnh kính bất kỳ để tự chấm.",
+      "sourceReference": "W7, Ôn luyện, Project 4, Câu 3",
+      "checks": []
+    },
+    {
+      "title": "Áp dụng hiệu ứng nghệ thuật Pencil Sketch cho hình ảnh chứng chỉ.",
+      "text": "Áp dụng hiệu ứng nghệ thuật Pencil Sketch cho hình ảnh chứng chỉ.",
+      "hint": "Chọn ảnh chứng chỉ → Picture Format → Artistic Effects → Pencil Sketch. Xác định bằng nội dung ảnh chứng chỉ, không áp dụng vào mô hình Glasses vừa chèn.",
+      "sourceReference": "W7, Ôn luyện, Project 4, Câu 4",
+      "checks": []
+    },
+    {
+      "title": "Chèn Continuous Section Break trước tiêu đề MOS 2019.",
+      "text": "Chèn Continuous Section Break trước tiêu đề MOS 2019.",
+      "hint": "Đặt con trỏ trước M của tiêu đề MOS 2019 → Layout → Breaks → Continuous. Bật ¶ để kiểm tra loại ngắt là Section Break (Continuous), không phải Page Break và không phải Next Page.",
+      "sourceReference": "W7, Ôn luyện, Project 4, Câu 5",
+      "checks": []
+    },
+    {
+      "title": "Thiết lập để dòng đầu tiên của bảng tự động lặp lại ở đầu mỗi trang.",
+      "text": "Thiết lập để dòng đầu tiên của bảng tự động lặp lại ở đầu mỗi trang.",
+      "hint": "Chọn hàng đầu của bảng liên quan → Table Layout → Repeat Header Rows. Nếu bài có nhiều bảng, xác định bảng được giao trước. Kiểm tra trong Print Layout hoặc Print Preview tại trang bảng tự chảy sang; không gõ lại hàng đầu thủ công ở trang sau.",
+      "sourceReference": "W7, Ôn luyện, Project 4, Câu 6",
+      "checks": []
+    },
+    {
+      "title": "Trong phần MOS Level, áp dụng hiệu ứng Soft Round Bevel cho SmartArt.",
+      "text": "Trong phần MOS Level, áp dụng hiệu ứng Soft Round Bevel cho SmartArt.",
+      "hint": "Chọn khung ngoài SmartArt trong MOS Level → SmartArt Format → Shape Effects → Bevel → Soft Round. Không chọn SmartArt Style chỉ vì có hình nổi tương tự. Bấm vào nhiều hình con để quan sát hiệu ứng đã áp trên toàn sơ đồ theo đề.",
+      "sourceReference": "W7, Ôn luyện, Project 4, Câu 7",
+      "checks": []
+    },
+    {
+      "title": "Trong phần MOS Certification, đặt Wrap Text của hình ảnh thành Square.",
+      "text": "Trong phần MOS Certification, đặt Wrap Text của hình ảnh thành Square.",
+      "hint": "Chọn ảnh ở MOS Certification → Picture Format → Wrap Text → Square. Xác minh đúng ảnh và chế độ; thao tác này độc lập với Pencil Sketch ở W7 Project 4 câu 4.",
+      "sourceReference": "W7, Ôn luyện, Project 4, Câu 8",
+      "checks": []
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "failures": 4,
+  "checks": 16,
+  "results": [
+    {
+      "name": "Bank loads",
+      "pass": true
+    },
+    {
+      "name": "Subject chooser visible",
+      "pass": true
+    },
+    {
+      "name": "Tin Hoc Can Tho logo visible",
+      "pass": true
+    },
+    {
+      "name": "Projects remain available",
+      "pass": true
+    },
+    {
+      "name": "Setup defaults to testing",
+      "pass": true
+    },
+    {
+      "name": "Mode switch works",
+      "pass": true
+    },
+    {
+      "name": "Next task changes question",
+      "pass": false
+    },
+    {
+      "name": "Review marker set",
+      "pass": false
+    },
+    {
+      "name": "Review marker survives navigation",
+      "pass": false
+    },
+    {
+      "name": "Review marker survives project switch",
+      "pass": false
+    },
+    {
+      "name": "Clock visible",
+      "pass": true
+    },
+    {
+      "name": "Prompt stays scrollable",
+      "pass": true
+    },
+    {
+      "name": "Summary includes all projects",
+      "pass": true
+    },
+    {
+      "name": "Summary chooses exact project/task",
+      "pass": true
+    },
+    {
+      "name": "Testing hides hint",
+      "pass": true
+    },
+    {
+      "name": "Testing counts down",
+      "pass": true
+    }
+  ]
+}

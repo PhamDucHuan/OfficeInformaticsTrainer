@@ -1,0 +1,22 @@
+{
+  "checks": 4,
+  "failures": 0,
+  "results": [
+    {
+      "name": "Bank loads",
+      "pass": true
+    },
+    {
+      "name": "Windows test and separate control folder both open",
+      "pass": true
+    },
+    {
+      "name": "Windows files are saved and its practice Explorer window closes",
+      "pass": true
+    },
+    {
+      "name": "Other Explorer windows stay open",
+      "pass": true
+    }
+  ]
+}

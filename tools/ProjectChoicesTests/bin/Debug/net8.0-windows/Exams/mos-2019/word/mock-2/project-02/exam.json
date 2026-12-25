@@ -1,0 +1,125 @@
+{
+  "id": "mos-2019-word-mock-2-02",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "word",
+  "category": "mock-2",
+  "projectNumber": 2,
+  "studyOnly": true,
+  "title": "Project 2",
+  "description": "Word 2019. Bài thi thử 2. 5 câu theo Giao_trinh_MOS_2019.docx, mục W8. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "W8, Bài thi thử 2, Project 2",
+  "template": "",
+  "resourcesFolder": "",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Bật tính năng theo dõi sửa đổi tài liệu (track change).",
+      "text": "Bật tính năng theo dõi sửa đổi tài liệu (track change).",
+      "hint": "Theo dõi chỉnh sửa tiếp theo: Review → Track Changes. Không cần khóa hoặc đặt mật khẩu nếu đề không yêu cầu; W6 2.",
+      "sourceReference": "W8, Bài thi thử 2, Project 2, Câu 1",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "TrackRevisions",
+              "equals": true
+            }
+          ]
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Xóa bảng trong khi vẫn giữ lại dữ liệu. Giữ nguyên định dạng phông chữ và p…",
+      "text": "Xóa bảng trong khi vẫn giữ lại dữ liệu. Giữ nguyên định dạng phông chữ và phân tách dữ liệu bằng dấu phân đoạn.",
+      "hint": "Bỏ bảng giữ chữ: chọn bảng → Convert to Text → Paragraph marks. Kiểm tra font cũ được giữ và dữ liệu chia thành các đoạn; W3 1.",
+      "sourceReference": "W8, Bài thi thử 2, Project 2, Câu 2",
+      "checks": [
+        {
+          "type": "word.convert_table_rule",
+          "mosRequirement": true,
+          "separator": "paragraphs"
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu dữ liệu và định dạng font được giữ nguyên so với bảng nguồn."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Đổi danh sách được đánh số bên dưới tiêu đề What is Regular Maintenance? th…",
+      "text": "Đổi danh sách được đánh số bên dưới tiêu đề What is Regular Maintenance? thành số từ 1 đến 5.",
+      "hint": "Đánh số 1 đến 5: chọn danh sách What is Regular Maintenance → Numbering kiểu 1, 2, 3 → Restart at 1 nếu cần. Xem đúng năm mục.",
+      "sourceReference": "W8, Bài thi thử 2, Project 2, Câu 3",
+      "checks": [
+        {
+          "type": "word.list_rule",
+          "mosRequirement": true,
+          "after": "What is Regular Maintenance?",
+          "count": 5,
+          "list": "number",
+          "start": 1
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Thêm hình Heart với blue shape fill (có phần tô màu xanh) bên dưới dòng văn…",
+      "text": "Thêm hình Heart với blue shape fill (có phần tô màu xanh) bên dưới dòng văn bản cuối cùng trong tài liệu.",
+      "hint": "Heart màu xanh: tại vùng dưới dòng cuối → Insert → Shapes → Heart → Shape Fill → Blue theo đề. Đây là màu tô, không phải màu viền; W5 1.",
+      "sourceReference": "W8, Bài thi thử 2, Project 2, Câu 4",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.shape"
+          },
+          "assert": [
+            {
+              "path": "AutoShapeType",
+              "equals": 21
+            },
+            {
+              "path": "Fill.ForeColor.RGB",
+              "equals": 16711680
+            }
+          ]
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu Heart nằm dưới dòng cuối tài liệu; thiếu tài liệu nguồn."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Di chuyển hình ảnh ở đầu tài liệu sao cho cạnh trái của hình ảnh được căn c…",
+      "text": "Di chuyển hình ảnh ở đầu tài liệu sao cho cạnh trái của hình ảnh được căn chỉnh theo lề trái và phần trên của hình ảnh được căn chỉnh theo câu đầu tiên bắt đầu bằng Does your computer...",
+      "hint": "Căn vị trí ảnh: chọn ảnh đầu tài liệu → More Layout Options → Horizontal Left relative to Margin. Đặt đỉnh ảnh theo dòng đầu của đoạn Does your computer bằng vị trí tương đối với Paragraph/Line hoặc đường căn; kiểm tra trực quan. Không đặt Top relative to Page; W5 2.",
+      "sourceReference": "W8, Bài thi thử 2, Project 2, Câu 5",
+      "checks": [
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Cần tài liệu gốc để xác định ảnh đầu tiên và vị trí căn theo lề trái, ngang câu Does your computer..."
+        }
+      ],
+      "gradingStatus": "review",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    }
+  ]
+}

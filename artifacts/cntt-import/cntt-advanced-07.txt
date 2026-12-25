@@ -1,0 +1,119 @@
+=== TRANG 1 ===
+ TRUNG TÂM TIN HỌC ĐẠI HỌC KHOA HỌC TỰ NHIÊN TP. HỒ CHÍ MINH
+
+
+Đề thi:
+
+   ỨNG DỤNG CÔNG NGHỆ THÔNG TIN NÂNG CAO
+
+                                           Thời gian: 120 phút
+
+                               Ngày thi: 09/07/2017
+
+                    *** Các kết quả lưu vào đĩa làm việc để chấm điểm ***
+
+                  ** Lưu ý: Bài thi gồm: PowerPoint, WinWord và Excel
+
+
+A. PowerPoint (2 điểm)
+
+   Tạo trang trình chiếu lưu với tên BAITHIPP.PPTX có nội dung như mẫu với các yêu cầu sau:
+
+         a.  Khi click vào “Tình yêu thời @” xuất hiện “hình trái tim 1”
+
+        b.  Khi click vào “hình trái tim 1” xuất hiện “hình trái tim 2”
+
+         c.  Khi click vào “hình trái tim 2” xuất hiện trang www.Google.com
+
+
+
+
+
+B. Word (4 điểm)
+
+   Bài 1: Dựa vào dữ liệu cho sẵn(tập tin Dulieu.doc) định dạng văn bản với yêu cầu sau:
+
+        1.  Tạo 3 style theo mẫu
+
+        2.  Tạo Watermark là Họ tên của học viên
+
+        3.  Đánh số trang theo dạng trang chẵn bên trái, trang lẻ bên phải.
+
+        4.  Xuất mục lục ở cuối tài liệu với 2 cấp độ
+
+          Cấp 1: màu đỏ
+
+          Cấp 2: màu xanh dương
+
+
+
+
+
+SC_UDNC_0142_0066_201509_363.docx                                          Trang 1/3
+
+=== TRANG 2 ===
+ TRUNG TÂM TIN HỌC ĐẠI HỌC KHOA HỌC TỰ NHIÊN TP. HỒ CHÍ MINH
+
+
+
+
+
+   Bài 2: Tạo SmartArt trước mục lục của bài 1 và xoay trang ngang cho trang có chứa SmartArt.
+
+
+
+
+
+C. Excel (4 điểm)
+
+   Từ dữ liệu cho sẵn (Dulieu.xlsx) Trình bày bảng tính, lập công thức tính theo yêu cầu và lưu bảng
+
+    tính vào thư mục làm bài.
+
+    Tại Sheet ChiTiet:
+
+          1.  Khống chế dữ liệu tại cột Nhà Sản xuất : Gồm 3 Nhà sx trong sheet DanhMuc (Casumina, Vimitect,
+           Samaco).
+
+SC_UDNC_0142_0066_201509_363.docx                                          Trang 2/3
+
+=== TRANG 3 ===
+ TRUNG TÂM TIN HỌC ĐẠI HỌC KHOA HỌC TỰ NHIÊN TP. HỒ CHÍ MINH
+
+
+          2.  Khống chế dữ liệu tại cột Tên Hàng: Ứng với mỗi Nhà SX sẽ hiển thị tên hàng tương ứng.
+
+          3.  Khống chế dữ liệu nhập tại cột Số lượng Chỉ cho nhập từ 100 đến 10000.
+
+          4.  Đơn giá: Dựa vào tên hàng tra trong sheet DanhMuc để lấy giá tương ứng của từng Nhà Sx theo tên
+           hàng (Sử dụng hàm dò tìm và Indirect).
+
+          5.  Thành tiền = Số lượng * Đơn giá. Tuy nhiên, giảm 10% (Số lượng * Đơn giá) cho sản phẩm của
+          Nhà Sx Casumina và số lượng >=200 (Yêu cầu dùng công thức mảng để tính).
+
+          6.  Tô màu xanh cho những dòng đươc giảm giá.
+
+          7.  Dùng công thức mảng: Tính Tổng thành tiền (Xử lý những ô báo lỗi)
+
+    Tại Sheet TongKet:
+
+          8.  Dùng Validation để tạo list và lập công thức tính toán theo yêu cầu sau:
+
+            a)  Khi click chọn Nhà sản xuất sẽ liệt kê các Nhà sản xuất đã cho ở Sheet Danh mục
+
+            b)  Khi click Chọn tên hàng sẽ hiển thị các tên hàng tương ứng của nhà sx.
+
+             c)  Tổng thành tiền: Tính tổng thành tiền tương ứng của nhà sx và tên hàng tương ứng.
+
+
+
+
+
+  Kết quả thi sẽ được công bố vào ngày 21/07/2017. Thời hạn nhận đơn phúc khảo từ ngày 21/07/2017 đến hết
+ ngày 23/07/2017. Xem điểm thi tại địa chỉ: http://www.csc.edu.vn
+
+
+
+
+
+SC_UDNC_0142_0066_201509_363.docx                                          Trang 3/3

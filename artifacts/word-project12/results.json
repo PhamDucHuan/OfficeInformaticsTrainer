@@ -1,0 +1,204 @@
+{
+  "checks": 30,
+  "failures": 0,
+  "results": [
+    {
+      "name": "P1 Q8: starter Top and Bottom must not pass",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: \u1EA2nh hoa h\u01B0\u1EDBng d\u01B0\u01A1ng l\u1EDBn b\u00EAn ph\u1EA3i ch\u01B0a \u1EDF ch\u1EBF \u0111\u1ED9 Square."
+    },
+    {
+      "name": "P1 Q8: changing the right picture to Square passes",
+      "pass": true,
+      "expected": true,
+      "actual": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P1 Q8: left picture Square cannot hide incorrect right picture",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: \u1EA2nh hoa h\u01B0\u1EDBng d\u01B0\u01A1ng l\u1EDBn b\u00EAn ph\u1EA3i ch\u01B0a \u1EDF ch\u1EBF \u0111\u1ED9 Square."
+    },
+    {
+      "name": "P1 Q8: only the right picture determines the result",
+      "pass": true,
+      "expected": true,
+      "actual": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P1 Q8: right picture Inline is incorrect",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: \u1EA2nh hoa h\u01B0\u1EDBng d\u01B0\u01A1ng l\u1EDBn b\u00EAn ph\u1EA3i ch\u01B0a \u1EDF ch\u1EBF \u0111\u1ED9 Square."
+    },
+    {
+      "name": "P1 Q8: missing right picture is incorrect",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: \u1EA2nh hoa h\u01B0\u1EDBng d\u01B0\u01A1ng l\u1EDBn b\u00EAn ph\u1EA3i ch\u01B0a \u1EDF ch\u1EBF \u0111\u1ED9 Square."
+    },
+    {
+      "name": "P2 Q5: empty original blue rectangle fails automatically",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: N\u1ED9i dung trong Text Box xanh \u0111\u1EADm ph\u1EA3i l\u00E0 \u0022Anytime Account Access.\u0022 (c\u00F3 d\u1EA5u ch\u1EA5m cu\u1ED1i)."
+    },
+    {
+      "name": "P2 Q5: original AutoShape with exact text and period passes",
+      "pass": true,
+      "expected": true,
+      "actual": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P2 Q5: renaming original box does not break its stable ID",
+      "pass": true,
+      "expected": true,
+      "actual": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P2 Q5: missing final period fails",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: N\u1ED9i dung trong Text Box xanh \u0111\u1EADm ph\u1EA3i l\u00E0 \u0022Anytime Account Access.\u0022 (c\u00F3 d\u1EA5u ch\u1EA5m cu\u1ED1i)."
+    },
+    {
+      "name": "P2 Q5: typing delimiter quotes into box fails",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: N\u1ED9i dung trong Text Box xanh \u0111\u1EADm ph\u1EA3i l\u00E0 \u0022Anytime Account Access.\u0022 (c\u00F3 d\u1EA5u ch\u1EA5m cu\u1ED1i)."
+    },
+    {
+      "name": "P2 Q5: changed blue background fails",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Text Box c\u00F3 s\u1EB5n ph\u1EA3i gi\u1EEF n\u1EC1n xanh \u0111\u1EADm."
+    },
+    {
+      "name": "P2 Q5: a new blue textbox cannot replace the existing box",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: N\u1ED9i dung trong Text Box xanh \u0111\u1EADm ph\u1EA3i l\u00E0 \u0022Anytime Account Access.\u0022 (c\u00F3 d\u1EA5u ch\u1EA5m cu\u1ED1i)."
+    },
+    {
+      "name": "P2 Q5: correct text outside the required box fails",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: N\u1ED9i dung trong Text Box xanh \u0111\u1EADm ph\u1EA3i l\u00E0 \u0022Anytime Account Access.\u0022 (c\u00F3 d\u1EA5u ch\u1EA5m cu\u1ED1i)."
+    },
+    {
+      "name": "P2 Q4: no TOC fails",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Ch\u01B0a c\u00F3 m\u1ED9t m\u1EE5c l\u1EE5c t\u1EF1 \u0111\u1ED9ng duy nh\u1EA5t."
+    },
+    {
+      "name": "P2 Q4: Automatic Table 1 at after-title",
+      "pass": true,
+      "expected": true,
+      "actual": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P2 Q4: Automatic Table 1 at after-blank",
+      "pass": true,
+      "expected": true,
+      "actual": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P2 Q4: Automatic Table 1 at end",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: M\u1EE5c l\u1EE5c ch\u01B0a c\u00F3 c\u1EA5u tr\u00FAc m\u1EABu Automatic Table 1; ch\u1EC9 ch\u00E8n tr\u01B0\u1EDDng TOC ho\u1EB7c g\u00F5 ch\u1EEF ch\u01B0a \u0111\u1EE7."
+    },
+    {
+      "name": "P2 Q4: Automatic Table 1 at before-title",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: M\u1EE5c l\u1EE5c ph\u1EA3i n\u1EB1m ngay sau ti\u00EAu \u0111\u1EC1 \u0022Project 2\u0022, tr\u01B0\u1EDBc ph\u1EA7n n\u1ED9i dung."
+    },
+    {
+      "name": "P2 Q4: Automatic Table 2 is not Table 1",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Ch\u01B0a \u0111\u00FAng m\u1EABu Automatic Table 1: ti\u00EAu \u0111\u1EC1 m\u1EE5c l\u1EE5c ph\u1EA3i l\u00E0 \u0022Contents\u0022 v\u00E0 d\u00F9ng ki\u1EC3u ti\u00EAu \u0111\u1EC1 m\u1EE5c l\u1EE5c."
+    },
+    {
+      "name": "P2 Q4: plain TOC field without gallery structure fails",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: M\u1EE5c l\u1EE5c ch\u01B0a c\u00F3 c\u1EA5u tr\u00FAc m\u1EABu Automatic Table 1; ch\u1EC9 ch\u00E8n tr\u01B0\u1EDDng TOC ho\u1EB7c g\u00F5 ch\u1EEF ch\u01B0a \u0111\u1EE7."
+    },
+    {
+      "name": "P2 Q4: incorrect heading levels fail",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: C\u1EA5p Heading c\u1EE7a m\u1EE5c l\u1EE5c ch\u01B0a \u0111\u00FAng."
+    },
+    {
+      "name": "P2 Q4: removing page numbers fails",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: M\u1EE5c l\u1EE5c ch\u01B0a gi\u1EEF s\u1ED1 trang c\u0103n ph\u1EA3i v\u00E0 li\u00EAn k\u1EBFt c\u1EE7a m\u1EABu Automatic Table 1."
+    },
+    {
+      "name": "P2 Q4: duplicate TOCs fail",
+      "pass": true,
+      "expected": false,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Ch\u01B0a c\u00F3 m\u1ED9t m\u1EE5c l\u1EE5c t\u1EF1 \u0111\u1ED9ng duy nh\u1EA5t."
+    },
+    {
+      "name": "Actual practice button grades P2 Q4 correctly without review",
+      "pass": true
+    },
+    {
+      "name": "Question UI clearly quotes exact text including final period",
+      "pass": true
+    },
+    {
+      "name": "Actual practice button grades P2 Q5 correctly without review",
+      "pass": true
+    },
+    {
+      "name": "P2 Q4: saved actual Automatic Table 1 passes",
+      "pass": true,
+      "expected": true,
+      "actual": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P2 Q5: saved original blue box passes",
+      "pass": true,
+      "expected": true,
+      "actual": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Original starter files remain unchanged",
+      "pass": true
+    }
+  ]
+}

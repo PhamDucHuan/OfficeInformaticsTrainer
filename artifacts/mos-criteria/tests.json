@@ -1,0 +1,65 @@
+{
+  "failures": 0,
+  "observations": 11,
+  "results": [
+    {
+      "name": "Bank loads",
+      "passed": true
+    },
+    {
+      "name": "All 402 questions have criteria",
+      "passed": true
+    },
+    {
+      "name": "Every criterion is registered",
+      "passed": true
+    },
+    {
+      "name": "Original Office 365 stays graded",
+      "passed": true
+    },
+    {
+      "name": "Incomplete bank cannot produce a full score",
+      "passed": true
+    },
+    {
+      "name": "Manual criteria need no Office document",
+      "passed": true
+    },
+    {
+      "name": "Manual criterion is neutral",
+      "expected": null,
+      "actual": null,
+      "passed": true,
+      "Message": "C\u1EA7n \u0111\u1ED1i chi\u1EBFu th\u00EAm: Thi\u1EBFu \u0111\u1ECBa ch\u1EC9 \u0111\u00EDch"
+    },
+    {
+      "name": "Wrong with a remaining review stays wrong",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Thu\u1ED9c t\u00EDnh Count ch\u01B0a \u0111\u00FAng y\u00EAu c\u1EA7u (\u0111ang l\u00E0 2). \u00B7 C\u00F2n m\u1ED9t ph\u1EA7n"
+    },
+    {
+      "name": "Correct with a remaining review stays neutral",
+      "expected": null,
+      "actual": null,
+      "passed": true,
+      "Message": "\u0110\u1EA1t 1 ti\u00EAu ch\u00ED t\u1EF1 \u0111\u1ED9ng. C\u1EA7n \u0111\u1ED1i chi\u1EBFu th\u00EAm: C\u00F2n m\u1ED9t ph\u1EA7n"
+    },
+    {
+      "name": "Numeric properties respect Vietnamese locale",
+      "expected": true,
+      "actual": true,
+      "passed": true,
+      "Message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "Mixed Word property cannot equal true",
+      "expected": false,
+      "actual": false,
+      "passed": true,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Thu\u1ED9c t\u00EDnh Count ch\u01B0a \u0111\u00FAng y\u00EAu c\u1EA7u (\u0111ang l\u00E0 9999999)."
+    }
+  ]
+}

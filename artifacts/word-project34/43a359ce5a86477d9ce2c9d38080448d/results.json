@@ -1,0 +1,180 @@
+{
+  "failures": 0,
+  "results": [
+    {
+      "name": "P3 C4: absent citation",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Ch\u01B0a c\u00F3 Placeholder Citation t\u00EAn MOS."
+    },
+    {
+      "name": "P3 C4: MOS2 is not MOS",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Ch\u01B0a c\u00F3 Placeholder Citation t\u00EAn MOS."
+    },
+    {
+      "name": "P3 C4: citation in first paragraph",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Citation MOS ch\u01B0a \u1EDF cu\u1ED1i \u0111o\u1EA1n v\u0103n th\u1EE9 hai c\u1EE7a Microsoft Office Specialist."
+    },
+    {
+      "name": "P3 C4: citation in middle of second paragraph",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Citation MOS ch\u01B0a \u1EDF cu\u1ED1i \u0111o\u1EA1n v\u0103n th\u1EE9 hai c\u1EE7a Microsoft Office Specialist."
+    },
+    {
+      "name": "P3 C4: MOS placeholder at correct paragraph end",
+      "passed": true,
+      "message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P3 C5: right-to-left display",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Th\u1EE9 t\u1EF1 hi\u1EC3n th\u1ECB SmartArt t\u1EEB tr\u00E1i sang ph\u1EA3i ch\u01B0a \u0111\u00FAng: Office 2007 \u2192 Office 2010 \u2192 Office 2013 \u2192 Office 2016 \u2192 Office 2019 \u2192 Microsoft 365 Apps."
+    },
+    {
+      "name": "P3 C5: rendered left-to-right Office versions",
+      "passed": true,
+      "message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P3 C5: wrong version text",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Th\u1EE9 t\u1EF1 hi\u1EC3n th\u1ECB SmartArt t\u1EEB tr\u00E1i sang ph\u1EA3i ch\u01B0a \u0111\u00FAng: Office 2007 \u2192 Office 2010 \u2192 Office 2013 \u2192 Office 2016 \u2192 Office 2019 \u2192 Microsoft 365 Apps."
+    },
+    {
+      "name": "UI: grading does not change task-panel bounds",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: grading does not shrink the Office window",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: grading feedback is visible within fixed panel",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: question remains visible with scrolling",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "UI: showing the guide keeps panel height",
+      "passed": true,
+      "message": ""
+    },
+    {
+      "name": "P3 C4: saved, read-only submission",
+      "passed": true,
+      "message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P3 C5: saved, read-only submission",
+      "passed": true,
+      "message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P3 C4: authored source is not a placeholder",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Citation MOS \u0111ang l\u00E0 ngu\u1ED3n \u0111\u00E3 nh\u1EADp th\u00F4ng tin. H\u00E3y d\u00F9ng Add New Placeholder t\u00EAn MOS."
+    },
+    {
+      "name": "P4 C1: original unsorted table",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Th\u1EE9 t\u1EF1 s\u1EAFp x\u1EBFp c\u00E1c c\u1ED9t ch\u01B0a \u0111\u00FAng. Date ph\u1EA3i t\u0103ng d\u1EA7n; trong c\u00F9ng ng\u00E0y, Score ph\u1EA3i t\u0103ng d\u1EA7n."
+    },
+    {
+      "name": "P4 C1: actual Word Date \u002B Number sort",
+      "passed": true,
+      "message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P4 C1: descending scores in a date group",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Th\u1EE9 t\u1EF1 s\u1EAFp x\u1EBFp c\u00E1c c\u1ED9t ch\u01B0a \u0111\u00FAng. Date ph\u1EA3i t\u0103ng d\u1EA7n; trong c\u00F9ng ng\u00E0y, Score ph\u1EA3i t\u0103ng d\u1EA7n."
+    },
+    {
+      "name": "P4 C1: chronological day/month sort",
+      "passed": true,
+      "message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P4 C1: edited score cannot bypass sort",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: D\u1EEF li\u1EC7u trong b\u1EA3ng \u0111\u00E3 thay \u0111\u1ED5i; c\u1EA7n s\u1EAFp x\u1EBFp v\u00E0 gi\u1EEF nguy\u00EAn \u0111\u1EE7 c\u00E1c h\u00E0ng g\u1ED1c."
+    },
+    {
+      "name": "P4 C4: original certificate has no Pencil Sketch",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Artistic Effect c\u1EE7a \u1EA3nh ch\u01B0a \u0111\u00FAng y\u00EAu c\u1EA7u."
+    },
+    {
+      "name": "P4 C4: Pencil Sketch on other picture",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Artistic Effect c\u1EE7a \u1EA3nh ch\u01B0a \u0111\u00FAng y\u00EAu c\u1EA7u."
+    },
+    {
+      "name": "P4 C4: Pencil Grayscale is not Pencil Sketch",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Artistic Effect c\u1EE7a \u1EA3nh ch\u01B0a \u0111\u00FAng y\u00EAu c\u1EA7u."
+    },
+    {
+      "name": "P4 C4: Pencil Sketch on certificate",
+      "passed": true,
+      "message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P4 C3: picture is not a 3D model",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Ch\u01B0a c\u00F3 \u0111\u00FAng m\u00F4 h\u00ECnh 3D Glasses t\u1EEB b\u1ED9 d\u1EEF li\u1EC7u c\u1EE7a project."
+    },
+    {
+      "name": "P4 C3: correct Glasses but floating",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: \u0110\u00E3 c\u00F3 \u0111\u00FAng m\u00F4 h\u00ECnh Glasses; Wrap Text ch\u01B0a l\u00E0 In Line with Text."
+    },
+    {
+      "name": "P4 C3: actual Glasses in line with text",
+      "passed": true,
+      "message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P4 C3: resizing Glasses preserves identity",
+      "passed": true,
+      "message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P4 C4: certificate effect after adding 3D model",
+      "passed": true,
+      "message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P4 C1: saved, read-only submission",
+      "passed": true,
+      "message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P4 C3: saved, read-only submission",
+      "passed": true,
+      "message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P4 C4: saved, read-only submission",
+      "passed": true,
+      "message": "\u2714 C\u00E2u n\u00E0y \u0111\u00E3 l\u00E0m \u0111\u00FAng."
+    },
+    {
+      "name": "P4 C3: different model renamed Glasses.obj",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: Ch\u01B0a c\u00F3 \u0111\u00FAng m\u00F4 h\u00ECnh 3D Glasses t\u1EEB b\u1ED9 d\u1EEF li\u1EC7u c\u1EE7a project."
+    },
+    {
+      "name": "P4 C1: deleting a source row",
+      "passed": true,
+      "message": "\u2718 Ch\u01B0a \u0111\u00FAng: B\u1EA3ng b\u1ECB thi\u1EBFu h\u00E0ng d\u1EEF li\u1EC7u g\u1ED1c."
+    }
+  ]
+}

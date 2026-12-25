@@ -1,0 +1,13 @@
+{
+  "report": "D:\\UNITY\\MOS\\Bao_cao_loi_Office_2019.html",
+  "questions": 402,
+  "native": 176,
+  "missing_starters": 44,
+  "missing_source_questions": 226,
+  "confirmed_grading_questions": 6,
+  "already_completed_starter_questions": 3,
+  "ui_failures": 0,
+  "suite_checks": 217,
+  "read_only_changes_after_repagination": 2,
+  "sha256": "bca8d0d5a000c05ab61e4a825b65996d8654e694a6e6af91ab7aeea0405d2477"
+}

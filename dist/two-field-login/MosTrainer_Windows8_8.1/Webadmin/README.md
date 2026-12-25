@@ -1,0 +1,22 @@
+# Webadmin · Tin Học Cần Thơ
+
+Web PHP quản lý tài khoản học viên cho MOS Trainer. Một tài khoản có thể được cấp bất kỳ tổ hợp nào trong năm quyền CNTT cơ bản, CNTT nâng cao, MOS Word, MOS Excel và MOS PowerPoint. Mỗi quyền áp dụng cho các bài ôn và bài thi thử của phần tương ứng. Số lần làm bài không giới hạn.
+
+## Chạy trên máy này
+
+1. Mở `Start-Webadmin.cmd`. Script dùng PHP có sẵn trong PATH hoặc PHP của XAMPP ở ổ C/D. Giữ cửa sổ mở trong lúc sử dụng.
+2. Mở [Webadmin](http://127.0.0.1:8765/). Lần đầu, nhập mã thiết lập in trong cửa sổ rồi đặt tên và mật khẩu quản trị. Mã có hiệu lực 30 phút và chỉ dùng một lần.
+3. Chọn **Tạo tài khoản**, nhập tên, mật khẩu và đánh dấu các quyền muốn cấp. Dùng **Chỉnh sửa** để đổi quyền, đặt lại mật khẩu hoặc khóa tài khoản.
+4. Mở MOS Trainer trên cùng máy và đăng nhập bằng tên tài khoản, mật khẩu học viên. Ứng dụng tự kết nối dịch vụ tài khoản.
+
+Chạy thủ công trong thư mục này bằng `php setup.php` rồi `php -S 127.0.0.1:8765 -t public`. Có thể bỏ lệnh thiết lập khi đã có quản trị viên. PHP cần có `pdo_sqlite` và `mbstring`.
+
+## Máy học viên khác
+
+Dùng hai địa chỉ cho máy chủ PHP. Địa chỉ quản trị trỏ vào `Webadmin/public` và dành cho quản trị viên. Địa chỉ dịch vụ học viên dùng HTTPS và trỏ vào `Webadmin/student-api`, thư mục chỉ chứa điểm kết nối `api.php`. Cả hai cần cùng trỏ `MOS_DATA_DIR` về một thư mục dữ liệu có quyền ghi. Nếu dùng FastCGI, chuyển header `Authorization` cho PHP.
+
+Trước khi phát bản học viên, quản trị viên tạo tệp `account-api.txt` cạnh `MosTrainer.exe`. Tệp chứa một dòng là URL đầy đủ của **dịch vụ đăng nhập học viên**, ví dụ `https://dangnhap.example.edu/api.php`. Có thể đóng gói bản học viên kèm cấu hình bằng `python tools/package_legacy.py --student-only --account-api https://dangnhap.example.edu/api.php` từ thư mục mã nguồn. Địa chỉ trong ví dụ cần được thay bằng địa chỉ dịch vụ đang vận hành. Phát thư mục hoặc ZIP `MosTrainer_HocVien` đã cấu hình cho lớp.
+
+Trên cùng máy, ứng dụng mặc định dùng dịch vụ do `Start-Webadmin.cmd` mở. Bản nâng cấp cũng nhận cấu hình kết nối đã lưu từ phiên bản cũ khi chưa có `account-api.txt`. Học viên chỉ nhìn thấy tên đăng nhập và mật khẩu.
+
+MOS Trainer kiểm tra quyền trước khi xem đề, bắt đầu hoặc mở lại bài. Quyền vừa thay đổi được áp dụng ở lần kiểm tra tiếp theo. Khóa tài khoản và đặt lại mật khẩu sẽ thu hồi phiên đăng nhập. Mỗi phiên học viên có thời hạn 12 giờ. Bài lưu và bảng điểm trên máy Windows nằm theo từng tài khoản trong `%LOCALAPPDATA%\MosTrainer\Accounts`. Quyền quản lý việc mở phần thi trong MOS Trainer. Tệp Office đã được lưu riêng trên máy có thể được mở trực tiếp theo quyền của Windows.

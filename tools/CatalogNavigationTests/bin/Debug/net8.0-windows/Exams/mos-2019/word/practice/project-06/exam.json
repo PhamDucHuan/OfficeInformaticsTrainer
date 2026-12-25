@@ -1,0 +1,176 @@
+{
+  "id": "mos-2019-word-practice-06",
+  "program": "mos",
+  "officeVersion": "2019",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 6,
+  "studyOnly": true,
+  "title": "Project 6 – Certificate",
+  "description": "Word 2019. Ôn luyện. 8 câu theo Giao_trinh_MOS_2019.docx, mục W7. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "sourceReference": "W7, Ôn luyện, Project 6",
+  "template": "Resources/Word - Project 06.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Áp dụng Pencil Sketch cho logo ở góc trên bên phải.",
+      "text": "Áp dụng Pencil Sketch cho logo ở góc trên bên phải.",
+      "hint": "Chọn logo góc trên phải → Picture Format → Artistic Effects → Pencil Sketch. Khi logo đặt trong header, cần mở header trước mới chọn được ảnh. Không áp dụng hiệu ứng cho phần chữ gần logo.",
+      "sourceReference": "W7, Ôn luyện, Project 6, Câu 1",
+      "checks": [
+        {
+          "type": "word.artistic_rule",
+          "mosRequirement": true,
+          "effect": "artisticPencilSketch",
+          "target": {
+            "kind": "word.shape",
+            "shape": "picture",
+            "name": "Picture 1"
+          }
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Thêm Page Border 3 pt Red, Accent 1 Box cho toàn bộ tài liệu.",
+      "text": "Thêm Page Border 3 pt Red, Accent 1 Box cho toàn bộ tài liệu.",
+      "hint": "Design → Page Borders → Page Border → Box, đường nét theo mặc định nếu không nêu khác, Width: 3 pt, Color: Red, Accent 1, Apply to: Whole document. Kiểm tra tên màu bằng tooltip của chủ đề đang dùng.",
+      "sourceReference": "W7, Ôn luyện, Project 6, Câu 2",
+      "checks": [
+        {
+          "type": "word.border_rule",
+          "mosRequirement": true,
+          "width": 24,
+          "theme_color": 5,
+          "color_name": "Red, Accent 1"
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Chỉnh Bullets bằng font Segoe UI Emoji, mã ký tự 25B8 – RIGHT-POINTING BLAC…",
+      "text": "Chỉnh Bullets bằng font Segoe UI Emoji, mã ký tự 25B8 – RIGHT-POINTING BLACK TRIANGLE.",
+      "hint": "Chọn danh sách → Home → Bullets → Define New Bullet → Symbol → Font: Segoe UI Emoji → From: Unicode (hex) → Character code: 25B8 → OK. U+25B8 là BLACK RIGHT POINTING SMALL TRIANGLE; tên “RIGHT POINTING BLACK TRIANGLE” trong nguồn thiếu độ chính xác. U+25B6 là tam giác đen phải kích thước khác. Khi đề nêu mã, lấy mã 25B8 làm giá trị kiểm chứng, không đổi sang 25B6 chỉ theo tên gọi.",
+      "sourceReference": "W7, Ôn luyện, Project 6, Câu 3",
+      "checks": [
+        {
+          "type": "word.list_rule",
+          "mosRequirement": true,
+          "text": "Update knowledge for free",
+          "count": 3,
+          "list": "bullet",
+          "character": 9656,
+          "bullet_font": "Segoe UI Emoji"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Thêm bikes vào Category trong File Properties.",
+      "text": "Thêm bikes vào Category trong File Properties.",
+      "hint": "File → Info → Show All Properties → Categories → thêm bikes. Giữ đúng chữ thường và không nhập vào Tags hoặc Subject. Lưu rồi mở lại trường để kiểm tra.",
+      "sourceReference": "W7, Ôn luyện, Project 6, Câu 4",
+      "checks": [
+        {
+          "type": "word.doc_property",
+          "mosRequirement": true,
+          "name": "Category",
+          "value": "bikes"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Thay thế toàn bộ community bằng connectivity.",
+      "text": "Thay thế toàn bộ community bằng connectivity.",
+      "hint": "Ctrl+H → community → connectivity → Replace All. Nếu yêu cầu từ độc lập, bật Find whole words only; không bật Match case trừ khi cần phân biệt hoa thường. Xem lại số kết quả và kiểm tra câu vẫn còn dấu câu hợp lý.",
+      "sourceReference": "W7, Ôn luyện, Project 6, Câu 5",
+      "checks": [
+        {
+          "type": "word.text_not_exists",
+          "mosRequirement": true,
+          "text": "community"
+        },
+        {
+          "type": "word.text_exists",
+          "mosRequirement": true,
+          "text": "connectivity"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Thêm Hyperlink vào logo, liên kết đến trang Facebook được yêu cầu trong tài…",
+      "text": "Thêm Hyperlink vào logo, liên kết đến trang Facebook được yêu cầu trong tài liệu.",
+      "hint": "Chọn logo → Ctrl+K → Existing File or Web Page → Address là URL Facebook của đề. Câu hỏi này chưa nêu URL đầy đủ. Nếu chưa có địa chỉ đích, chỉ có thể luyện cách mở hộp thoại; chưa thể xác định một liên kết đúng để chấm.",
+      "sourceReference": "W7, Ôn luyện, Project 6, Câu 6",
+      "checks": [
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đề chưa cung cấp URL Facebook đích của logo. Cần URL chính xác để kiểm tra cả địa chỉ và đúng logo."
+        }
+      ],
+      "gradingStatus": "review",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Xóa toàn bộ Formatting khỏi cụm từ awarded to.",
+      "text": "Xóa toàn bộ Formatting khỏi cụm từ awarded to.",
+      "hint": "Chọn chính cụm awarded to → Home → Clear All Formatting. Không chọn cả đoạn hoặc logo. Kiểm tra chữ không bị xóa và các phần xung quanh giữ định dạng cũ.",
+      "sourceReference": "W7, Ôn luyện, Project 6, Câu 7",
+      "checks": [
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "awarded to"
+          },
+          "assert": [
+            {
+              "path": "Font.Bold",
+              "equals": false
+            },
+            {
+              "path": "Font.Italic",
+              "equals": false
+            },
+            {
+              "path": "Font.Underline",
+              "equals": 0
+            }
+          ]
+        },
+        {
+          "type": "manual.review",
+          "mosRequirement": true,
+          "reason": "Đối chiếu Clear All Formatting với định dạng mặc định; không chỉ bỏ đậm/nghiêng/gạch chân."
+        }
+      ],
+      "gradingStatus": "partial",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    },
+    {
+      "title": "Lưu một bản sao thành Word 2019 Template tên Cert, không hỗ trợ Macro.",
+      "text": "Lưu một bản sao thành Word 2019 Template tên Cert, không hỗ trợ Macro.",
+      "hint": "F12 → tên Cert → Save as type: Word Template (*.dotx) → thư mục theo đề, mặc định nếu không được yêu cầu nơi khác → Save. Kiểm tra phần mở rộng là .dotx, không phải .docx hay .dotm. Đây là bản sao, giữ tệp luyện nguồn để có thể làm lại.",
+      "sourceReference": "W7, Ôn luyện, Project 6, Câu 8",
+      "checks": [
+        {
+          "type": "office.export",
+          "mosRequirement": true,
+          "filename": "Cert.dotx"
+        }
+      ],
+      "gradingStatus": "automatic",
+      "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
+    }
+  ]
+}

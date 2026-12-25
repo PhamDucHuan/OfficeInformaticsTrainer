@@ -1,0 +1,90 @@
+{
+  "checks": 21,
+  "failures": 0,
+  "results": [
+    {
+      "name": "wordFalse: Complete saves and closes the owned documents",
+      "pass": true
+    },
+    {
+      "name": "wordFalse: saved answers are graded correctly after Office closes",
+      "pass": true
+    },
+    {
+      "name": "wordFalse: grading does not save changes to submitted files",
+      "pass": true
+    },
+    {
+      "name": "wordTrue: Complete saves and closes the owned documents",
+      "pass": true
+    },
+    {
+      "name": "wordTrue: saved answers are graded correctly after Office closes",
+      "pass": true
+    },
+    {
+      "name": "wordTrue: grading does not save changes to submitted files",
+      "pass": true
+    },
+    {
+      "name": "word: original starter remains unchanged",
+      "pass": true
+    },
+    {
+      "name": "excelFalse: Complete saves and closes the owned documents",
+      "pass": true
+    },
+    {
+      "name": "excelFalse: saved answers are graded correctly after Office closes",
+      "pass": true
+    },
+    {
+      "name": "excelFalse: grading does not save changes to submitted files",
+      "pass": true
+    },
+    {
+      "name": "excelTrue: Complete saves and closes the owned documents",
+      "pass": true
+    },
+    {
+      "name": "excelTrue: saved answers are graded correctly after Office closes",
+      "pass": true
+    },
+    {
+      "name": "excelTrue: grading does not save changes to submitted files",
+      "pass": true
+    },
+    {
+      "name": "excel: original starter remains unchanged",
+      "pass": true
+    },
+    {
+      "name": "powerpointFalse: Complete saves and closes the owned documents",
+      "pass": true
+    },
+    {
+      "name": "powerpointFalse: saved answers are graded correctly after Office closes",
+      "pass": true
+    },
+    {
+      "name": "powerpointFalse: grading does not save changes to submitted files",
+      "pass": true
+    },
+    {
+      "name": "powerpointTrue: Complete saves and closes the owned documents",
+      "pass": true
+    },
+    {
+      "name": "powerpointTrue: saved answers are graded correctly after Office closes",
+      "pass": true
+    },
+    {
+      "name": "powerpointTrue: grading does not save changes to submitted files",
+      "pass": true
+    },
+    {
+      "name": "powerpoint: original starter remains unchanged",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "failures": 0,
+  "observations": 6,
+  "results": [
+    {
+      "name": "Current live Word answer produces a grading response",
+      "passed": true,
+      "actual": false,
+      "Message": "\u2718 Ch\u01B0a \u0111\u00FAng: Artistic Effect c\u1EE7a \u1EA3nh ch\u01B0a \u0111\u00FAng y\u00EAu c\u1EA7u."
+    },
+    {
+      "name": "Read-only grading preserves user\u0027s unsaved document",
+      "passed": true
+    },
+    {
+      "name": "Reattaches to exact existing unsaved document",
+      "passed": true
+    },
+    {
+      "name": "Resumed project retains existing workspace",
+      "passed": true
+    },
+    {
+      "name": "Question bar matches grading of the exact current Word document",
+      "passed": true,
+      "feedback": "\u2718 Ch\u01B0a \u0111\u00FAng: Artistic Effect c\u1EE7a \u1EA3nh ch\u01B0a \u0111\u00FAng y\u00EAu c\u1EA7u."
+    },
+    {
+      "name": "Existing Word practice document was found",
+      "passed": true
+    }
+  ]
+}

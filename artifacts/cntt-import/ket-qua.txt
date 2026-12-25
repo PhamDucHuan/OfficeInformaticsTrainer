@@ -1,0 +1,48 @@
+ĐỀ CNTT KẾT HỢP
+
+Cấu trúc theo yêu cầu và đính chính của người dùng:
+- CNTT cơ bản: Windows, Word, Excel, PowerPoint.
+- CNTT nâng cao: Word, Excel, PowerPoint; không thi Windows.
+
+Đã nhập 5 bộ cơ bản từ Giao bài hệ thống\Luyện đề và 24 bộ thực hành nâng cao
+từ BO DE THI UNG DUNG CNTT NANG CAO. Mỗi thẻ là cả bộ đề, không phải bài Office
+riêng lẻ. Trong cửa sổ làm bài, các nút phần thi chuyển nội dung của cùng bộ đề
+và giữ dấu đã làm. Ẩn bộ lọc từng ứng dụng/phiên bản Office tại hai mục CNTT.
+69 project MOS hiện có được giữ lại.
+
+PDF gốc và các file đi kèm được sao chép nguyên nội dung vào Resources.
+Tab Mẫu đề gốc giữ hình mẫu, sơ đồ, bảng biểu và số liệu theo đúng phần nguồn;
+có chọn hình/trang và phóng to 125–200%. Hai PDF cơ bản dạng ảnh không được
+coi những chú thích chấm điểm trích ra được là toàn bộ câu hỏi.
+Các yêu cầu trong mỗi phần giữ chung thành một mục đầy đủ. Không báo số mục
+này là số câu hỏi gốc; không tạo câu hỏi hay hướng dẫn mới không có trong nguồn.
+
+Đề cơ bản số 5 (nguồn DE_THI.pdf) chỉ có ba phần Office. Khung Windows vẫn có
+và ghi rõ chưa có nội dung nguồn. Không tự ghép câu Windows từ đề khác.
+Tám PDF trắc nghiệm nâng cao dạng quét giữ riêng tại
+MosTrainer\Exams\cntt-advanced\tai-lieu-trac-nghiem, không nhập thành bộ thực hành.
+
+Các bộ CNTT mới hiện TỰ LUYỆN, CHƯA CHẤM ĐIỂM TỰ ĐỘNG.
+Không tạo điểm hoặc ghi lịch sử điểm giả. File thực hành mở từ bản sao trong
+Documents\MOS Trainer\Bai-luyen-CNTT-co-ban hoặc Bai-luyen-CNTT-nang-cao.
+Chọn thẻ đề chỉ cập nhật thông tin và hai nút phía dưới, không tự mở bài.
+Mở bài mẫu xem đề và hình mẫu trong app. Chỉ sau khi bấm Làm bài mới vào làm;
+khi vào làm và chuyển phần, tự mở Microsoft Word/Excel/PowerPoint tương ứng;
+phần Windows mở thư mục bài làm. Có file mẫu thì dùng bản sao; không có thì
+tự tạo file trắng. Các phần dùng chung thư mục của bộ đề; chuyển lại dùng đúng
+tệp đang làm, giữ thay đổi chưa lưu. Đóng cửa sổ đề vẫn giữ Office đang mở.
+Kiểm thử tự mở ứng dụng: artifacts/study-launch-tests/ket-qua.txt.
+
+Kiểm thử cuối:
+- Bộ đề CNTT, PDF khớp nguồn, chuyển phần, ảnh, tiến độ và tương thích đề cũ: 113/113 đạt.
+- Giao diện cũ và màn hình kết quả/lịch sử: 59/59 đạt.
+- Phân nhóm và phiên bản Office: 83/83 đạt.
+- Giáo trình MOS 2019 và 402 câu: 86/86 đạt.
+- Bộ lọc và kết quả trong cùng cửa sổ: 99/99 đạt.
+Tổng: 440/440 đạt. Build cuối: 0 cảnh báo, 0 lỗi.
+Không sửa tài liệu nguồn và không ghi điểm thử vào lịch sử học viên.
+
+Chi tiết: import-manifest.json, test-results.json; ảnh catalog-* và suite-*.
+Công cụ nhập: tools/CnttImport/inspect_sources.py và import_cntt.py.
+Thư viện PDF dùng cho công cụ nhập nằm trong artifacts/cntt-import/python-deps;
+ứng dụng chạy không cần Python hoặc thư viện này.

@@ -1,0 +1,101 @@
+=== TRANG 1 ===
+ TRUNG TÂM TIN HỌC ĐẠI HỌC KHOA HỌC TỰ NHIÊN TP. HỒ CHÍ MINH
+
+
+Đề thi:
+
+   ỨNG DỤNG CÔNG NGHỆ THÔNG TIN NÂNG CAO
+
+                                           Thời gian: 120 phút
+
+                               Ngày thi: 16/04/2017
+
+                    *** Các kết quả lưu vào đĩa làm việc để chấm điểm ***
+
+                  ** Lưu ý: Bài thi gồm: PowerPoint, WinWord và Excel
+
+
+
+A. PowerPoint (2 điểm)
+
+    Thiết kế bài trình chiếu lưu với tên BaiThiPPT.PPTX theo yêu cầu sau:
+
+
+
+
+
+         a.  Khi click vào “câu hỏi” thì sẽ xuất hiện các câu hỏi
+        b.  Click vào “các đáp án” thì sẽ xuất hiện dãy đáp án a – b – c – d
+        c.  Khi click “Đáp án đúng” thì thực thi hiệu ứng tô nền màu xanh (emphasis) cho đáp án đúng như hình
+          bên phải
+
+B. Word (4 điểm)
+
+   Từ dữ liệu cho sẵn (XuLyVanBan.Docx) thực hiện các yêu cầu sau:
+
+    a.  Tạo style và định dạng văn bản như mẫu sau
+
+
+
+
+
+    b.  Tìm và thay thế từ mặt trăng bằng từ moon với định dạng như sau: Font=Tahoma, Size=12, màu đỏ,
+        giãn khoảng cách ký tự là 4 pt.
+
+     c.  Chia phân chương theo cấp đề mục lớn nhất, sau đó in khổ giấy ngang và đóng khung trang giấy cho
+       cấp đề mục từ mục Các đặc điểm vật lý trở về sau.
+
+
+
+SC_UDNC_0830_0066_201509_185.docx                                          Trang 1/2
+
+=== TRANG 2 ===
+ TRUNG TÂM TIN HỌC ĐẠI HỌC KHOA HỌC TỰ NHIÊN TP. HỒ CHÍ MINH
+
+
+    d.  Tạo tiêu đề đầu trang là tên cấp đề mục. Tạo tiêu đề cuối trang có nội dung là: Trang hiện hành trên
+       tổng số trang. (Ví dụ: Trang 3/5, Trang 5/5).
+
+    e.  Tạo WaterMark là dòng chữ “MẶT TRĂNG”
+
+      f.  Tạo mục lục cho văn bản tại cuối tài liệu.
+
+C. Excel (4 điểm)
+
+   Từ tập tin DLThiExcel.xlsx trình bày bảng tính, lập công thức theo yêu cầu và lưu bảng tính với tên
+
+    BaiThiExcel.xlsx vào thư mục đang làm việc.
+
+
+
+
+
+     -   Sheet LoaiHang: Chứa danh sách các loại hàng.
+
+     -   Sheet DanhMucHang: Chứa danh sách các mặt hàng phân theo từng loại.
+
+     -   Sheet BaiThi: Thực hiện công thức tính toán và nhập dữ liệu theo yêu cầu.
+
+Yêu cầu: (thực hiện trên sheet BaiThi)
+
+      Khống chế dữ liệu nhập:
+      o   Loại hàng: danh sách chọn từ các loại hàng trong sheet LoaiHang;
+      o  Tên hàng: danh sách chọn từ sheet DanhMucHang dựa theo từng loại hàng tương ứng;
+      o  Ngày bán: trong tháng 11/2011, ngày nhập sau phải lớn hơn hoặc bằng ngày nhập trước.
+      o  Số lượng bán: được phép nhập sao cho tổng số lượng từng mặt hàng phải nhỏ hơn số lượng của mặt
+
+          hàng đó trong danh mục hàng.
+
+       Định dạng theo điều kiện: Tô màu nền xanh chữ đỏ cho những dòng không nhập ngày bán;     -   Thiết lập công thức:
+      o  Đơn vị tính, Xuất xứ: dựa vào tên hàng dò tìm trong Sheet DanhMucHang;
+      o  Đơn giá: dựa vào tên hàng dò tìm trong Sheet DanhMucHang. Tuy nhiên, nếu hàng xuất xứ từ Việt
+
+        Nam thì không tính thuế VAT. Định dạng 1,000 đồng;
+      o  Thành tiền = SoLuongBan * DonGia. Nếu số lượng bán lớn hơn 10 hoặc ngày bán trong vòng 15
+
+          ngày đầu tháng thì giảm 10% thành tiền (dùng công thức mảng).     -   Thống kê:
+      o   Tính tổng số lượng bán theo Loại hàng và Xuất xứ. Lưu ý: Loại hàng là danh sách chọn từ Sheet     -
+           LoaiHang và Xuất xứ là danh sách tất cả các nước trong DanhMucHang (dùng công thức mảng).
+      o  Dùng DataTable thống kê Tổng Số lượng, Tổng Thành tiền theo Xuất xứ.
+     -
+SC_UDNC_0830_0066_201509_185.docx                                          Trang 2/2

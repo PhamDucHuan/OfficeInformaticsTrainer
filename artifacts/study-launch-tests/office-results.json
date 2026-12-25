@@ -1,0 +1,78 @@
+{
+  "Total": 18,
+  "Failures": 0,
+  "Results": [
+    {
+      "name": "Real word: blank document is created and has a visible window",
+      "pass": true
+    },
+    {
+      "name": "Real word: saved Office package is valid",
+      "pass": true
+    },
+    {
+      "name": "Real word: returning activates the same document",
+      "pass": true
+    },
+    {
+      "name": "Real word: unsaved changes are retained",
+      "pass": true
+    },
+    {
+      "name": "Real excel: blank document is created and has a visible window",
+      "pass": true
+    },
+    {
+      "name": "Real excel: saved Office package is valid",
+      "pass": true
+    },
+    {
+      "name": "Real excel: returning activates the same document",
+      "pass": true
+    },
+    {
+      "name": "Real excel: unsaved changes are retained",
+      "pass": true
+    },
+    {
+      "name": "Real powerpoint: blank document is created and has a visible window",
+      "pass": true
+    },
+    {
+      "name": "Real powerpoint: saved Office package is valid",
+      "pass": true
+    },
+    {
+      "name": "Real powerpoint: returning activates the same document",
+      "pass": true
+    },
+    {
+      "name": "Real powerpoint: unsaved changes are retained",
+      "pass": true
+    },
+    {
+      "name": "Real word: input copy opens in its matching application",
+      "pass": true
+    },
+    {
+      "name": "Real word: source file is preserved",
+      "pass": true
+    },
+    {
+      "name": "Real excel: input copy opens in its matching application",
+      "pass": true
+    },
+    {
+      "name": "Real excel: source file is preserved",
+      "pass": true
+    },
+    {
+      "name": "Real powerpoint: input copy opens in its matching application",
+      "pass": true
+    },
+    {
+      "name": "Real powerpoint: source file is preserved",
+      "pass": true
+    }
+  ]
+}

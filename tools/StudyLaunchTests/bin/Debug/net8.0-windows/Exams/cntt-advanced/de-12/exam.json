@@ -1,0 +1,72 @@
+{
+  "id": "cntt-advanced-de-12",
+  "program": "cntt-advanced",
+  "app": "combined",
+  "title": "Đề 12 – 06.12.2018 (De 5)",
+  "description": "Bộ đề CNTT nâng cao kết hợp Word, Excel, PowerPoint. Nội dung và hình mẫu giữ theo PDF nguồn; tự luyện, chưa chấm tự động.",
+  "studyOnly": true,
+  "timeMinutes": 120,
+  "sourceReference": "06.12.2018 (De 5) De thi UD CNTT nang cao.pdf",
+  "resourcesFolder": "Resources",
+  "sections": [
+    {
+      "app": "word",
+      "description": "Phần Word theo đề gốc.",
+      "resourcesFolder": "Resources",
+      "sourceReference": "06.12.2018 (De 5) De thi UD CNTT nang cao.pdf",
+      "template": "",
+      "tasks": [
+        {
+          "title": "Nội dung và yêu cầu phần Word",
+          "text": "B. Word (4 điểm)\n\n   Dựa vào sheet BANG4 của tập tin Danhsach.xlsx cho sẵn, tạo ra thư mời theo mẫu. Lưu kết quả\n   vào thư mục làm việc với tên PhieuDiem.docx\n         -   Chỉ trộn những người có NoiSinh tại Tp.HCM và không có Mobile\n\n         -   Hoặc những người có NoiSinh tại Tiền Giang và không có địa chỉ Mail\n\n\n\n\n\nSC_UDNC_0387_0066_201509_394                                               Trang 1/3\n\nTRUNG TÂM TIN HỌC ĐẠI HỌC KHOA HỌC TỰ NHIÊN TP. HỒ CHÍ MINH",
+          "hint": "",
+          "checks": [],
+          "images": [
+            "Images/word-01.png",
+            "Images/word-02.png"
+          ],
+          "sourceReference": "06.12.2018 (De 5) De thi UD CNTT nang cao.pdf, trang 1, 2"
+        }
+      ]
+    },
+    {
+      "app": "excel",
+      "description": "Phần Excel theo đề gốc.",
+      "resourcesFolder": "Resources",
+      "sourceReference": "06.12.2018 (De 5) De thi UD CNTT nang cao.pdf",
+      "template": "Resources/06.12.2018 (De 5) Dulieu_Excel.xlsx",
+      "tasks": [
+        {
+          "title": "Nội dung và yêu cầu phần Excel",
+          "text": "C. Excel (4 điểm)\n\n   Từ dữ liệu cho sẵn (Du_lieu_excel.xlsx) Trình bày bảng tính, lập công thức tính theo yêu cầu và lưu\n   bảng tính vào thư mục làm bài.\n\nSheet Chtiet:\n\n    1. Khống chế dữ liệu  tại cột Nhóm thuốc: Gồm 3 nhóm  tại sheet DanhMuc (BietDuoc, Generic,\n\n        DichTruyen).\n\n    2. Khống chế dữ liệu tại cột Tên thuốc: ứng với Nhóm thuốc sẽ liệt kê các Tên thuốc tương ứng.\n    3. Khống chế dữ liệu nhập tại cột Số lượng: Chỉ cho nhập từ 0 đến 200.\n\n    4. Nước sx, Đơn giá: Dựa vào Tên Thuốc tra trong sheet DanhMuc để lấy Nước sx và Đơn giá tương\n\n       ứng.\n\n    5.  Thành tiền =Số lượng * Đơn giá, tuy nhiên giảm 1% cho sản phẩm của Nhóm Generic, có số lượng\n\n      >=100. Yêu cầu dùng công thức mảng. Định dạng cột Đơn giá và Thành tiền có dạng: 1,000 vnđ.\n\n    6.  Tô màu cho 2 mẫu tin có Số lượng lớn nhất.\n\n    7.  Tìm kiếm theo Nhóm thuốc và Tên thuốc (A30 nhập Nhóm thuốc và B30 nhập Tên thuốc ) nếu tìm thấy\n\n          thì xuất hiện chữ Có ngược lại thì Không có ô B30\n    8. Dùng Pivot Table: Thống kê tổng số lượng thuốc theo từng Nhóm thuốc và Tên thuốc\n\n\n\n\n\nSC_UDNC_0387_0066_201509_394                                               Trang 2/3\n\nTRUNG TÂM TIN HỌC ĐẠI HỌC KHOA HỌC TỰ NHIÊN TP. HỒ CHÍ MINH\n\n\nSheet Thongke:\n\n    9.  Thực hiện việc thống kê sau:\n\n         -   Khi Chọn Nhóm thuốc (BietDuoc, Generic, DichTruyen) thì Chọn Tên thuốc sẽ liệt kê sanh sách\n           thuốc tương ứng với Nhóm thuốc, cho phép chọn.\n\n         -   Tính tổng Thành tiền theo Tên thuốc (dùng công thức mảng)\n\n         -   Viết bằng chữ: tự động qui đổi Tổng thành Tiền thành chữ (sử dụng hàm VND trong file Doiso.xla\n           đính kèm).\n\n\n\n\n\n  Kết quả thi sẽ được công bố vào ngày 21/12/2018. Thời hạn nhận đơn phúc khảo từ ngày 21/12/2018 đến hết\n ngày 23/12/2018. Ngày công bố kết quả phúc khảo 26/12/2018. Xem điểm thi tại địa chỉ: http://www.csc.edu.vn\n\n\nSC_UDNC_0387_0066_201509_394                                               Trang 3/3",
+          "hint": "",
+          "checks": [],
+          "images": [
+            "Images/excel-01.png",
+            "Images/excel-02.png"
+          ],
+          "sourceReference": "06.12.2018 (De 5) De thi UD CNTT nang cao.pdf, trang 2, 3"
+        }
+      ]
+    },
+    {
+      "app": "powerpoint",
+      "description": "Phần PowerPoint theo đề gốc.",
+      "resourcesFolder": "Resources",
+      "sourceReference": "06.12.2018 (De 5) De thi UD CNTT nang cao.pdf",
+      "template": "",
+      "tasks": [
+        {
+          "title": "Nội dung và yêu cầu phần PowerPoint",
+          "text": "A. PowerPoint (2 điểm)\n\n   Tạo trang trình chiếu lưu với tên BAITHIPP.PPTX có nội dung như mẫu với các yêu cầu sau: Tạo các slide có\n    nội dung như mẫu. Tạo 2 custom show Phan_1, Phan_2: chứa các slide tương ứng của từng phần. Tạo liên\n    kết trên slide nội dung (slide 1): sao cho khi click vào phần nào sẽ trình chiếu các slide của phần đó. Lưu ý:\n    Khi trình chiếu xong mỗi phần sẽ tự động quay về slide nội dung (slide 1)",
+          "hint": "",
+          "checks": [],
+          "images": [
+            "Images/powerpoint-01.png"
+          ],
+          "sourceReference": "06.12.2018 (De 5) De thi UD CNTT nang cao.pdf, trang 1"
+        }
+      ]
+    }
+  ]
+}
