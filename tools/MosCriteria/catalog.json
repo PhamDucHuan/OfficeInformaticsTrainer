@@ -1460,7 +1460,8 @@
             "kind": "excel.chart",
             "chart_sheet": "Fee Chart"
           },
-          "chart_sheet": "Fee Chart"
+          "chart_sheet": "Fee Chart",
+          "source_sheet": "Exam Bookings"
         }
       ],
       "gradingStatus": "automatic"
@@ -1633,7 +1634,7 @@
           },
           "assert": [
             {
-              "path": "TableStyle",
+              "path": "TableStyle.Name",
               "equals": "TableStyleMedium1"
             }
           ],
@@ -1660,7 +1661,11 @@
           "areas": [
             "A18:J19"
           ],
-          "empty": true
+          "empty": true,
+          "allowed_fill": {
+            "I18": "=G18*H18",
+            "I19": "=G19*H19"
+          }
         }
       ],
       "gradingStatus": "automatic"
@@ -1764,6 +1769,7 @@
           },
           "seed": "I6",
           "baseline": true,
+          "cleared_range": "A18:J19",
           "seed_formula": "=G6*H6"
         }
       ],
@@ -1807,13 +1813,8 @@
             "sheet": "Demographics",
             "title": "Toys Category"
           },
-          "series": [
-            "Mat",
-            "Play Houses",
-            "Playsets",
-            "Trains",
-            "Vehicles"
-          ]
+          "plot_by": 1,
+          "series_count": 5
         },
         {
           "type": "manual.review",
@@ -2007,8 +2008,13 @@
           "mosRequirement": true,
           "target": {
             "kind": "excel.chart",
-            "title": "Revenue over the year"
+            "sheet": "Figure"
           },
+          "series": [
+            "2017",
+            "2018",
+            "2019"
+          ],
           "data_table": true,
           "legend_keys": false
         }
@@ -2115,7 +2121,7 @@
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "Heading 4"
             }
           ]
@@ -2130,7 +2136,7 @@
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "Heading 4"
             }
           ]
@@ -2145,7 +2151,7 @@
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "Heading 4"
             }
           ]
@@ -2156,11 +2162,11 @@
           "target": {
             "kind": "excel.range",
             "sheet": "Figure",
-            "range": "K4:L4"
+            "range": "K4"
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "Explanatory Text"
             }
           ]
@@ -2171,11 +2177,11 @@
           "target": {
             "kind": "excel.range",
             "sheet": "Figure",
-            "range": "K12:L12"
+            "range": "L4"
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "Explanatory Text"
             }
           ]
@@ -2186,11 +2192,56 @@
           "target": {
             "kind": "excel.range",
             "sheet": "Figure",
-            "range": "K20:L20"
+            "range": "K12"
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
+              "equals": "Explanatory Text"
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Figure",
+            "range": "L12"
+          },
+          "assert": [
+            {
+              "path": "Style.Name",
+              "equals": "Explanatory Text"
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Figure",
+            "range": "K20"
+          },
+          "assert": [
+            {
+              "path": "Style.Name",
+              "equals": "Explanatory Text"
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Figure",
+            "range": "L20"
+          },
+          "assert": [
+            {
+              "path": "Style.Name",
               "equals": "Explanatory Text"
             }
           ]
@@ -2232,6 +2283,7 @@
           "mosRequirement": true,
           "sheet": "Key Applications",
           "column": "PowerPoint",
+          "source_range": "F2:F30",
           "operation": "countblank",
           "function": "COUNTBLANK"
         },
@@ -2251,14 +2303,40 @@
           "mosRequirement": true,
           "source": {
             "kind": "excel.range",
-            "sheet": "Computing Fundamentals",
+            "sheet": "Key Applications",
             "range": "A32"
           },
           "destination": {
             "kind": "excel.range",
-            "sheet": "Computing Fundamentals",
+            "sheet": "Key Applications",
             "range": "A35:A37"
           }
+        },
+        {
+          "type": "excel.data_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Key Applications",
+            "range": "A35:A37"
+          },
+          "cells": [
+            {
+              "sheet": "Key Applications",
+              "cell": "A35",
+              "value": "Average"
+            },
+            {
+              "sheet": "Key Applications",
+              "cell": "A36",
+              "value": "Min"
+            },
+            {
+              "sheet": "Key Applications",
+              "cell": "A37",
+              "value": "Max"
+            }
+          ]
         },
         {
           "type": "manual.review",
@@ -2324,9 +2402,9 @@
           "type": "office.properties",
           "mosRequirement": true,
           "target": {
-            "kind": "excel.column",
+            "kind": "excel.range",
             "sheet": "Computing Fundamentals",
-            "column": "Backup and Restore"
+            "range": "E2:E30"
           },
           "assert": [
             {
@@ -2348,7 +2426,8 @@
             "kind": "excel.chart",
             "chart_sheet": "Living Online Chart"
           },
-          "chart_sheet": "Living Online Chart"
+          "chart_sheet": "Living Online Chart",
+          "source_sheet": "Living Online"
         }
       ],
       "gradingStatus": "automatic"
@@ -4255,6 +4334,7 @@
             "slide": 3,
             "shape": "picture"
           },
+          "min": 2,
           "equal": [
             "Top"
           ]
@@ -4318,6 +4398,7 @@
             "kind": "ppt.shape",
             "shape": "star"
           },
+          "min": 2,
           "equal": [
             "Width",
             "Height"
@@ -4477,8 +4558,12 @@
           },
           "assert": [
             {
-              "path": "Shadow.Type",
-              "equals": 36
+              "path": "Shadow.Visible",
+              "equals": true
+            },
+            {
+              "path": "Shadow.Style",
+              "equals": 1
             },
             {
               "path": "Shadow.OffsetX",
@@ -4856,9 +4941,9 @@
           "append": true,
           "expected_slides": [
             "Custom Brokerage\nPresenter name",
-            "Warehousing\nTopic one\nTopic two\nTopic three\nTopic four\n\nSample Footer Text\n2",
-            "Barge & Truck Transportation\nWith PowerPoint, you can create presentations and share your work with others, wherever they are. Type the text you want here to get started. You can also add images, art, and videos on this template. Save to OneDrive and access your presentations from your computer, tablet, or phone. \nSample Footer Text\n3",
-            "International Freight Forwaraing\nSample Footer Text\n4"
+            "Warehousing\nTopic one\nTopic two\nTopic three\nTopic four\n",
+            "Barge & Truck Transportation\nWith PowerPoint, you can create presentations and share your work with others, wherever they are. Type the text you want here to get started. You can also add images, art, and videos on this template. Save to OneDrive and access your presentations from your computer, tablet, or phone. ",
+            "International Freight Forwaraing"
           ]
         }
       ],
@@ -4872,7 +4957,7 @@
           "mosRequirement": true,
           "target": {
             "kind": "ppt.shape",
-            "slide": 3,
+            "slide_id": 258,
             "shape": "model3d"
           },
           "assert": [
@@ -4886,7 +4971,8 @@
               "equals": 201.6,
               "tolerance": 1
             }
-          ]
+          ],
+          "match": "any"
         }
       ],
       "gradingStatus": "automatic"
@@ -4935,8 +5021,12 @@
           },
           "assert": [
             {
-              "path": "Shadow.Type",
-              "equals": 30
+              "path": "Shadow.Visible",
+              "equals": true
+            },
+            {
+              "path": "Shadow.Style",
+              "equals": 1
             },
             {
               "path": "Shadow.OffsetX",
@@ -5359,20 +5449,15 @@
           "target": {
             "kind": "ppt.shape",
             "slide": 2,
-            "name": "Picture 9"
+            "name": "Picture 15"
           },
           "effect": 2,
           "direction": 12,
           "duration": 2,
           "entrance": true
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu Picture 9 là ảnh biểu tượng PowerPoint trong file gốc; cần xác nhận nhận diện ảnh trước khi chấm đạt toàn bộ."
         }
       ],
-      "gradingStatus": "partial"
+      "gradingStatus": "automatic"
     },
     {
       "questionSha256": "997e35ff915c698e7a675beaee7f71e4672a2e0d1ff25b01eabf2afb0cb677a3",
@@ -7041,7 +7126,10 @@
         {
           "type": "word.text_exists",
           "mosRequirement": true,
-          "text": "Basic Informatics"
+          "text": "Basic Informatics",
+          "contexts": [
+            "Responses {text} 17 129 92"
+          ]
         }
       ],
       "gradingStatus": "automatic"
@@ -7785,7 +7873,10 @@
         {
           "type": "word.text_exists",
           "mosRequirement": true,
-          "text": "connectivity"
+          "text": "connectivity",
+          "contexts": [
+            "dedication, {text}, and sharing"
+          ]
         }
       ],
       "gradingStatus": "automatic"
@@ -7926,7 +8017,12 @@
         {
           "type": "word.text_exists",
           "mosRequirement": true,
-          "text": "THCT"
+          "text": "THCT",
+          "contexts": [
+            "Trungtam{text}@gmail.com",
+            "https://{text}.vn",
+            "facebook.com/daotao{text}"
+          ]
         }
       ],
       "gradingStatus": "automatic",

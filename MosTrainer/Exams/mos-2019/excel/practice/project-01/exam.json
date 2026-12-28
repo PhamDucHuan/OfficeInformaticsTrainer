@@ -177,7 +177,8 @@
             "kind": "excel.chart",
             "chart_sheet": "Fee Chart"
           },
-          "chart_sheet": "Fee Chart"
+          "chart_sheet": "Fee Chart",
+          "source_sheet": "Exam Bookings"
         }
       ],
       "gradingStatus": "automatic",

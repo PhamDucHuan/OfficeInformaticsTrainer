@@ -93,6 +93,8 @@ def slide_texts(file):
             path=path.lstrip('/') if path.startswith('/') else 'ppt/'+path
             xml=ET.fromstring(archive.read(path)); texts=[]
             for shape in xml.findall(f'{P}cSld/{P}spTree/{P}sp'):
+                ph=shape.find(f'{P}nvSpPr/{P}nvPr/{P}ph')
+                if ph is not None and ph.get('type') in ('dt','ftr','hdr','sldNum'): continue
                 paragraphs=shape.findall(f'{P}txBody/{A}p')
                 text='\n'.join(''.join(t.text or '' for t in p.iter(A+'t')) for p in paragraphs)
                 if text: texts.append(text)

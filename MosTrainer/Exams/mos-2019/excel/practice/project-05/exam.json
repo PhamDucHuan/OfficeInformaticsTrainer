@@ -63,8 +63,13 @@
           "mosRequirement": true,
           "target": {
             "kind": "excel.chart",
-            "title": "Revenue over the year"
+            "sheet": "Figure"
           },
+          "series": [
+            "2017",
+            "2018",
+            "2019"
+          ],
           "data_table": true,
           "legend_keys": false
         }
@@ -191,7 +196,7 @@
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "Heading 4"
             }
           ]
@@ -206,7 +211,7 @@
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "Heading 4"
             }
           ]
@@ -221,7 +226,7 @@
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "Heading 4"
             }
           ]
@@ -232,11 +237,11 @@
           "target": {
             "kind": "excel.range",
             "sheet": "Figure",
-            "range": "K4:L4"
+            "range": "K4"
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "Explanatory Text"
             }
           ]
@@ -247,11 +252,11 @@
           "target": {
             "kind": "excel.range",
             "sheet": "Figure",
-            "range": "K12:L12"
+            "range": "L4"
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "Explanatory Text"
             }
           ]
@@ -262,11 +267,56 @@
           "target": {
             "kind": "excel.range",
             "sheet": "Figure",
-            "range": "K20:L20"
+            "range": "K12"
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
+              "equals": "Explanatory Text"
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Figure",
+            "range": "L12"
+          },
+          "assert": [
+            {
+              "path": "Style.Name",
+              "equals": "Explanatory Text"
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Figure",
+            "range": "K20"
+          },
+          "assert": [
+            {
+              "path": "Style.Name",
+              "equals": "Explanatory Text"
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Figure",
+            "range": "L20"
+          },
+          "assert": [
+            {
+              "path": "Style.Name",
               "equals": "Explanatory Text"
             }
           ]

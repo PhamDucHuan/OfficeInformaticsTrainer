@@ -42,7 +42,10 @@
         {
           "type": "word.text_exists",
           "mosRequirement": true,
-          "text": "Basic Informatics"
+          "text": "Basic Informatics",
+          "contexts": [
+            "Responses {text} 17 129 92"
+          ]
         }
       ],
       "gradingStatus": "automatic",

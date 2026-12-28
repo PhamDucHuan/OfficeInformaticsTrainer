@@ -103,6 +103,7 @@
             "slide": 3,
             "shape": "picture"
           },
+          "min": 2,
           "equal": [
             "Top"
           ]
@@ -178,6 +179,7 @@
             "kind": "ppt.shape",
             "shape": "star"
           },
+          "min": 2,
           "equal": [
             "Width",
             "Height"

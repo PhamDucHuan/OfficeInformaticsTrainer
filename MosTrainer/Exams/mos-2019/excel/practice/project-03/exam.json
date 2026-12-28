@@ -27,7 +27,11 @@
           "areas": [
             "A18:J19"
           ],
-          "empty": true
+          "empty": true,
+          "allowed_fill": {
+            "I18": "=G18*H18",
+            "I19": "=G19*H19"
+          }
         }
       ],
       "gradingStatus": "automatic",
@@ -155,6 +159,7 @@
           },
           "seed": "I6",
           "baseline": true,
+          "cleared_range": "A18:J19",
           "seed_formula": "=G6*H6"
         }
       ],

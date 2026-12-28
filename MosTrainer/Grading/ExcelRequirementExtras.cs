@@ -59,10 +59,14 @@ internal static class ExcelRequirementExtras
         string pattern = Com.Str(seed.FormulaR1C1);
         if (a.Str("seed_formula") is string formula && !Com.Str(seed.Formula).Replace(" ","").Equals(formula.Replace(" ",""),StringComparison.OrdinalIgnoreCase)) return CheckResult.Fail("Công thức nguồn đã khác công thức trong mẫu.");
         if (a.Bool("mixed") == true && !Regex.IsMatch(Com.Str(seed.Formula), @"\$[A-Z]+[0-9]+|[A-Z]+\$[0-9]+",RegexOptions.IgnoreCase)) return CheckResult.Fail("Công thức chưa dùng tham chiếu hỗn hợp.");
+        // Clearing the named range after filling the column removes the overlapping formulas.
+        dynamic cleared = a.Str("cleared_range") is string address ? range.Worksheet.Range[address] : null;
+        bool empty = cleared != null && Com.Int(book.Application.WorksheetFunction.CountA(cleared)) == 0;
         int count = 0;
         foreach (dynamic cell in range.Cells)
         {
             if (++count > 20000) return CheckResult.Review("Vùng công thức vượt quá phạm vi dữ liệu cho phép.");
+            if (empty && book.Application.Intersect(cell, cleared) != null) continue;
             if (!Com.True(cell.HasFormula) || !Com.Str(cell.FormulaR1C1).Equals(pattern,StringComparison.OrdinalIgnoreCase)) return CheckResult.Fail("Chưa điền công thức đúng tham chiếu tương đối/hỗn hợp xuống toàn bộ cột.");
         }
         return count > 0 ? CheckResult.Ok() : CheckResult.Fail("Vùng điền công thức trống.");
@@ -88,14 +92,20 @@ internal static class ExcelRequirementExtras
     private static CheckResult AggregateFind(dynamic book, CheckArgs a)
     {
         dynamic sheet = Com.Item(book.Worksheets,a.Str("sheet"));
+        // Formatting can extend UsedRange almost to XFD. Only formula cells can match.
+        dynamic candidates;
+        try { candidates = sheet.UsedRange.SpecialCells(-4123); } // xlCellTypeFormulas
+        catch (System.Runtime.InteropServices.COMException ex) when (ex.HResult == unchecked((int)0x800A03EC))
+        { return CheckResult.Fail("Chưa có ô công thức trên trang tính."); }
         int count = 0;
-        foreach (dynamic cell in sheet.UsedRange.Cells)
+        foreach (dynamic cell in candidates.Cells)
         {
             if (++count > 20000) return CheckResult.Review("Vùng dữ liệu quá rộng; cần xác định ô kết quả.");
             if (!Com.True(cell.HasFormula) || a.Int("result_column") is int col && Com.Int(cell.Column) != col) continue;
             string formula = Com.Str(cell.Formula);
             if (!Regex.IsMatch(formula,@"\b"+Regex.Escape(a.Str("function"))+@"\s*\(",RegexOptions.IgnoreCase)) continue;
-            var config = JsonSerializer.SerializeToElement(new {target=new{kind="excel.range",sheet=a.Str("sheet"),range=Com.Str((object)cell.Address)},operation=a.Str("operation"),function=a.Str("function"),sources=new[]{a.Str("column")}});
+            string sourceRange = a.Str("source_range");
+            var config = JsonSerializer.SerializeToElement(new {target=new{kind="excel.range",sheet=a.Str("sheet"),range=Com.Str((object)cell.Address)},operation=a.Str("operation"),function=a.Str("function"),sources=sourceRange == null ? new[]{a.Str("column")} : Array.Empty<string>(),source_range=sourceRange});
             var result = ExcelRequirementChecks.Formula((object)book,new CheckArgs(config));
             if (result.Passed) return result;
         }
@@ -130,7 +140,18 @@ internal static class ExcelRequirementExtras
                 foreach (var value in row.EnumerateArray()) { c++; same &= Same(sheet.Cells[r,c].Value2,value.GetString()); }
             }
             if (!same) continue;
-            if (a.Bool("table") == true && Com.Int(sheet.ListObjects.Count) == 0) return CheckResult.Fail("Dữ liệu đã nhập chưa được định dạng thành table có header.");
+            if (a.Bool("table") == true)
+            {
+                int width = rows[0].GetArrayLength();
+                bool found = false;
+                foreach (dynamic table in sheet.ListObjects)
+                {
+                    if (Com.True(table.ShowHeaders) && Com.Int(table.Range.Row) == 1 && Com.Int(table.Range.Column) == 1 &&
+                        Com.Int(table.ListRows.Count) == r - 1 && Com.Int(table.ListColumns.Count) == width)
+                    { found = true; break; }
+                }
+                if (!found) return CheckResult.Fail("Bảng có tiêu đề phải bao phủ đúng dữ liệu nhập từ A1.");
+            }
             if (a.Bool("data_model") == true) return CheckResult.Review("Dữ liệu nhập đúng; cần đối chiếu thêm kết nối Data Model.");
             return CheckResult.Ok();
         }
@@ -139,6 +160,8 @@ internal static class ExcelRequirementExtras
     private static CheckResult Shift(dynamic book, CheckArgs a)
     {
         if (a.Get("expected_cells") is not JsonElement cells) return CheckResult.Review("Thiếu dữ liệu gốc để kiểm tra dịch ô và bảo toàn các cột khác.");
+        if (cells.EnumerateArray().All(c => c.GetProperty("value").ValueKind == JsonValueKind.Null))
+            return CheckResult.Review("Vùng nguồn trong mẫu trống nên không thể xác nhận thao tác dịch ô.");
         dynamic sheet = Com.Item(book.Worksheets,a.Str("sheet"));
         foreach (var cell in cells.EnumerateArray())
             if (!MosRequirementChecks.Equal((object)sheet.Range[cell.GetProperty("cell").GetString()].Value2,cell.GetProperty("value"))) return CheckResult.Fail("Các ô sau khi dịch lên chưa khớp dữ liệu mẫu.");

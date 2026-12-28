@@ -126,7 +126,12 @@
         {
           "type": "word.text_exists",
           "mosRequirement": true,
-          "text": "THCT"
+          "text": "THCT",
+          "contexts": [
+            "Trungtam{text}@gmail.com",
+            "https://{text}.vn",
+            "facebook.com/daotao{text}"
+          ]
         }
       ],
       "gradingStatus": "automatic",

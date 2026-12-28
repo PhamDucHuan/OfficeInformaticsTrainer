@@ -47,6 +47,7 @@
           "mosRequirement": true,
           "sheet": "Key Applications",
           "column": "PowerPoint",
+          "source_range": "F2:F30",
           "operation": "countblank",
           "function": "COUNTBLANK"
         },
@@ -70,14 +71,40 @@
           "mosRequirement": true,
           "source": {
             "kind": "excel.range",
-            "sheet": "Computing Fundamentals",
+            "sheet": "Key Applications",
             "range": "A32"
           },
           "destination": {
             "kind": "excel.range",
-            "sheet": "Computing Fundamentals",
+            "sheet": "Key Applications",
             "range": "A35:A37"
           }
+        },
+        {
+          "type": "excel.data_rule",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Key Applications",
+            "range": "A35:A37"
+          },
+          "cells": [
+            {
+              "sheet": "Key Applications",
+              "cell": "A35",
+              "value": "Average"
+            },
+            {
+              "sheet": "Key Applications",
+              "cell": "A36",
+              "value": "Min"
+            },
+            {
+              "sheet": "Key Applications",
+              "cell": "A37",
+              "value": "Max"
+            }
+          ]
         },
         {
           "type": "manual.review",
@@ -159,9 +186,9 @@
           "type": "office.properties",
           "mosRequirement": true,
           "target": {
-            "kind": "excel.column",
+            "kind": "excel.range",
             "sheet": "Computing Fundamentals",
-            "column": "Backup and Restore"
+            "range": "E2:E30"
           },
           "assert": [
             {
@@ -187,7 +214,8 @@
             "kind": "excel.chart",
             "chart_sheet": "Living Online Chart"
           },
-          "chart_sheet": "Living Online Chart"
+          "chart_sheet": "Living Online Chart",
+          "source_sheet": "Living Online"
         }
       ],
       "gradingStatus": "automatic",

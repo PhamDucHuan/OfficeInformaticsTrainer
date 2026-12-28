@@ -280,6 +280,16 @@ internal static class WordChecks
     private static CheckResult TextExists(dynamic doc, CheckArgs a)
     {
         string text = a.Str("text");
+        var contexts = a.List("contexts");
+        if (contexts.Count > 0)
+        {
+            // Word separates table cells with a paragraph mark and an end-of-cell marker.
+            string body = System.Text.RegularExpressions.Regex.Replace(Com.Str((object)doc.Content.Text), @"[\s\a]+", " ");
+            foreach (string context in contexts)
+                if (!body.Contains(context.Replace("{text}", text), StringComparison.OrdinalIgnoreCase))
+                    return CheckResult.Fail($"Chưa thay \"{text}\" tại đầy đủ các vị trí ban đầu.");
+            return CheckResult.Ok();
+        }
         return FindText(doc, text) != null ? CheckResult.Ok() : CheckResult.Fail($"Chưa có nội dung \"{text}\".");
     }
 

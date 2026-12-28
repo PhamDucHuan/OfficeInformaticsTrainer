@@ -24,6 +24,7 @@ internal static class PowerPointRequirementChecks
     {
         dynamic pres = presentation;
         var list = MosRequirementChecks.Items((object)pres.Slides).ToList();
+        if (a.Int("slide_id") is int id) return list.Where(s => Com.Int((object)((dynamic)s).SlideID) == id);
         if (a.Bool("last") == true) return list.TakeLast(1);
         if (a.Int("slide") is int index) return list.Skip(index - 1).Take(index > 0 ? 1 : 0);
         if (a.Str("slide_title") is string title)
@@ -40,6 +41,21 @@ internal static class PowerPointRequirementChecks
         foreach (dynamic slide in Slides(presentation, a))
         {
             if (a.Str("kind") == "ppt.slide") { yield return slide; continue; }
+            if (a.Str("position") == "top_right" && a.Str("shape") == "picture")
+            {
+                // Grouping the pictures in a later task must not hide the earlier Alt Text.
+                double width = Com.Dbl((object)((dynamic)presentation).PageSetup.SlideWidth);
+                var pictures = Pictures((object)slide.Shapes).Select(item =>
+                {
+                    dynamic picture = item;
+                    double dx = width - Com.Dbl(picture.Left) - Com.Dbl(picture.Width);
+                    double dy = Com.Dbl(picture.Top);
+                    return (item, distance: Math.Sqrt(dx * dx + dy * dy));
+                }).OrderBy(x => x.distance).ToList();
+                foreach (var picture in pictures.TakeWhile(x => x.distance <= pictures[0].distance + 1))
+                    yield return picture.item;
+                continue;
+            }
             foreach (dynamic shape in slide.Shapes)
             {
                 if (a.Bool("arrows") == true && !(Com.Int(shape.Type) == 1 && Com.Int(shape.AutoShapeType) is >= 33 and <= 60)) continue;
@@ -62,6 +78,16 @@ internal static class PowerPointRequirementChecks
                 }
                 else yield return shape;
             }
+        }
+    }
+
+    private static IEnumerable<object> Pictures(object shapes)
+    {
+        foreach (dynamic item in MosRequirementChecks.Items(shapes))
+        {
+            if (Kind((object)item, "picture")) yield return item;
+            else if (Com.Int(item.Type) == 6)
+                foreach (var child in Pictures((object)item.GroupItems)) yield return child;
         }
     }
 
@@ -93,7 +119,7 @@ internal static class PowerPointRequirementChecks
             "video" => type == 16 && Com.Int(s.MediaType) == 3,
             "audio" => type == 16 && Com.Int(s.MediaType) == 2,
             "text" => Com.True(s.HasTextFrame) && !string.IsNullOrWhiteSpace(Text(shape)),
-            "star" => type == 1 && new[] { 12, 58, 59, 60, 91, 92, 93, 94, 95 }.Contains(Com.Int((object)s.AutoShapeType)),
+            "star" => type == 1 && Com.Int((object)s.AutoShapeType) is >= 91 and <= 96 or >= 147 and <= 150,
             _ => true
         };
     }
@@ -156,14 +182,19 @@ internal static class PowerPointRequirementChecks
     private static CheckResult SmartArt(dynamic pres, CheckArgs a)
     {
         var shapes = Shapes((object)pres, a).Where(s => Com.True(((dynamic)s).HasSmartArt)).ToList();
-        if (shapes.Count != 1) return shapes.Count == 0 ? CheckResult.Fail("Chưa có đúng đồ họa SmartArt.") : CheckResult.Review("Có nhiều SmartArt; cần xác định đối tượng đích.");
-        dynamic smart = ((dynamic)shapes[0]).SmartArt;
         if (a.Str("layout") is string layout)
         {
-            string actualName = Clean(Com.Str(smart.Layout.Name)).Replace(" ", "");
-            bool match = actualName.Equals(Clean(layout).Replace(" ", ""), StringComparison.OrdinalIgnoreCase) || a.List("layout_ids").Contains(Com.Str(smart.Layout.Id));
-            if (!match) return CheckResult.Fail("Bố cục SmartArt chưa đúng " + layout + ".");
+            var ids = a.List("layout_ids");
+            shapes = shapes.Where(shape =>
+            {
+                dynamic actual = ((dynamic)shape).SmartArt.Layout;
+                return Clean(Com.Str((object)actual.Name)).Replace(" ", "").Equals(Clean(layout).Replace(" ", ""), StringComparison.OrdinalIgnoreCase)
+                    || ids.Contains(Com.Str((object)actual.Id));
+            }).ToList();
+            if (shapes.Count == 0) return CheckResult.Fail("Chưa có SmartArt đúng bố cục " + layout + ".");
         }
+        if (shapes.Count != 1) return shapes.Count == 0 ? CheckResult.Fail("Chưa có đúng đồ họa SmartArt.") : CheckResult.Review("Có nhiều SmartArt; cần xác định đối tượng đích.");
+        dynamic smart = ((dynamic)shapes[0]).SmartArt;
         var nodes = MosRequirementChecks.Items((object)smart.AllNodes).ToList();
         if (a.Int("count") is int count && nodes.Count != count) return CheckResult.Fail("Số hình/nút SmartArt chưa đúng.");
         var texts = nodes.Select(n => Clean(Com.Str(((dynamic)n).TextFrame2.TextRange.Text))).ToList();
@@ -271,14 +302,19 @@ internal static class PowerPointRequirementChecks
 
     private static CheckResult Hyperlink(dynamic pres, CheckArgs a)
     {
+        // PowerPoint appends "/" to a host-only URL.
+        string address = a.Str("address");
+        bool Matches(string actual) => actual.Equals(address, StringComparison.OrdinalIgnoreCase) ||
+            (Uri.TryCreate(address, UriKind.Absolute, out var url) && url.AbsolutePath == "/" &&
+             url.Query.Length == 0 && url.Fragment.Length == 0 && actual.Equals(address + "/", StringComparison.OrdinalIgnoreCase));
         foreach (dynamic slide in Slides((object)pres, a))
             foreach (dynamic shape in slide.Shapes)
             {
                 if (!Text((object)shape).Contains(a.Str("text"), StringComparison.OrdinalIgnoreCase)) continue;
                 if (Com.True(shape.HasTextFrame))
                     foreach (dynamic run in shape.TextFrame.TextRange.Runs())
-                        if (Com.Str(run.Text).Contains(a.Str("text"), StringComparison.OrdinalIgnoreCase) && Com.Str(run.ActionSettings[1].Hyperlink.Address).Equals(a.Str("address"), StringComparison.OrdinalIgnoreCase)) return CheckResult.Ok();
-                if (Com.Str(shape.ActionSettings[1].Hyperlink.Address).Equals(a.Str("address"), StringComparison.OrdinalIgnoreCase)) return CheckResult.Ok();
+                        if (Com.Str(run.Text).Contains(a.Str("text"), StringComparison.OrdinalIgnoreCase) && Matches(Com.Str((object)run.ActionSettings[1].Hyperlink.Address))) return CheckResult.Ok();
+                if (Matches(Com.Str((object)shape.ActionSettings[1].Hyperlink.Address))) return CheckResult.Ok();
             }
         return CheckResult.Fail("Văn bản chưa có Hyperlink đúng địa chỉ.");
     }

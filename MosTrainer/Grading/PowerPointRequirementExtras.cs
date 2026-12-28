@@ -36,8 +36,11 @@ internal static class PowerPointRequirementExtras
         if (count == 0) return CheckResult.Fail("Bài chưa có slide.");
         for (int i=1;i<=count;i++)
         {
-            dynamic hf = pres.Slides[i].HeadersFooters;
-            bool title = i == 1 && a.Bool("exclude_title") == true;
+            dynamic slide = pres.Slides[i];
+            dynamic hf = slide.HeadersFooters;
+            int layout = Com.Int((object)slide.Layout);
+            bool title = a.Bool("exclude_title") == true && (i == 1 || layout == 1 ||
+                (layout == 32 && Com.Str((object)slide.CustomLayout.Name).Equals("Title", StringComparison.OrdinalIgnoreCase)));
             if (Com.True(hf.Footer.Visible) == title || a.Bool("number") == true && Com.True(hf.SlideNumber.Visible) == title) return CheckResult.Fail("Footer/Slide Number chưa hiển thị đúng trên mọi slide trừ title slide.");
             if (!title && a.Str("text") is string text && !Com.Str(hf.Footer.Text).Equals(text,StringComparison.OrdinalIgnoreCase)) return CheckResult.Fail("Nội dung Footer chưa đúng.");
         }
@@ -177,7 +180,14 @@ internal static class PowerPointRequirementExtras
     private static CheckResult ImportedSlides(dynamic pres,CheckArgs a)
     {
         if(a.Get("expected_slides") is not JsonElement expected || expected.ValueKind!=JsonValueKind.Array) return CheckResult.Review("Thiếu nguồn "+a.Str("filename")+" để đối chiếu các slide được nhập.");
-        var wanted=expected.EnumerateArray().Select(e=>e.GetString()).ToList();
+        static string NormalizeText(string text) => System.Text.RegularExpressions.Regex.Replace(text, @"\s+", " ").Trim();
+        static bool IsContent(object item)
+        {
+            dynamic shape = item;
+            // Slide numbers, dates and headers/footers change with the destination presentation.
+            return Com.Int((object)shape.Type) != 14 || Com.Int((object)shape.PlaceholderFormat.Type) is not (13 or 14 or 15 or 16);
+        }
+        var wanted=expected.EnumerateArray().Select(e=>NormalizeText(e.GetString())).ToList();
         var actual=MosRequirementChecks.Items((object)pres.Slides).ToList();
         int start=a.Bool("append")==true?actual.Count-wanted.Count:a.Int("after_slide")??0;
         if(a.Str("after_title") is string title)
@@ -189,8 +199,8 @@ internal static class PowerPointRequirementExtras
         if(start<0 || start+wanted.Count>actual.Count) return CheckResult.Fail("Chưa có đủ slide nhập từ nguồn.");
         for(int i=0;i<wanted.Count;i++)
         {
-            string text=string.Join("\n",MosRequirementChecks.Items((object)((dynamic)actual[start+i]).Shapes).Select(PowerPointRequirementChecks.Text).Where(t=>t.Length>0));
-            if(!text.Equals(wanted[i],StringComparison.OrdinalIgnoreCase)) return CheckResult.Fail("Nội dung/thứ tự các slide nhập chưa khớp nguồn.");
+            string text=string.Join("\n",MosRequirementChecks.Items((object)((dynamic)actual[start+i]).Shapes).Where(IsContent).Select(PowerPointRequirementChecks.Text).Where(t=>t.Length>0));
+            if(!NormalizeText(text).Equals(wanted[i],StringComparison.OrdinalIgnoreCase)) return CheckResult.Fail("Nội dung/thứ tự các slide nhập chưa khớp nguồn.");
         }
         return CheckResult.Review("Nội dung văn bản và vị trí slide nhập đã khớp; cần đối chiếu hình ảnh, theme và định dạng với nguồn.");
     }

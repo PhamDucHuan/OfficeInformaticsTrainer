@@ -59,7 +59,7 @@ internal static class ExcelRequirementChecks
                 foreach (var column in Columns((object)sheet, a.Str("column"))) yield return column;
                 continue;
             }
-            if (kind == "excel.chart")
+            if (kind == "excel.chart" && !a.Has("chart_sheet"))
                 foreach (dynamic chartObject in sheet.ChartObjects())
                 {
                     dynamic chart = chartObject.Chart;
@@ -134,7 +134,14 @@ internal static class ExcelRequirementChecks
         catch (Exception ex) when (!Com.IsBusy(ex)) { return CheckResult.Fail("Tên vùng đang bị lỗi tham chiếu."); }
         if (a.Bool("empty") == true)
             foreach (dynamic cell in range.Cells)
-                if (cell.Value2 != null || Com.True(cell.HasFormula)) return CheckResult.Fail("Vùng được đặt tên chưa được xóa hết nội dung.");
+            {
+                if (cell.Value2 == null && !Com.True(cell.HasFormula)) continue;
+                // A later Fill Down task can repopulate part of the cleared range.
+                if (a.Get("allowed_fill") is JsonElement fill && Com.True((object)cell.HasFormula) &&
+                    fill.TryGetProperty(NormalizeAddress(Com.Str((object)cell.Address)), out var formula) &&
+                    Same(Com.Str((object)cell.Formula), formula.GetString())) continue;
+                return CheckResult.Fail("Vùng được đặt tên chưa được xóa hết nội dung.");
+            }
         if (a.List("areas").Count > 0)
         {
             var expected = a.List("areas").Select(NormalizeAddress).Order().ToList();
@@ -154,14 +161,21 @@ internal static class ExcelRequirementChecks
         if (cells.Count > 20000) return CheckResult.Review("Vùng công thức quá rộng; cần xác định phạm vi dữ liệu thực tế.");
         if (cells.Count == 0) return CheckResult.Fail("Chưa có ô công thức cần chấm.");
         if (a.Str("source_sheet") != null) sheet = Com.Item(wb.Worksheets, a.Str("source_sheet"));
+        var names = a.List("names");
+        if (names.Count > 0)
+        {
+            var defined = MosRequirementChecks.Items((object)wb.Names)
+                .Select(n => Com.Str((object)((dynamic)n).Name).Split('!').Last()).ToList();
+            foreach (string name in names)
+                if (!defined.Any(n => Same(n, name))) return CheckResult.Fail("Chưa định nghĩa tên vùng " + name + ".");
+        }
         foreach (dynamic cell in cells)
         {
             if (!Com.True(cell.HasFormula)) return CheckResult.Fail("Ô " + Com.Str(cell.Address) + " chưa dùng công thức.");
             string formula = Com.Str(cell.Formula);
             string function = a.Str("function");
-            var names = a.List("names");
             foreach (string name in names)
-                if (!Regex.IsMatch(StripStrings(formula), @"(?<![A-Za-z0-9_])" + Regex.Escape(name) + @"(?![A-Za-z0-9_])", RegexOptions.IgnoreCase)) return CheckResult.Fail("Công thức chưa dùng tên vùng " + name + ".");
+                if (!Regex.IsMatch(StripStrings(formula), @"(?<![A-Za-z0-9_])" + Regex.Escape(name) + @"(?![A-Za-z0-9_\]])", RegexOptions.IgnoreCase)) return CheckResult.Fail("Công thức chưa dùng tên vùng " + name + ".");
             if (function != null && !HasFunction(formula, function)) return CheckResult.Fail("Công thức chưa gọi hàm " + function + ".");
             object expected = null;
             string operation = a.Str("operation");
@@ -198,10 +212,15 @@ internal static class ExcelRequirementChecks
                     if (!condition.Success) return CheckResult.Fail("Điều kiện IF chưa đúng yêu cầu.");
                     double threshold = a.Dbl("threshold") ?? 0;
                     string comparator = a.Str("operator", ">");
+                    string yes = a.Str("true"), no = a.Str("false");
+                    if (Unquote(arguments[1]) == no && Unquote(arguments[2]) == yes)
+                    {
+                        comparator = comparator switch { ">" => "<=", "<" => ">=", ">=" => "<", "<=" => ">", "=" => "<>", _ => "=" };
+                        (yes, no) = (no, yes);
+                    }
                     bool direct = References(condition.Groups[1].Value, sourceColumns.FirstOrDefault(), sourceCells[0]) && Constant(condition.Groups[3].Value) is double number && Math.Abs(number - threshold) < 0.000001 && condition.Groups[2].Value == comparator;
                     bool reverse = References(condition.Groups[3].Value, sourceColumns.FirstOrDefault(), sourceCells[0]) && Constant(condition.Groups[1].Value) is double reversed && Math.Abs(reversed - threshold) < 0.000001 && Reverse(condition.Groups[2].Value) == comparator;
                     if (!direct && !reverse) return CheckResult.Fail("Toán tử hoặc ngưỡng IF chưa đúng.");
-                    string yes = a.Str("true"), no = a.Str("false");
                     if (Unquote(arguments[1]) != yes || Unquote(arguments[2]) != no) return CheckResult.Fail("Hai nhánh kết quả IF chưa đúng.");
                     double value = Com.Dbl(sourceValues[0]);
                     bool test = comparator switch { ">" => value > threshold, "<" => value < threshold, ">=" => value >= threshold, "<=" => value <= threshold, "=" => value == threshold, _ => value != threshold };
@@ -219,9 +238,21 @@ internal static class ExcelRequirementChecks
                     if (!HasFunction(formula, "CONCAT") && !HasFunction(formula, "CONCATENATE") && !HasFunction(formula, "TEXTJOIN")) return CheckResult.Fail("Chưa dùng hàm nối chuỗi.");
                     expected = string.Join(a.Str("separator", ""), sourceValues.Select(Com.Str)) + a.Str("suffix", ""); break;
                 case "multiply":
+                {
                     if (!StripStrings(formula).Contains('*')) return CheckResult.Fail("Công thức chưa thực hiện phép nhân yêu cầu.");
                     if (sourceValues.Count != 1 || names.Count != 1) return CheckResult.Review("Chưa xác định được hai thừa số.");
-                    expected = Com.Dbl(sourceValues[0]) * Com.Dbl(Com.Item(wb.Names, names[0]).RefersToRange.Value2); break;
+                    dynamic factor = Com.Item(wb.Names, names[0]).RefersToRange;
+                    // Excel intersects a single-column name (e.g. Fee) with the formula row.
+                    if (Com.Dbl(factor.CountLarge) > 1)
+                    {
+                        int offset = Com.Int(cell.Row) - Com.Int(factor.Row) + 1;
+                        if (Com.Int(factor.Areas.Count) != 1 || Com.Int(factor.Columns.Count) != 1 ||
+                            offset < 1 || offset > Com.Int(factor.Rows.Count))
+                            return CheckResult.Review("Không xác định được giá trị của tên vùng trên cùng dòng.");
+                        factor = factor.Cells[offset, 1];
+                    }
+                    expected = Com.Dbl(sourceValues[0]) * Com.Dbl(factor.Value2); break;
+                }
                 case "sum_names":
                     expected = names.Sum(name => NumericValues((object)Com.Item(wb.Names, name).RefersToRange).Sum()); break;
                 case "sum": case "average": case "max": case "countblank": case "countzero":
@@ -238,11 +269,33 @@ internal static class ExcelRequirementChecks
                         }
                     }
                     if (a.Str("source_range") is string sourceRange)
-                        foreach (dynamic source in sheet.Range[sourceRange].Cells) values.Add(source.Value2);
+                        foreach (dynamic source in sheet.Range[sourceRange].Cells)
+                        {
+                            if (!References(formula, null, (object)source, Com.Str((object)cell.Worksheet.Name)))
+                                return CheckResult.Fail("Công thức chưa tham chiếu đủ vùng dữ liệu nguồn.");
+                            values.Add(source.Value2);
+                        }
                     if (operation == "countzero")
                     {
                         var args = Arguments(formula, "COUNTIF");
-                        if (args.Count != 2 || Constant(Unquote(args[1])) != 0) return CheckResult.Fail("COUNTIF chưa dùng điều kiện bằng 0.");
+                        string criteria = args.Count == 2 ? Unquote(args[1]) : "";
+                        if (criteria.StartsWith("=", StringComparison.Ordinal)) criteria = criteria.Substring(1);
+                        if (Constant(criteria) != 0) return CheckResult.Fail("COUNTIF chưa dùng điều kiện bằng 0.");
+                        if (a.Bool("per_row") == true && sourceCells.Count > 0)
+                        {
+                            // A positive Total column can hide a range one column too wide.
+                            int row = Com.Int(cell.Row);
+                            int first = Com.Int(((dynamic)sourceCells[0]).Column);
+                            int last = Com.Int(((dynamic)sourceCells[^1]).Column);
+                            foreach (int col in new[] { first - 1, last + 1 })
+                            {
+                                if (col < 1 || col > Com.Int(sheet.Columns.Count)) continue;
+                                dynamic neighbor = sheet.Cells[row, col];
+                                string header = Com.Str(sheet.Cells[Com.Int(target.Row) - 1, col].Value2);
+                                if (References(args[0], header, (object)neighbor, Com.Str((object)cell.Worksheet.Name)))
+                                    return CheckResult.Fail("COUNTIF đang tính cả cột ngoài các tháng yêu cầu.");
+                            }
+                        }
                     }
                     if (values.Count == 0) return CheckResult.Review("Không xác định được dữ liệu nguồn để tính kết quả.");
                     var numeric = values.Where(IsNumber).Select(v => Convert.ToDouble(v)).ToList();
@@ -348,7 +401,14 @@ internal static class ExcelRequirementChecks
                     {
                         var ends = sourceColumns.Split(':');
                         string want = ends[0] + Com.Int(cell.Row) + ":" + ends[^1] + Com.Int(cell.Row);
-                        if (!NormalizeAddress(Com.Str(spark.SourceData)).EndsWith(NormalizeAddress(want))) continue;
+                        string data = Com.Str(spark.SourceData);
+                        int separator = data.LastIndexOf('!');
+                        if (separator >= 0)
+                        {
+                            string sheet = data.Substring(0, separator).Trim('\'').Replace("''", "'");
+                            if (!Same(sheet.Substring(sheet.LastIndexOf(']') + 1), Com.Str(range.Worksheet.Name))) continue;
+                        }
+                        if (NormalizeAddress(data.Substring(separator + 1)) != NormalizeAddress(want)) continue;
                     }
                     found = true;
                 }
@@ -363,6 +423,15 @@ internal static class ExcelRequirementChecks
         var charts = ResolveTarget((object)wb, a, "excel.chart");
         if (charts.Count != 1) return MissingOrAmbiguous(charts.Count, "biểu đồ cần chấm");
         dynamic chart = charts[0];
+        if (a.Int("plot_by") is int plotBy && Com.Int(chart.PlotBy) != plotBy) return CheckResult.Fail("Chưa hoán đổi hàng và cột của biểu đồ.");
+        if (a.Int("series_count") is int count && Com.Int(chart.SeriesCollection().Count) != count) return CheckResult.Fail("Số chuỗi dữ liệu của biểu đồ chưa đúng.");
+        if (a.Str("source_sheet") is string sourceSheet)
+        {
+            if (Com.Int(chart.SeriesCollection().Count) == 0) return CheckResult.Fail("Biểu đồ không còn dữ liệu.");
+            foreach (dynamic series in chart.SeriesCollection())
+                if (!Com.Str((object)series.Formula).Replace("'", "").Contains(sourceSheet + "!", StringComparison.OrdinalIgnoreCase))
+                    return CheckResult.Fail("Biểu đồ cần lấy dữ liệu từ " + sourceSheet + ".");
+        }
         if (a.Int("chart_type") is int type && Com.Int(chart.ChartType) != type) return CheckResult.Fail("Loại biểu đồ chưa đúng.");
         if (a.Int("style") is int style && Com.Int(chart.ChartStyle) != style) return CheckResult.Fail("Chart Style chưa đúng.");
         if (a.Int("color") is int color && Com.Int(chart.ChartColor) != color) return CheckResult.Fail("Bảng màu biểu đồ chưa đúng.");
@@ -489,7 +558,7 @@ internal static class ExcelRequirementChecks
                     if (token.Name.Length > 0 ? !Same(Com.Str(table.Name), token.Name) : formulaSheet != null && !Same(sourceSheet, formulaSheet)) continue;
                     dynamic current = FindTableColumn((object)table, column);
                     if (current == null || current.DataBodyRange == null || Com.Int(current.Range.Column) != Com.Int(range.Column) || Com.Int(range.Row) < Com.Int(current.DataBodyRange.Row) || Com.Int(range.Row) >= Com.Int(current.DataBodyRange.Row) + Com.Int(current.DataBodyRange.Rows.Count)) continue;
-                    if (Regex.IsMatch(token.Reference, @"\[+@?\[?" + Regex.Escape(column) + @"\]+", RegexOptions.IgnoreCase)) return true;
+                    if (Regex.IsMatch(Normalize(token.Reference), @"\[+@?\[?" + Regex.Escape(Normalize(column)) + @"\]+", RegexOptions.IgnoreCase)) return true;
                     foreach (Match span in Regex.Matches(token.Reference, @"\[([^\[\]]+)\]\s*:\s*\[([^\[\]]+)\]"))
                     {
                         dynamic first = FindTableColumn((object)table, span.Groups[1].Value), last = FindTableColumn((object)table, span.Groups[2].Value);

@@ -27,13 +27,8 @@
             "sheet": "Demographics",
             "title": "Toys Category"
           },
-          "series": [
-            "Mat",
-            "Play Houses",
-            "Playsets",
-            "Trains",
-            "Vehicles"
-          ]
+          "plot_by": 1,
+          "series_count": 5
         },
         {
           "type": "manual.review",

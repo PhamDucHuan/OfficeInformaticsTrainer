@@ -194,7 +194,7 @@
           },
           "assert": [
             {
-              "path": "TableStyle",
+              "path": "TableStyle.Name",
               "equals": "TableStyleMedium1"
             }
           ],

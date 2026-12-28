@@ -99,7 +99,10 @@
         {
           "type": "word.text_exists",
           "mosRequirement": true,
-          "text": "connectivity"
+          "text": "connectivity",
+          "contexts": [
+            "dedication, {text}, and sharing"
+          ]
         }
       ],
       "gradingStatus": "automatic",

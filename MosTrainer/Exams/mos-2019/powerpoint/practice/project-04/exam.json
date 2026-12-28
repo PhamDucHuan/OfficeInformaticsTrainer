@@ -26,9 +26,9 @@
           "append": true,
           "expected_slides": [
             "Custom Brokerage\nPresenter name",
-            "Warehousing\nTopic one\nTopic two\nTopic three\nTopic four\n\nSample Footer Text\n2",
-            "Barge & Truck Transportation\nWith PowerPoint, you can create presentations and share your work with others, wherever they are. Type the text you want here to get started. You can also add images, art, and videos on this template. Save to OneDrive and access your presentations from your computer, tablet, or phone. \nSample Footer Text\n3",
-            "International Freight Forwaraing\nSample Footer Text\n4"
+            "Warehousing\nTopic one\nTopic two\nTopic three\nTopic four\n",
+            "Barge & Truck Transportation\nWith PowerPoint, you can create presentations and share your work with others, wherever they are. Type the text you want here to get started. You can also add images, art, and videos on this template. Save to OneDrive and access your presentations from your computer, tablet, or phone. ",
+            "International Freight Forwaraing"
           ]
         }
       ],
@@ -46,7 +46,7 @@
           "mosRequirement": true,
           "target": {
             "kind": "ppt.shape",
-            "slide": 3,
+            "slide_id": 258,
             "shape": "model3d"
           },
           "assert": [
@@ -60,7 +60,8 @@
               "equals": 201.6,
               "tolerance": 1
             }
-          ]
+          ],
+          "match": "any"
         }
       ],
       "gradingStatus": "automatic",
@@ -121,8 +122,12 @@
           },
           "assert": [
             {
-              "path": "Shadow.Type",
-              "equals": 30
+              "path": "Shadow.Visible",
+              "equals": true
+            },
+            {
+              "path": "Shadow.Style",
+              "equals": 1
             },
             {
               "path": "Shadow.OffsetX",

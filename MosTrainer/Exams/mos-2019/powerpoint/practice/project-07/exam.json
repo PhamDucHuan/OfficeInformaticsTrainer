@@ -25,20 +25,15 @@
           "target": {
             "kind": "ppt.shape",
             "slide": 2,
-            "name": "Picture 9"
+            "name": "Picture 15"
           },
           "effect": 2,
           "direction": 12,
           "duration": 2,
           "entrance": true
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu Picture 9 là ảnh biểu tượng PowerPoint trong file gốc; cần xác nhận nhận diện ảnh trước khi chấm đạt toàn bộ."
         }
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
     },
     {

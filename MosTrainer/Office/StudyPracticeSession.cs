@@ -229,12 +229,29 @@ public sealed class StudyPracticeSession : IDisposable
 
     public StudySubmission Submit(Exam exam, TimeSpan elapsed)
     {
+        // PowerPoint resets print options when the saved presentation is reopened.
+        var printResults = new Dictionary<ExamTask, TaskResult>();
+        if (exam.App == "powerpoint" && exam.ProgramKey == ExamPrograms.Mos && exam.OfficeVersionKey == "2019"
+            && exam.Category == ExamCollections.Practice && _files.ContainsKey(exam.Id))
+        {
+            for (int i = 0; i < exam.Tasks.Count; i++)
+            {
+                var task = exam.Tasks[i];
+                if (!task.Checks.Any(c => new CheckArgs(c).Get("target") is { } target &&
+                    new CheckArgs(target).Str("path") == "PrintOptions")) continue;
+                try { printResults[task] = CheckQuestion(exam, i).Result; }
+                catch (Exception ex) when (ex is InvalidOperationException or System.Runtime.InteropServices.COMException)
+                {
+                    printResults[task] = null;
+                }
+            }
+        }
         string folder = SaveProject();
         var projects = exam.IsMosMock ? exam.MosProjects : exam.IsCombined
             ? exam.Sections.Select((section, index) => section.ToStudyExam(exam, index)).ToList()
             : new List<Exam> { exam };
         var files = projects.Select(part => new SubmittedProject(part, _files.TryGetValue(part.Id, out var file) ? file.Document : null)).ToList();
-        return new StudySubmission(exam, folder, elapsed, files, _options.SubmissionReaderFactory);
+        return new StudySubmission(exam, folder, elapsed, files, _options.SubmissionReaderFactory) { PrintResults = printResults };
     }
 
     private void UpdateResume(IReadOnlyDictionary<string, string> updates)

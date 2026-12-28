@@ -157,8 +157,12 @@
           },
           "assert": [
             {
-              "path": "Shadow.Type",
-              "equals": 36
+              "path": "Shadow.Visible",
+              "equals": true
+            },
+            {
+              "path": "Shadow.Style",
+              "equals": 1
             },
             {
               "path": "Shadow.OffsetX",
