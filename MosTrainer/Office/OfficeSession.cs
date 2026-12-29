@@ -96,9 +96,6 @@ public abstract class OfficeSession : IDisposable
         Com.Release(App);
         Doc = null;
         App = null;
-        GC.Collect();
-        GC.WaitForPendingFinalizers();
-        GC.Collect();
         foreach (var dir in _workDirs)
         {
             try { Directory.Delete(dir, true); } catch { }

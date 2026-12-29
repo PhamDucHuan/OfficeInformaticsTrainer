@@ -10,3 +10,15 @@
 __MACOSX/
 .DS_Store
 ~$*
+*.log
+*.zip
+*.7z
+
+# Local data and generated Office/package files
+*.sqlite
+*.sqlite-*
+accounts.sqlite
+first-admin.json
+account-api.txt
+*.pdb
+*.runtimeconfig.json

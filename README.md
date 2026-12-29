@@ -48,6 +48,23 @@ dotnet publish -c Release -r win-x64 --self-contained true -o ..\publish
 Copy thư mục `publish` sang máy phòng lab rồi chạy `MosTrainer.exe`. Thư mục `Exams` đi kèm.
 Lịch sử điểm được lưu ở `Documents\MOS Trainer\ket-qua.csv`.
 
+### Quy trình giai đoạn 1
+
+Chạy điểm nhập thống nhất từ thư mục gốc:
+
+```powershell
+.\build.ps1
+.\test.ps1
+.\test.ps1 -Office
+python tools/validate_exams.py
+python tools/package_legacy.py --student-only --account-api https://dangnhap.example.edu/api.php
+```
+
+`build.ps1` kiểm tra toàn bộ `exam.json`, sau đó build cả bản .NET 8 và bản
+.NET Framework legacy. `test.ps1` chạy bộ test nền không mở Office; `test.ps1 -Office`
+bổ sung test Office cho bộ tiêu chí MOS. Gói phát hành tự kiểm tra không chứa
+`accounts.sqlite` hoặc `first-admin.json`.
+
 ### Dung lượng khi phát triển
 
 Hai bản ứng dụng .NET 8 và Legacy vẫn đóng gói đầy đủ `Exams`. Các công cụ trong

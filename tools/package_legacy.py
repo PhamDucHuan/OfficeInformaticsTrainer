@@ -74,6 +74,8 @@ files = sorted(p for p in DEST.rglob('*') if p.is_file() and not (
     or options.student_only and p.relative_to(DEST).parts[0] == 'Webadmin'))
 required = {'MosTrainer.exe','MosTrainer.exe.config','System.Text.Json.dll','HUONG-DAN.txt'}
 assert required.issubset({p.name for p in files})
+forbidden_names = {'accounts.sqlite', 'accounts.sqlite-shm', 'accounts.sqlite-wal', 'first-admin.json'}
+assert forbidden_names.isdisjoint({p.name for p in files}), 'Secret or local database file would be packaged'
 assert len(list((DEST/'Exams/mos-2019').rglob('exam.json'))) == 66
 assert not any(p.name.endswith('.runtimeconfig.json') or p.name == 'hostfxr.dll' for p in files)
 assert max(len(str(Path('C:/MosTrainer')/p.relative_to(DEST))) for p in files) < 260
