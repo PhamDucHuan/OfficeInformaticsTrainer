@@ -7,7 +7,7 @@
   "projectNumber": 1,
   "studyOnly": true,
   "title": "Tổng hợp 1 · Giới thiệu PowerPoint 2016",
-  "description": "Tổng hợp 1 · Giới thiệu PowerPoint 2016. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tổng hợp 1 · Giới thiệu PowerPoint 2016. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "pp/BT_Powerpoint1/BT_PowerPoint_1.docx",
   "template": "Resources/Bai-01.pptx",
   "resourcesFolder": "Resources",
@@ -25,11 +25,25 @@
         "Mau/Slide-4.png",
         "Mau/Slide-5.png"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "topic",
+          "label": "Thiết kế một bài trình diễn gồm 8 slide với chủ đề về phần mềm Microsoft…",
+          "texts": [
+            "Powerpoint",
+            "2016"
+          ],
+          "count": 8,
+          "exact": true,
+          "length": 23
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm họ tên và tổ."
         }
       ]
     },
@@ -45,11 +59,13 @@
         "Mau/Slide-4.png",
         "Mau/Slide-5.png"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "master",
+          "label": "Dùng lệnh View – Master – Slide Master, định dạng vùng tiêu đề trong Silde Maste…"
         }
       ]
     },
@@ -65,11 +81,15 @@
         "Mau/Slide-4.png",
         "Mau/Slide-5.png"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "all",
+          "label": "Tạo - Header and Footer, nhập ngày vào mục Fixed, nhập Họ tên vào mục Footer,…",
+          "test": "footer",
+          "count": 8
         }
       ]
     },
@@ -85,11 +105,15 @@
         "Mau/Slide-4.png",
         "Mau/Slide-5.png"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "all",
+          "label": "Tạo background cho các slide: màu tùy ý",
+          "test": "background",
+          "count": 8
         }
       ]
     },
@@ -105,11 +129,24 @@
         "Mau/Slide-4.png",
         "Mau/Slide-5.png"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "links",
+          "label": "Nhập nội dung và tạo liên kết (hyperlink) cho slide 2 như sau:",
+          "slide": 2,
+          "labels": [
+            "Hình ảnh",
+            "Biểu đồ",
+            "Chia cột",
+            "Chèn bảng",
+            "Video",
+            "WordArt"
+          ],
+          "end": true,
+          "count": 8
         }
       ]
     },
@@ -125,11 +162,15 @@
         "Mau/Slide-4.png",
         "Mau/Slide-5.png"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "all",
+          "label": "Tạo 1 bộ gồm 5 nút lệnh liên kết giữa các slide (trừ Slide 1)",
+          "test": "buttons",
+          "count": 8
         }
       ]
     },
@@ -145,11 +186,15 @@
         "Mau/Slide-4.png",
         "Mau/Slide-5.png"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "all",
+          "label": "Tạo hiệu ứng chuyển tiếp Slide Transition cho tất cả các slide: Tùy ý",
+          "test": "transition",
+          "count": 8
         }
       ]
     },
@@ -165,11 +210,15 @@
         "Mau/Slide-4.png",
         "Mau/Slide-5.png"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "all",
+          "label": "Sử dụng chức năng Custom Animation để tạo các hiệu ứng xuất hiện và kết thúc hợp…",
+          "test": "animate",
+          "count": 8
         }
       ]
     }

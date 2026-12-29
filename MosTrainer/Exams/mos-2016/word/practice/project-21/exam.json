@@ -7,7 +7,7 @@
   "projectNumber": 21,
   "studyOnly": true,
   "title": "Tuần 5 · CLC · Về nhà",
-  "description": "Tuần 5 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 5 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan5/CLC_BTVN_Word2016_Tuan5.pdf",
   "template": "Resources/Data2_Tuan5_Input.docx",
   "resourcesFolder": "Resources",
@@ -22,11 +22,29 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan5.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "GIỚI THIỆU PHÒNG QUAY VỀ TÂM TẠI TDTU"
+          },
+          "assert": [
+            {
+              "path": "Style.NameLocal",
+              "equals": "Title"
+            },
+            {
+              "path": "ParagraphFormat.Alignment",
+              "equals": 1
+            },
+            {
+              "path": "Font.Color",
+              "equals": 255
+            }
+          ]
         }
       ]
     },
@@ -39,11 +57,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(normalize-space(.),\"Giới thiệu\") and w:pPr/w:pStyle[@w:val=\"Heading1\"]] and //w:body//w:p[contains(normalize-space(.),\"Ra đời phòng quay về tâm\") and w:pPr/w:pStyle[@w:val=\"Heading1\"]])",
+          "message": "Kiểm tra lại Những dòng văn bản tô màu vàng."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm danh sách nhiều cấp."
         }
       ]
     },
@@ -56,11 +81,81 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan5.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Mọi thứ trong cuộc sống"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.SpaceBefore",
+              "equals": 6
+            },
+            {
+              "path": "ParagraphFormat.SpaceAfter",
+              "equals": 6
+            },
+            {
+              "path": "ParagraphFormat.KeepTogether",
+              "equals": true
+            },
+            {
+              "path": "ParagraphFormat.FirstLineIndent",
+              "equals": 36
+            },
+            {
+              "path": "ParagraphFormat.LineSpacingRule",
+              "equals": 1
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Cuộc sống của xã hội"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.SpaceBefore",
+              "equals": 6
+            },
+            {
+              "path": "ParagraphFormat.SpaceAfter",
+              "equals": 6
+            },
+            {
+              "path": "ParagraphFormat.KeepTogether",
+              "equals": true
+            },
+            {
+              "path": "ParagraphFormat.FirstLineIndent",
+              "equals": 36
+            },
+            {
+              "path": "ParagraphFormat.LineSpacingRule",
+              "equals": 1
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Mọi thứ trong cuộc sống"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.KeepWithNext",
+              "equals": true
+            }
+          ]
         }
       ]
     },
@@ -73,11 +168,89 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan5.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Với cuộc sống"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.SpaceBefore",
+              "equals": 6
+            },
+            {
+              "path": "ParagraphFormat.SpaceAfter",
+              "equals": 6
+            },
+            {
+              "path": "ParagraphFormat.KeepTogether",
+              "equals": true
+            },
+            {
+              "path": "ParagraphFormat.LeftIndent",
+              "equals": 36
+            },
+            {
+              "path": "ParagraphFormat.LineSpacingRule",
+              "equals": 3
+            },
+            {
+              "path": "ParagraphFormat.LineSpacing",
+              "equals": 18
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Được sự cho phép"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.SpaceBefore",
+              "equals": 6
+            },
+            {
+              "path": "ParagraphFormat.SpaceAfter",
+              "equals": 6
+            },
+            {
+              "path": "ParagraphFormat.KeepTogether",
+              "equals": true
+            },
+            {
+              "path": "ParagraphFormat.LeftIndent",
+              "equals": 36
+            },
+            {
+              "path": "ParagraphFormat.LineSpacingRule",
+              "equals": 3
+            },
+            {
+              "path": "ParagraphFormat.LineSpacing",
+              "equals": 18
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Với cuộc sống"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.KeepWithNext",
+              "equals": true
+            }
+          ]
         }
       ]
     },
@@ -90,11 +263,26 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Trả lời câu hỏi"
+          },
+          "assert": [
+            {
+              "path": "ListFormat.ListString",
+              "regex": "^m"
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan5.pdf, trang 2, câu 5 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm mức thụt lề và các đoạn còn lại."
         }
       ]
     },

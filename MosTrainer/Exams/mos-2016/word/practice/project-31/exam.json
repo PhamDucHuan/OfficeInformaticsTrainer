@@ -7,7 +7,7 @@
   "projectNumber": 31,
   "studyOnly": true,
   "title": "Tuần 7 · Về nhà",
-  "description": "Tuần 7 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 7 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan7/BTVenha_2016_Tuan7.pdf",
   "template": "Resources/Data3_Tuan7.docx",
   "resourcesFolder": "Resources",
@@ -16,17 +16,22 @@
     {
       "title": "a. Đổi Wrap Text thành Tight.",
       "text": "Mở file Data3_Tuan7.docx, chuyển nội dung “Du lịch Đà Lạt” thành WordArt kiểu “Gradient Fill – Dark Teal, Accent 4, Outline – Accent 4” và định dạng theo yêu cầu sau:\na. Đổi Wrap Text thành Tight.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan7.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "a. Đổi Wrap Text thành Tight",
+          "kind": 15,
+          "wrap": 1,
+          "live": true
         }
       ]
     },
@@ -39,11 +44,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//wp:positionH/wp:align[.=\"center\"])",
+          "message": "Kiểm tra lại b. Canh giữa theo chiều ngang trang giấy."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm WordArt."
         }
       ]
     },
@@ -56,11 +68,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//a:reflection[@dist=\"50800\"] | //w14:reflection[@w14:dist=\"50800\"])",
+          "message": "Kiểm tra lại c. Áp dụng hiệu ứng chữ cho WordArt (Text Effects → Reflection) kiểu Tight…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu Tight."
         }
       ]
     },
@@ -73,11 +92,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//a:prstTxWarp[@prst!=\"textNoShape\"])",
+          "message": "Kiểm tra lại d. Áp dụng hiệu ứng Text Effects Transform Can Down."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu Transform."
         }
       ]
     },
@@ -90,28 +116,42 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "e. Đổi Wrap Text thành Square",
+          "kind": 15,
+          "wrap": 0
         }
       ]
     },
     {
       "title": "a. Chèn hình “king.jpg” vào Text Box, chiều ngang ảnh 2.2”.",
       "text": "Chèn Text Box ở cuối trang 1 và định dạng theo yêu cầu sau:\na. Chèn hình “king.jpg” vào Text Box, chiều ngang ảnh 2.2”.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan7.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "a. Chèn hình “king.jpg” vào Text Box, chiều ngang ảnh 2.2”",
+          "kind": 17,
+          "n": 1,
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -124,11 +164,20 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "b. Kích thước Text Box: ngang 2.4”, cao 3.1”",
+          "kind": 17,
+          "width": 2.4
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm chiều cao."
         }
       ]
     },
@@ -158,11 +207,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//*[local-name()=\"spPr\"]/a:solidFill/a:schemeClr[@val=\"accent1\"])",
+          "message": "Kiểm tra lại d. Đổi màu Text Box thành Green, Accent 1, Lighter 80%."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm sắc độ màu."
         }
       ]
     },
@@ -175,11 +231,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//*[local-name()=\"ln\"]/a:solidFill/a:schemeClr[@val=\"accent1\"])",
+          "message": "Kiểm tra lại e. Đổi màu viền khung Text Box thành Green, Accent 1, Lighter 40%."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm sắc độ màu."
         }
       ]
     },
@@ -192,11 +255,13 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//wp:anchor[.//w:txbxContent and wp:positionH[@relativeFrom=\"page\" and wp:posOffset>1356600.0 and wp:posOffset<1386600.0] and wp:positionV[@relativeFrom=\"page\" and wp:posOffset>6294360 and wp:posOffset<6324360]])",
+          "message": "Kiểm tra lại f. Đổi vị trí tuyệt đối của Text Box thành 1.5” theo chiều ngang của trang giấy…."
         }
       ]
     },
@@ -209,11 +274,13 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//wp:anchor[.//w:txbxContent and wp:positionH[@relativeFrom=\"page\" and wp:posOffset>4191240.0 and wp:posOffset<4221240.0] and wp:positionV[@relativeFrom=\"page\" and wp:posOffset>6294360 and wp:posOffset<6324360]])",
+          "message": "Kiểm tra lại Sao chép Text Box vừa tạo ở câu 2 và định dạng theo yêu cầu sau:."
         }
       ]
     },
@@ -226,11 +293,12 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "BTVN_Tuan7.docx"
         }
       ]
     }

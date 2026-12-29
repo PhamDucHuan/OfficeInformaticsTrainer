@@ -7,7 +7,7 @@
   "projectNumber": 12,
   "studyOnly": true,
   "title": "Tuần 4 · Về nhà",
-  "description": "Tuần 4 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 4 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan4/BTVenha_2016_Tuan4.pdf",
   "template": "Resources/Data2_Tuan4.docx",
   "resourcesFolder": "Resources",
@@ -16,16 +16,31 @@
     {
       "title": "Mở file Data2_Tuan4.docx. Xem văn bản ở dạng Read Mode. Sau đó, xem văn bản ở…",
       "text": "Mở file Data2_Tuan4.docx. Xem văn bản ở dạng Read Mode. Sau đó, xem văn bản ở dạng Print Layout.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 1 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan4.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveWindow.View.Type",
+              "equals": 7
+            }
+          ],
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm chuyển lại chế độ Print Layout."
         }
       ]
     },
@@ -37,11 +52,77 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 2 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Du lịch Đà Lạt"
+          },
+          "assert": [
+            {
+              "path": "Paragraphs[1].OutlineLevel",
+              "equals": 1
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Combo 3"
+          },
+          "assert": [
+            {
+              "path": "Paragraphs[1].OutlineLevel",
+              "equals": 2
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "HOẶC nâng cấp"
+          },
+          "assert": [
+            {
+              "path": "Paragraphs[1].OutlineLevel",
+              "equals": 2
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Điều kiện sử dụng"
+          },
+          "assert": [
+            {
+              "path": "Paragraphs[1].OutlineLevel",
+              "equals": 2
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Hướng dẫn cách đặt khuyến mãi này"
+          },
+          "assert": [
+            {
+              "path": "Paragraphs[1].OutlineLevel",
+              "equals": 2
+            }
+          ]
         }
       ]
     },
@@ -69,11 +150,40 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Du lịch Đà Lạt"
+          },
+          "assert": [
+            {
+              "path": "Font.Size",
+              "equals": 36
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Thông tin thêm"
+          },
+          "assert": [
+            {
+              "path": "Font.Size",
+              "equals": 36
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 4 để xem bố cục và minh họa."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm hiệu ứng chữ."
         }
       ]
     },
@@ -85,11 +195,21 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "mệnh danh"
+          },
+          "assert": [
+            {
+              "path": "Paragraphs[1].DropCap.Position",
+              "equals": 1
+            }
+          ]
         }
       ]
     },
@@ -101,11 +221,14 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 6 để xem bố cục và minh họa."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "highlight",
+          "label": "Tô nền (Highlight) màu mặc định cho tất cả các cụm “giá hấp dẫn chỉ 1.599.000…",
+          "text": "giá hấp dẫn chỉ 1.599.000 đồng/khách"
         }
       ]
     },
@@ -117,11 +240,21 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 7 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "HƯỚNG DẪN CÁCH ĐẶT KHUYẾN MÃI NÀY"
+          },
+          "assert": [
+            {
+              "path": "Font.Spacing",
+              "max": -0.01
+            }
+          ]
         }
       ]
     },
@@ -133,11 +266,21 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 8 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Du lịch Đà Lạt"
+          },
+          "assert": [
+            {
+              "path": "Font.Spacing",
+              "equals": 16.5
+            }
+          ]
         }
       ]
     },
@@ -149,59 +292,101 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 9 để xem bố cục và minh họa."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "content",
+          "label": "Tìm và thay thế tất cả các cụm “3N2Đ” trong văn bản thành “3 ngày 2 đêm”",
+          "texts": [
+            "3 ngày 2 đêm"
+          ],
+          "exclude": [
+            "3N2Đ"
+          ]
         }
       ]
     },
     {
       "title": "Thay đổi độ phóng đại (zoom) của văn bản sao cho có thể nhìn thấy nhiều trang văn…",
       "text": "Thay đổi độ phóng đại (zoom) của văn bản sao cho có thể nhìn thấy nhiều trang văn bản trên màn hình cùng lúc.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 10 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 10 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan4.pdf · trang 1, câu 10",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 10 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveWindow.View.Zoom.PageColumns",
+              "min": 2
+            },
+            {
+              "path": "ActiveWindow.View.Zoom.PageFit",
+              "equals": 3
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Tách văn bản thành 2 phần.",
       "text": "Tách văn bản thành 2 phần.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 11 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 11 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan4.pdf · trang 1, câu 11",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 11 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveWindow.Split",
+              "equals": true
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Mở văn bản hiện tại trong một cửa sổ mới và xem hai cửa sổ cạnh nhau (View Side…",
       "text": "Mở văn bản hiện tại trong một cửa sổ mới và xem hai cửa sổ cạnh nhau (View Side by Side).",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 12 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 12 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan4.pdf · trang 1, câu 12",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 12 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Windows.Count",
+              "min": 2
+            }
+          ],
+          "live": true
         }
       ]
     },
@@ -213,11 +398,12 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 13 để xem bố cục và minh họa."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "BTVN_Tuan4.docx"
         }
       ]
     }

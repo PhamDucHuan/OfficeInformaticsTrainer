@@ -7,7 +7,7 @@
   "projectNumber": 13,
   "studyOnly": true,
   "title": "Tuần 6 · CLC · Về nhà",
-  "description": "Tuần 6 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 6 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "excel/CLC_Tuan6_Excel/CLC_BTVN_Excel_Tuan6.xlsx",
   "template": "Resources/CLC_BTVN_Excel_Tuan6.xlsx",
   "resourcesFolder": "Resources",
@@ -16,14 +16,68 @@
     {
       "title": "Nhập dữ liệu từ tập tin MexicanData.csv vào trang tính Mexican bắt đầu từ ô A3.…",
       "text": "Nhập dữ liệu từ tập tin MexicanData.csv vào trang tính Mexican bắt đầu từ ô A3. Sử dụng dấu phẩy là dấu tách dữ liệu (chấp nhận tất cả các thiết lập khác).",
-      "hint": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 6",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Mexican",
+          "range": "A3:G9",
+          "values": [
+            "First Name",
+            "Last Name",
+            "Region",
+            "Qtr 1",
+            "Qtr 2",
+            "Qtr 3",
+            "Qtr 4",
+            "Abrille",
+            "Aravia",
+            "Southeast",
+            21973.0,
+            92456.0,
+            1242.0,
+            12411.0,
+            "Alamar",
+            "Bazalde",
+            "North",
+            54126.0,
+            22315.0,
+            4234.0,
+            2141.0,
+            "Camiria",
+            "Trembleye",
+            "Southeast",
+            73915.0,
+            22231.0,
+            23424.0,
+            24121.0,
+            "Consuelo",
+            "Clarisse",
+            "Southeast",
+            25413.0,
+            12191.0,
+            24234.0,
+            21421.0,
+            "Alysa",
+            "Ronalze",
+            "East",
+            25636.0,
+            11135.0,
+            8532.0,
+            1124.0,
+            "Consuelo",
+            "Clarisse",
+            "Southeast",
+            25413.0,
+            12191.0,
+            24234.0,
+            21421.0
+          ],
+          "live": true
         }
       ]
     },
@@ -131,11 +185,30 @@
       "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 14",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Mexican",
+            "range": "C5"
+          },
+          "assert": [
+            {
+              "path": "Value2",
+              "equals": "M001"
+            },
+            {
+              "path": "Font.Italic",
+              "equals": true
+            },
+            {
+              "path": "Font.Underline",
+              "equals": 2
+            }
+          ]
         }
       ]
     },
@@ -145,11 +218,21 @@
       "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 15",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Mexican",
+          "range": "C5:C10",
+          "values": [
+            "M001",
+            "M002",
+            "M003",
+            "M004",
+            "M005",
+            "M006"
+          ]
         }
       ]
     },
@@ -159,11 +242,22 @@
       "hint": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 16",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Canadian",
+          "range": "C5:C11",
+          "values": [
+            "C2200",
+            "C2202",
+            "C2204",
+            "C2206",
+            "C2208",
+            "C2210",
+            "C2212"
+          ]
         }
       ]
     },
@@ -173,11 +267,22 @@
       "hint": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 17",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Canadian",
+          "range": "H5:H11",
+          "values": [
+            6486.5,
+            12486.5,
+            6486.5,
+            6323.5,
+            10936.5,
+            10739.0,
+            10817.5
+          ]
         }
       ]
     },

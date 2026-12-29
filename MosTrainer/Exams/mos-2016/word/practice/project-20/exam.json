@@ -7,7 +7,7 @@
   "projectNumber": 20,
   "studyOnly": true,
   "title": "Tuần 5 · CLC · Tại lớp · Data1",
-  "description": "Tuần 5 · CLC · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 5 · CLC · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan5/CLC_BTTL_Word2016_Tuan5.pdf",
   "template": "Resources/Data1_Tuan5_Input.docx",
   "resourcesFolder": "Resources",
@@ -22,11 +22,29 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Giới thiệu với quí"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.FirstLineIndent",
+              "equals": 36
+            },
+            {
+              "path": "ParagraphFormat.LineSpacingRule",
+              "equals": 1
+            },
+            {
+              "path": "ParagraphFormat.SpaceBefore",
+              "equals": 18
+            }
+          ]
         }
       ]
     },
@@ -39,11 +57,42 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Đại học Tôn Đức Thắng (TDTU)"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.LeftIndent",
+              "equals": 36
+            },
+            {
+              "path": "ParagraphFormat.FirstLineIndent",
+              "equals": -36
+            },
+            {
+              "path": "ParagraphFormat.LineSpacingRule",
+              "equals": 5
+            },
+            {
+              "path": "ParagraphFormat.LineSpacing",
+              "equals": 38.4,
+              "tolerance": 0.1
+            },
+            {
+              "path": "ParagraphFormat.SpaceAfter",
+              "equals": 12
+            },
+            {
+              "path": "ParagraphFormat.SpaceBefore",
+              "equals": 12
+            }
+          ]
         }
       ]
     },
@@ -56,11 +105,67 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Ngài Bruno"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.KeepTogether",
+              "equals": true
+            },
+            {
+              "path": "ParagraphFormat.LineSpacingRule",
+              "equals": 1
+            },
+            {
+              "path": "ParagraphFormat.SpaceBefore",
+              "equals": 12
+            },
+            {
+              "path": "ParagraphFormat.SpaceAfter",
+              "equals": 12
+            },
+            {
+              "path": "ListFormat.ListType",
+              "equals": 2
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Ngài Vítězslav"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.KeepTogether",
+              "equals": true
+            },
+            {
+              "path": "ParagraphFormat.LineSpacingRule",
+              "equals": 1
+            },
+            {
+              "path": "ParagraphFormat.SpaceBefore",
+              "equals": 12
+            },
+            {
+              "path": "ParagraphFormat.SpaceAfter",
+              "equals": 12
+            },
+            {
+              "path": "ListFormat.ListType",
+              "equals": 2
+            }
+          ]
         }
       ]
     },
@@ -73,11 +178,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:tab[@w:val=\"right\" and @w:pos=\"6480\" and @w:leader=\"hyphen\"])",
+          "message": "Kiểm tra lại Định dạng trang 1 của tập tin Data1_Tuan5_Input.docx giống với…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí và các tab còn lại."
         }
       ]
     },
@@ -90,11 +202,40 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Đăng ký"
+          },
+          "assert": [
+            {
+              "path": "ListFormat.ListValue",
+              "equals": 4
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Tham gia"
+          },
+          "assert": [
+            {
+              "path": "ListFormat.ListValue",
+              "equals": 5
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu đánh số."
         }
       ]
     }

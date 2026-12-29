@@ -7,7 +7,7 @@
   "projectNumber": 47,
   "studyOnly": true,
   "title": "Tuần 10 · Tại lớp · Data2",
-  "description": "Tuần 10 · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 10 · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan10/BTTailop_2016_Tuan10.pdf",
   "template": "Resources/Data2_Tuan10.docx",
   "resourcesFolder": "Resources",
@@ -24,18 +24,32 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "TablesOfContents.Count",
+              "min": 1
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan10_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu và vị trí mục lục."
         }
       ]
     },
     {
       "title": "b. Tạo ghi chú cuối trang (Footnote) và ghi chú cuối tài liệu (Endnote) cho văn…",
       "text": "Mở file Data2_Tuan10.docx. Định dạng văn bản cho giống file Data2_Tuan10_Result.pdf.\nb. Tạo ghi chú cuối trang (Footnote) và ghi chú cuối tài liệu (Endnote) cho văn bản cho giống file Data2_Tuan10_Result.pdf",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan10_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan10_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan10.pdf · trang 4, câu 12",
       "images": [
         "Mau/Trang-4.jpg",
@@ -43,11 +57,26 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Footnotes.Count",
+              "min": 1
+            }
+          ],
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan10_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí và nội dung chú thích."
         }
       ]
     },
@@ -62,11 +91,20 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "field",
+          "label": "c. Chèn bảng tài liệu tham khảo (Bibliography) vào sau tiêu đề “Tham khảo” cho…",
+          "code": "BIBLIOGRAPHY",
+          "n": 1
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan10_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu và vị trí danh mục."
         }
       ]
     },
@@ -81,11 +119,20 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "field",
+          "label": "d. Chèn trích dẫn vào văn bản cho giống file Data2_Tuan10_Result.pdf (chèn trích…",
+          "code": "CITATION",
+          "n": 1
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan10_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm nguồn và vị trí trích dẫn."
         }
       ]
     }

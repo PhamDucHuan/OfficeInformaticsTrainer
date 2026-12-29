@@ -7,7 +7,7 @@
   "projectNumber": 25,
   "studyOnly": true,
   "title": "Tuần 6 · Về nhà",
-  "description": "Tuần 6 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 6 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan6/BTVenha_2016_Tuan6.pdf",
   "template": "Resources/Data3_Tuan6.docx",
   "resourcesFolder": "Resources",
@@ -22,11 +22,19 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "a. Đổi chiều ngang ảnh thành 4”, giữnguyên tỉ lệ ảnh (Lock aspect ratio)",
+          "width": 4
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm tỉ lệ ảnh."
         }
       ]
     },
@@ -39,11 +47,15 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "b. Thêm thông tin mô tả ảnh (Alt Text) với tiêu đề (Title) là “Mê cung tình yêu”,…",
+          "title": "Mê cung tình yêu",
+          "alt": "Mê cung tình yêu ở Thung lũng tình yêu – Đà Lạt"
         }
       ]
     },
@@ -56,11 +68,14 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "c. Wrap Text kiểu Through",
+          "wrap": 2
         }
       ]
     },
@@ -73,11 +88,13 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//wp:positionH/wp:align[.=\"center\"])",
+          "message": "Kiểm tra lại d. Vị trí hình nằm giữa trang (theo cả chiều ngang và chiều dọc)."
         }
       ]
     },
@@ -90,11 +107,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//a:prstGeom[@prst=\"round2DiagRect\"])",
+          "message": "Kiểm tra lại e. Kiểu định dạng hình (Picture Styles) là Rounded Diagonal Corner, White."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm viền trắng."
         }
       ]
     },
@@ -107,11 +131,14 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "f. Xoay hình 350o",
+          "angle": 350
         }
       ]
     },
@@ -124,11 +151,13 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//a14:saturation[@sat=\"400000\"])",
+          "message": "Kiểm tra lại g. Màu sắc hình là Saturation 400%."
         }
       ]
     },
@@ -141,11 +170,13 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//a14:artisticLightScreen)",
+          "message": "Kiểm tra lại h. Artistic Effects là Light Screen."
         }
       ]
     },
@@ -158,11 +189,13 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//a:lum[@contrast=\"40000\"])",
+          "message": "Kiểm tra lại i. Tăng độ tương phản 40%."
         }
       ]
     },
@@ -192,11 +225,13 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//a14:backgroundRemoval)",
+          "message": "Kiểm tra lại k. Xóa nền của hình."
         }
       ]
     },
@@ -209,11 +244,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//a:scene3d)",
+          "message": "Kiểm tra lại Chèn shape 32-Point Star ở cuối văn bản và định dạng theo yêu cầu sau:."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm Preset 5."
         }
       ]
     },
@@ -226,11 +268,12 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 2, câu 3 để xem bố cục và minh họa."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "BTVN_Tuan6.docx"
         }
       ]
     }

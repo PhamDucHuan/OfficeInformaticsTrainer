@@ -7,7 +7,7 @@
   "projectNumber": 22,
   "studyOnly": true,
   "title": "Tuần 9 · Tại lớp",
-  "description": "Tuần 9 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 9 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "excel/BaiTap_Excel_Tuan9/Bai tap Tai lop Tuan 9.xlsx",
   "template": "Resources/Bai tap Tai lop Tuan 9.xlsx",
   "resourcesFolder": "Resources",
@@ -19,11 +19,14 @@
       "hint": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 8",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 1",
+          "range": "A6:A10",
+          "sequence": 1
         }
       ]
     },
@@ -33,11 +36,22 @@
       "hint": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 9",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 1",
+          "range": "D6:D10",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
         }
       ]
     },
@@ -47,11 +61,22 @@
       "hint": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 10",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 1",
+          "range": "J6:J10",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            "Trung bình",
+            "Trung bình",
+            "Trung bình",
+            "Khá",
+            "Giỏi"
+          ]
         }
       ]
     },
@@ -61,11 +86,22 @@
       "hint": "Xem trang “Yêu cầu”, dòng 11 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 11",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 11 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 1",
+          "range": "K6:K10",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            3,
+            5,
+            4,
+            2,
+            1
+          ]
         }
       ]
     },
@@ -75,25 +111,38 @@
       "hint": "Xem trang “Yêu cầu”, dòng 12 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 12",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 12 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 1",
+          "range": "I12:I14",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            0,
+            1,
+            0
+          ]
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Kết hợp nhiều hàm: Trong trang tính bai 1, thực hiện các yêu cầu sau:\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 13 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 13 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 13",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 13 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "4bb5a59392d99f8aca91338619cbeadfe7b68cef3d6a1c839ff75500db5d0da4",
+          "live": true
         }
       ]
     },
@@ -103,11 +152,22 @@
       "hint": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 15",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 2",
+          "range": "C6:C10",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            "Trà lài",
+            "Súp Knor",
+            "Xà bông LifeBoy",
+            "Trà lài",
+            "Súp Knor"
+          ]
         }
       ]
     },
@@ -117,11 +177,22 @@
       "hint": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 16",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 2",
+          "range": "D6:D10",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            4350,
+            1000,
+            4200,
+            4350,
+            1000
+          ]
         }
       ]
     },
@@ -131,11 +202,22 @@
       "hint": "Xem trang “Yêu cầu”, dòng 17 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 17",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 17 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 2",
+          "range": "E6:E10",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            1,
+            3,
+            3,
+            1,
+            0
+          ]
         }
       ]
     },
@@ -145,11 +227,22 @@
       "hint": "Xem trang “Yêu cầu”, dòng 18 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 18",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 18 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 2",
+          "range": "F6:F10",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            17400,
+            13000,
+            37800,
+            30450,
+            1000
+          ]
         }
       ]
     },
@@ -159,11 +252,18 @@
       "hint": "Xem trang “Yêu cầu”, dòng 19 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 19",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 19 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 2",
+          "range": "F11",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            99650
+          ]
         }
       ]
     },
@@ -173,39 +273,65 @@
       "hint": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 20",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 2",
+          "range": "I16:I17",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            47850,
+            14000
+          ]
         }
       ]
     },
     {
       "title": "Hiển thị các công thức thay vì giá trị của chúng.",
       "text": "Kết hợp nhiều hàm: Trong trang tính bai 2, thực hiện các yêu cầu sau:\nHiển thị các công thức thay vì giá trị của chúng.",
-      "hint": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 21",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveSheet.Name",
+              "equals": "bai 2"
+            },
+            {
+              "path": "Windows[1].DisplayFormulas",
+              "equals": true
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Kết hợp nhiều hàm: Trong trang tính bai 2, thực hiện các yêu cầu sau:\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 22",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "4bb5a59392d99f8aca91338619cbeadfe7b68cef3d6a1c839ff75500db5d0da4",
+          "live": true
         }
       ]
     },
@@ -215,11 +341,22 @@
       "hint": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 24",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "bai 3",
+            "range": "3:3"
+          },
+          "assert": [
+            {
+              "path": "RowHeight",
+              "equals": 30
+            }
+          ]
         }
       ]
     },
@@ -229,67 +366,136 @@
       "hint": "Xem trang “Yêu cầu”, dòng 25 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 25",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 25 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 3",
+          "range": "D6:D12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            200,
+            600,
+            400,
+            400,
+            200,
+            600,
+            200
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 3",
+          "range": "F6:F12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            3,
+            1,
+            2,
+            2,
+            3,
+            1,
+            3
+          ]
         }
       ]
     },
     {
-      "title": "TIỀN PHẠT: được tính như sau:",
-      "text": "Kết hợp nhiều hàm: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nTIỀN PHẠT: được tính như sau: -Nếu TRỌNG LƯỢNG > ĐỊNH MỨC và tháng vận chuyển sau tháng 9 thì TIỀN PHẠT = (TRỌNG LƯỢNG - ĐỊNH MỨC) * 20% * GIÁ CƯỚC",
+      "title": "Trang tính bai 3. TIỀN PHẠT: được tính như sau: -Nếu TRỌNG LƯỢNG > ĐỊNH MỨC và thá",
+      "text": "Trang tính bai 3. TIỀN PHẠT: được tính như sau: -Nếu TRỌNG LƯỢNG > ĐỊNH MỨC và tháng vận chuyển sau tháng 9 thì TIỀN PHẠT = (TRỌNG LƯỢNG - ĐỊNH MỨC) * 20% * GIÁ CƯỚC Ngược lại, tiền phạt bằng 0.",
       "hint": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 26",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 3",
+          "range": "G6:G12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            360
+          ]
         }
       ]
     },
     {
-      "title": "THÀNH TIỀN = (GIÁ CƯỚC + TIỀN PHẠT) * Tỷ giá USD",
-      "text": "Kết hợp nhiều hàm: -Ngược lại: TIỀNPHẠT = 0.\nTHÀNH TIỀN = (GIÁ CƯỚC + TIỀN PHẠT) * Tỷ giá USD",
+      "title": "Trang tính bai 3. THÀNH TIỀN = (GIÁ CƯỚC + TIỀN PHẠT) * Tỷ giá USD",
+      "text": "Trang tính bai 3. THÀNH TIỀN = (GIÁ CƯỚC + TIỀN PHẠT) * Tỷ giá USD",
       "hint": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 30",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 3",
+          "range": "H6:H12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            47100,
+            15700,
+            31400,
+            31400,
+            47100,
+            15700,
+            5699100
+          ]
         }
       ]
     },
     {
-      "title": "Hoàn chỉnh số liệu BẢNG THỐNG KÊ.",
-      "text": "Kết hợp nhiều hàm: -Ngược lại: TIỀNPHẠT = 0.\nHoàn chỉnh số liệu BẢNG THỐNG KÊ.",
+      "title": "Trang tính bai 3. Hoàn chỉnh số liệu BẢNG THỐNG KÊ.",
+      "text": "Trang tính bai 3. Hoàn chỉnh số liệu BẢNG THỐNG KÊ.",
       "hint": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 31",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 3",
+          "range": "H16:H18",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            5793300,
+            31400,
+            0
+          ]
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Kết hợp nhiều hàm: -Ngược lại: TIỀNPHẠT = 0.\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 32 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 32 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 32",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 32 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "4bb5a59392d99f8aca91338619cbeadfe7b68cef3d6a1c839ff75500db5d0da4",
+          "live": true
         }
       ]
     },
@@ -299,11 +505,24 @@
       "hint": "Xem trang “Yêu cầu”, dòng 34 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 34",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 34 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 4",
+          "range": "B6:B12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            "Đĩa mềm",
+            "Mouse",
+            "SD Ram",
+            "DD Ram",
+            "Đĩa cứng",
+            "Mouse",
+            "DD Ram"
+          ]
         }
       ]
     },
@@ -313,95 +532,188 @@
       "hint": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 35",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 4",
+          "range": "C6:C12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            2.5,
+            3,
+            13,
+            27,
+            49,
+            3,
+            27
+          ]
         }
       ]
     },
     {
-      "title": "PHÍ CHUYÊN CHỞ:",
-      "text": "Kết hợp nhiều hàm: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nPHÍ CHUYÊN CHỞ:",
+      "title": "Trang tính bai 4. PHÍ CHUYÊN CHỞ: Phí bằng 1% đơn giá với loại 1 và 5% với loại 2.",
+      "text": "Trang tính bai 4. PHÍ CHUYÊN CHỞ: Phí bằng 1% đơn giá với loại 1 và 5% với loại 2.",
       "hint": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 36",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 4",
+          "range": "F6:F12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            0.025,
+            0.03,
+            0.13,
+            0.27,
+            2.45,
+            0.15000000000000002,
+            1.35
+          ]
         }
       ]
     },
     {
-      "title": "THÀNH TIỀN = SỐ LƯỢNG * (ĐƠN GIÁ + PHÍ CHUYÊN CHỞ).",
-      "text": "Kết hợp nhiều hàm: = 1% ĐƠN GIÁ đối với mặt hàng Loại 1 và 5% ĐƠN GIÁ đối với mặt hàng Loại 2.\nTHÀNH TIỀN = SỐ LƯỢNG * (ĐƠN GIÁ + PHÍ CHUYÊN CHỞ).",
+      "title": "Trang tính bai 4. THÀNH TIỀN = SỐ LƯỢNG * (ĐƠN GIÁ + PHÍ CHUYÊN CHỞ).",
+      "text": "Trang tính bai 4. THÀNH TIỀN = SỐ LƯỢNG * (ĐƠN GIÁ + PHÍ CHUYÊN CHỞ).",
       "hint": "Xem trang “Yêu cầu”, dòng 38 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 38",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 38 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 4",
+          "range": "G6:G12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            50.5,
+            151.5,
+            262.6,
+            1227.15,
+            3344.25,
+            220.5,
+            1701
+          ]
         }
       ]
     },
     {
-      "title": "TỔNG CỘNG = THÀNH TIỀN - TIỀN GIẢM",
-      "text": "Kết hợp nhiều hàm: = 1% ĐƠN GIÁ đối với mặt hàng Loại 1 và 5% ĐƠN GIÁ đối với mặt hàng Loại 2.\nTỔNG CỘNG = THÀNH TIỀN - TIỀN GIẢM TIỀN GIẢM được tính như sau: Nếu THÀNH TIỀN >=1000 và hàng được bán trước",
+      "title": "Trang tính bai 4. TỔNG CỘNG = THÀNH TIỀN - TIỀN GIẢM TIỀN GIẢM được tính như sau: ",
+      "text": "Trang tính bai 4. TỔNG CỘNG = THÀNH TIỀN - TIỀN GIẢM TIỀN GIẢM được tính như sau: Nếu THÀNH TIỀN >=1000 và hàng được bán trước ngày 1/1/2015 thì giảm 1% thành tiền, ngược lại không giảm.",
       "hint": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 39",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 4",
+          "range": "H6:H12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            50.5,
+            151.5,
+            262.6,
+            1227.15,
+            3344.25,
+            220.5,
+            1701
+          ]
         }
       ]
     },
     {
-      "title": "Định dạng thông tin trên cột THÀNH TIỀN và cột TỔNG CỘNG có dạng Currency với 1…",
-      "text": "Kết hợp nhiều hàm: ngày 1/1/2015 thì TIỀN GIẢM=1% THÀNH TIỀN, ngược lại TIỀN GIẢM bằng 0.\nĐịnh dạng thông tin trên cột THÀNH TIỀN và cột TỔNG CỘNG có dạng Currency với 1 số lẻ ở phần thập phân.",
+      "title": "Trang tính bai 4. Định dạng thông tin trên cột THÀNH TIỀN và cột TỔNG CỘNG có dạng",
+      "text": "Trang tính bai 4. Định dạng thông tin trên cột THÀNH TIỀN và cột TỔNG CỘNG có dạng Currency với 1 số lẻ ở phần thập phân.",
       "hint": "Xem trang “Yêu cầu”, dòng 42 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 42",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 42 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "bai 4",
+            "range": "G6:H12"
+          },
+          "assert": [
+            {
+              "path": "NumberFormat",
+              "regex": "(?=.*[$₫€£])(?=.*0\\.0(?!0))"
+            }
+          ]
         }
       ]
     },
     {
-      "title": "Hoàn chỉnh số liệu trên các BẢNG THỐNG KÊ.",
-      "text": "Kết hợp nhiều hàm: ngày 1/1/2015 thì TIỀN GIẢM=1% THÀNH TIỀN, ngược lại TIỀN GIẢM bằng 0.\nHoàn chỉnh số liệu trên các BẢNG THỐNG KÊ.",
+      "title": "Trang tính bai 4. Hoàn chỉnh số liệu trên các BẢNG THỐNG KÊ.",
+      "text": "Trang tính bai 4. Hoàn chỉnh số liệu trên các BẢNG THỐNG KÊ.",
       "hint": "Xem trang “Yêu cầu”, dòng 43 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 43",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 43 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 4",
+          "range": "F19:F23",
+          "values": [
+            65.0,
+            20.0,
+            120.0,
+            20.0,
+            105.0
+          ],
+          "formula": true,
+          "pattern": "[A-Z]{1,3}\\d+|\\["
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 4",
+          "range": "I19:I23",
+          "values": [
+            3344.25,
+            50.5,
+            186.0,
+            262.6,
+            1464.075
+          ],
+          "formula": true,
+          "pattern": "[A-Z]{1,3}\\d+|\\["
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Kết hợp nhiều hàm: ngày 1/1/2015 thì TIỀN GIẢM=1% THÀNH TIỀN, ngược lại TIỀN GIẢM bằng 0.\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 44 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 44 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 44",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 44 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "4bb5a59392d99f8aca91338619cbeadfe7b68cef3d6a1c839ff75500db5d0da4",
+          "live": true
         }
       ]
     },
@@ -411,25 +723,49 @@
       "hint": "Xem trang “Yêu cầu”, dòng 46 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 46",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 46 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 5",
+          "range": "F8:F13",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            1,
+            5,
+            3,
+            9,
+            9,
+            4
+          ]
         }
       ]
     },
     {
-      "title": "TIỀN PHÒNG = SỐ NGÀY Ở * ĐƠN GIÁ PHÒNG.",
-      "text": "Kết hợp nhiều hàm: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nTIỀN PHÒNG = SỐ NGÀY Ở * ĐƠN GIÁ PHÒNG.",
+      "title": "Trang tính bai 5. TIỀN PHÒNG = SỐ NGÀY Ở * ĐƠN GIÁ PHÒNG. Tra đơn giá theo mã phòn",
+      "text": "Trang tính bai 5. TIỀN PHÒNG = SỐ NGÀY Ở * ĐƠN GIÁ PHÒNG. Tra đơn giá theo mã phòng trong bảng đơn giá.",
       "hint": "Xem trang “Yêu cầu”, dòng 47 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 47",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 47 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 5",
+          "range": "G8:G13",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            40,
+            175,
+            120,
+            270,
+            180,
+            100
+          ]
         }
       ]
     },
@@ -439,11 +775,22 @@
       "hint": "Xem trang “Yêu cầu”, dòng 49 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 49",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 49 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "bai 5",
+            "range": "G8:G13"
+          },
+          "assert": [
+            {
+              "path": "NumberFormat",
+              "regex": "(?=.*_)(?=.*0\\.0(?!0))"
+            }
+          ]
         }
       ]
     },
@@ -453,25 +800,49 @@
       "hint": "Xem trang “Yêu cầu”, dòng 50 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 50",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 50 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 5",
+          "range": "H17:H18",
+          "values": [
+            335,
+            370
+          ],
+          "formula": true,
+          "pattern": "[A-Z]{1,3}\\d+|\\["
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 5",
+          "range": "K17:K18",
+          "values": [
+            610,
+            275
+          ],
+          "formula": true,
+          "pattern": "[A-Z]{1,3}\\d+|\\["
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Kết hợp nhiều hàm: Trong đó: ĐƠN GIÁ PHÒNG dựa vào MÃ PHÒNG (LẦU và LOẠI PHÒNG) và tra trong BẢNG ĐƠN GIÁ PHÒNG.\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 51 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 51 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 51",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 51 trong Bai tap Tai lop Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "4bb5a59392d99f8aca91338619cbeadfe7b68cef3d6a1c839ff75500db5d0da4",
+          "live": true
         }
       ]
     }

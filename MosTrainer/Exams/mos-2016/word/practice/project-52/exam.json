@@ -7,7 +7,7 @@
   "projectNumber": 52,
   "studyOnly": true,
   "title": "Tuần 11 · Tại lớp · Data1",
-  "description": "Tuần 11 · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 11 · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan11/BTTailop_2016_Tuan11.pdf",
   "template": "Resources/Data1_Tuan11.docx",
   "resourcesFolder": "Resources",
@@ -16,7 +16,7 @@
     {
       "title": "Mở file Data1_Tuan11.docx. Tạo một nhãn tùy chỉnh cho chú thích hình với tên “Hình”.",
       "text": "Mở file Data1_Tuan11.docx. Tạo một nhãn tùy chỉnh cho chú thích hình với tên “Hình”.",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan11.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
@@ -24,11 +24,15 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "category",
+          "label": "Mở file Data1_Tuan11.docx. Tạo một nhãn tùy chỉnh cho chú thích hình với tên “Hình”",
+          "name": "Hình",
+          "live": true
         }
       ]
     },
@@ -43,11 +47,20 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "field",
+          "label": "Tạo chú thích hình (caption) cho các hình trong văn bản cho giống hình sau:",
+          "code": "SEQ",
+          "n": 3
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm nội dung từng chú thích."
         }
       ]
     },
@@ -62,11 +75,25 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "TablesOfFigures.Count",
+              "min": 1
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm bố cục và vị trí danh mục."
         }
       ]
     },
@@ -81,11 +108,18 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(count(//w:body//a:blip)>=4)",
+          "message": "Kiểm tra lại Chèn hình “2010.jpg” vào văn bản và canh giữa trang theo chiều ngang."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -100,11 +134,20 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "field",
+          "label": "Tạo chú thích hình (caption) cho hình vừa chèn theo mẫu sau:",
+          "code": "SEQ",
+          "n": 4
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -119,11 +162,31 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "TablesOfFigures.Count",
+              "min": 1
+            }
+          ]
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:instrText[contains(.,\"PAGEREF\")])",
+          "message": "Kiểm tra lại Cập nhật danh mục hình ảnh (Update Table of Figures) trong văn bản cho giống hình…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm đối chiếu số trang với vị trí chú thích."
         }
       ]
     },
@@ -138,11 +201,12 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "BTTL1_Tuan11.docx"
         }
       ]
     },
@@ -157,11 +221,18 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "Sample.xps",
+          "original": "c821384ffc7764491faa57026ebbfdfd26e98884fc3f8e320bf1afe11992bf1a"
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 4, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm các trang được in và số trang trên mỗi tờ."
         }
       ]
     }

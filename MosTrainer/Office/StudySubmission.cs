@@ -22,7 +22,7 @@ public sealed class StudySubmission
     public string Folder { get; }
     public TimeSpan Elapsed { get; }
     public IReadOnlyList<SubmittedProject> Projects { get; }
-    internal IReadOnlyDictionary<ExamTask, TaskResult> PrintResults { get; init; } = new Dictionary<ExamTask, TaskResult>();
+    internal IReadOnlyDictionary<ExamTask, TaskResult> LiveResults { get; init; } = new Dictionary<ExamTask, TaskResult>();
     private readonly Func<ISubmissionDocumentReader> _readerFactory;
     public StudySubmission(Exam exam, string folder, TimeSpan elapsed, IReadOnlyList<SubmittedProject> projects, Func<ISubmissionDocumentReader> readerFactory)
     { Exam = exam; Folder = folder; Elapsed = elapsed; Projects = projects; _readerFactory = readerFactory; }
@@ -43,8 +43,8 @@ public sealed class StudySubmission
             {
                 var task = saved.Project.Tasks[local]; TaskResult result;
                 if (!attempted) result = Unchecked(results.Count, task, "Project chưa được mở làm bài.", false);
-                else if (PrintResults.TryGetValue(task, out var printResult))
-                    result = printResult ?? Unchecked(results.Count, task, "Chưa đọc được thiết lập in PowerPoint lúc nộp bài. Cần đối chiếu.", true);
+                else if (LiveResults.TryGetValue(task, out var liveResult))
+                    result = liveResult ?? Unchecked(results.Count, task, "Chưa đọc được trạng thái Office lúc nộp bài. Cần đối chiếu.", true);
                 else if (task.Checks.Count == 0) result = Unchecked(results.Count, task, "Câu này chưa có đủ tiêu chí để chấm; cần đối chiếu.", true);
                 else if (openError.Length > 0 && Grader.NeedsDocument(task)) result = Unchecked(results.Count, task, "Chưa mở được bản bài nộp để chấm: " + openError, true);
                 else

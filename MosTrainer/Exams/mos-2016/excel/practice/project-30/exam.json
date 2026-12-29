@@ -7,7 +7,7 @@
   "projectNumber": 30,
   "studyOnly": true,
   "title": "Tuần 11 · Tại lớp",
-  "description": "Tuần 11 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 11 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "excel/BaiTap_Excel_Tuan11/Bai tap Tai lop Tuan 11.xlsx",
   "template": "Resources/Bai tap Tai lop Tuan 11.xlsx",
   "resourcesFolder": "Resources",
@@ -19,11 +19,52 @@
       "hint": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 8",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "KET QUA",
+          "range": null,
+          "records": [
+            [
+              "Kim",
+              "Korea",
+              "L1A-F1",
+              38961.0,
+              38965.0,
+              4.0,
+              160.0
+            ],
+            [
+              "Nam",
+              "Korea",
+              "L1B-F2",
+              38970.0,
+              38975.0,
+              5.0,
+              175.0
+            ],
+            [
+              "David",
+              "Pháp",
+              "L1A-F1",
+              38971.0,
+              38975.0,
+              4.0,
+              160.0
+            ]
+          ],
+          "isolated": true,
+          "keys": [
+            "Kim",
+            "Nam",
+            "Hùng",
+            "Minh",
+            "David",
+            "John"
+          ]
         }
       ]
     },
@@ -33,11 +74,43 @@
       "hint": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 9",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "KET QUA",
+          "range": null,
+          "records": [
+            [
+              "David",
+              "Pháp",
+              "L1A-F1",
+              38971.0,
+              38975.0,
+              4.0,
+              160.0
+            ],
+            [
+              "John",
+              "Mỹ",
+              "L2A-F2",
+              38972.0,
+              38982.0,
+              10.0,
+              300.0
+            ]
+          ],
+          "isolated": true,
+          "keys": [
+            "Kim",
+            "Nam",
+            "Hùng",
+            "Minh",
+            "David",
+            "John"
+          ]
         }
       ]
     },
@@ -47,11 +120,43 @@
       "hint": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 10",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "KET QUA",
+          "range": null,
+          "records": [
+            [
+              "Nam",
+              "Korea",
+              "L1B-F2",
+              38970.0,
+              38975.0,
+              5.0,
+              175.0
+            ],
+            [
+              "John",
+              "Mỹ",
+              "L2A-F2",
+              38972.0,
+              38982.0,
+              10.0,
+              300.0
+            ]
+          ],
+          "isolated": true,
+          "keys": [
+            "Kim",
+            "Nam",
+            "Hùng",
+            "Minh",
+            "David",
+            "John"
+          ]
         }
       ]
     },
@@ -61,11 +166,61 @@
       "hint": "Xem trang “Yêu cầu”, dòng 11 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 11",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 11 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "KET QUA",
+          "range": null,
+          "records": [
+            [
+              "Kim",
+              "Korea",
+              "L1A-F1",
+              38961.0,
+              38965.0,
+              4.0,
+              160.0
+            ],
+            [
+              "Hùng",
+              "Việt Nam",
+              "L1C-F1",
+              38962.0,
+              38965.0,
+              3.0,
+              90.0
+            ],
+            [
+              "Minh",
+              "Việt Nam",
+              "L2A-F2",
+              38972.0,
+              38980.0,
+              8.0,
+              240.0
+            ],
+            [
+              "David",
+              "Pháp",
+              "L1A-F1",
+              38971.0,
+              38975.0,
+              4.0,
+              160.0
+            ]
+          ],
+          "isolated": true,
+          "keys": [
+            "Kim",
+            "Nam",
+            "Hùng",
+            "Minh",
+            "David",
+            "John"
+          ]
         }
       ]
     },
@@ -75,11 +230,74 @@
       "hint": "Xem trang “Yêu cầu”, dòng 12 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 12",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 12 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "KET QUA",
+          "range": null,
+          "records": [
+            [
+              "Kim",
+              "Korea",
+              "L1A-F1",
+              38961.0,
+              38965.0,
+              4.0,
+              160.0
+            ],
+            [
+              "Nam",
+              "Korea",
+              "L1B-F2",
+              38970.0,
+              38975.0,
+              5.0,
+              175.0
+            ],
+            [
+              "Hùng",
+              "Việt Nam",
+              "L1C-F1",
+              38962.0,
+              38965.0,
+              3.0,
+              90.0
+            ],
+            [
+              "Minh",
+              "Việt Nam",
+              "L2A-F2",
+              38972.0,
+              38980.0,
+              8.0,
+              240.0
+            ],
+            [
+              "David",
+              "Pháp",
+              "L1A-F1",
+              38971.0,
+              38975.0,
+              4.0,
+              160.0
+            ],
+            [
+              "John",
+              "Mỹ",
+              "L2A-F2",
+              38972.0,
+              38982.0,
+              10.0,
+              300.0
+            ]
+          ],
+          "sort": [
+            2,
+            -7
+          ]
         }
       ]
     },
@@ -89,11 +307,18 @@
       "hint": "Xem trang “Yêu cầu”, dòng 13 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 13",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 13 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "Bai1",
+          "range": "G6:G11",
+          "kind": 1,
+          "operator": 5,
+          "value": 200,
+          "fill": 65535
         }
       ]
     },
@@ -103,11 +328,16 @@
       "hint": "Xem trang “Yêu cầu”, dòng 14 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 14",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 14 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "Bai1",
+          "range": "F6:F11",
+          "kind": 6,
+          "icon": 1
         }
       ]
     },
@@ -117,11 +347,21 @@
       "hint": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 15",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "Bai1",
+          "range": "G6:G11",
+          "kind": 4,
+          "bar": 1
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm màu xanh lá."
         }
       ]
     },
@@ -131,11 +371,18 @@
       "hint": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 16",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "Bai1",
+          "range": "C6:C11",
+          "kind": 9,
+          "font": 255,
+          "substring": "L2",
+          "where": 2
         }
       ]
     },
@@ -145,11 +392,21 @@
       "hint": "Xem trang “Yêu cầu”, dòng 17 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 17",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "Bai1",
+          "range": "A6:B11",
+          "kind": 2,
+          "fill": 16711680
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 17 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm điều kiện Tiền phòng nhỏ hơn 180."
         }
       ]
     },
@@ -159,25 +416,97 @@
       "hint": "Xem trang “Yêu cầu”, dòng 18 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 18",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 18 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "KET QUA",
+          "range": null,
+          "records": [
+            [
+              "Kim",
+              "Korea",
+              "L1A-F1",
+              38961.0,
+              38965.0,
+              4.0,
+              160.0
+            ],
+            [
+              "Nam",
+              "Korea",
+              "L1B-F2",
+              38970.0,
+              38975.0,
+              5.0,
+              175.0
+            ],
+            [
+              "Hùng",
+              "Việt Nam",
+              "L1C-F1",
+              38962.0,
+              38965.0,
+              3.0,
+              90.0
+            ],
+            [
+              "Minh",
+              "Việt Nam",
+              "L2A-F2",
+              38972.0,
+              38980.0,
+              8.0,
+              240.0
+            ],
+            [
+              "David",
+              "Pháp",
+              "L1A-F1",
+              38971.0,
+              38975.0,
+              4.0,
+              160.0
+            ],
+            [
+              "John",
+              "Mỹ",
+              "L2A-F2",
+              38972.0,
+              38982.0,
+              10.0,
+              300.0
+            ]
+          ],
+          "sort": [
+            2
+          ],
+          "order": [
+            "Việt Nam",
+            "Mỹ",
+            "Pháp",
+            "Korea"
+          ]
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 1, thực hiện các yêu cầu sau:\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 19 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 19 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 19",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 19 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "d3cebbd562b1eeddb311724280e0bd55695af5040d0a0a853454353c458c2455",
+          "live": true
         }
       ]
     },
@@ -187,11 +516,79 @@
       "hint": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 21",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "KETQUA 2",
+          "range": null,
+          "records": [
+            [
+              12.0,
+              "012",
+              "D",
+              "Đường",
+              42437.0,
+              42443.0,
+              "D",
+              "Tỉnh MB",
+              "Xe lửa",
+              45.0,
+              5000.0,
+              5.0,
+              200000.0
+            ],
+            [
+              18.0,
+              "018",
+              "D",
+              "Đường",
+              42474.0,
+              42479.0,
+              "D",
+              "Tỉnh MB",
+              "Xe lửa",
+              49.0,
+              5000.0,
+              5.0,
+              220000.0
+            ]
+          ],
+          "isolated": true,
+          "keys": [
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0,
+            19.0,
+            20.0,
+            21.0,
+            22.0,
+            23.0,
+            24.0,
+            25.0,
+            26.0,
+            27.0,
+            28.0,
+            29.0,
+            30.0
+          ]
         }
       ]
     },
@@ -201,11 +598,184 @@
       "hint": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 22",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "KETQUA 2",
+          "range": null,
+          "records": [
+            [
+              1.0,
+              "001",
+              "XB",
+              "Xà bông",
+              42380.0,
+              42385.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              4.0,
+              4200.0,
+              0.0,
+              16800.0
+            ],
+            [
+              13.0,
+              "013",
+              "C",
+              "Cà phê",
+              42444.0,
+              42446.0,
+              "D",
+              "Tỉnh MB",
+              "Xe lửa",
+              4.0,
+              3000.0,
+              0.0,
+              12000.0
+            ],
+            [
+              16.0,
+              "016",
+              "D",
+              "Đường",
+              42474.0,
+              42474.0,
+              "B",
+              "Ngoài TP",
+              "Xe bán tải",
+              20.0,
+              5000.0,
+              4.0,
+              80000.0
+            ],
+            [
+              19.0,
+              "019",
+              "D",
+              "Đường",
+              42475.0,
+              42482.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              15.0,
+              5000.0,
+              3.0,
+              60000.0
+            ],
+            [
+              20.0,
+              "020",
+              "D",
+              "Đường",
+              42492.0,
+              42495.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              20.0,
+              5000.0,
+              4.0,
+              80000.0
+            ],
+            [
+              21.0,
+              "021",
+              "S",
+              "Súp Knor",
+              42499.0,
+              42500.0,
+              "C",
+              "Tỉnh MN",
+              "Xe tải",
+              8.0,
+              4350.0,
+              1.0,
+              30450.0
+            ],
+            [
+              24.0,
+              "024",
+              "D",
+              "Đường",
+              42547.0,
+              42549.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              4.0,
+              5000.0,
+              0.0,
+              20000.0
+            ],
+            [
+              25.0,
+              "025",
+              "D",
+              "Đường",
+              42550.0,
+              42555.0,
+              "D",
+              "Tỉnh MB",
+              "Xe lửa",
+              5.0,
+              5000.0,
+              1.0,
+              20000.0
+            ],
+            [
+              26.0,
+              "026",
+              "D",
+              "Đường",
+              42560.0,
+              42561.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              14.0,
+              5000.0,
+              2.0,
+              60000.0
+            ]
+          ],
+          "isolated": true,
+          "keys": [
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0,
+            19.0,
+            20.0,
+            21.0,
+            22.0,
+            23.0,
+            24.0,
+            25.0,
+            26.0,
+            27.0,
+            28.0,
+            29.0,
+            30.0
+          ]
         }
       ]
     },
@@ -215,11 +785,79 @@
       "hint": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 23",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "KETQUA 2",
+          "range": null,
+          "records": [
+            [
+              1.0,
+              "001",
+              "XB",
+              "Xà bông",
+              42380.0,
+              42385.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              4.0,
+              4200.0,
+              0.0,
+              16800.0
+            ],
+            [
+              4.0,
+              "004",
+              "XB",
+              "Xà bông",
+              42394.0,
+              42403.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              25.0,
+              4200.0,
+              5.0,
+              84000.0
+            ]
+          ],
+          "isolated": true,
+          "keys": [
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0,
+            19.0,
+            20.0,
+            21.0,
+            22.0,
+            23.0,
+            24.0,
+            25.0,
+            26.0,
+            27.0,
+            28.0,
+            29.0,
+            30.0
+          ]
         }
       ]
     },
@@ -229,11 +867,139 @@
       "hint": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 24",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "KETQUA 2",
+          "range": null,
+          "records": [
+            [
+              2.0,
+              "002",
+              "BN",
+              "Bột ngọt",
+              42387.0,
+              42392.0,
+              "C",
+              "Tỉnh MN",
+              "Xe tải",
+              36.0,
+              2500.0,
+              5.0,
+              77500.0
+            ],
+            [
+              7.0,
+              "007",
+              "C",
+              "Cà phê",
+              42403.0,
+              42409.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              43.0,
+              3000.0,
+              5.0,
+              114000.0
+            ],
+            [
+              8.0,
+              "008",
+              "S",
+              "Súp Knor",
+              42407.0,
+              42411.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              34.0,
+              4350.0,
+              5.0,
+              126150.0
+            ],
+            [
+              12.0,
+              "012",
+              "D",
+              "Đường",
+              42437.0,
+              42443.0,
+              "D",
+              "Tỉnh MB",
+              "Xe lửa",
+              45.0,
+              5000.0,
+              5.0,
+              200000.0
+            ],
+            [
+              18.0,
+              "018",
+              "D",
+              "Đường",
+              42474.0,
+              42479.0,
+              "D",
+              "Tỉnh MB",
+              "Xe lửa",
+              49.0,
+              5000.0,
+              5.0,
+              220000.0
+            ],
+            [
+              27.0,
+              "027",
+              "G",
+              "Gạo",
+              42564.0,
+              42564.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              38.0,
+              1600.0,
+              5.0,
+              52800.0
+            ]
+          ],
+          "isolated": true,
+          "keys": [
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            6.0,
+            7.0,
+            8.0,
+            9.0,
+            10.0,
+            11.0,
+            12.0,
+            13.0,
+            14.0,
+            15.0,
+            16.0,
+            17.0,
+            18.0,
+            19.0,
+            20.0,
+            21.0,
+            22.0,
+            23.0,
+            24.0,
+            25.0,
+            26.0,
+            27.0,
+            28.0,
+            29.0,
+            30.0
+          ]
         }
       ]
     },
@@ -243,11 +1009,18 @@
       "hint": "Xem trang “Yêu cầu”, dòng 25 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 25",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 25 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "Bai 2",
+          "range": "J6:J35",
+          "kind": 1,
+          "operator": 1,
+          "value": 30,
+          "value2": 40
         }
       ]
     },
@@ -257,11 +1030,470 @@
       "hint": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 26",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "KET QUA",
+          "range": null,
+          "records": [
+            [
+              1.0,
+              "001",
+              "XB",
+              "Xà bông",
+              42380.0,
+              42385.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              4.0,
+              4200.0,
+              0.0,
+              16800.0
+            ],
+            [
+              2.0,
+              "002",
+              "BN",
+              "Bột ngọt",
+              42387.0,
+              42392.0,
+              "C",
+              "Tỉnh MN",
+              "Xe tải",
+              36.0,
+              2500.0,
+              5.0,
+              77500.0
+            ],
+            [
+              3.0,
+              "003",
+              "C",
+              "Cà phê",
+              42387.0,
+              42399.0,
+              "B",
+              "Ngoài TP",
+              "Xe bán tải",
+              39.0,
+              3000.0,
+              5.0,
+              102000.0
+            ],
+            [
+              4.0,
+              "004",
+              "XB",
+              "Xà bông",
+              42394.0,
+              42403.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              25.0,
+              4200.0,
+              5.0,
+              84000.0
+            ],
+            [
+              5.0,
+              "005",
+              "BN",
+              "Bột ngọt",
+              42395.0,
+              42405.0,
+              "B",
+              "Ngoài TP",
+              "Xe bán tải",
+              11.0,
+              2500.0,
+              2.0,
+              22500.0
+            ],
+            [
+              6.0,
+              "006",
+              "T",
+              "Trà lài",
+              42399.0,
+              42407.0,
+              "C",
+              "Tỉnh MN",
+              "Xe tải",
+              30.0,
+              1000.0,
+              5.0,
+              25000.0
+            ],
+            [
+              7.0,
+              "007",
+              "C",
+              "Cà phê",
+              42403.0,
+              42409.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              43.0,
+              3000.0,
+              5.0,
+              114000.0
+            ],
+            [
+              8.0,
+              "008",
+              "S",
+              "Súp Knor",
+              42407.0,
+              42411.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              34.0,
+              4350.0,
+              5.0,
+              126150.0
+            ],
+            [
+              9.0,
+              "009",
+              "G",
+              "Gạo",
+              42409.0,
+              42413.0,
+              "D",
+              "Tỉnh MB",
+              "Xe lửa",
+              18.0,
+              1600.0,
+              3.0,
+              24000.0
+            ],
+            [
+              10.0,
+              "010",
+              "T",
+              "Trà lài",
+              42415.0,
+              42415.0,
+              "C",
+              "Tỉnh MN",
+              "Xe tải",
+              4.0,
+              1000.0,
+              0.0,
+              4000.0
+            ],
+            [
+              11.0,
+              "011",
+              "G",
+              "Gạo",
+              42418.0,
+              42426.0,
+              "B",
+              "Ngoài TP",
+              "Xe bán tải",
+              7.0,
+              1600.0,
+              1.0,
+              9600.0
+            ],
+            [
+              12.0,
+              "012",
+              "D",
+              "Đường",
+              42437.0,
+              42443.0,
+              "D",
+              "Tỉnh MB",
+              "Xe lửa",
+              45.0,
+              5000.0,
+              5.0,
+              200000.0
+            ],
+            [
+              13.0,
+              "013",
+              "C",
+              "Cà phê",
+              42444.0,
+              42446.0,
+              "D",
+              "Tỉnh MB",
+              "Xe lửa",
+              4.0,
+              3000.0,
+              0.0,
+              12000.0
+            ],
+            [
+              14.0,
+              "014",
+              "S",
+              "Súp Knor",
+              42446.0,
+              42449.0,
+              "B",
+              "Ngoài TP",
+              "Xe bán tải",
+              21.0,
+              4350.0,
+              4.0,
+              73950.0
+            ],
+            [
+              15.0,
+              "015",
+              "D",
+              "Đường",
+              42469.0,
+              42473.0,
+              "C",
+              "Tỉnh MN",
+              "Xe tải",
+              23.0,
+              5000.0,
+              4.0,
+              95000.0
+            ],
+            [
+              16.0,
+              "016",
+              "D",
+              "Đường",
+              42474.0,
+              42474.0,
+              "B",
+              "Ngoài TP",
+              "Xe bán tải",
+              20.0,
+              5000.0,
+              4.0,
+              80000.0
+            ],
+            [
+              17.0,
+              "017",
+              "C",
+              "Cà phê",
+              42474.0,
+              42476.0,
+              "C",
+              "Tỉnh MN",
+              "Xe tải",
+              24.0,
+              3000.0,
+              4.0,
+              60000.0
+            ],
+            [
+              18.0,
+              "018",
+              "D",
+              "Đường",
+              42474.0,
+              42479.0,
+              "D",
+              "Tỉnh MB",
+              "Xe lửa",
+              49.0,
+              5000.0,
+              5.0,
+              220000.0
+            ],
+            [
+              19.0,
+              "019",
+              "D",
+              "Đường",
+              42475.0,
+              42482.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              15.0,
+              5000.0,
+              3.0,
+              60000.0
+            ],
+            [
+              20.0,
+              "020",
+              "D",
+              "Đường",
+              42492.0,
+              42495.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              20.0,
+              5000.0,
+              4.0,
+              80000.0
+            ],
+            [
+              21.0,
+              "021",
+              "S",
+              "Súp Knor",
+              42499.0,
+              42500.0,
+              "C",
+              "Tỉnh MN",
+              "Xe tải",
+              8.0,
+              4350.0,
+              1.0,
+              30450.0
+            ],
+            [
+              22.0,
+              "022",
+              "G",
+              "Gạo",
+              42537.0,
+              42537.0,
+              "B",
+              "Ngoài TP",
+              "Xe bán tải",
+              48.0,
+              1600.0,
+              5.0,
+              68800.0
+            ],
+            [
+              23.0,
+              "023",
+              "BN",
+              "Bột ngọt",
+              42546.0,
+              42547.0,
+              "D",
+              "Tỉnh MB",
+              "Xe lửa",
+              3.0,
+              2500.0,
+              0.0,
+              7500.0
+            ],
+            [
+              24.0,
+              "024",
+              "D",
+              "Đường",
+              42547.0,
+              42549.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              4.0,
+              5000.0,
+              0.0,
+              20000.0
+            ],
+            [
+              25.0,
+              "025",
+              "D",
+              "Đường",
+              42550.0,
+              42555.0,
+              "D",
+              "Tỉnh MB",
+              "Xe lửa",
+              5.0,
+              5000.0,
+              1.0,
+              20000.0
+            ],
+            [
+              26.0,
+              "026",
+              "D",
+              "Đường",
+              42560.0,
+              42561.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              14.0,
+              5000.0,
+              2.0,
+              60000.0
+            ],
+            [
+              27.0,
+              "027",
+              "G",
+              "Gạo",
+              42564.0,
+              42564.0,
+              "A",
+              "Trong TP",
+              "Xe máy",
+              38.0,
+              1600.0,
+              5.0,
+              52800.0
+            ],
+            [
+              28.0,
+              "028",
+              "G",
+              "Gạo",
+              42570.0,
+              42572.0,
+              "B",
+              "Ngoài TP",
+              "Xe bán tải",
+              44.0,
+              1600.0,
+              5.0,
+              62400.0
+            ],
+            [
+              29.0,
+              "029",
+              "G",
+              "Gạo",
+              42574.0,
+              42577.0,
+              "B",
+              "Ngoài TP",
+              "Xe bán tải",
+              23.0,
+              1600.0,
+              4.0,
+              30400.0
+            ],
+            [
+              30.0,
+              "030",
+              "C",
+              "Cà phê",
+              42578.0,
+              42582.0,
+              "C",
+              "Tỉnh MN",
+              "Xe tải",
+              30.0,
+              3000.0,
+              5.0,
+              75000.0
+            ]
+          ],
+          "sort": [
+            4,
+            -8
+          ]
         }
       ]
     },
@@ -271,11 +1503,18 @@
       "hint": "Xem trang “Yêu cầu”, dòng 27 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 27",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 27 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "Bai 2",
+          "range": "I6:I35",
+          "kind": 9,
+          "font": 255,
+          "substring": "i",
+          "where": 3
         }
       ]
     },
@@ -285,11 +1524,16 @@
       "hint": "Xem trang “Yêu cầu”, dòng 28 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 28",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 28 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "Bai 2",
+          "range": "M6:M35",
+          "kind": 6,
+          "icon": 1
         }
       ]
     },
@@ -299,11 +1543,21 @@
       "hint": "Xem trang “Yêu cầu”, dòng 29 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 29",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "Bai 2",
+          "range": "M6:M35",
+          "kind": 4,
+          "bar": 0
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 29 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm màu xanh lá."
         }
       ]
     },
@@ -313,25 +1567,35 @@
       "hint": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 30",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "Bai 2",
+          "range": "M6:M35",
+          "kind": 12,
+          "above": 0,
+          "fill": 16711680
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 2, thực hiện các yêu cầu sau:\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 31",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "d3cebbd562b1eeddb311724280e0bd55695af5040d0a0a853454353c458c2455",
+          "live": true
         }
       ]
     },
@@ -341,11 +1605,16 @@
       "hint": "Xem trang “Yêu cầu”, dòng 33 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 33",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 33 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "Bai 3",
+          "range": "C5:H32",
+          "kind": 12,
+          "above": 1
         }
       ]
     },
@@ -355,11 +1624,18 @@
       "hint": "Xem trang “Yêu cầu”, dòng 34 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 34",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 34 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Bai 3",
+          "range": "K5",
+          "values": [
+            16460.0
+          ],
+          "formula": true,
+          "pattern": "[A-Z]{1,3}\\d+|\\["
         }
       ]
     },
@@ -369,67 +1645,117 @@
       "hint": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 35",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "Bai 3",
+          "range": "K5",
+          "kind": 1,
+          "operator": 7,
+          "value": 20000
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 3, thực hiện các yêu cầu sau:\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 36",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "d3cebbd562b1eeddb311724280e0bd55695af5040d0a0a853454353c458c2455",
+          "live": true
         }
       ]
     },
     {
       "title": "Sử dụng tính năng tự tổng hợp số liệu (Subtotal) để hiển thị tổng THÀNH TIỀN theo…",
       "text": "Phân tích và tổ chức dữ liệu Trong trang tính PhieuGN, thực hiện các yêu cầu sau:\nSử dụng tính năng tự tổng hợp số liệu (Subtotal) để hiển thị tổng THÀNH TIỀN theo từng TÊN SP. Chụp ảnh giao diện màn hình kết quả dán vào trang tính KETQUA 2.",
-      "hint": "Xem trang “Yêu cầu”, dòng 38 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 38 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 38",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "subtotal",
+          "sheet": "PhieuGN",
+          "range": "M6:M100",
+          "function": 9,
+          "live": true
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "KETQUA 2",
+          "kind": 13,
+          "min": 1
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 38 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm nhóm và hình chụp kết quả."
         }
       ]
     },
     {
       "title": "Sử dụng tính năng tự tổng hợp số liệu (Subtotal) để hiển thị trung bình THÀNH…",
       "text": "Phân tích và tổ chức dữ liệu Trong trang tính PhieuGN, thực hiện các yêu cầu sau:\nSử dụng tính năng tự tổng hợp số liệu (Subtotal) để hiển thị trung bình THÀNH TIỀN theo từng NƠI ĐẶT HÀNG. Chụp ảnh giao diện màn hình kết quả dán vào trang tính KETQUA 2.",
-      "hint": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 39",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "subtotal",
+          "sheet": "PhieuGN",
+          "range": "M6:M100",
+          "function": 1,
+          "live": true
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "KETQUA 2",
+          "kind": 13,
+          "min": 2
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm nhóm và hình chụp kết quả."
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Phân tích và tổ chức dữ liệu Trong trang tính PhieuGN, thực hiện các yêu cầu sau:\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 40 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 40 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 40",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 40 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "d3cebbd562b1eeddb311724280e0bd55695af5040d0a0a853454353c458c2455",
+          "live": true
         }
       ]
     }

@@ -7,7 +7,7 @@
   "projectNumber": 22,
   "studyOnly": true,
   "title": "Tuần 6 · Tại lớp · Data1",
-  "description": "Tuần 6 · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 6 · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan6/BTTailop_2016_Tuan6.pdf",
   "template": "Resources/Data1_Tuan6.docx",
   "resourcesFolder": "Resources",
@@ -16,7 +16,7 @@
     {
       "title": "Mở file Data1_Tuan6.docx. Chèn hình ảnh và định dạng cho giống hình sau (Gợi ý:…",
       "text": "Mở file Data1_Tuan6.docx. Chèn hình ảnh và định dạng cho giống hình sau (Gợi ý: Wrap Text: Square):",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
@@ -26,11 +26,21 @@
         "Mau/Trang-5.jpg",
         "Mau/Trang-6.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "Mở file Data1_Tuan6.docx. Chèn hình ảnh và định dạng cho giống hình sau (Gợi ý:…",
+          "kind": null,
+          "n": 2,
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -89,11 +99,18 @@
         "Mau/Trang-5.jpg",
         "Mau/Trang-6.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//a14:artisticLightScreen)",
+          "message": "Kiểm tra lại Định dạng hiệu ứng Artistic Effects cho hình thứ nhất kiểu Light Screen như mẫu sau:."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 3, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm hình thứ nhất."
         }
       ]
     },
@@ -142,7 +159,7 @@
     {
       "title": "Chèn shape hình mũi tên và đặt shape tại vị trí giống như hình sau:",
       "text": "Chèn shape hình mũi tên và đặt shape tại vị trí giống như hình sau:",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 4, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 4, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 4, câu 7",
       "images": [
         "Mau/Trang-4.jpg",
@@ -152,11 +169,21 @@
         "Mau/Trang-5.jpg",
         "Mau/Trang-6.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "Chèn shape hình mũi tên và đặt shape tại vị trí giống như hình sau:",
+          "kind": 1,
+          "n": 1,
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 4, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -173,18 +200,25 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-6.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:txbxContent[.//w:t])",
+          "message": "Kiểm tra lại Thay đổi dạng (Edit Shape → Change Shape) của shape hình mũi tên vừa chèn và nhập…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
     {
       "title": "Tạo thêm một bản sao của shape và thay đổi nội dung bản sao của shape như hình sau:",
       "text": "Tạo thêm một bản sao của shape và thay đổi nội dung bản sao của shape như hình sau:",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 5, câu 9",
       "images": [
         "Mau/Trang-5.jpg",
@@ -194,11 +228,21 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-6.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "Tạo thêm một bản sao của shape và thay đổi nội dung bản sao của shape như hình sau:",
+          "kind": 1,
+          "n": 2,
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -215,11 +259,15 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-6.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "Thực hiện nhóm (group) 2 shape trong hình sau:",
+          "kind": 6,
+          "group": 2
         }
       ]
     },
@@ -236,11 +284,12 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-6.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "BTTL_Tuan6.docx"
         }
       ]
     }

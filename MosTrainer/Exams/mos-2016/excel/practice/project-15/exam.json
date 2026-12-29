@@ -7,7 +7,7 @@
   "projectNumber": 15,
   "studyOnly": true,
   "title": "Tuần 7 · Về nhà",
-  "description": "Tuần 7 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 7 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "excel/BaiTap_Excel_Tuan7/Bai tapVe nha Tuan 7.xlsx",
   "template": "Resources/Bai tapVe nha Tuan 7.xlsx",
   "resourcesFolder": "Resources",
@@ -19,11 +19,21 @@
       "hint": "Xem trang “Yeu cau”, dòng 7 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 7",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 7 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 1",
+          "range": "A4:A10",
+          "sequence": 1
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 1",
+          "range": "K4:K10",
+          "sequence": 1
         }
       ]
     },
@@ -33,11 +43,24 @@
       "hint": "Xem trang “Yeu cau”, dòng 8 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 8",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 8 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 1",
+          "range": "E4:E10",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            40000,
+            7500,
+            6960,
+            67150,
+            18400,
+            55000,
+            119400
+          ]
         }
       ]
     },
@@ -47,11 +70,24 @@
       "hint": "Xem trang “Yeu cau”, dòng 9 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 9",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 9 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 1",
+          "range": "F4:F10",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            2000,
+            375,
+            348,
+            3357.5,
+            920,
+            2750,
+            5970
+          ]
         }
       ]
     },
@@ -61,11 +97,24 @@
       "hint": "Xem trang “Yeu cau”, dòng 10 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 10",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 10 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 1",
+          "range": "G4:G10",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            150000,
+            75000,
+            87000,
+            118500,
+            138000,
+            330000,
+            298500
+          ]
         }
       ]
     },
@@ -75,11 +124,24 @@
       "hint": "Xem trang “Yeu cau”, dòng 11 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 11",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 11 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 1",
+          "range": "H4:H10",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            192000,
+            82875,
+            94308,
+            189007.5,
+            157320,
+            387750,
+            423870
+          ]
         }
       ]
     },
@@ -89,11 +151,24 @@
       "hint": "Xem trang “Yeu cau”, dòng 12 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 12",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 12 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 1",
+          "range": "I4:I10",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            4032000000,
+            1740375000,
+            1980468000,
+            3969157500,
+            3303720000,
+            8142750000,
+            8901270000
+          ]
         }
       ]
     },
@@ -103,11 +178,24 @@
       "hint": "Xem trang “Yeu cau”, dòng 13 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 13",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 13 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 1",
+          "range": "M4:M10",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            -800,
+            -130,
+            82,
+            531,
+            18,
+            -270,
+            721
+          ]
         }
       ]
     },
@@ -117,11 +205,59 @@
       "hint": "Xem trang “Yeu cau”, dòng 14 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 14",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 14 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 1",
+          "range": "M4:R10",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            -800,
+            -770,
+            130,
+            -1300,
+            170,
+            470,
+            -130,
+            -860,
+            -850,
+            110,
+            -380,
+            570,
+            82,
+            -320,
+            -1700,
+            -20,
+            -310,
+            -1770,
+            531,
+            -200,
+            1460,
+            -270,
+            680,
+            -1140,
+            18,
+            900,
+            -70,
+            -390,
+            550,
+            -240,
+            -270,
+            -320,
+            590,
+            -70,
+            -400,
+            -50,
+            721,
+            -2040,
+            -640,
+            -480,
+            610,
+            350
+          ]
         }
       ]
     },
@@ -131,11 +267,23 @@
       "hint": "Xem trang “Yeu cau”, dòng 15 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 15",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 15 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 1",
+          "range": "M11:R11",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            152,
+            -3610,
+            -1080,
+            -2420,
+            920,
+            -1810
+          ]
         }
       ]
     },
@@ -145,11 +293,18 @@
       "hint": "Xem trang “Yeu cau”, dòng 16 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 16",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 16 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 1",
+          "range": "M12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            -800
+          ]
         }
       ]
     },
@@ -159,11 +314,18 @@
       "hint": "Xem trang “Yeu cau”, dòng 17 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 17",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 17 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 1",
+          "range": "O12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            1460
+          ]
         }
       ]
     },
@@ -173,25 +335,36 @@
       "hint": "Xem trang “Yeu cau”, dòng 18 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 18",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 18 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 1",
+          "range": "Q12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            131.42857142857142
+          ]
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nLưu tập tin.",
-      "hint": "Xem trang “Yeu cau”, dòng 19 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 19 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 19",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 19 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yeu cau",
+          "original": "f09b92d7074c27732a22325e6d6daccd337af77a368695d8d55bd239a3079aa8",
+          "live": true
         }
       ]
     },
@@ -201,11 +374,15 @@
       "hint": "Xem trang “Yeu cau”, dòng 21 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 21",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 21 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "named",
+          "sheet": "2016",
+          "name": "DATA",
+          "range": "C3:H9"
         }
       ]
     },
@@ -215,11 +392,18 @@
       "hint": "Xem trang “Yeu cau”, dòng 22 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 22",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 22 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "2016",
+          "range": "J13",
+          "formula": true,
+          "pattern": "SUM\\(DATA\\)",
+          "values": [
+            5962
+          ]
         }
       ]
     },
@@ -229,11 +413,18 @@
       "hint": "Xem trang “Yeu cau”, dòng 23 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 23",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 23 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "2016",
+          "range": "J15",
+          "formula": true,
+          "pattern": "MAX\\(DATA\\)",
+          "values": [
+            820
+          ]
         }
       ]
     },
@@ -243,39 +434,64 @@
       "hint": "Xem trang “Yeu cau”, dòng 24 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 24",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 24 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "2016",
+          "range": "J17",
+          "formula": true,
+          "pattern": "AVERAGE\\(DATA\\)",
+          "values": [
+            141.95238095238096
+          ]
         }
       ]
     },
     {
       "title": "Hiển thị các công thức thay vì giá trị của công thức.",
       "text": "Trong trang tính 2016 thực hiện các yêu cầu sau:\nHiển thị các công thức thay vì giá trị của công thức.",
-      "hint": "Xem trang “Yeu cau”, dòng 25 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 25 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 25",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 25 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveSheet.Name",
+              "equals": "2016"
+            },
+            {
+              "path": "Windows[1].DisplayFormulas",
+              "equals": true
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Trong trang tính 2016 thực hiện các yêu cầu sau:\nLưu tập tin.",
-      "hint": "Xem trang “Yeu cau”, dòng 26 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 26 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 26",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 26 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yeu cau",
+          "original": "f09b92d7074c27732a22325e6d6daccd337af77a368695d8d55bd239a3079aa8",
+          "live": true
         }
       ]
     }

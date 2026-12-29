@@ -7,7 +7,7 @@
   "projectNumber": 34,
   "studyOnly": true,
   "title": "Tuần 12 · Tại lớp",
-  "description": "Tuần 12 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 12 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "excel/BaiTap_Excel_Tuan12/Bai tap Tai lop Tuan 12.xlsx",
   "template": "Resources/Bai tap Tai lop Tuan 12.xlsx",
   "resourcesFolder": "Resources",
@@ -16,42 +16,79 @@
     {
       "title": "Thiết lập trang in sao cho dòng tiêu đề của bảng tính (dòng 4) được in lặp lại ở…",
       "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 1, thực hiện các yêu cầu sau:\nThiết lập trang in sao cho dòng tiêu đề của bảng tính (dòng 4) được in lặp lại ở đầu mỗi trang in. Bỏ thiết lập in lặp lại dòng tiêu đề của bảng tính.",
-      "hint": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 8",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Bai 1"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.PrintTitleRows",
+              "equals": "$4:$4"
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Thiết lập trang in sao cho chỉ 2 cột đầu của bảng tính được in lặp lại trên mỗi…",
       "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 1, thực hiện các yêu cầu sau:\nThiết lập trang in sao cho chỉ 2 cột đầu của bảng tính được in lặp lại trên mỗi trang in. Bỏ thiết lập in lặp lại 2 cột đầu của bảng tính.",
-      "hint": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 9",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Bai 1"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.PrintTitleColumns",
+              "equals": "$A:$B"
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Thiết lập trang in sao cho dòng tiêu đề của bảng tính và cả 2 cột đầu của bảng…",
       "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 1, thực hiện các yêu cầu sau:\nThiết lập trang in sao cho dòng tiêu đề của bảng tính và cả 2 cột đầu của bảng tính được in lặp lại trên mỗi trang in.",
-      "hint": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 10",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Bai 1"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.PrintTitleRows",
+              "equals": "$4:$4"
+            },
+            {
+              "path": "PageSetup.PrintTitleColumns",
+              "equals": "$A:$B"
+            }
+          ],
+          "live": true
         }
       ]
     },
@@ -61,25 +98,52 @@
       "hint": "Xem trang “Yêu cầu”, dòng 12 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 12",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 12 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Bai 1"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.PrintArea",
+              "equals": "$A$4:$E$10"
+            },
+            {
+              "path": "PageSetup.PrintGridlines",
+              "equals": true
+            },
+            {
+              "path": "PageSetup.PrintHeadings",
+              "equals": true
+            }
+          ]
         }
       ]
     },
     {
       "title": "Chèn ngắt trang trước dòng 22. Sau đó xem trang ở chế độ Page Break và đảm bảo…",
       "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Chụp ảnh màn hình hiện tại và dán hình vừa chụp vào sheet KETQUA.\nChèn ngắt trang trước dòng 22. Sau đó xem trang ở chế độ Page Break và đảm bảo cột A đến E sẽ xuất hiện ở",
-      "hint": "Xem trang “Yêu cầu”, dòng 14 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 14 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 14",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "break",
+          "sheet": "Bai 1",
+          "row": 22,
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 14 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm chế độ xem và đặt lại ngắt trang."
         }
       ]
     },
@@ -89,25 +153,59 @@
       "hint": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 16",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Bai 1"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.Orientation",
+              "equals": 1
+            },
+            {
+              "path": "PageSetup.TopMargin",
+              "equals": 54.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.BottomMargin",
+              "equals": 54.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.LeftMargin",
+              "equals": 18.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.RightMargin",
+              "equals": 18.0,
+              "tolerance": 1
+            }
+          ]
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Kích cỡ trang in (khổ giấy): A4.\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 20",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "e24240058a84baf7a97697c732d32d635a4b7bdb0dade771da58535ac1d7fd0f",
+          "live": true
         }
       ]
     },
@@ -121,7 +219,8 @@
       "checks": [
         {
           "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Tệp gốc đã có thiết lập này. Đối chiếu với yêu cầu trước khi ghi điểm."
         }
       ]
     },
@@ -131,25 +230,55 @@
       "hint": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 23",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Bai 2"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.Orientation",
+              "equals": 2
+            },
+            {
+              "path": "PageSetup.PaperSize",
+              "equals": 9
+            },
+            {
+              "path": "PageSetup.Zoom",
+              "equals": false
+            },
+            {
+              "path": "PageSetup.FitToPagesTall",
+              "equals": 1
+            },
+            {
+              "path": "PageSetup.FitToPagesWide",
+              "equals": 1
+            }
+          ]
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 2, thực hiện các yêu cầu sau:\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 24",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "e24240058a84baf7a97697c732d32d635a4b7bdb0dade771da58535ac1d7fd0f",
+          "live": true
         }
       ]
     },
@@ -159,11 +288,21 @@
       "hint": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 26",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Bai 3"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.PrintArea",
+              "equals": "$A$2:$M$52"
+            }
+          ]
         }
       ]
     },
@@ -173,25 +312,39 @@
       "hint": "Xem trang “Yêu cầu”, dòng 27 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 27",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 27 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Bai 3"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.Zoom",
+              "equals": 55
+            }
+          ]
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 3, thực hiện các yêu cầu sau:\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 28 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 28 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 28",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 28 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "e24240058a84baf7a97697c732d32d635a4b7bdb0dade771da58535ac1d7fd0f",
+          "live": true
         }
       ]
     },
@@ -201,11 +354,37 @@
       "hint": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 30",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Bai 4"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.DifferentFirstPageHeaderFooter",
+              "equals": true
+            },
+            {
+              "path": "PageSetup.LeftHeader",
+              "regex": "&D"
+            },
+            {
+              "path": "PageSetup.CenterHeader",
+              "regex": "&F"
+            },
+            {
+              "path": "PageSetup.RightHeader",
+              "regex": "&P"
+            },
+            {
+              "path": "PageSetup.LeftFooter",
+              "regex": "&A"
+            }
+          ]
         }
       ]
     },
@@ -215,39 +394,90 @@
       "hint": "Xem trang “Yêu cầu”, dòng 32 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 32",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 32 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Bai 4"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.HeaderMargin",
+              "equals": 28.8,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.FooterMargin",
+              "equals": 36,
+              "tolerance": 1
+            }
+          ]
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: vùng ở giữa nhập tên của sổ tính và vùng bên phải nhập số thứ tự trang. Sau đó, thêm chân trang (Footer) hiển thị tên trang tính ở vùng bên trái.\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 33 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 33 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 33",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 33 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "e24240058a84baf7a97697c732d32d635a4b7bdb0dade771da58535ac1d7fd0f",
+          "live": true
         }
       ]
     },
     {
       "title": "Xóa các tiêu đề đầu trang (Header) và chân trang (Footer) đang có của trang tính.",
       "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 5, thực hiện các yêu cầu sau:\nXóa các tiêu đề đầu trang (Header) và chân trang (Footer) đang có của trang tính.",
-      "hint": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 35",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Bai 5"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.LeftHeader",
+              "equals": ""
+            },
+            {
+              "path": "PageSetup.CenterHeader",
+              "equals": ""
+            },
+            {
+              "path": "PageSetup.RightHeader",
+              "equals": ""
+            },
+            {
+              "path": "PageSetup.LeftFooter",
+              "equals": ""
+            },
+            {
+              "path": "PageSetup.RightFooter",
+              "equals": ""
+            },
+            {
+              "path": "PageSetup.CenterFooter",
+              "equals": ""
+            }
+          ],
+          "live": true
         }
       ]
     },
@@ -257,11 +487,29 @@
       "hint": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 36",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Bai 5"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.LeftHeader",
+              "regex": ".+"
+            },
+            {
+              "path": "PageSetup.CenterHeader",
+              "regex": "&P"
+            },
+            {
+              "path": "PageSetup.RightHeader",
+              "regex": "&D"
+            }
+          ]
         }
       ]
     },
@@ -271,11 +519,21 @@
       "hint": "Xem trang “Yêu cầu”, dòng 37 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 37",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 37 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Bai 5"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.RightFooter",
+              "regex": "&F"
+            }
+          ]
         }
       ]
     },
@@ -285,11 +543,51 @@
       "hint": "Xem trang “Yêu cầu”, dòng 38 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 38",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 38 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Bai 5"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.Orientation",
+              "equals": 2
+            },
+            {
+              "path": "PageSetup.TopMargin",
+              "equals": 90.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.BottomMargin",
+              "equals": 90.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.LeftMargin",
+              "equals": 108.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.RightMargin",
+              "equals": 108.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.HeaderMargin",
+              "equals": 50.4,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.FooterMargin",
+              "equals": 50.4,
+              "tolerance": 1
+            }
+          ]
         }
       ]
     },
@@ -299,11 +597,29 @@
       "hint": "Xem trang “Yêu cầu”, dòng 45 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 45",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 45 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Bai 5"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.Zoom",
+              "equals": false
+            },
+            {
+              "path": "PageSetup.FitToPagesTall",
+              "equals": 1
+            },
+            {
+              "path": "PageSetup.FitToPagesWide",
+              "equals": 1
+            }
+          ]
         }
       ]
     },
@@ -324,14 +640,18 @@
     {
       "title": "Lưu tập tin.",
       "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: - Chụp ảnh giao diện màn hình và dán vào trang tính KETQUA.\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 56 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 56 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 56",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 56 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "e24240058a84baf7a97697c732d32d635a4b7bdb0dade771da58535ac1d7fd0f",
+          "live": true
         }
       ]
     },
@@ -341,11 +661,21 @@
       "hint": "Xem trang “Yêu cầu”, dòng 59 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 59",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 59 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.table",
+            "sheet": "Bai 1"
+          },
+          "assert": [
+            {
+              "path": "AlternativeText",
+              "equals": "Phiếu giao nhận"
+            }
+          ]
         }
       ]
     },
@@ -355,11 +685,15 @@
       "hint": "Xem trang “Yêu cầu”, dòng 60 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 60",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 60 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "Bai 1",
+          "kind": 3,
+          "title": "Thống kê theo sản phẩm"
         }
       ]
     },
@@ -369,11 +703,20 @@
       "hint": "Xem trang “Yêu cầu”, dòng 61 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 61",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 61 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "RemovePersonalInformation",
+              "equals": true
+            }
+          ]
         }
       ]
     },
@@ -387,21 +730,26 @@
       "checks": [
         {
           "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 62 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Tệp gốc đã có thiết lập này. Đối chiếu với yêu cầu trước khi ghi điểm."
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Kiểm soát sổ tính:\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 63 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 63 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 63",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 63 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "e24240058a84baf7a97697c732d32d635a4b7bdb0dade771da58535ac1d7fd0f",
+          "live": true
         }
       ]
     }

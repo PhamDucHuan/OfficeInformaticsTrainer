@@ -7,7 +7,7 @@
   "projectNumber": 37,
   "studyOnly": true,
   "title": "Tuần 12 · CLC · Về nhà",
-  "description": "Tuần 12 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 12 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "excel/CLC_Tuan12_Excel/CLC_BTVN_Excel_Tuan12.xlsx",
   "template": "Resources/CLC_BTVN_Excel_Tuan12.xlsx",
   "resourcesFolder": "Resources",
@@ -19,11 +19,67 @@
       "hint": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTVN_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 6",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTVN_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Yeu cau"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.CenterHeader",
+              "regex": "&F"
+            },
+            {
+              "path": "PageSetup.TopMargin",
+              "equals": 43.199999999999996,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.BottomMargin",
+              "equals": 43.199999999999996,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.LeftMargin",
+              "equals": 18.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.RightMargin",
+              "equals": 18.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.HeaderMargin",
+              "equals": 14.4,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.FooterMargin",
+              "equals": 14.4,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.Zoom",
+              "equals": false
+            },
+            {
+              "path": "PageSetup.FitToPagesTall",
+              "equals": 1
+            },
+            {
+              "path": "PageSetup.FitToPagesWide",
+              "equals": 1
+            },
+            {
+              "path": "PageSetup.CenterFooter",
+              "regex": "&P.*&N"
+            }
+          ]
         }
       ]
     },
@@ -33,11 +89,62 @@
       "hint": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTVN_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 10",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Inventory"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.Orientation",
+              "equals": 2
+            },
+            {
+              "path": "PageSetup.PaperSize",
+              "equals": 9
+            },
+            {
+              "path": "PageSetup.PrintTitleRows",
+              "equals": "$9:$9"
+            },
+            {
+              "path": "PageSetup.Zoom",
+              "equals": false
+            },
+            {
+              "path": "PageSetup.TopMargin",
+              "equals": 54.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.BottomMargin",
+              "equals": 54.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.LeftMargin",
+              "equals": 18.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.RightMargin",
+              "equals": 18.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.CenterFooter",
+              "regex": "&P.*&N"
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTVN_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm in 2 trang."
         }
       ]
     },
@@ -47,11 +154,53 @@
       "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 15",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Regions"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.PrintArea",
+              "equals": "$A$1:$E$32"
+            },
+            {
+              "path": "PageSetup.PrintGridlines",
+              "equals": true
+            },
+            {
+              "path": "PageSetup.PrintHeadings",
+              "equals": true
+            },
+            {
+              "path": "PageSetup.TopMargin",
+              "equals": 72,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.BottomMargin",
+              "equals": 72,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.LeftMargin",
+              "equals": 72,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.RightMargin",
+              "equals": 72,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.CenterFooter",
+              "regex": "&P.*&N"
+            }
+          ]
         }
       ]
     },
@@ -61,11 +210,17 @@
       "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTVN_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 20",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "HomeWork_W12.pdf"
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTVN_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm bố cục in."
         }
       ]
     },
@@ -89,11 +244,20 @@
       "hint": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTVN_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 22",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTVN_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "RemovePersonalInformation",
+              "equals": true
+            }
+          ]
         }
       ]
     },
@@ -103,11 +267,20 @@
       "hint": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTVN_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 23",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTVN_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "BuiltInDocumentProperties[Content status].Value",
+              "equals": "Done"
+            }
+          ]
         }
       ]
     }

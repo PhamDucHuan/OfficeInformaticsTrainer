@@ -7,7 +7,7 @@
   "projectNumber": 38,
   "studyOnly": true,
   "title": "Tuần 13 · Ôn tập",
-  "description": "Tuần 13 · Ôn tập. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 13 · Ôn tập. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "excel/BaiTap_On_Tuan13/BaiTap on Tuan 13.xlsx",
   "template": "Resources/BaiTap on Tuan 13.xlsx",
   "resourcesFolder": "Resources",
@@ -19,11 +19,23 @@
       "hint": "Xem trang “CAIT”, dòng 101 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "CAIT · dòng 101",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “CAIT”, dòng 101 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "CAIT",
+            "range": "H:I"
+          },
+          "assert": [
+            {
+              "path": "ColumnWidth",
+              "equals": 15,
+              "tolerance": 0.15
+            }
+          ]
         }
       ]
     },
@@ -33,11 +45,23 @@
       "hint": "Xem trang “CAIT”, dòng 102 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "CAIT · dòng 102",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “CAIT”, dòng 102 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "CAIT",
+            "range": "3:3"
+          },
+          "assert": [
+            {
+              "path": "RowHeight",
+              "equals": 25,
+              "tolerance": 0.5
+            }
+          ]
         }
       ]
     },
@@ -47,25 +71,44 @@
       "hint": "Xem trang “CAIT”, dòng 103 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "CAIT · dòng 103",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “CAIT”, dòng 103 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "CAIT",
+            "range": "A65:A67"
+          },
+          "assert": [
+            {
+              "path": "EntireRow.Hidden",
+              "equals": true
+            }
+          ]
         }
       ]
     },
     {
       "title": "Trên trang tính CAIT, định dạng theo điều kiện cho những ô trong cột \"HRS\" có giá…",
       "text": "Trang tính CAIT\nTrên trang tính CAIT, định dạng theo điều kiện cho những ô trong cột \"HRS\" có giá trị trên trung bình với kiểu định dạng Green Fill with Dark Green Text. Sử dụng kỹ thuật để tự động cập nhật định dạng khi giá trị thay đổi.",
-      "hint": "Xem trang “CAIT”, dòng 104 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “CAIT”, dòng 104 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CAIT · dòng 104",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “CAIT”, dòng 104 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "CAIT",
+          "range": "I4:I64",
+          "kind": 12,
+          "above": 0,
+          "fill": 13561798,
+          "font": 24832,
+          "live": true
         }
       ]
     },
@@ -75,11 +118,13 @@
       "hint": "Xem trang “CAIT”, dòng 106 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "CAIT · dòng 106",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “CAIT”, dòng 106 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "exists",
+          "sheet": "Total Sales Report"
         }
       ]
     },
@@ -89,11 +134,21 @@
       "hint": "Xem trang “CAIT”, dòng 107 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "CAIT · dòng 107",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “CAIT”, dòng 107 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Questions"
+          },
+          "assert": [
+            {
+              "path": "Visible",
+              "equals": -1
+            }
+          ]
         }
       ]
     },
@@ -117,25 +172,40 @@
       "hint": "Xem trang “CAIT”, dòng 109 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "CAIT · dòng 109",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "subtotal",
+          "sheet": "CAIT",
+          "range": "I4:I150",
+          "function": 9
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “CAIT”, dòng 109 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm nhóm LOCATION."
         }
       ]
     },
     {
       "title": "Áp dụng định dạng kiểu “Table Style Light 17” cho vùng ô A4:I87 (có thiết lập…",
       "text": "Trang tính bt1\nÁp dụng định dạng kiểu “Table Style Light 17” cho vùng ô A4:I87 (có thiết lập dòng tiêu đề bảng).",
-      "hint": "Xem trang “bt1”, dòng 92 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “bt1”, dòng 92 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "bt1 · dòng 92",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “bt1”, dòng 92 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "table",
+          "sheet": "bt1",
+          "range": "A4:I87",
+          "style": "TableStyleLight17",
+          "headers": true,
+          "live": true
         }
       ]
     },
@@ -145,11 +215,29 @@
       "hint": "Xem trang “bt1”, dòng 93 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "bt1 · dòng 93",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “bt1”, dòng 93 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "merged",
+          "sheet": "bt1",
+          "range": "A2:I2"
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "bt1",
+            "range": "A2"
+          },
+          "assert": [
+            {
+              "path": "HorizontalAlignment",
+              "equals": -4108
+            }
+          ]
         }
       ]
     },
@@ -159,25 +247,919 @@
       "hint": "Xem trang “bt1”, dòng 94 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "bt1 · dòng 94",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “bt1”, dòng 94 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "bt1",
+            "range": "I5:I87"
+          },
+          "assert": [
+            {
+              "path": "NumberFormat",
+              "regex": "^[#,0]+$"
+            }
+          ]
         }
       ]
     },
     {
       "title": "Trên trang tính \"bt1\", sử dụng chức năng của excel để xóa khỏi bảng tất cả các…",
       "text": "Trang tính bt1\nTrên trang tính \"bt1\", sử dụng chức năng của excel để xóa khỏi bảng tất cả các dòng trùng giá trị trên cột \"EMP #\". Không xóa các dòng khác.",
-      "hint": "Xem trang “bt1”, dòng 95 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “bt1”, dòng 95 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "bt1 · dòng 95",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “bt1”, dòng 95 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "bt1",
+          "range": "A5:I83",
+          "records": [
+            [
+              1.0,
+              "Sara",
+              "Kling",
+              "GW29",
+              "Maine",
+              "Sales",
+              35423.0,
+              "R",
+              35.5
+            ],
+            [
+              2.0,
+              "Sean",
+              "Willis",
+              "GBW09",
+              "Connecticut",
+              "Sales",
+              34885.0,
+              "D",
+              35.5
+            ],
+            [
+              null,
+              "Colleen",
+              "Abel",
+              "CW58",
+              "New Hampshire",
+              "Sales",
+              33080.0,
+              "DRH",
+              42.0
+            ],
+            [
+              null,
+              "Teri",
+              "Binga",
+              "AW55",
+              "Vermont",
+              "Sales",
+              37414.0,
+              "RH",
+              40.0
+            ],
+            [
+              null,
+              "Frank",
+              "Culbert",
+              "GBC07",
+              "Connecticut",
+              "Development",
+              36323.0,
+              "DRH",
+              40.0
+            ],
+            [
+              null,
+              "Kristen",
+              "DeVinney",
+              "GBS45",
+              "Connecticut",
+              "Staff",
+              33394.0,
+              "D",
+              35.0
+            ],
+            [
+              null,
+              "Theresa",
+              "Califano",
+              "CW19",
+              "New Hampshire",
+              "Sales",
+              36217.0,
+              "RH",
+              35.0
+            ],
+            [
+              null,
+              "Barry",
+              "Bally",
+              "GC04",
+              "Maine",
+              "Development",
+              38822.0,
+              "D",
+              40.0
+            ],
+            [
+              null,
+              "Cheryl",
+              "Halal",
+              "CA26",
+              "New Hampshire",
+              "Research",
+              32905.0,
+              "DR",
+              35.5
+            ],
+            [
+              null,
+              "Harry",
+              "Swayne",
+              "GC25",
+              "Maine",
+              "Development",
+              33237.0,
+              null,
+              40.0
+            ],
+            [
+              null,
+              "Shing",
+              "Chen",
+              "GBC05",
+              "Connecticut",
+              "Development",
+              34554.0,
+              "R",
+              35.5
+            ],
+            [
+              null,
+              "Seth",
+              "Rose",
+              "CC76",
+              "New Hampshire",
+              "Development",
+              32968.0,
+              "DRH",
+              32.0
+            ],
+            [
+              null,
+              "Bob",
+              "Ambrose",
+              "GW14",
+              "Maine",
+              "Sales",
+              31072.0,
+              "DH",
+              35.5
+            ],
+            [
+              null,
+              "Chris",
+              "Hume",
+              "GBS59",
+              "Connecticut",
+              "Staff",
+              35927.0,
+              "DH",
+              40.0
+            ],
+            [
+              null,
+              "Robert",
+              "Murray",
+              "GBW47",
+              "Connecticut",
+              "Sales",
+              31938.0,
+              "DH",
+              40.0
+            ],
+            [
+              null,
+              "James",
+              "Rich",
+              "GBC11",
+              "Connecticut",
+              "Development",
+              35349.0,
+              "DH",
+              35.5
+            ],
+            [
+              null,
+              "George",
+              "Gorski",
+              "CA18",
+              "New Hampshire",
+              "Research",
+              34826.0,
+              "H",
+              40.0
+            ],
+            [
+              null,
+              "Paul",
+              "Hoffman",
+              "GBS57",
+              "Connecticut",
+              "Staff",
+              35783.0,
+              "H",
+              40.0
+            ],
+            [
+              null,
+              "Dean",
+              "Kramer",
+              "AC49",
+              "Vermont",
+              "Development",
+              35604.0,
+              "RH",
+              40.0
+            ],
+            [
+              null,
+              "Carol",
+              "Hill",
+              "GW18",
+              "Maine",
+              "Sales",
+              37823.0,
+              null,
+              35.5
+            ],
+            [
+              null,
+              "Julia",
+              "Smith",
+              "GBA19",
+              "Connecticut",
+              "Research",
+              34382.0,
+              "RH",
+              25.0
+            ],
+            [
+              null,
+              "Jacqueline",
+              "Banks",
+              "AS03",
+              "Vermont",
+              "Staff",
+              34367.0,
+              "H",
+              40.0
+            ],
+            [
+              null,
+              "Jeffrey",
+              "Strong",
+              "GW04",
+              "Maine",
+              "Sales",
+              33305.0,
+              "R",
+              40.0
+            ],
+            [
+              null,
+              "Jeri Lynn",
+              "MacFall",
+              "AW07",
+              "Vermont",
+              "Sales",
+              34432.0,
+              null,
+              40.0
+            ],
+            [
+              null,
+              "Sung",
+              "Kim",
+              "GA49",
+              "Maine",
+              "Research",
+              32827.0,
+              "DRH",
+              40.0
+            ],
+            [
+              null,
+              "Theodore",
+              "Ness",
+              "CA80",
+              "New Hampshire",
+              "Research",
+              33454.0,
+              "DRH",
+              32.0
+            ],
+            [
+              null,
+              "Brad",
+              "Hinkelman",
+              "GW15",
+              "Maine",
+              "Sales",
+              31359.0,
+              "H",
+              40.0
+            ],
+            [
+              null,
+              "Robert",
+              "Cuffaro",
+              "GBC08",
+              "Connecticut",
+              "Development",
+              30577.0,
+              "DRH",
+              40.0
+            ],
+            [
+              null,
+              "Donald",
+              "Reese",
+              "CS15",
+              "New Hampshire",
+              "Staff",
+              34563.0,
+              "H",
+              32.0
+            ],
+            [
+              null,
+              "Joanne",
+              "Parker",
+              "AW09",
+              "Vermont",
+              "Sales",
+              34569.0,
+              "H",
+              40.0
+            ],
+            [
+              null,
+              "Susan",
+              "Drake",
+              "GBA34",
+              "Connecticut",
+              "Research",
+              36507.0,
+              "R",
+              25.0
+            ],
+            [
+              null,
+              "James",
+              "Abel",
+              "GBC29",
+              "Connecticut",
+              "Development",
+              33274.0,
+              null,
+              35.0
+            ],
+            [
+              null,
+              "Laura",
+              "Reagan",
+              "GBW77",
+              "Connecticut",
+              "Sales",
+              33097.0,
+              "RH",
+              35.0
+            ],
+            [
+              null,
+              "Brian",
+              "Smith",
+              "GS40",
+              "Maine",
+              "Staff",
+              32452.0,
+              "D",
+              40.0
+            ],
+            [
+              null,
+              "Mary",
+              "Barber",
+              "GW32",
+              "Maine",
+              "Sales",
+              35759.0,
+              "D",
+              35.5
+            ],
+            [
+              null,
+              "Peter",
+              "Allen",
+              "AW24",
+              "Vermont",
+              "Sales",
+              35216.0,
+              null,
+              40.0
+            ],
+            [
+              null,
+              "Mary",
+              "Altman",
+              "GC12",
+              "Maine",
+              "Development",
+              35682.0,
+              "H",
+              29.5
+            ],
+            [
+              null,
+              "Christina",
+              "Lillie",
+              "GBA24",
+              "Connecticut",
+              "Research",
+              35579.0,
+              "RH",
+              25.0
+            ],
+            [
+              null,
+              "Fred",
+              "Mallory",
+              "CA06",
+              "New Hampshire",
+              "Research",
+              34137.0,
+              "D",
+              38.0
+            ],
+            [
+              null,
+              "Molly",
+              "Steadman",
+              "GBC65",
+              "Connecticut",
+              "Development",
+              36387.0,
+              "DH",
+              40.0
+            ],
+            [
+              null,
+              "Greg",
+              "Connors",
+              "GBC49",
+              "Connecticut",
+              "Development",
+              32085.0,
+              null,
+              38.0
+            ],
+            [
+              null,
+              "Kathy",
+              "Mayron",
+              "GBA29",
+              "Connecticut",
+              "Research",
+              31551.0,
+              "DR",
+              40.0
+            ],
+            [
+              null,
+              "Bill",
+              "Simpson",
+              "GS07",
+              "Maine",
+              "Staff",
+              33615.0,
+              null,
+              40.0
+            ],
+            [
+              null,
+              "Michael",
+              "Richardson",
+              "GBA28",
+              "Connecticut",
+              "Research",
+              31494.0,
+              "DH",
+              35.0
+            ],
+            [
+              null,
+              "Melanie",
+              "Bowers",
+              "AA35",
+              "Vermont",
+              "Research",
+              31751.0,
+              "DR",
+              15.5
+            ],
+            [
+              null,
+              "Kyle",
+              "Earnh",
+              "GBS16",
+              "Connecticut",
+              "Staff",
+              34615.0,
+              "H",
+              40.0
+            ],
+            [
+              null,
+              "Lance",
+              "Davies",
+              "GBC64",
+              "Connecticut",
+              "Development",
+              36159.0,
+              "DRH",
+              32.0
+            ],
+            [
+              null,
+              "Anne",
+              "Davidson",
+              "CC23",
+              "New Hampshire",
+              "Development",
+              35161.0,
+              "RH",
+              25.0
+            ],
+            [
+              null,
+              "Doug",
+              "Briscoll",
+              "CA40",
+              "New Hampshire",
+              "Research",
+              35576.0,
+              "R",
+              38.0
+            ],
+            [
+              null,
+              "George",
+              "Feldsott",
+              "GW37",
+              "Maine",
+              "Sales",
+              35767.0,
+              "DRH",
+              35.5
+            ],
+            [
+              null,
+              "Steve",
+              "Singer",
+              "AS29",
+              "Vermont",
+              "Staff",
+              35343.0,
+              "R",
+              40.0
+            ],
+            [
+              null,
+              "Carol",
+              "Tucker",
+              "GBA14",
+              "Connecticut",
+              "Research",
+              34436.0,
+              null,
+              38.0
+            ],
+            [
+              null,
+              "Henry",
+              "Paterson",
+              "GC20",
+              "Maine",
+              "Development",
+              35731.0,
+              "RH",
+              40.0
+            ],
+            [
+              null,
+              "Brooks",
+              "Hillen",
+              "GBA21",
+              "Connecticut",
+              "Research",
+              31427.0,
+              "RH",
+              35.0
+            ],
+            [
+              null,
+              "Dominick",
+              "Mazza",
+              "GBC09",
+              "Connecticut",
+              "Development",
+              35348.0,
+              null,
+              40.0
+            ],
+            [
+              null,
+              "Jennifer",
+              "Snyder",
+              "CW30",
+              "New Hampshire",
+              "Sales",
+              35953.0,
+              null,
+              25.0
+            ],
+            [
+              null,
+              "Joshua",
+              "Maccaluso",
+              "AW69",
+              "Vermont",
+              "Sales",
+              39836.0,
+              "DRH",
+              40.0
+            ],
+            [
+              null,
+              "Bill",
+              "Wheeler",
+              "GBW05",
+              "Connecticut",
+              "Sales",
+              33464.0,
+              "R",
+              38.0
+            ],
+            [
+              null,
+              "Todd",
+              "Masters",
+              "GBS69",
+              "Connecticut",
+              "Staff",
+              36487.0,
+              "DR",
+              40.0
+            ],
+            [
+              null,
+              "Karina",
+              "Abel",
+              "GW30",
+              "Maine",
+              "Sales",
+              35442.0,
+              "DH",
+              42.0
+            ],
+            [
+              null,
+              "Edward",
+              "Trelly",
+              "AC27",
+              "Vermont",
+              "Development",
+              35233.0,
+              "DR",
+              40.0
+            ],
+            [
+              null,
+              "Michael",
+              "Lewis",
+              "AW58",
+              "Vermont",
+              "Sales",
+              36277.0,
+              null,
+              15.5
+            ],
+            [
+              null,
+              "Jerry",
+              "McDonald",
+              "GA08",
+              "Maine",
+              "Research",
+              33792.0,
+              "DR",
+              40.0
+            ],
+            [
+              null,
+              "Lynne",
+              "Simmons",
+              "AC17",
+              "Vermont",
+              "Development",
+              36122.0,
+              "R",
+              35.0
+            ],
+            [
+              null,
+              "Lindsey",
+              "Winger",
+              "AA25",
+              "Vermont",
+              "Research",
+              38018.0,
+              "DR",
+              35.0
+            ],
+            [
+              null,
+              "Chris",
+              "Reed",
+              "CW03",
+              "New Hampshire",
+              "Sales",
+              38803.0,
+              "D",
+              35.5
+            ],
+            [
+              null,
+              "Paula",
+              "Robinson",
+              "GA23",
+              "Maine",
+              "Research",
+              38693.0,
+              null,
+              29.5
+            ],
+            [
+              null,
+              "William",
+              "Abel",
+              "GBW66",
+              "Connecticut",
+              "Sales",
+              39369.0,
+              "DR",
+              40.0
+            ],
+            [
+              null,
+              "Shirley",
+              "Dandrow",
+              "CC45",
+              "New Hampshire",
+              "Development",
+              33311.0,
+              "DR",
+              35.0
+            ],
+            [
+              null,
+              "Kim",
+              "Smith",
+              "GS54",
+              "Maine",
+              "Staff",
+              32839.0,
+              "RH",
+              42.0
+            ],
+            [
+              null,
+              "Maria",
+              "Switzer",
+              "GC26",
+              "Maine",
+              "Development",
+              33392.0,
+              "RH",
+              29.5
+            ],
+            [
+              null,
+              "John",
+              "Jacobs",
+              "GA27",
+              "Maine",
+              "Research",
+              31689.0,
+              "DR",
+              40.0
+            ],
+            [
+              null,
+              "Bradley",
+              "Howard",
+              "GBW12",
+              "Connecticut",
+              "Sales",
+              37301.0,
+              "DR",
+              40.0
+            ],
+            [
+              null,
+              "Frieda",
+              "Binga",
+              "AA02",
+              "Vermont",
+              "Research",
+              36208.0,
+              "R",
+              40.0
+            ],
+            [
+              null,
+              "Holly",
+              "Taylor",
+              "GC07",
+              "Maine",
+              "Development",
+              40042.0,
+              "D",
+              29.5
+            ],
+            [
+              null,
+              "Tim",
+              "Bhoff",
+              "GW47",
+              "Maine",
+              "Sales",
+              32808.0,
+              "R",
+              40.0
+            ],
+            [
+              null,
+              "Esther",
+              "Williams",
+              "AW39",
+              "Vermont",
+              "Sales",
+              33220.0,
+              "R",
+              40.0
+            ],
+            [
+              null,
+              "Theresa",
+              "Miller",
+              "CS79",
+              "New Hampshire",
+              "Staff",
+              40241.0,
+              "H",
+              40.0
+            ],
+            [
+              null,
+              "Marianne",
+              "Calvin",
+              "AS23",
+              "Vermont",
+              "Staff",
+              34903.0,
+              null,
+              40.0
+            ]
+          ],
+          "live": true
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "empty",
+          "sheet": "bt1",
+          "range": "A84:I87",
+          "live": true
         }
       ]
     },
@@ -187,25 +1169,150 @@
       "hint": "Xem trang “bt1”, dòng 96 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "bt1 · dòng 96",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “bt1”, dòng 96 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Sales Report"
+          },
+          "assert": [
+            {
+              "path": "Tab.Color",
+              "equals": 65535
+            }
+          ]
         }
       ]
     },
     {
       "title": "Trên trang tính \"Faculty Advisors\", chèn nội dung tập tin \"bt13.csv\" bắt đầu tại…",
       "text": "Trang tính Faculty Advisors\nTrên trang tính \"Faculty Advisors\", chèn nội dung tập tin \"bt13.csv\" bắt đầu tại ô A23. Chọn dấu phân cách là dấu phẩy (comma) (Chấp nhận tất cả các mặc định khác).",
-      "hint": "Xem trang “Faculty Advisors”, dòng 38 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Faculty Advisors”, dòng 38 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Faculty Advisors · dòng 38",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Faculty Advisors”, dòng 38 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Faculty Advisors",
+          "range": "A23:K32",
+          "values": [
+            "FAC-6534",
+            "Part-Time",
+            "Southeast",
+            "Lang",
+            "Phillippe",
+            "125 Peach St",
+            "Bastrop",
+            "TX",
+            78602.0,
+            "(512) 555-5168",
+            "plang@tlcc.edu",
+            "FAC-6678",
+            "Part-Time",
+            "Southeast",
+            "Hasenfeld",
+            "Larthia",
+            "6240 Stiles Cv",
+            "Austin",
+            "TX",
+            78721.0,
+            "(512) 555-5144",
+            "lhasenfeld@tlcc.edu",
+            "FAC-7223",
+            "Part-Time",
+            "Northwest",
+            "Ong",
+            "Joel",
+            "745 Northcreek Blvd",
+            "Leander",
+            "TX",
+            78641.0,
+            "(512) 555-5196",
+            "jong@tlcc.edu",
+            "FAC-8223",
+            "Part-Time",
+            "Southeast",
+            "Kilbride",
+            "Thea",
+            "188 Dale Ln",
+            "Dale",
+            "TX",
+            78616.0,
+            "(512) 555-5163",
+            "tkilbride@tlcc.edu",
+            "FAC-8727",
+            "Part-Time",
+            "Southeast",
+            "Gilmore",
+            "Teshome",
+            "1430 N Pecos St",
+            "Lockhart",
+            "TX",
+            78644.0,
+            "(512) 555-5154",
+            "tgilmore@tlcc.edu",
+            "FAC-9005",
+            "Part-Time",
+            "Northwest",
+            "Wazir",
+            "Paul",
+            "11440 Sweet Basil Ct",
+            "Austin",
+            "TX",
+            78726.0,
+            "(512) 555-5151",
+            "pwazir@tlcc.edu",
+            "FAC-9119",
+            "Part-Time",
+            "Northeast",
+            "Bowman",
+            "Nuzhut",
+            "3208 Misty Oaks Way",
+            "Round Rock",
+            "TX",
+            78664.0,
+            "(512) 555-5172",
+            "nbowman@tlcc.edu",
+            "FAC-7342",
+            "Part-Time",
+            "Northwest",
+            "Villareal",
+            "Jose Luis",
+            "120 Blue Bonnet Ln",
+            "Liberty Hill",
+            "TX",
+            78642.0,
+            "(512) 555-5150",
+            "jlvillareal@tlcc.edu",
+            "FAC-8375",
+            "Part-Time",
+            "Southwest",
+            "Friend",
+            "Gyula",
+            "2193 Rio Grande St",
+            "Austin",
+            "TX",
+            78705.0,
+            "(512) 555-5155",
+            "gfriend@tlcc.edu",
+            "FAC-8662",
+            "Part-Time",
+            "Southwest",
+            "Suh",
+            "Kingston",
+            "290 Tobin Dr",
+            "Buda",
+            "TX",
+            78610.0,
+            "(512) 555-5134",
+            "ksuh@tlcc.edu"
+          ],
+          "live": true
         }
       ]
     },
@@ -215,11 +1322,22 @@
       "hint": "Xem trang “Faculty Advisors”, dòng 39 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Faculty Advisors · dòng 39",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Faculty Advisors”, dòng 39 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Faculty Advisors",
+            "range": "J4"
+          },
+          "assert": [
+            {
+              "path": "Value2",
+              "equals": "Email"
+            }
+          ]
         }
       ]
     },
@@ -243,11 +1361,26 @@
       "hint": "Xem trang “Faculty Advisors”, dòng 42 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Faculty Advisors · dòng 42",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Faculty Advisors”, dòng 42 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Faculty Advisors",
+            "range": "B2"
+          },
+          "assert": [
+            {
+              "path": "Value2",
+              "equals": "URL"
+            },
+            {
+              "path": "Hyperlinks[1].Address",
+              "regex": "^https?://www\\.coffeebean\\.com\\.vn/?$"
+            }
+          ]
         }
       ]
     },
@@ -257,11 +1390,21 @@
       "hint": "Xem trang “Faculty Advisors”, dòng 43 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Faculty Advisors · dòng 43",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Faculty Advisors”, dòng 43 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Faculty Advisors"
+          },
+          "assert": [
+            {
+              "path": "Index",
+              "equals": 1
+            }
+          ]
         }
       ]
     },
@@ -271,11 +1414,18 @@
       "hint": "Xem trang “Targets”, dòng 33 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Targets · dòng 33",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Targets”, dòng 33 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Targets",
+          "range": "O2",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            6
+          ]
         }
       ]
     },
@@ -285,25 +1435,37 @@
       "hint": "Xem trang “Targets”, dòng 34 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Targets · dòng 34",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Targets”, dòng 34 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Targets",
+          "range": "O3",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            1175.681877915049
+          ]
         }
       ]
     },
     {
       "title": "Trên trang tính \"Targets\", tạo bảng cho vùng ô A5:M25, có thiết lập tiêu đề cho…",
       "text": "Trang tính Targets\nTrên trang tính \"Targets\", tạo bảng cho vùng ô A5:M25, có thiết lập tiêu đề cho bảng.",
-      "hint": "Xem trang “Targets”, dòng 35 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Targets”, dòng 35 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Targets · dòng 35",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Targets”, dòng 35 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "table",
+          "sheet": "Targets",
+          "range": "A5:M25",
+          "headers": true,
+          "live": true
         }
       ]
     },
@@ -313,11 +1475,21 @@
       "hint": "Xem trang “Targets”, dòng 36 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Targets · dòng 36",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Targets”, dòng 36 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.table",
+            "sheet": "Targets"
+          },
+          "assert": [
+            {
+              "path": "ShowTotals",
+              "equals": true
+            }
+          ]
         }
       ]
     },
@@ -327,11 +1499,37 @@
       "hint": "Xem trang “Targets”, dòng 37 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Targets · dòng 37",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Targets”, dòng 37 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Targets",
+          "range": "O6:O25",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            "Yes",
+            "Yes",
+            "Yes",
+            "No",
+            "Yes",
+            "No",
+            "Yes",
+            "No",
+            "No",
+            "Yes",
+            "Yes",
+            "No",
+            "Yes",
+            "Yes",
+            "Yes",
+            "Yes",
+            "Yes",
+            "No",
+            "No",
+            "Yes"
+          ]
         }
       ]
     }

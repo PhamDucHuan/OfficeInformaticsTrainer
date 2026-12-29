@@ -7,7 +7,7 @@
   "projectNumber": 45,
   "studyOnly": true,
   "title": "Tuần 9 · CLC · Về nhà",
-  "description": "Tuần 9 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 9 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan9/CLC_BTVN_Word2016_Tuan9.pdf",
   "template": "Resources/Data3_Tuan9_Input.docx",
   "resourcesFolder": "Resources",
@@ -21,11 +21,28 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "content",
+          "label": "Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những…",
+          "texts": [
+            "Tôn Đức Thắng"
+          ],
+          "exclude": []
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:docPartGallery[@w:val=\"Cover Pages\"])",
+          "message": "Kiểm tra lại Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu Grid."
         }
       ]
     },
@@ -37,11 +54,18 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:evenAndOddHeaders and //w:pgNumType[@w:fmt=\"lowerRoman\"])",
+          "message": "Kiểm tra lại Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu Facet."
         }
       ]
     },
@@ -53,11 +77,18 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:ftr[contains(.,\"Điểm trúng tuyển\")])",
+          "message": "Kiểm tra lại Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu Crop và trang chẵn."
         }
       ]
     },
@@ -69,11 +100,18 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(count(//w:body//a:blip)>=4)",
+          "message": "Kiểm tra lại Sử dụng các hình TDT0, TDT1, TDT2, TDT3 để định dạng như phần cuối văn bản…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan9.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     }

@@ -7,7 +7,7 @@
   "projectNumber": 1,
   "studyOnly": true,
   "title": "Tuần 1 · Gõ tiếng Việt",
-  "description": "Tuần 1 · Gõ tiếng Việt. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 1 · Gõ tiếng Việt. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BaiTap MOS1 Tuan 1/Bai Tap Tuan 1.pdf",
   "template": "Resources/Bai-01.docx",
   "resourcesFolder": "Resources",
@@ -24,11 +24,23 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "Baitho.docx"
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem câu 44 trong Bai Tap Tuan 1.pdf. Chọn bảng mã phù hợp với phông chữ trước khi gõ."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm nội dung bài thơ trong bảng mã cũ."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:r[w:rPr/w:rFonts/@w:ascii=\"VNI-Script\" and w:rPr/w:sz/@w:val=\"64\" and w:t])",
+          "message": "Kiểm tra lại Tạo một tập tin mới trong Word 2016, chọn font chữ VNI-Script, cỡ chữ 32. Chọn bộ…."
         }
       ]
     },
@@ -43,11 +55,23 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "ThoThuphap.docx"
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem câu 45 trong Bai Tap Tuan 1.pdf. Chọn bảng mã phù hợp với phông chữ trước khi gõ."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm nội dung bài thơ trong bảng mã cũ."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:r[w:rPr/w:rFonts/@w:ascii=\".VNTime\" and w:rPr/w:sz/@w:val=\"36\" and w:t])",
+          "message": "Kiểm tra lại Thay đổi font chữ thành .VNTime, cỡ chữ 18. Chọn bộ mã TCVN3 (ABC) trong Unikey.…."
         }
       ]
     }

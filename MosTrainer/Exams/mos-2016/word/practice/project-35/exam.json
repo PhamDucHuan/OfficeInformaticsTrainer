@@ -7,7 +7,7 @@
   "projectNumber": 35,
   "studyOnly": true,
   "title": "Tuần 8 · Tại lớp · Data1",
-  "description": "Tuần 8 · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 8 · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan8/BTTailop_2016_Tuan8.pdf",
   "template": "Resources/Data1_Tuan8.docx",
   "resourcesFolder": "Resources",
@@ -45,11 +45,36 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 2, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.table"
+          },
+          "assert": [
+            {
+              "path": "TopPadding",
+              "equals": 2.88,
+              "tolerance": 0.15
+            },
+            {
+              "path": "BottomPadding",
+              "equals": 2.88,
+              "tolerance": 0.15
+            },
+            {
+              "path": "LeftPadding",
+              "equals": 5.040000000000001,
+              "tolerance": 0.15
+            },
+            {
+              "path": "RightPadding",
+              "equals": 5.040000000000001,
+              "tolerance": 0.15
+            }
+          ]
         }
       ]
     },
@@ -85,11 +110,20 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.table"
+          },
+          "assert": [
+            {
+              "path": "Rows[1].HeadingFormat",
+              "equals": true
+            }
+          ]
         }
       ]
     },
@@ -105,11 +139,25 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Tables.Count",
+              "min": 2
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 2, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -145,11 +193,25 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Tables.Count",
+              "min": 3
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 3, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí tách bảng."
         }
       ]
     },
@@ -165,11 +227,18 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:tbl[contains(.,\"Giá xe Rebel\") and contains(.,\"151.000.000\")])",
+          "message": "Kiểm tra lại Chuyển nội dung từ “Giá xe Rebel…” đến “…151.000.000” thành bảng và định dạng…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 3, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -185,11 +254,25 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Bookmarks.Count",
+              "min": 9
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 3, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí 9 dấu trang."
         }
       ]
     },
@@ -205,11 +288,25 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Hyperlinks.Count",
+              "min": 9
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm đích của liên kết."
         }
       ]
     },
@@ -225,11 +322,20 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "link",
+          "label": "Tạo liên kết cho nội dung “2 bánh” ở cuối văn bản liên kết đến địa chỉ…",
+          "text": "2 bánh",
+          "url": "https://giaxe.2banh.vn"
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm gợi ý khi rê chuột."
         }
       ]
     },
@@ -245,11 +351,12 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "BTTL_Tuan8.docx"
         }
       ]
     }

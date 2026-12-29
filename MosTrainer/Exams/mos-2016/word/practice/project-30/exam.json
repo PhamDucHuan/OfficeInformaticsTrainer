@@ -7,7 +7,7 @@
   "projectNumber": 30,
   "studyOnly": true,
   "title": "Tuần 7 · Tại lớp · Data2",
-  "description": "Tuần 7 · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 7 · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan7/BTTailop_2016_Tuan7.pdf",
   "template": "Resources/Data2_Tuan7.docx",
   "resourcesFolder": "Resources",
@@ -16,7 +16,7 @@
     {
       "title": "a. Chèn hình “swiss-belresort-tuyen-lam-da-lat.jpg” vào đầu văn bản. Định dạng…",
       "text": "Bài tập thêm: Mở file Data2_Tuan7.docx. Thực hiện các yêu cầu sau và định dạng sao cho văn bản giống như file Data2_Tuan7_Result.pdf.\na. Chèn hình “swiss-belresort-tuyen-lam-da-lat.jpg” vào đầu văn bản. Định dạng Wraptext và đặt vị trí hình cho giống file Data2_Tuan7_Result.pdf",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 5, câu 12",
       "images": [
         "Mau/Trang-5.jpg",
@@ -25,18 +25,28 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "a. Chèn hình “swiss-belresort-tuyen-lam-da-lat.jpg” vào đầu văn bản. Định dạng…",
+          "kind": null,
+          "n": 1,
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
     {
       "title": "b. Chèn một Text Box đặt phía trước hình vừa chèn. Nhập văn bản “3N2Đ+Vé máy bay…",
       "text": "Bài tập thêm: Mở file Data2_Tuan7.docx. Thực hiện các yêu cầu sau và định dạng sao cho văn bản giống như file Data2_Tuan7_Result.pdf.\nb. Chèn một Text Box đặt phía trước hình vừa chèn. Nhập văn bản “3N2Đ+Vé máy bay | 2.999 triệu/khách” và định dạng Text Box như file Data2_Tuan7_Result.pdf",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 5, câu 12",
       "images": [
         "Mau/Trang-5.jpg",
@@ -45,18 +55,28 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "b. Chèn một Text Box đặt phía trước hình vừa chèn. Nhập văn bản “3N2Đ+Vé máy bay…",
+          "kind": 17,
+          "n": 1,
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
     {
       "title": "c. Chèn thêm các Text Box vào văn bản, di chuyển các nội dung đang có trong văn…",
       "text": "Bài tập thêm: Mở file Data2_Tuan7.docx. Thực hiện các yêu cầu sau và định dạng sao cho văn bản giống như file Data2_Tuan7_Result.pdf.\nc. Chèn thêm các Text Box vào văn bản, di chuyển các nội dung đang có trong văn bản vào các Text Box vừa chèn cho giống với file Data2_Tuan7_Result.pdf",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 5, câu 12",
       "images": [
         "Mau/Trang-5.jpg",
@@ -65,11 +85,21 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "c. Chèn thêm các Text Box vào văn bản, di chuyển các nội dung đang có trong văn…",
+          "kind": 17,
+          "n": 2,
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },

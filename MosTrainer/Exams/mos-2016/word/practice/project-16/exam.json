@@ -7,7 +7,7 @@
   "projectNumber": 16,
   "studyOnly": true,
   "title": "Tuần 5 · Tại lớp · Data1",
-  "description": "Tuần 5 · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 5 · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan5/BTTailop_2016_Tuan5.pdf",
   "template": "Resources/Data1_Tuan5.docx",
   "resourcesFolder": "Resources",
@@ -25,11 +25,77 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Du lịch Đà Lạt"
+          },
+          "assert": [
+            {
+              "path": "Paragraphs[1].OutlineLevel",
+              "equals": 1
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Combo 3"
+          },
+          "assert": [
+            {
+              "path": "Paragraphs[1].OutlineLevel",
+              "equals": 2
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "HOẶC nâng cấp"
+          },
+          "assert": [
+            {
+              "path": "Paragraphs[1].OutlineLevel",
+              "equals": 2
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Điều kiện sử dụng"
+          },
+          "assert": [
+            {
+              "path": "Paragraphs[1].OutlineLevel",
+              "equals": 2
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Hướng dẫn cách đặt khuyến mãi này"
+          },
+          "assert": [
+            {
+              "path": "Paragraphs[1].OutlineLevel",
+              "equals": 2
+            }
+          ]
         }
       ]
     },
@@ -45,11 +111,24 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:style[@w:styleId=\"Heading1\"]/w:pPr/w:shd[@w:themeFill=\"accent1\"])",
+          "message": "Kiểm tra lại Thay đổi màu nền của kiểu Heading 1 là Green, Accent 1, màu nền của kiểu Heading…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:style[@w:styleId=\"Heading2\"]/w:pPr/w:shd[@w:themeFill=\"accent1\"])",
+          "message": "Kiểm tra lại Thay đổi màu nền của kiểu Heading 1 là Green, Accent 1, màu nền của kiểu Heading…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm phông chữ Tw Cen MT và sắc độ."
         }
       ]
     },
@@ -65,11 +144,18 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:p[contains(.,\"Du lịch Đà Lạt\")]//w14:textFill | //w:p[contains(.,\"Du lịch Đà Lạt\")]//w14:scene3d)",
+          "message": "Kiểm tra lại Định dạng lại dòng tiêu đề “Du lịch Đà Lạt” sao cho hiệu ứng chữ (Text Effects…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm hiệu ứng chữ."
         }
       ]
     },
@@ -105,11 +191,21 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 2, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Với mức giá"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.LineSpacingRule",
+              "equals": 1
+            }
+          ]
         }
       ]
     },
@@ -125,11 +221,21 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Bên cạnh đó"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.KeepTogether",
+              "equals": true
+            }
+          ]
         }
       ]
     },
@@ -145,11 +251,21 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 2, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Lưu trú tại khách sạn"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.KeepWithNext",
+              "equals": true
+            }
+          ]
         }
       ]
     },
@@ -165,18 +281,36 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 2, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Với mức giá"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.LeftIndent",
+              "equals": 36
+            },
+            {
+              "path": "ParagraphFormat.RightIndent",
+              "equals": 36
+            },
+            {
+              "path": "ParagraphFormat.FirstLineIndent",
+              "equals": 36
+            }
+          ]
         }
       ]
     },
     {
       "title": "Thiết lập điểm dừng (Tab) cho các đoạn từ “Gọi 1900…” đến “…Miền Tây” và định…",
       "text": "Thiết lập điểm dừng (Tab) cho các đoạn từ “Gọi 1900…” đến “…Miền Tây” và định dạng khoảng cách dòng sao cho giống hình sau:",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 3, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 3, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan5.pdf · trang 3, câu 9",
       "images": [
         "Mau/Trang-3.jpg",
@@ -185,18 +319,34 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Gọi 1900"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.TabStops.Count",
+              "min": 1
+            }
+          ],
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 3, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
     {
       "title": "Thiết lập lại điểm dừng (Tab) cho các đoạn từ “Gọi 1900…” đến “…Miền Tây” cho…",
       "text": "Thiết lập lại điểm dừng (Tab) cho các đoạn từ “Gọi 1900…” đến “…Miền Tây” cho giống hình sau:",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 3, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 3, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan5.pdf · trang 3, câu 10",
       "images": [
         "Mau/Trang-3.jpg",
@@ -205,18 +355,34 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Gọi 1900"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.TabStops.Count",
+              "min": 1
+            }
+          ],
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 3, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
     {
       "title": "Định dạng bullet cho các đoạn từ “Combo bao gồm:…” đến “…nước ẩm, phòng gym” và…",
       "text": "Định dạng bullet cho các đoạn từ “Combo bao gồm:…” đến “…nước ẩm, phòng gym” và khoảng cách giữa các đoạn (After: 12pt) sao cho giống với mẫu sau:",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 3, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 3, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan5.pdf · trang 3, câu 11",
       "images": [
         "Mau/Trang-3.jpg",
@@ -225,11 +391,27 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Combo bao gồm"
+          },
+          "assert": [
+            {
+              "path": "ListFormat.ListType",
+              "equals": 2
+            }
+          ],
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 3, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm toàn bộ phạm vi."
         }
       ]
     },
@@ -245,11 +427,26 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Vé máy bay khứ hồi"
+          },
+          "assert": [
+            {
+              "path": "ListFormat.ListType",
+              "equals": 3
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu đánh số và phạm vi."
         }
       ]
     },
@@ -285,11 +482,12 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 14 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "BTTL_Tuan5.docx"
         }
       ]
     }

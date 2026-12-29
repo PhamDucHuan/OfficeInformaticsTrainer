@@ -468,9 +468,28 @@ internal static class Program
     {
         var bank = exams.Where(e => e.OfficeVersionKey == OfficeVersions.Office2016 && e.ProgramKey == ExamPrograms.Mos).ToList();
         Check("2016: IDs are unique and separate from other banks", bank.Count == 110 && exams.Select(e => e.Id).Distinct().Count() == exams.Count);
-        Check("2016: every question has a source and manual review", bank.All(e => e.StudyOnly && e.Tasks.Count > 0 &&
+        Check("2016: every question has a source, valid checks and consistent coverage", bank.All(e => e.StudyOnly && e.Tasks.Count > 0 &&
             e.Tasks.All(t => t.Text.Length > 0 && t.SourceReference.Length > 0 && t.Images.All(i => File.Exists(Path.Combine(e.Folder, i))) &&
-                t.GradingStatus == "review" && Grader.CheckQuestion(0, t, null).Passed == null)));
+                t.Checks.Count > 0 && t.Checks.All(c => Grader.KnownChecks.Contains(new CheckArgs(c).Type)) &&
+                t.GradingStatus == (!Grader.NeedsDocument(t) ? "review" : t.Checks.Any(c => new CheckArgs(c).Type == "manual.review") ? "partial" : "automatic"))));
+        Check("2016: 1475 prompts, 106 original files and three graded subjects",
+            bank.Sum(e => e.Tasks.Count) == 1475 && bank.Count(e => e.HasTemplate) == 106 &&
+            bank.GroupBy(e => e.App).Count(g => g.Any(e => e.Tasks.Any(t => t.GradingStatus == "automatic"))) == 3);
+        Check("2016: missing files never receive invented scores", bank.Where(e => !e.HasTemplate)
+            .SelectMany(e => e.Tasks).All(t => !Grader.NeedsDocument(t) && Grader.CheckQuestion(0, t, null).Passed == null));
+        foreach (var app in new[] { "word", "excel", "powerpoint" })
+        {
+            var exam = bank.First(e => e.App == app);
+            var scores = exam.Tasks.Select((t, index) => new TaskResult { Index = index, Task = t, Passed = true }).ToArray();
+            var result = ExamScoring.Evaluate(exam, scores);
+            Check("2016: practice scoring " + app, result.Maximum == 100 && result.Threshold == 70 && result.Score == 100 && result.Passed == true);
+            foreach (var row in scores) { row.Passed = false; row.RequiresReview = true; }
+            result = ExamScoring.Evaluate(exam, scores);
+            Check("2016: pending items earn no points and keep the verdict open " + app,
+                result.Score == 0 && result.Pending == scores.Length && result.Passed == null);
+            foreach (var row in scores) row.HasAutomaticFailure = true;
+            Check("2016: failure outweighs review " + app, ExamScoring.Evaluate(exam, scores).Passed == false);
+        }
         Check("2016: four Word question lists lack original documents", bank.Count(e => !e.HasTemplate) == 4 &&
             bank.Where(e => !e.HasTemplate).All(e => e.App == "word" && Directory.GetFiles(e.ResourcesPath, "*.xlsx").Length == 1));
         using var main = new MainForm(Path.Combine(root, "MosTrainer", "Exams"), initialOfficeVersion: OfficeVersions.Office2016);

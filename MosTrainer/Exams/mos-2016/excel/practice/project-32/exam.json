@@ -7,7 +7,7 @@
   "projectNumber": 32,
   "studyOnly": true,
   "title": "Tuần 11 · CLC · Tại lớp",
-  "description": "Tuần 11 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 11 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "excel/CLC_Tuan11_Excel/CLC_BTTL_Excel_Tuan11.xlsx",
   "template": "Resources/CLC_BTTL_Excel_Tuan11.xlsx",
   "resourcesFolder": "Resources",
@@ -19,11 +19,226 @@
       "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 7",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "Sort",
+          "range": "A2:D34",
+          "records": [
+            [
+              1.0,
+              "Dang Hong",
+              "Hanh",
+              6.0
+            ],
+            [
+              2.0,
+              "Dang Ngoc",
+              "Vu",
+              7.0
+            ],
+            [
+              3.0,
+              "Do Thi",
+              "Quyen",
+              6.0
+            ],
+            [
+              4.0,
+              "Doan Thi Thanh",
+              "Thao",
+              7.5
+            ],
+            [
+              5.0,
+              "Le Nguyen Anh",
+              "Thu",
+              8.0
+            ],
+            [
+              6.0,
+              "Le Phuoc",
+              "Lam",
+              7.5
+            ],
+            [
+              7.0,
+              "Nguyen Cao",
+              "Thanh",
+              6.0
+            ],
+            [
+              8.0,
+              "Nguyen Duc",
+              "Long",
+              6.0
+            ],
+            [
+              9.0,
+              "Nguyen Giang Linh",
+              "Chi",
+              9.5
+            ],
+            [
+              10.0,
+              "Nguyen Hoang",
+              "Quyen",
+              6.0
+            ],
+            [
+              11.0,
+              "Nguyen Le Bao",
+              "Quoc",
+              9.0
+            ],
+            [
+              12.0,
+              "Nguyen Ngoc Truc",
+              "Quynh",
+              8.5
+            ],
+            [
+              13.0,
+              "Nguyen Quoc",
+              "Trieu",
+              6.0
+            ],
+            [
+              14.0,
+              "Nguyen Thi Thuy",
+              "Quyen",
+              8.5
+            ],
+            [
+              15.0,
+              "Nguyen Trung",
+              "Vu",
+              6.5
+            ],
+            [
+              16.0,
+              "Nguyen Van",
+              "Luom",
+              0.0
+            ],
+            [
+              17.0,
+              "Pham Hong",
+              "Thieu",
+              7.5
+            ],
+            [
+              18.0,
+              "Pham Thanh",
+              "Ngan",
+              6.0
+            ],
+            [
+              19.0,
+              "Phan Chi",
+              "Tai",
+              6.5
+            ],
+            [
+              20.0,
+              "Phan Thi Kim",
+              "Huyen",
+              6.0
+            ],
+            [
+              21.0,
+              "Ta Nguyen Thao",
+              "Quyen",
+              6.0
+            ],
+            [
+              22.0,
+              "Tran Nguyen Minh",
+              "Huyen",
+              7.0
+            ],
+            [
+              23.0,
+              "Tran Thi Hoai",
+              "Phuong",
+              6.0
+            ],
+            [
+              24.0,
+              "Tran Thi Ngoc",
+              "Chi",
+              6.0
+            ],
+            [
+              25.0,
+              "Tran Thi Phuong",
+              "Chi",
+              7.5
+            ],
+            [
+              26.0,
+              "Tran Thi Yen",
+              "Nhi",
+              6.0
+            ],
+            [
+              27.0,
+              "Tran Thuy Hai",
+              "Yen",
+              6.0
+            ],
+            [
+              28.0,
+              "Tran Trung",
+              "Quy",
+              3.0
+            ],
+            [
+              29.0,
+              "Tran Xuan",
+              "Phat",
+              7.0
+            ],
+            [
+              30.0,
+              "Vo Ngoc Phuong",
+              "Trinh",
+              6.0
+            ],
+            [
+              31.0,
+              "Vo Quoc",
+              "Tin",
+              6.0
+            ],
+            [
+              32.0,
+              "Vo Thanh",
+              "Lam",
+              2.5
+            ],
+            [
+              33.0,
+              "Vuong Minh Thuy",
+              "Vy",
+              6.0
+            ]
+          ],
+          "sort": [
+            3
+          ],
+          "order": [
+            "Chi",
+            "Hanh"
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm độ rộng cột và tiêu đề."
         }
       ]
     },
@@ -33,11 +248,223 @@
       "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 8",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "Sort",
+          "range": "F2:I34",
+          "records": [
+            [
+              1.0,
+              "Dang Hong",
+              "Hanh",
+              6.0
+            ],
+            [
+              2.0,
+              "Dang Ngoc",
+              "Vu",
+              7.0
+            ],
+            [
+              3.0,
+              "Do Thi",
+              "Quyen",
+              6.0
+            ],
+            [
+              4.0,
+              "Doan Thi Thanh",
+              "Thao",
+              7.5
+            ],
+            [
+              5.0,
+              "Le Nguyen Anh",
+              "Thu",
+              8.0
+            ],
+            [
+              6.0,
+              "Le Phuoc",
+              "Lam",
+              7.5
+            ],
+            [
+              7.0,
+              "Nguyen Cao",
+              "Thanh",
+              6.0
+            ],
+            [
+              8.0,
+              "Nguyen Duc",
+              "Long",
+              6.0
+            ],
+            [
+              9.0,
+              "Nguyen Giang Linh",
+              "Chi",
+              9.5
+            ],
+            [
+              10.0,
+              "Nguyen Hoang",
+              "Quyen",
+              6.0
+            ],
+            [
+              11.0,
+              "Nguyen Le Bao",
+              "Quoc",
+              9.0
+            ],
+            [
+              12.0,
+              "Nguyen Ngoc Truc",
+              "Quynh",
+              8.5
+            ],
+            [
+              13.0,
+              "Nguyen Quoc",
+              "Trieu",
+              6.0
+            ],
+            [
+              14.0,
+              "Nguyen Thi Thuy",
+              "Quyen",
+              8.5
+            ],
+            [
+              15.0,
+              "Nguyen Trung",
+              "Vu",
+              6.5
+            ],
+            [
+              16.0,
+              "Nguyen Van",
+              "Luom",
+              0.0
+            ],
+            [
+              17.0,
+              "Pham Hong",
+              "Thieu",
+              7.5
+            ],
+            [
+              18.0,
+              "Pham Thanh",
+              "Ngan",
+              6.0
+            ],
+            [
+              19.0,
+              "Phan Chi",
+              "Tai",
+              6.5
+            ],
+            [
+              20.0,
+              "Phan Thi Kim",
+              "Huyen",
+              6.0
+            ],
+            [
+              21.0,
+              "Ta Nguyen Thao",
+              "Quyen",
+              6.0
+            ],
+            [
+              22.0,
+              "Tran Nguyen Minh",
+              "Huyen",
+              7.0
+            ],
+            [
+              23.0,
+              "Tran Thi Hoai",
+              "Phuong",
+              6.0
+            ],
+            [
+              24.0,
+              "Tran Thi Ngoc",
+              "Chi",
+              6.0
+            ],
+            [
+              25.0,
+              "Tran Thi Phuong",
+              "Chi",
+              7.5
+            ],
+            [
+              26.0,
+              "Tran Thi Yen",
+              "Nhi",
+              6.0
+            ],
+            [
+              27.0,
+              "Tran Thuy Hai",
+              "Yen",
+              6.0
+            ],
+            [
+              28.0,
+              "Tran Trung",
+              "Quy",
+              3.0
+            ],
+            [
+              29.0,
+              "Tran Xuan",
+              "Phat",
+              7.0
+            ],
+            [
+              30.0,
+              "Vo Ngoc Phuong",
+              "Trinh",
+              6.0
+            ],
+            [
+              31.0,
+              "Vo Quoc",
+              "Tin",
+              6.0
+            ],
+            [
+              32.0,
+              "Vo Thanh",
+              "Lam",
+              2.5
+            ],
+            [
+              33.0,
+              "Vuong Minh Thuy",
+              "Vy",
+              6.0
+            ]
+          ],
+          "sort": [
+            -4
+          ],
+          "order": []
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm độ rộng cột và tiêu đề."
         }
       ]
     },
@@ -47,39 +474,2298 @@
       "hint": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 9",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "Sort",
+          "range": "K2:N34",
+          "records": [
+            [
+              1.0,
+              "Dang Hong",
+              "Hanh",
+              6.0
+            ],
+            [
+              2.0,
+              "Dang Ngoc",
+              "Vu",
+              7.0
+            ],
+            [
+              3.0,
+              "Do Thi",
+              "Quyen",
+              6.0
+            ],
+            [
+              4.0,
+              "Doan Thi Thanh",
+              "Thao",
+              7.5
+            ],
+            [
+              5.0,
+              "Le Nguyen Anh",
+              "Thu",
+              8.0
+            ],
+            [
+              6.0,
+              "Le Phuoc",
+              "Lam",
+              7.5
+            ],
+            [
+              7.0,
+              "Nguyen Cao",
+              "Thanh",
+              6.0
+            ],
+            [
+              8.0,
+              "Nguyen Duc",
+              "Long",
+              6.0
+            ],
+            [
+              9.0,
+              "Nguyen Giang Linh",
+              "Chi",
+              9.5
+            ],
+            [
+              10.0,
+              "Nguyen Hoang",
+              "Quyen",
+              6.0
+            ],
+            [
+              11.0,
+              "Nguyen Le Bao",
+              "Quoc",
+              9.0
+            ],
+            [
+              12.0,
+              "Nguyen Ngoc Truc",
+              "Quynh",
+              8.5
+            ],
+            [
+              13.0,
+              "Nguyen Quoc",
+              "Trieu",
+              6.0
+            ],
+            [
+              14.0,
+              "Nguyen Thi Thuy",
+              "Quyen",
+              8.5
+            ],
+            [
+              15.0,
+              "Nguyen Trung",
+              "Vu",
+              6.5
+            ],
+            [
+              16.0,
+              "Nguyen Van",
+              "Luom",
+              0.0
+            ],
+            [
+              17.0,
+              "Pham Hong",
+              "Thieu",
+              7.5
+            ],
+            [
+              18.0,
+              "Pham Thanh",
+              "Ngan",
+              6.0
+            ],
+            [
+              19.0,
+              "Phan Chi",
+              "Tai",
+              6.5
+            ],
+            [
+              20.0,
+              "Phan Thi Kim",
+              "Huyen",
+              6.0
+            ],
+            [
+              21.0,
+              "Ta Nguyen Thao",
+              "Quyen",
+              6.0
+            ],
+            [
+              22.0,
+              "Tran Nguyen Minh",
+              "Huyen",
+              7.0
+            ],
+            [
+              23.0,
+              "Tran Thi Hoai",
+              "Phuong",
+              6.0
+            ],
+            [
+              24.0,
+              "Tran Thi Ngoc",
+              "Chi",
+              6.0
+            ],
+            [
+              25.0,
+              "Tran Thi Phuong",
+              "Chi",
+              7.5
+            ],
+            [
+              26.0,
+              "Tran Thi Yen",
+              "Nhi",
+              6.0
+            ],
+            [
+              27.0,
+              "Tran Thuy Hai",
+              "Yen",
+              6.0
+            ],
+            [
+              28.0,
+              "Tran Trung",
+              "Quy",
+              3.0
+            ],
+            [
+              29.0,
+              "Tran Xuan",
+              "Phat",
+              7.0
+            ],
+            [
+              30.0,
+              "Vo Ngoc Phuong",
+              "Trinh",
+              6.0
+            ],
+            [
+              31.0,
+              "Vo Quoc",
+              "Tin",
+              6.0
+            ],
+            [
+              32.0,
+              "Vo Thanh",
+              "Lam",
+              2.5
+            ],
+            [
+              33.0,
+              "Vuong Minh Thuy",
+              "Vy",
+              6.0
+            ]
+          ],
+          "sort": [
+            3,
+            -4
+          ],
+          "order": []
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm độ rộng cột và tiêu đề."
         }
       ]
     },
     {
       "title": "Trong trang tính Orders1, sắp xếp bảng theo cột Delivered To theo thứ tự sao cho…",
       "text": "Sắp xếp dữ liệu\nTrong trang tính Orders1, sắp xếp bảng theo cột Delivered To theo thứ tự sao cho Toronto xuất hiện đầu tiên, tiếp theo là Ottawa. Sau đó sắp xếp theo cột Customer Type theo thứ tự bảng chữ cái (A to Z). Cuối cùng, sắp xếp theo cột Order Date theo thứ tự tăng dần.",
-      "hint": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 10",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "Orders1",
+          "range": "A2:F127",
+          "records": [
+            [
+              1001.0,
+              "Ernst Handel",
+              "Seniors",
+              42372.0,
+              "Toronto",
+              2540.0
+            ],
+            [
+              1002.0,
+              "Corner Store",
+              "Retail",
+              42372.0,
+              "Toronto",
+              1174.0
+            ],
+            [
+              1003.0,
+              "Corner Store",
+              "Retail",
+              42372.0,
+              "Ottawa",
+              616.0
+            ],
+            [
+              1004.0,
+              "The Goode Horn",
+              "Business",
+              42377.0,
+              "Toronto",
+              1477.0
+            ],
+            [
+              1005.0,
+              "Ernst Handel",
+              "Seniors",
+              42379.0,
+              "Toronto",
+              344.0
+            ],
+            [
+              1006.0,
+              "Ernst Handel",
+              "Seniors",
+              42380.0,
+              "Toronto",
+              2216.25
+            ],
+            [
+              1007.0,
+              "Ernst Handel",
+              "Seniors",
+              42382.0,
+              "Toronto",
+              2900.0
+            ],
+            [
+              1008.0,
+              "Ernst Handel",
+              "Seniors",
+              42384.0,
+              "Toronto",
+              6984.5
+            ],
+            [
+              1009.0,
+              "Berglunds",
+              "Business",
+              42385.0,
+              "Ottawa",
+              2222.4
+            ],
+            [
+              1010.0,
+              "The Goode Horn",
+              "Business",
+              42385.0,
+              "Toronto",
+              899.0
+            ],
+            [
+              1011.0,
+              "Berglunds",
+              "Business",
+              42385.0,
+              "Ottawa",
+              96.5
+            ],
+            [
+              1012.0,
+              "The Markets",
+              "Seniors",
+              42386.0,
+              "Ottawa",
+              12.5
+            ],
+            [
+              1013.0,
+              "Ernst Handel",
+              "Seniors",
+              42387.0,
+              "Ottawa",
+              166.0
+            ],
+            [
+              1014.0,
+              "The Markets",
+              "Seniors",
+              42389.0,
+              "Toronto",
+              1832.8
+            ],
+            [
+              1015.0,
+              "Bon Eat",
+              "Retail",
+              42391.0,
+              "Ottawa",
+              3687.0
+            ],
+            [
+              1016.0,
+              "Ernst Handel",
+              "Seniors",
+              42392.0,
+              "Toronto",
+              2275.2
+            ],
+            [
+              1017.0,
+              "Drac Deli",
+              "Business",
+              42392.0,
+              "Ottawa",
+              86.4
+            ],
+            [
+              1018.0,
+              "Ernst Handel",
+              "Seniors",
+              42393.0,
+              "Toronto",
+              2499.25
+            ],
+            [
+              1019.0,
+              "The Goode Horn",
+              "Business",
+              42393.0,
+              "Toronto",
+              191.1
+            ],
+            [
+              1020.0,
+              "Drac Deli",
+              "Retail",
+              42394.0,
+              "Ottawa",
+              420.0
+            ],
+            [
+              1021.0,
+              "The Markets",
+              "Seniors",
+              42398.0,
+              "Toronto",
+              4035.8
+            ],
+            [
+              1022.0,
+              "Eastern Connection",
+              "Business",
+              42401.0,
+              "Ottawa",
+              3063.0
+            ],
+            [
+              1023.0,
+              "Ernst Handel",
+              "Seniors",
+              42402.0,
+              "Toronto",
+              2713.5
+            ],
+            [
+              1024.0,
+              "Ernst Handel",
+              "Seniors",
+              42403.0,
+              "Toronto",
+              1005.9
+            ],
+            [
+              1025.0,
+              "Corner Store",
+              "Retail",
+              42407.0,
+              "Ottawa",
+              477.0
+            ],
+            [
+              1026.0,
+              "Drac Deli",
+              "Retail",
+              42408.0,
+              "Ottawa",
+              1622.4
+            ],
+            [
+              1027.0,
+              "Drac Deli",
+              "Retail",
+              42409.0,
+              "Ottawa",
+              1030.76
+            ],
+            [
+              1028.0,
+              "The Markets",
+              "Seniors",
+              42410.0,
+              "Toronto",
+              1208.5
+            ],
+            [
+              1029.0,
+              "The Markets",
+              "Seniors",
+              42410.0,
+              "Toronto",
+              802.0
+            ],
+            [
+              1030.0,
+              "Bon Eat",
+              "Retail",
+              42412.0,
+              "Gilbert",
+              843.0
+            ],
+            [
+              1031.0,
+              "Drac Deli",
+              "Retail",
+              42412.0,
+              "Toronto",
+              730.0
+            ],
+            [
+              1032.0,
+              "Bon Eat",
+              "Retail",
+              42414.0,
+              "Ottawa",
+              231.4
+            ],
+            [
+              1033.0,
+              "Ana Emporium",
+              "Retail",
+              42415.0,
+              "Toronto",
+              851.0
+            ],
+            [
+              1034.0,
+              "Ernst Handel",
+              "Seniors",
+              42416.0,
+              "Toronto",
+              4705.5
+            ],
+            [
+              1035.0,
+              "The Markets",
+              "Seniors",
+              42416.0,
+              "Ottawa",
+              1254.0
+            ],
+            [
+              1036.0,
+              "Ernst Handel",
+              "Seniors",
+              42423.0,
+              "Ottawa",
+              931.5
+            ],
+            [
+              1037.0,
+              "Ernst Handel",
+              "Seniors",
+              42427.0,
+              "Toronto",
+              3490.0
+            ],
+            [
+              1038.0,
+              "B's Beverages",
+              "Retail",
+              42427.0,
+              "Toronto",
+              625.0
+            ],
+            [
+              1039.0,
+              "Berglunds",
+              "Business",
+              42428.0,
+              "Ottawa",
+              2630.95
+            ],
+            [
+              1040.0,
+              "Ana Emporium",
+              "Retail",
+              42428.0,
+              "Gilbert",
+              660.0
+            ],
+            [
+              1041.0,
+              "Ernst Handel",
+              "Seniors",
+              42431.0,
+              "Toronto",
+              5796.0
+            ],
+            [
+              1042.0,
+              "The Markets",
+              "Seniors",
+              42431.0,
+              "Toronto",
+              2523.0
+            ],
+            [
+              1043.0,
+              "The Goode Horn",
+              "Business",
+              42433.0,
+              "Toronto",
+              282.0
+            ],
+            [
+              1044.0,
+              "Berglunds",
+              "Business",
+              42434.0,
+              "Ottawa",
+              1461.6
+            ],
+            [
+              1045.0,
+              "Bon Eat",
+              "Retail",
+              42436.0,
+              "Gilbert",
+              2083.4
+            ],
+            [
+              1046.0,
+              "The Goode Horn",
+              "Business",
+              42436.0,
+              "Ottawa",
+              631.6
+            ],
+            [
+              1047.0,
+              "Ana Emporium",
+              "Retail",
+              42437.0,
+              "Toronto",
+              2210.8
+            ],
+            [
+              1048.0,
+              "Berglunds",
+              "Business",
+              42437.0,
+              "Ottawa",
+              729.5
+            ],
+            [
+              1049.0,
+              "Bon Eat",
+              "Retail",
+              42440.0,
+              "Gilbert",
+              917.0
+            ],
+            [
+              1050.0,
+              "Ana Emporium",
+              "Retail",
+              42442.0,
+              "Ottawa",
+              150.0
+            ],
+            [
+              1051.0,
+              "Ernst Handel",
+              "Seniors",
+              42443.0,
+              "Toronto",
+              1792.0
+            ],
+            [
+              1052.0,
+              "Berglunds",
+              "Business",
+              42444.0,
+              "Ottawa",
+              1031.7
+            ],
+            [
+              1053.0,
+              "Berglunds",
+              "Business",
+              42445.0,
+              "Ottawa",
+              174.9
+            ],
+            [
+              1054.0,
+              "Ana Emporium",
+              "Retail",
+              42447.0,
+              "Ottawa",
+              860.1
+            ],
+            [
+              1055.0,
+              "Ernst Handel",
+              "Seniors",
+              42449.0,
+              "Toronto",
+              6379.4
+            ],
+            [
+              1056.0,
+              "Ana Emporium",
+              "Retail",
+              42450.0,
+              "Toronto",
+              1838.2
+            ],
+            [
+              1057.0,
+              "The Goode Horn",
+              "Business",
+              42453.0,
+              "Toronto",
+              453.0
+            ],
+            [
+              1057.0,
+              "Ana Emporium",
+              "Retail",
+              42450.0,
+              "Toronto",
+              345.56
+            ],
+            [
+              1058.0,
+              "The Markets",
+              "Seniors",
+              42461.0,
+              "Toronto",
+              1930.0
+            ],
+            [
+              1059.0,
+              "The Goode Horn",
+              "Business",
+              42462.0,
+              "Toronto",
+              390.0
+            ],
+            [
+              1060.0,
+              "Berglunds",
+              "Business",
+              42463.0,
+              "Ottawa",
+              2034.5
+            ],
+            [
+              1061.0,
+              "Ana Emporium",
+              "Retail",
+              42463.0,
+              "Gilbert",
+              514.4
+            ],
+            [
+              1062.0,
+              "The Goode Horn",
+              "Business",
+              42463.0,
+              "Ottawa",
+              156.0
+            ],
+            [
+              1063.0,
+              "Bon Eat",
+              "Retail",
+              42465.0,
+              "Gilbert",
+              1925.5
+            ],
+            [
+              1064.0,
+              "Ana Emporium",
+              "Retail",
+              42466.0,
+              "Ottawa",
+              216.0
+            ],
+            [
+              1065.0,
+              "The Goode Horn",
+              "Business",
+              42469.0,
+              "Ottawa",
+              644.8
+            ],
+            [
+              1066.0,
+              "B's Beverages",
+              "Retail",
+              42470.0,
+              "Ottawa",
+              711.0
+            ],
+            [
+              1067.0,
+              "Bon Eat",
+              "Retail",
+              42470.0,
+              "Gilbert",
+              360.0
+            ],
+            [
+              1068.0,
+              "Bon Eat",
+              "Retail",
+              42471.0,
+              "Gilbert",
+              1820.8
+            ],
+            [
+              1069.0,
+              "B's Beverages",
+              "Retail",
+              42470.0,
+              "Ottawa",
+              245.23
+            ],
+            [
+              1069.0,
+              "B's Beverages",
+              "Retail",
+              42471.0,
+              "Ottawa",
+              1328.0
+            ],
+            [
+              1070.0,
+              "The Markets",
+              "Seniors",
+              42471.0,
+              "Toronto",
+              1139.1
+            ],
+            [
+              1071.0,
+              "The Markets",
+              "Seniors",
+              42472.0,
+              "Toronto",
+              4422.0
+            ],
+            [
+              1072.0,
+              "B's Beverages",
+              "Retail",
+              42472.0,
+              "Ottawa",
+              220.0
+            ],
+            [
+              1073.0,
+              "The Goode Horn",
+              "Business",
+              42475.0,
+              "Toronto",
+              4675.0
+            ],
+            [
+              1074.0,
+              "The Markets",
+              "Seniors",
+              42475.0,
+              "Toronto",
+              491.2
+            ],
+            [
+              1075.0,
+              "Ana Emporium",
+              "Retail",
+              42476.0,
+              "Toronto",
+              677.0
+            ],
+            [
+              1076.0,
+              "Corner Store",
+              "Retail",
+              42479.0,
+              "Toronto",
+              1255.6
+            ],
+            [
+              1077.0,
+              "Corner Store",
+              "Retail",
+              42480.0,
+              "Ottawa",
+              756.0
+            ],
+            [
+              1078.0,
+              "Ernst Handel",
+              "Seniors",
+              42482.0,
+              "Toronto",
+              1408.0
+            ],
+            [
+              1079.0,
+              "Corner Store",
+              "Retail",
+              42482.0,
+              "Ottawa",
+              108.0
+            ],
+            [
+              1080.0,
+              "Drac Deli",
+              "Retail",
+              42483.0,
+              "Toronto",
+              280.0
+            ],
+            [
+              1081.0,
+              "The Markets",
+              "Seniors",
+              42484.0,
+              "Toronto",
+              717.5
+            ],
+            [
+              1082.0,
+              "B's Beverages",
+              "Retail",
+              42484.0,
+              "Ottawa",
+              386.2
+            ],
+            [
+              1083.0,
+              "Ernst Handel",
+              "Seniors",
+              42485.0,
+              "Toronto",
+              4813.5
+            ],
+            [
+              1084.0,
+              "The Markets",
+              "Seniors",
+              42486.0,
+              "Toronto",
+              1014.0
+            ],
+            [
+              1085.0,
+              "Eastern Connection",
+              "Business",
+              42490.0,
+              "Ottawa",
+              2772.0
+            ],
+            [
+              1086.0,
+              "Ernst Handel",
+              "Seniors",
+              42491.0,
+              "Toronto",
+              4931.0
+            ],
+            [
+              1087.0,
+              "The Markets",
+              "Seniors",
+              42492.0,
+              "Toronto",
+              896.0
+            ],
+            [
+              1088.0,
+              "The Goode Horn",
+              "Business",
+              42493.0,
+              "Ottawa",
+              912.0
+            ],
+            [
+              1089.0,
+              "Ernst Handel",
+              "Seniors",
+              42498.0,
+              "Toronto",
+              4903.5
+            ],
+            [
+              1090.0,
+              "Corner Store",
+              "Retail",
+              42499.0,
+              "Toronto",
+              960.0
+            ],
+            [
+              1091.0,
+              "The Goode Horn",
+              "Business",
+              42500.0,
+              "Toronto",
+              491.5
+            ],
+            [
+              1092.0,
+              "B's Beverages",
+              "Retail",
+              42500.0,
+              "Toronto",
+              149.0
+            ],
+            [
+              1093.0,
+              "Ernst Handel",
+              "Seniors",
+              42503.0,
+              "Toronto",
+              6750.0
+            ],
+            [
+              1094.0,
+              "B's Beverages",
+              "Retail",
+              42504.0,
+              "Ottawa",
+              1500.0
+            ],
+            [
+              1095.0,
+              "Corner Store",
+              "Retail",
+              42505.0,
+              "Ottawa",
+              1966.81
+            ],
+            [
+              1096.0,
+              "Corner Store",
+              "Retail",
+              42506.0,
+              "Toronto",
+              1286.8
+            ],
+            [
+              1097.0,
+              "The Markets",
+              "Seniors",
+              42506.0,
+              "Toronto",
+              1170.3
+            ],
+            [
+              1098.0,
+              "Ana Emporium",
+              "Retail",
+              42506.0,
+              "Gilbert",
+              881.25
+            ],
+            [
+              1099.0,
+              "Ernst Handel",
+              "Seniors",
+              42508.0,
+              "Toronto",
+              136.8
+            ],
+            [
+              1100.0,
+              "Bon Eat",
+              "Retail",
+              42509.0,
+              "Gilbert",
+              3000.0
+            ],
+            [
+              1101.0,
+              "Drac Deli",
+              "Retail",
+              42510.0,
+              "Ottawa",
+              1692.0
+            ],
+            [
+              1102.0,
+              "Corner Store",
+              "Retail",
+              42512.0,
+              "Toronto",
+              1887.0
+            ],
+            [
+              1103.0,
+              "Corner Store",
+              "Retail",
+              42512.0,
+              "Ottawa",
+              618.0
+            ],
+            [
+              1104.0,
+              "Corner Store",
+              "Retail",
+              42512.0,
+              "Ottawa",
+              405.75
+            ],
+            [
+              1105.0,
+              "Ernst Handel",
+              "Seniors",
+              42513.0,
+              "Toronto",
+              8623.45
+            ],
+            [
+              1106.0,
+              "Corner Store",
+              "Retail",
+              42513.0,
+              "Toronto",
+              2427.5
+            ],
+            [
+              1107.0,
+              "Drac Deli",
+              "Retail",
+              42513.0,
+              "Toronto",
+              1564.0
+            ],
+            [
+              1108.0,
+              "Corner Store",
+              "Retail",
+              42513.0,
+              "Toronto",
+              1309.5
+            ],
+            [
+              1109.0,
+              "Eastern Connection",
+              "Business",
+              42514.0,
+              "Ottawa",
+              1090.5
+            ],
+            [
+              1110.0,
+              "The Markets",
+              "Seniors",
+              42514.0,
+              "Toronto",
+              525.0
+            ],
+            [
+              1111.0,
+              "Eastern Connection",
+              "Business",
+              42518.0,
+              "Ottawa",
+              3740.0
+            ],
+            [
+              1112.0,
+              "Ernst Handel",
+              "Seniors",
+              42518.0,
+              "Ottawa",
+              305.0
+            ],
+            [
+              1113.0,
+              "Corner Store",
+              "Retail",
+              42519.0,
+              "Toronto",
+              2356.0
+            ],
+            [
+              1114.0,
+              "Drac Deli",
+              "Retail",
+              42519.0,
+              "Toronto",
+              858.0
+            ],
+            [
+              1115.0,
+              "Corner Store",
+              "Retail",
+              42520.0,
+              "Ottawa",
+              225.5
+            ],
+            [
+              1116.0,
+              "Berglunds",
+              "Business",
+              42522.0,
+              "Ottawa",
+              3192.65
+            ],
+            [
+              1117.0,
+              "Bon Eat",
+              "Retail",
+              42523.0,
+              "Gilbert",
+              846.0
+            ],
+            [
+              1118.0,
+              "Drac Deli",
+              "Retail",
+              42524.0,
+              "Ottawa",
+              86.85
+            ],
+            [
+              1119.0,
+              "Ernst Handel",
+              "Seniors",
+              42525.0,
+              "Toronto",
+              5218.0
+            ],
+            [
+              1120.0,
+              "Bon Eat",
+              "Retail",
+              42526.0,
+              "Gilbert",
+              1057.0
+            ],
+            [
+              1121.0,
+              "Drac Deli",
+              "Retail",
+              42530.0,
+              "Ottawa",
+              796.35
+            ],
+            [
+              1122.0,
+              "Ana Emporium",
+              "Retail",
+              42534.0,
+              "Gilbert",
+              2156.5
+            ],
+            [
+              1123.0,
+              "B's Beverages",
+              "Retail",
+              42536.0,
+              "Ottawa",
+              139.8
+            ],
+            [
+              1124.0,
+              "B's Beverages",
+              "Retail",
+              42537.0,
+              "Ottawa",
+              355.5
+            ]
+          ],
+          "sort": [
+            5,
+            3,
+            4
+          ],
+          "order": [
+            "Toronto",
+            "Ottawa"
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Trong trang tính Orders2, sắp xếp bảng theo cột Delivered To theo thứ tự sao cho…",
       "text": "Sắp xếp dữ liệu\nTrong trang tính Orders2, sắp xếp bảng theo cột Delivered To theo thứ tự sao cho Toronto xuất hiện đầu tiên, tiếp theo là Gilbert. Sau đó sắp xếp theo cột Customer Type theo thứ tự bảng chữ cái (A to Z). Cuối cùng, sắp xếp theo cột Order Date theo thứ tự giảm dần.",
-      "hint": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 11",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "Orders2",
+          "range": "A2:F127",
+          "records": [
+            [
+              1001.0,
+              "Ernst Handel",
+              "Seniors",
+              42372.0,
+              "Toronto",
+              2540.0
+            ],
+            [
+              1002.0,
+              "Corner Store",
+              "Retail",
+              42372.0,
+              "Toronto",
+              1174.0
+            ],
+            [
+              1003.0,
+              "Corner Store",
+              "Retail",
+              42372.0,
+              "Ottawa",
+              616.0
+            ],
+            [
+              1004.0,
+              "The Goode Horn",
+              "Business",
+              42377.0,
+              "Toronto",
+              1477.0
+            ],
+            [
+              1005.0,
+              "Ernst Handel",
+              "Seniors",
+              42379.0,
+              "Toronto",
+              344.0
+            ],
+            [
+              1006.0,
+              "Ernst Handel",
+              "Seniors",
+              42380.0,
+              "Toronto",
+              2216.25
+            ],
+            [
+              1007.0,
+              "Ernst Handel",
+              "Seniors",
+              42382.0,
+              "Toronto",
+              2900.0
+            ],
+            [
+              1008.0,
+              "Ernst Handel",
+              "Seniors",
+              42384.0,
+              "Toronto",
+              6984.5
+            ],
+            [
+              1009.0,
+              "Berglunds",
+              "Business",
+              42385.0,
+              "Ottawa",
+              2222.4
+            ],
+            [
+              1010.0,
+              "The Goode Horn",
+              "Business",
+              42385.0,
+              "Toronto",
+              899.0
+            ],
+            [
+              1011.0,
+              "Berglunds",
+              "Business",
+              42385.0,
+              "Ottawa",
+              96.5
+            ],
+            [
+              1012.0,
+              "The Markets",
+              "Seniors",
+              42386.0,
+              "Ottawa",
+              12.5
+            ],
+            [
+              1013.0,
+              "Ernst Handel",
+              "Seniors",
+              42387.0,
+              "Ottawa",
+              166.0
+            ],
+            [
+              1014.0,
+              "The Markets",
+              "Seniors",
+              42389.0,
+              "Toronto",
+              1832.8
+            ],
+            [
+              1015.0,
+              "Bon Eat",
+              "Retail",
+              42391.0,
+              "Ottawa",
+              3687.0
+            ],
+            [
+              1016.0,
+              "Ernst Handel",
+              "Seniors",
+              42392.0,
+              "Toronto",
+              2275.2
+            ],
+            [
+              1017.0,
+              "Drac Deli",
+              "Business",
+              42392.0,
+              "Ottawa",
+              86.4
+            ],
+            [
+              1018.0,
+              "Ernst Handel",
+              "Seniors",
+              42393.0,
+              "Toronto",
+              2499.25
+            ],
+            [
+              1019.0,
+              "The Goode Horn",
+              "Business",
+              42393.0,
+              "Toronto",
+              191.1
+            ],
+            [
+              1020.0,
+              "Drac Deli",
+              "Retail",
+              42394.0,
+              "Ottawa",
+              420.0
+            ],
+            [
+              1021.0,
+              "The Markets",
+              "Seniors",
+              42398.0,
+              "Toronto",
+              4035.8
+            ],
+            [
+              1022.0,
+              "Eastern Connection",
+              "Business",
+              42401.0,
+              "Ottawa",
+              3063.0
+            ],
+            [
+              1023.0,
+              "Ernst Handel",
+              "Seniors",
+              42402.0,
+              "Toronto",
+              2713.5
+            ],
+            [
+              1024.0,
+              "Ernst Handel",
+              "Seniors",
+              42403.0,
+              "Toronto",
+              1005.9
+            ],
+            [
+              1025.0,
+              "Corner Store",
+              "Retail",
+              42407.0,
+              "Ottawa",
+              477.0
+            ],
+            [
+              1026.0,
+              "Drac Deli",
+              "Retail",
+              42408.0,
+              "Ottawa",
+              1622.4
+            ],
+            [
+              1027.0,
+              "Drac Deli",
+              "Retail",
+              42409.0,
+              "Ottawa",
+              1030.76
+            ],
+            [
+              1028.0,
+              "The Markets",
+              "Seniors",
+              42410.0,
+              "Toronto",
+              1208.5
+            ],
+            [
+              1029.0,
+              "The Markets",
+              "Seniors",
+              42410.0,
+              "Toronto",
+              802.0
+            ],
+            [
+              1030.0,
+              "Bon Eat",
+              "Retail",
+              42412.0,
+              "Gilbert",
+              843.0
+            ],
+            [
+              1031.0,
+              "Drac Deli",
+              "Retail",
+              42412.0,
+              "Toronto",
+              730.0
+            ],
+            [
+              1032.0,
+              "Bon Eat",
+              "Retail",
+              42414.0,
+              "Ottawa",
+              231.4
+            ],
+            [
+              1033.0,
+              "Ana Emporium",
+              "Retail",
+              42415.0,
+              "Toronto",
+              851.0
+            ],
+            [
+              1034.0,
+              "Ernst Handel",
+              "Seniors",
+              42416.0,
+              "Toronto",
+              4705.5
+            ],
+            [
+              1035.0,
+              "The Markets",
+              "Seniors",
+              42416.0,
+              "Ottawa",
+              1254.0
+            ],
+            [
+              1036.0,
+              "Ernst Handel",
+              "Seniors",
+              42423.0,
+              "Ottawa",
+              931.5
+            ],
+            [
+              1037.0,
+              "Ernst Handel",
+              "Seniors",
+              42427.0,
+              "Toronto",
+              3490.0
+            ],
+            [
+              1038.0,
+              "B's Beverages",
+              "Retail",
+              42427.0,
+              "Toronto",
+              625.0
+            ],
+            [
+              1039.0,
+              "Berglunds",
+              "Business",
+              42428.0,
+              "Ottawa",
+              2630.95
+            ],
+            [
+              1040.0,
+              "Ana Emporium",
+              "Retail",
+              42428.0,
+              "Gilbert",
+              660.0
+            ],
+            [
+              1041.0,
+              "Ernst Handel",
+              "Seniors",
+              42431.0,
+              "Toronto",
+              5796.0
+            ],
+            [
+              1042.0,
+              "The Markets",
+              "Seniors",
+              42431.0,
+              "Toronto",
+              2523.0
+            ],
+            [
+              1043.0,
+              "The Goode Horn",
+              "Business",
+              42433.0,
+              "Toronto",
+              282.0
+            ],
+            [
+              1044.0,
+              "Berglunds",
+              "Business",
+              42434.0,
+              "Ottawa",
+              1461.6
+            ],
+            [
+              1045.0,
+              "Bon Eat",
+              "Retail",
+              42436.0,
+              "Gilbert",
+              2083.4
+            ],
+            [
+              1046.0,
+              "The Goode Horn",
+              "Business",
+              42436.0,
+              "Ottawa",
+              631.6
+            ],
+            [
+              1047.0,
+              "Ana Emporium",
+              "Retail",
+              42437.0,
+              "Toronto",
+              2210.8
+            ],
+            [
+              1048.0,
+              "Berglunds",
+              "Business",
+              42437.0,
+              "Ottawa",
+              729.5
+            ],
+            [
+              1049.0,
+              "Bon Eat",
+              "Retail",
+              42440.0,
+              "Gilbert",
+              917.0
+            ],
+            [
+              1050.0,
+              "Ana Emporium",
+              "Retail",
+              42442.0,
+              "Ottawa",
+              150.0
+            ],
+            [
+              1051.0,
+              "Ernst Handel",
+              "Seniors",
+              42443.0,
+              "Toronto",
+              1792.0
+            ],
+            [
+              1052.0,
+              "Berglunds",
+              "Business",
+              42444.0,
+              "Ottawa",
+              1031.7
+            ],
+            [
+              1053.0,
+              "Berglunds",
+              "Business",
+              42445.0,
+              "Ottawa",
+              174.9
+            ],
+            [
+              1054.0,
+              "Ana Emporium",
+              "Retail",
+              42447.0,
+              "Ottawa",
+              860.1
+            ],
+            [
+              1055.0,
+              "Ernst Handel",
+              "Seniors",
+              42449.0,
+              "Toronto",
+              6379.4
+            ],
+            [
+              1056.0,
+              "Ana Emporium",
+              "Retail",
+              42450.0,
+              "Toronto",
+              1838.2
+            ],
+            [
+              1057.0,
+              "The Goode Horn",
+              "Business",
+              42453.0,
+              "Toronto",
+              453.0
+            ],
+            [
+              1057.0,
+              "Ana Emporium",
+              "Retail",
+              42450.0,
+              "Toronto",
+              345.56
+            ],
+            [
+              1058.0,
+              "The Markets",
+              "Seniors",
+              42461.0,
+              "Toronto",
+              1930.0
+            ],
+            [
+              1059.0,
+              "The Goode Horn",
+              "Business",
+              42462.0,
+              "Toronto",
+              390.0
+            ],
+            [
+              1060.0,
+              "Berglunds",
+              "Business",
+              42463.0,
+              "Ottawa",
+              2034.5
+            ],
+            [
+              1061.0,
+              "Ana Emporium",
+              "Retail",
+              42463.0,
+              "Gilbert",
+              514.4
+            ],
+            [
+              1062.0,
+              "The Goode Horn",
+              "Business",
+              42463.0,
+              "Ottawa",
+              156.0
+            ],
+            [
+              1063.0,
+              "Bon Eat",
+              "Retail",
+              42465.0,
+              "Gilbert",
+              1925.5
+            ],
+            [
+              1064.0,
+              "Ana Emporium",
+              "Retail",
+              42466.0,
+              "Ottawa",
+              216.0
+            ],
+            [
+              1065.0,
+              "The Goode Horn",
+              "Business",
+              42469.0,
+              "Ottawa",
+              644.8
+            ],
+            [
+              1066.0,
+              "B's Beverages",
+              "Retail",
+              42470.0,
+              "Ottawa",
+              711.0
+            ],
+            [
+              1067.0,
+              "Bon Eat",
+              "Retail",
+              42470.0,
+              "Gilbert",
+              360.0
+            ],
+            [
+              1068.0,
+              "Bon Eat",
+              "Retail",
+              42471.0,
+              "Gilbert",
+              1820.8
+            ],
+            [
+              1069.0,
+              "B's Beverages",
+              "Retail",
+              42470.0,
+              "Ottawa",
+              245.23
+            ],
+            [
+              1069.0,
+              "B's Beverages",
+              "Retail",
+              42471.0,
+              "Ottawa",
+              1328.0
+            ],
+            [
+              1070.0,
+              "The Markets",
+              "Seniors",
+              42471.0,
+              "Toronto",
+              1139.1
+            ],
+            [
+              1071.0,
+              "The Markets",
+              "Seniors",
+              42472.0,
+              "Toronto",
+              4422.0
+            ],
+            [
+              1072.0,
+              "B's Beverages",
+              "Retail",
+              42472.0,
+              "Ottawa",
+              220.0
+            ],
+            [
+              1073.0,
+              "The Goode Horn",
+              "Business",
+              42475.0,
+              "Toronto",
+              4675.0
+            ],
+            [
+              1074.0,
+              "The Markets",
+              "Seniors",
+              42475.0,
+              "Toronto",
+              491.2
+            ],
+            [
+              1075.0,
+              "Ana Emporium",
+              "Retail",
+              42476.0,
+              "Toronto",
+              677.0
+            ],
+            [
+              1076.0,
+              "Corner Store",
+              "Retail",
+              42479.0,
+              "Toronto",
+              1255.6
+            ],
+            [
+              1077.0,
+              "Corner Store",
+              "Retail",
+              42480.0,
+              "Ottawa",
+              756.0
+            ],
+            [
+              1078.0,
+              "Ernst Handel",
+              "Seniors",
+              42482.0,
+              "Toronto",
+              1408.0
+            ],
+            [
+              1079.0,
+              "Corner Store",
+              "Retail",
+              42482.0,
+              "Ottawa",
+              108.0
+            ],
+            [
+              1080.0,
+              "Drac Deli",
+              "Retail",
+              42483.0,
+              "Toronto",
+              280.0
+            ],
+            [
+              1081.0,
+              "The Markets",
+              "Seniors",
+              42484.0,
+              "Toronto",
+              717.5
+            ],
+            [
+              1082.0,
+              "B's Beverages",
+              "Retail",
+              42484.0,
+              "Ottawa",
+              386.2
+            ],
+            [
+              1083.0,
+              "Ernst Handel",
+              "Seniors",
+              42485.0,
+              "Toronto",
+              4813.5
+            ],
+            [
+              1084.0,
+              "The Markets",
+              "Seniors",
+              42486.0,
+              "Toronto",
+              1014.0
+            ],
+            [
+              1085.0,
+              "Eastern Connection",
+              "Business",
+              42490.0,
+              "Ottawa",
+              2772.0
+            ],
+            [
+              1086.0,
+              "Ernst Handel",
+              "Seniors",
+              42491.0,
+              "Toronto",
+              4931.0
+            ],
+            [
+              1087.0,
+              "The Markets",
+              "Seniors",
+              42492.0,
+              "Toronto",
+              896.0
+            ],
+            [
+              1088.0,
+              "The Goode Horn",
+              "Business",
+              42493.0,
+              "Ottawa",
+              912.0
+            ],
+            [
+              1089.0,
+              "Ernst Handel",
+              "Seniors",
+              42498.0,
+              "Toronto",
+              4903.5
+            ],
+            [
+              1090.0,
+              "Corner Store",
+              "Retail",
+              42499.0,
+              "Toronto",
+              960.0
+            ],
+            [
+              1091.0,
+              "The Goode Horn",
+              "Business",
+              42500.0,
+              "Toronto",
+              491.5
+            ],
+            [
+              1092.0,
+              "B's Beverages",
+              "Retail",
+              42500.0,
+              "Toronto",
+              149.0
+            ],
+            [
+              1093.0,
+              "Ernst Handel",
+              "Seniors",
+              42503.0,
+              "Toronto",
+              6750.0
+            ],
+            [
+              1094.0,
+              "B's Beverages",
+              "Retail",
+              42504.0,
+              "Ottawa",
+              1500.0
+            ],
+            [
+              1095.0,
+              "Corner Store",
+              "Retail",
+              42505.0,
+              "Ottawa",
+              1966.81
+            ],
+            [
+              1096.0,
+              "Corner Store",
+              "Retail",
+              42506.0,
+              "Toronto",
+              1286.8
+            ],
+            [
+              1097.0,
+              "The Markets",
+              "Seniors",
+              42506.0,
+              "Toronto",
+              1170.3
+            ],
+            [
+              1098.0,
+              "Ana Emporium",
+              "Retail",
+              42506.0,
+              "Gilbert",
+              881.25
+            ],
+            [
+              1099.0,
+              "Ernst Handel",
+              "Seniors",
+              42508.0,
+              "Toronto",
+              136.8
+            ],
+            [
+              1100.0,
+              "Bon Eat",
+              "Retail",
+              42509.0,
+              "Gilbert",
+              3000.0
+            ],
+            [
+              1101.0,
+              "Drac Deli",
+              "Retail",
+              42510.0,
+              "Ottawa",
+              1692.0
+            ],
+            [
+              1102.0,
+              "Corner Store",
+              "Retail",
+              42512.0,
+              "Toronto",
+              1887.0
+            ],
+            [
+              1103.0,
+              "Corner Store",
+              "Retail",
+              42512.0,
+              "Ottawa",
+              618.0
+            ],
+            [
+              1104.0,
+              "Corner Store",
+              "Retail",
+              42512.0,
+              "Ottawa",
+              405.75
+            ],
+            [
+              1105.0,
+              "Ernst Handel",
+              "Seniors",
+              42513.0,
+              "Toronto",
+              8623.45
+            ],
+            [
+              1106.0,
+              "Corner Store",
+              "Retail",
+              42513.0,
+              "Toronto",
+              2427.5
+            ],
+            [
+              1107.0,
+              "Drac Deli",
+              "Retail",
+              42513.0,
+              "Toronto",
+              1564.0
+            ],
+            [
+              1108.0,
+              "Corner Store",
+              "Retail",
+              42513.0,
+              "Toronto",
+              1309.5
+            ],
+            [
+              1109.0,
+              "Eastern Connection",
+              "Business",
+              42514.0,
+              "Ottawa",
+              1090.5
+            ],
+            [
+              1110.0,
+              "The Markets",
+              "Seniors",
+              42514.0,
+              "Toronto",
+              525.0
+            ],
+            [
+              1111.0,
+              "Eastern Connection",
+              "Business",
+              42518.0,
+              "Ottawa",
+              3740.0
+            ],
+            [
+              1112.0,
+              "Ernst Handel",
+              "Seniors",
+              42518.0,
+              "Ottawa",
+              305.0
+            ],
+            [
+              1113.0,
+              "Corner Store",
+              "Retail",
+              42519.0,
+              "Toronto",
+              2356.0
+            ],
+            [
+              1114.0,
+              "Drac Deli",
+              "Retail",
+              42519.0,
+              "Toronto",
+              858.0
+            ],
+            [
+              1115.0,
+              "Corner Store",
+              "Retail",
+              42520.0,
+              "Ottawa",
+              225.5
+            ],
+            [
+              1116.0,
+              "Berglunds",
+              "Business",
+              42522.0,
+              "Ottawa",
+              3192.65
+            ],
+            [
+              1117.0,
+              "Bon Eat",
+              "Retail",
+              42523.0,
+              "Gilbert",
+              846.0
+            ],
+            [
+              1118.0,
+              "Drac Deli",
+              "Retail",
+              42524.0,
+              "Ottawa",
+              86.85
+            ],
+            [
+              1119.0,
+              "Ernst Handel",
+              "Seniors",
+              42525.0,
+              "Toronto",
+              5218.0
+            ],
+            [
+              1120.0,
+              "Bon Eat",
+              "Retail",
+              42526.0,
+              "Gilbert",
+              1057.0
+            ],
+            [
+              1121.0,
+              "Drac Deli",
+              "Retail",
+              42530.0,
+              "Ottawa",
+              796.35
+            ],
+            [
+              1122.0,
+              "Ana Emporium",
+              "Retail",
+              42534.0,
+              "Gilbert",
+              2156.5
+            ],
+            [
+              1123.0,
+              "B's Beverages",
+              "Retail",
+              42536.0,
+              "Ottawa",
+              139.8
+            ],
+            [
+              1124.0,
+              "B's Beverages",
+              "Retail",
+              42537.0,
+              "Ottawa",
+              355.5
+            ]
+          ],
+          "sort": [
+            5,
+            3,
+            -4
+          ],
+          "order": [
+            "Toronto",
+            "Gilbert"
+          ],
+          "live": true
         }
       ]
     },
@@ -89,11 +2775,230 @@
       "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 14",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "Filter",
+          "range": "A3:K17",
+          "records": [
+            [
+              "Cơ sở tin học 2 - Microsoft Excel 2010",
+              "217H0029",
+              "Nguyễn Đặng Hồng",
+              "Ân",
+              "17020110",
+              36502.0,
+              43232.0,
+              0.3125,
+              "A602",
+              "English",
+              714.0
+            ],
+            [
+              "Cơ sở tin học 2 - Microsoft Excel 2010",
+              "217H0041",
+              "Vũ Tuyết",
+              "Dung",
+              "17020111",
+              36419.0,
+              43232.0,
+              0.3125,
+              "A602",
+              "English",
+              421.0
+            ],
+            [
+              "Cơ sở tin học 2 - Microsoft Excel 2010",
+              "717H0272",
+              "Trần Phương",
+              "Anh",
+              "17070411",
+              36309.0,
+              43263.0,
+              0.3125,
+              "A603",
+              "Vietnamese",
+              714.0
+            ],
+            [
+              "Cơ sở tin học 2 - Microsoft Excel 2010",
+              "41606082",
+              "Ngô Tấn",
+              "Tú",
+              "16040311",
+              35965.0,
+              43263.0,
+              0.3125,
+              "A603",
+              "Vietnamese",
+              250.0
+            ],
+            [
+              "Cơ sở tin học 2 - Microsoft Excel 2010",
+              "71607096",
+              "Nguyễn Thị Kim",
+              "Tuyền",
+              "16070511",
+              36038.0,
+              43263.0,
+              0.3125,
+              "A603",
+              "Vietnamese",
+              458.0
+            ],
+            [
+              "Cơ sở tin học 1 - Microsoft Word 2010",
+              "717H0263",
+              "Huỳnh Ngọc",
+              "An",
+              "17070411",
+              36179.0,
+              43263.0,
+              0.375,
+              "A604",
+              "Vietnamese",
+              714.0
+            ],
+            [
+              "Cơ sở tin học 1 - Microsoft Word 2010",
+              "717H0306",
+              "Nguyễn Hồng",
+              "Hào",
+              "17070412",
+              36236.0,
+              43263.0,
+              0.375,
+              "A604",
+              "Vietnamese",
+              421.0
+            ],
+            [
+              "Cơ sở tin học 3 - Microsoft PowerPoint 2010",
+              "717H0615",
+              "Nguyễn Trần Phúc",
+              "Shana",
+              "17070511",
+              36302.0,
+              43232.0,
+              0.4375,
+              "A602",
+              "English",
+              707.0
+            ],
+            [
+              "Cơ sở tin học 3 - Microsoft PowerPoint 2010",
+              "717H0430",
+              "Trần Nhật",
+              "Thanh",
+              "17070413",
+              36174.0,
+              43232.0,
+              0.4375,
+              "A602",
+              "English",
+              685.0
+            ],
+            [
+              "Cơ sở tin học 3 - Microsoft PowerPoint 2010",
+              "717H0725",
+              "Dương Thị Kỳ",
+              "Duyên",
+              "17070614",
+              36336.0,
+              43263.0,
+              0.625,
+              "A603",
+              "Vietnamese",
+              250.0
+            ],
+            [
+              "Cơ sở tin học 3 - Microsoft PowerPoint 2010",
+              "717H0750",
+              "Trịnh Diễm",
+              "Hương",
+              "17070614",
+              36418.0,
+              43263.0,
+              0.625,
+              "A603",
+              "Vietnamese",
+              458.0
+            ],
+            [
+              "Cơ sở tin học 3 - Microsoft PowerPoint 2010",
+              "717H0786",
+              "Lê",
+              "Minh",
+              "17070614",
+              36382.0,
+              43263.0,
+              0.625,
+              "A603",
+              "Vietnamese",
+              707.0
+            ],
+            [
+              "Cơ sở tin học 3 - Microsoft PowerPoint 2010",
+              "717H0790",
+              "Nguyễn Kim Trà",
+              "My",
+              "17070614",
+              36224.0,
+              43263.0,
+              0.625,
+              "A603",
+              "Vietnamese",
+              685.0
+            ],
+            [
+              "Cơ sở tin học 3 - Microsoft PowerPoint 2010",
+              "717H0797",
+              "Huỳnh Thoại Mỹ",
+              "Ngân",
+              "17070613",
+              36248.0,
+              43263.0,
+              0.625,
+              "A603",
+              "Vietnamese",
+              714.0
+            ],
+            [
+              "Cơ sở tin học 3 - Microsoft PowerPoint 2010",
+              "717H0870",
+              "Bùi Lê Ngọc",
+              "Thảo",
+              "17070613",
+              36168.0,
+              43263.0,
+              0.625,
+              "A603",
+              "Vietnamese",
+              421.0
+            ]
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Filter",
+          "range": "A2:K2",
+          "values": [
+            "EXAM",
+            "STUDENT ID",
+            "LAST NAME",
+            "FIRST NAME",
+            "CLASS",
+            "DOB",
+            "TEST DATE",
+            "TIME",
+            "ROOM",
+            "LANGUAGE",
+            "SCORE"
+          ]
         }
       ]
     },
@@ -103,11 +3008,113 @@
       "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 15",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "Filter",
+          "range": "A21:K26",
+          "records": [
+            [
+              "Cơ sở tin học 2 - Microsoft Excel 2010",
+              "217H0029",
+              "Nguyễn Đặng Hồng",
+              "Ân",
+              "17020110",
+              36502.0,
+              43232.0,
+              0.3125,
+              "A602",
+              "English",
+              714.0
+            ],
+            [
+              "Cơ sở tin học 2 - Microsoft Excel 2010",
+              "717H0272",
+              "Trần Phương",
+              "Anh",
+              "17070411",
+              36309.0,
+              43263.0,
+              0.3125,
+              "A603",
+              "Vietnamese",
+              714.0
+            ],
+            [
+              "Cơ sở tin học 1 - Microsoft Word 2010",
+              "717H0263",
+              "Huỳnh Ngọc",
+              "An",
+              "17070411",
+              36179.0,
+              43263.0,
+              0.375,
+              "A604",
+              "Vietnamese",
+              714.0
+            ],
+            [
+              "Cơ sở tin học 3 - Microsoft PowerPoint 2010",
+              "717H0615",
+              "Nguyễn Trần Phúc",
+              "Shana",
+              "17070511",
+              36302.0,
+              43232.0,
+              0.4375,
+              "A602",
+              "English",
+              707.0
+            ],
+            [
+              "Cơ sở tin học 3 - Microsoft PowerPoint 2010",
+              "717H0786",
+              "Lê",
+              "Minh",
+              "17070614",
+              36382.0,
+              43263.0,
+              0.625,
+              "A603",
+              "Vietnamese",
+              707.0
+            ],
+            [
+              "Cơ sở tin học 3 - Microsoft PowerPoint 2010",
+              "717H0797",
+              "Huỳnh Thoại Mỹ",
+              "Ngân",
+              "17070613",
+              36248.0,
+              43263.0,
+              0.625,
+              "A603",
+              "Vietnamese",
+              714.0
+            ]
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Filter",
+          "range": "A20:K20",
+          "values": [
+            "EXAM",
+            "STUDENT ID",
+            "LAST NAME",
+            "FIRST NAME",
+            "CLASS",
+            "DOB",
+            "TEST DATE",
+            "TIME",
+            "ROOM",
+            "LANGUAGE",
+            "SCORE"
+          ]
         }
       ]
     },
@@ -117,11 +3124,74 @@
       "hint": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 16",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "Filter",
+          "range": "A30:K32",
+          "records": [
+            [
+              "Cơ sở tin học 1 - Microsoft Word 2010",
+              "317H0095",
+              "Võ Trần Bá",
+              "Khiêm",
+              "17030510",
+              36432.0,
+              43232.0,
+              0.375,
+              "A602",
+              "English",
+              1000.0
+            ],
+            [
+              "Cơ sở tin học 3 - Microsoft PowerPoint 2010",
+              "717H0681",
+              "Đặng Việt",
+              "Anh",
+              "17070614",
+              36469.0,
+              43263.0,
+              0.625,
+              "A603",
+              "Vietnamese",
+              950.0
+            ],
+            [
+              "Cơ sở tin học 3 - Microsoft PowerPoint 2010",
+              "717H0942",
+              "Hồ Hoàng",
+              "Vũ",
+              "17070613",
+              36181.0,
+              43263.0,
+              0.625,
+              "A603",
+              "Vietnamese",
+              1000.0
+            ]
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Filter",
+          "range": "A29:K29",
+          "values": [
+            "EXAM",
+            "STUDENT ID",
+            "LAST NAME",
+            "FIRST NAME",
+            "CLASS",
+            "DOB",
+            "TEST DATE",
+            "TIME",
+            "ROOM",
+            "LANGUAGE",
+            "SCORE"
+          ]
         }
       ]
     },
@@ -131,11 +3201,87 @@
       "hint": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 17",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "Filter",
+          "range": "A36:K39",
+          "records": [
+            [
+              "Cơ sở tin học 2 - Microsoft Excel 2010",
+              "41501629",
+              "Hoàng Quốc",
+              "Điền",
+              "15040110",
+              35431.0,
+              43232.0,
+              0.3125,
+              "A602",
+              "English",
+              902.0
+            ],
+            [
+              "Cơ sở tin học 2 - Microsoft Excel 2010",
+              "41606082",
+              "Ngô Tấn",
+              "Tú",
+              "16040311",
+              35965.0,
+              43263.0,
+              0.3125,
+              "A603",
+              "Vietnamese",
+              250.0
+            ],
+            [
+              "Cơ sở tin học 2 - Microsoft Excel 2010",
+              "41606087",
+              "Nguyễn Thanh",
+              "Tuấn",
+              "16040311",
+              35812.0,
+              43263.0,
+              0.3125,
+              "A603",
+              "Vietnamese",
+              938.0
+            ],
+            [
+              "Cơ sở tin học 2 - Microsoft Excel 2010",
+              "71607096",
+              "Nguyễn Thị Kim",
+              "Tuyền",
+              "16070511",
+              36038.0,
+              43263.0,
+              0.3125,
+              "A603",
+              "Vietnamese",
+              458.0
+            ]
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Filter",
+          "range": "A35:K35",
+          "values": [
+            "EXAM",
+            "STUDENT ID",
+            "LAST NAME",
+            "FIRST NAME",
+            "CLASS",
+            "DOB",
+            "TEST DATE",
+            "TIME",
+            "ROOM",
+            "LANGUAGE",
+            "SCORE"
+          ]
         }
       ]
     },
@@ -145,11 +3291,61 @@
       "hint": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 18",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "Filter",
+          "range": "A43:K44",
+          "records": [
+            [
+              "Cơ sở tin học 2 - Microsoft Excel 2010",
+              "41501629",
+              "Hoàng Quốc",
+              "Điền",
+              "15040110",
+              35431.0,
+              43232.0,
+              0.3125,
+              "A602",
+              "English",
+              902.0
+            ],
+            [
+              "Cơ sở tin học 2 - Microsoft Excel 2010",
+              "41606087",
+              "Nguyễn Thanh",
+              "Tuấn",
+              "16040311",
+              35812.0,
+              43263.0,
+              0.3125,
+              "A603",
+              "Vietnamese",
+              938.0
+            ]
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Filter",
+          "range": "A42:K42",
+          "values": [
+            "EXAM",
+            "STUDENT ID",
+            "LAST NAME",
+            "FIRST NAME",
+            "CLASS",
+            "DOB",
+            "TEST DATE",
+            "TIME",
+            "ROOM",
+            "LANGUAGE",
+            "SCORE"
+          ]
         }
       ]
     },
@@ -159,11 +3355,48 @@
       "hint": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 19",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "Filter",
+          "range": "A48:K48",
+          "records": [
+            [
+              "Cơ sở tin học 2 - Microsoft Excel 2010",
+              "41606087",
+              "Nguyễn Thanh",
+              "Tuấn",
+              "16040311",
+              35812.0,
+              43263.0,
+              0.3125,
+              "A603",
+              "Vietnamese",
+              938.0
+            ]
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Filter",
+          "range": "A47:K47",
+          "values": [
+            "EXAM",
+            "STUDENT ID",
+            "LAST NAME",
+            "FIRST NAME",
+            "CLASS",
+            "DOB",
+            "TEST DATE",
+            "TIME",
+            "ROOM",
+            "LANGUAGE",
+            "SCORE"
+          ]
         }
       ]
     },
@@ -173,11 +3406,87 @@
       "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 20",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "Filter",
+          "range": "A52:K55",
+          "records": [
+            [
+              "Cơ sở tin học 2 - Microsoft Excel 2010",
+              "41501629",
+              "Hoàng Quốc",
+              "Điền",
+              "15040110",
+              35431.0,
+              43232.0,
+              0.3125,
+              "A602",
+              "English",
+              902.0
+            ],
+            [
+              "Cơ sở tin học 2 - Microsoft Excel 2010",
+              "41606082",
+              "Ngô Tấn",
+              "Tú",
+              "16040311",
+              35965.0,
+              43263.0,
+              0.3125,
+              "A603",
+              "Vietnamese",
+              250.0
+            ],
+            [
+              "Cơ sở tin học 2 - Microsoft Excel 2010",
+              "41606087",
+              "Nguyễn Thanh",
+              "Tuấn",
+              "16040311",
+              35812.0,
+              43263.0,
+              0.3125,
+              "A603",
+              "Vietnamese",
+              938.0
+            ],
+            [
+              "Cơ sở tin học 2 - Microsoft Excel 2010",
+              "71607096",
+              "Nguyễn Thị Kim",
+              "Tuyền",
+              "16070511",
+              36038.0,
+              43263.0,
+              0.3125,
+              "A603",
+              "Vietnamese",
+              458.0
+            ]
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Filter",
+          "range": "A51:K51",
+          "values": [
+            "EXAM",
+            "STUDENT ID",
+            "LAST NAME",
+            "FIRST NAME",
+            "CLASS",
+            "DOB",
+            "TEST DATE",
+            "TIME",
+            "ROOM",
+            "LANGUAGE",
+            "SCORE"
+          ]
         }
       ]
     },
@@ -187,11 +3496,61 @@
       "hint": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 21",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "Filter",
+          "range": "A59:K60",
+          "records": [
+            [
+              "Cơ sở tin học 1 - Microsoft Word 2010",
+              "317H0095",
+              "Võ Trần Bá",
+              "Khiêm",
+              "17030510",
+              36432.0,
+              43232.0,
+              0.375,
+              "A602",
+              "English",
+              1000.0
+            ],
+            [
+              "Cơ sở tin học 3 - Microsoft PowerPoint 2010",
+              "717H0942",
+              "Hồ Hoàng",
+              "Vũ",
+              "17070613",
+              36181.0,
+              43263.0,
+              0.625,
+              "A603",
+              "Vietnamese",
+              1000.0
+            ]
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Filter",
+          "range": "A58:K58",
+          "values": [
+            "EXAM",
+            "STUDENT ID",
+            "LAST NAME",
+            "FIRST NAME",
+            "CLASS",
+            "DOB",
+            "TEST DATE",
+            "TIME",
+            "ROOM",
+            "LANGUAGE",
+            "SCORE"
+          ]
         }
       ]
     },
@@ -201,11 +3560,20 @@
       "hint": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 23",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "subtotal",
+          "sheet": "Orders1",
+          "range": "F2:F200",
+          "function": 1
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm nhóm điểm giao hàng."
         }
       ]
     },
@@ -215,11 +3583,20 @@
       "hint": "Xem trang “Yeu cau”, dòng 24 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 24",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "subtotal",
+          "sheet": "Orders2",
+          "range": "F2:F200",
+          "function": 9
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 24 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm nhóm điểm giao hàng."
         }
       ]
     },
@@ -243,11 +3620,18 @@
       "hint": "Xem trang “Yeu cau”, dòng 28 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 28",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 28 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "MOS Result",
+          "range": "B7:B78",
+          "kind": 9,
+          "font": 255,
+          "substring": "3",
+          "where": 2
         }
       ]
     },
@@ -257,11 +3641,18 @@
       "hint": "Xem trang “Yeu cau”, dòng 29 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 29",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 29 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "MOS Result",
+          "range": "K7:K78",
+          "kind": 12,
+          "above": 0,
+          "fill": 13561798,
+          "font": 24832
         }
       ]
     },
@@ -271,11 +3662,16 @@
       "hint": "Xem trang “Yeu cau”, dòng 30 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 30",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 30 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "MOS Result",
+          "range": "D7:D78",
+          "kind": 8,
+          "fill": 65535
         }
       ]
     },
@@ -285,11 +3681,17 @@
       "hint": "Xem trang “Yeu cau”, dòng 31 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 31",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 31 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "MOS Result",
+          "range": "K7:K78",
+          "kind": 1,
+          "operator": 7,
+          "value": 750
         }
       ]
     },
@@ -299,11 +3701,30 @@
       "hint": "Xem trang “Yeu cau”, dòng 32 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 32",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "Grades",
+          "range": "D2:D34",
+          "kind": 6,
+          "icon": 5
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "Grades",
+          "range": "A2:D34",
+          "kind": 2,
+          "fill": 65535
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 32 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm điều kiện dưới 6 điểm."
         }
       ]
     },
@@ -313,11 +3734,20 @@
       "hint": "Xem trang “Yeu cau”, dòng 34 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 34",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 34 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "MOS Result",
+          "range": "B2:B4",
+          "values": [
+            2,
+            63,
+            9
+          ],
+          "formula": true,
+          "pattern": "[A-Z]{1,3}\\d+|\\["
         }
       ]
     }

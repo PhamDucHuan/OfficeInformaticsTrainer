@@ -7,7 +7,7 @@
   "projectNumber": 2,
   "studyOnly": true,
   "title": "Tổng hợp 2 · Trình chiếu trắc nghiệm",
-  "description": "Tổng hợp 2 · Trình chiếu trắc nghiệm. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tổng hợp 2 · Trình chiếu trắc nghiệm. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "pp/BT_Powerpoint1/BT_PowerPoint_1.docx",
   "template": "Resources/Bai-02.pptx",
   "resourcesFolder": "Resources",
@@ -21,11 +21,24 @@
       "images": [
         "Mau/Slide-6.png"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "topic",
+          "label": "Soạn 6 Slide như hình vẽ",
+          "texts": [
+            "Trắc nghiệm",
+            "Windows"
+          ],
+          "count": 6,
+          "exact": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 2. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -37,11 +50,22 @@
       "images": [
         "Mau/Slide-6.png"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 2. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "times",
+          "label": "Cài đặt thời gian chạy tự động cho từng Slide khi trình chiếu như hình. Ví dụ…",
+          "count": 6,
+          "times": [
+            5,
+            9,
+            15,
+            41,
+            38,
+            19
+          ]
         }
       ]
     },
@@ -53,11 +77,12 @@
       "images": [
         "Mau/Slide-6.png"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 2. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "*.ppsx"
         }
       ]
     },
@@ -69,11 +94,17 @@
       "images": [
         "Mau/Slide-6.png"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "*.pdf"
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 2. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm bố cục handout 4 slide trên một trang."
         }
       ]
     }

@@ -7,7 +7,7 @@
   "projectNumber": 37,
   "studyOnly": true,
   "title": "Tuần 8 · Về nhà",
-  "description": "Tuần 8 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 8 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan8/BTVenha_2016_Tuan8.pdf",
   "template": "Resources/Data3_Tuan8.docx",
   "resourcesFolder": "Resources",
@@ -22,11 +22,20 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.table"
+          },
+          "assert": [
+            {
+              "path": "Style.NameLocal",
+              "regex": "Grid Table 5 Dark.*Accent 5"
+            }
+          ]
         }
       ]
     },
@@ -73,11 +82,22 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "content",
+          "label": "d. Chèn thêm cột Bảo hành vào cuối bảng",
+          "texts": [
+            "Bảo hành"
+          ],
+          "exclude": []
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí cột."
         }
       ]
     },
@@ -90,11 +110,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:tbl//w:tc[w:tcPr/w:vMerge and contains(.,\"12 tháng\")])",
+          "message": "Kiểm tra lại e. Gộp các ô nội dung của cột Bảo hành thành một ô duy nhất và nhập nội dung “12…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm phạm vi gộp ô."
         }
       ]
     },
@@ -107,11 +134,21 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "12 tháng"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.Alignment",
+              "equals": 1
+            }
+          ]
         }
       ]
     },
@@ -124,11 +161,36 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.table"
+          },
+          "assert": [
+            {
+              "path": "TopPadding",
+              "equals": 2.88,
+              "tolerance": 0.15
+            },
+            {
+              "path": "BottomPadding",
+              "equals": 2.88,
+              "tolerance": 0.15
+            },
+            {
+              "path": "LeftPadding",
+              "equals": 5.76,
+              "tolerance": 0.15
+            },
+            {
+              "path": "RightPadding",
+              "equals": 5.76,
+              "tolerance": 0.15
+            }
+          ]
         }
       ]
     },
@@ -141,11 +203,20 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.table"
+          },
+          "assert": [
+            {
+              "path": "Rows[1].HeadingFormat",
+              "equals": true
+            }
+          ]
         }
       ]
     },
@@ -158,11 +229,20 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.table"
+          },
+          "assert": [
+            {
+              "path": "Rows.Alignment",
+              "equals": 1
+            }
+          ]
         }
       ]
     },
@@ -175,11 +255,24 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.table"
+          },
+          "assert": [
+            {
+              "path": "Title",
+              "equals": "Bảng giá iPhone"
+            },
+            {
+              "path": "Descr",
+              "equals": "Bảng giá iPhone chính hãng - Cập nhật 4/2018"
+            }
+          ]
         }
       ]
     },
@@ -192,11 +285,15 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "mark",
+          "label": "Tạo bookmark cho nội dung “iPhone X” đầu tiên trong bảng với tên “iphonex”",
+          "name": "iphonex",
+          "text": "iPhone X"
         }
       ]
     },
@@ -209,11 +306,26 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "link",
+          "label": "Tạo liên kết cho dòng “Giới thiệu iPhone” và “Bảng giá iPhone chính hãng” đến các…",
+          "text": "Giới thiệu iPhone"
+        },
+        {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "link",
+          "label": "Tạo liên kết cho dòng “Giới thiệu iPhone” và “Bảng giá iPhone chính hãng” đến các…",
+          "text": "Bảng giá iPhone chính hãng"
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm đích liên kết."
         }
       ]
     },
@@ -226,11 +338,20 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "link",
+          "label": "Tạo liên kết cho dòng “iPhone thế hệ mới nhất – iPhone X” đến bookmark iphonex…",
+          "bookmark": "iphonex",
+          "text": "iPhone thế hệ mới nhất – iPhone X"
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm gợi ý khi rê chuột."
         }
       ]
     },
@@ -243,11 +364,19 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "link",
+          "label": "Tạo liên kết cho hình trong văn bản để liên kết đến địa chỉ…",
+          "url": "https://www.apple.com/iphone"
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm liên kết trên hình."
         }
       ]
     },
@@ -260,11 +389,12 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "BTVN_Tuan8.docx"
         }
       ]
     }

@@ -7,7 +7,7 @@
   "projectNumber": 33,
   "studyOnly": true,
   "title": "Tuần 11 · CLC · Về nhà",
-  "description": "Tuần 11 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 11 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "excel/CLC_Tuan11_Excel/CLC_BTVN_Excel_Tuan11.xlsx",
   "template": "Resources/CLC_BTVN_Excel_Tuan11.xlsx",
   "resourcesFolder": "Resources",
@@ -19,11 +19,50 @@
       "hint": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 6",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "IF1",
+          "range": "I10:I59",
+          "records": [
+            [
+              269.46000000000004
+            ],
+            [
+              9028.05
+            ],
+            [
+              110090.25
+            ],
+            [
+              368686.5
+            ],
+            [
+              14571.9
+            ],
+            [
+              30412.800000000003
+            ],
+            [
+              75887.58
+            ],
+            [
+              104027.21999999999
+            ],
+            [
+              11132.68
+            ],
+            [
+              9863.42
+            ],
+            [
+              15850.24
+            ]
+          ],
+          "filtered": true
         }
       ]
     },
@@ -33,11 +72,71 @@
       "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 7",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "IF2",
+          "range": "I10:I59",
+          "records": [
+            [
+              11653.52
+            ],
+            [
+              32100.5
+            ],
+            [
+              80305.5
+            ],
+            [
+              14856.999999999998
+            ],
+            [
+              64181.32000000001
+            ],
+            [
+              4690.9800000000005
+            ],
+            [
+              37052.0
+            ],
+            [
+              10387.529999999999
+            ],
+            [
+              14571.9
+            ],
+            [
+              22019.25
+            ],
+            [
+              14224.0
+            ],
+            [
+              2623.3399999999997
+            ],
+            [
+              8184.54
+            ],
+            [
+              8948.949999999999
+            ],
+            [
+              11132.68
+            ],
+            [
+              12056.0
+            ],
+            [
+              9863.42
+            ],
+            [
+              15850.24
+            ]
+          ],
+          "filtered": true
         }
       ]
     },
@@ -47,11 +146,44 @@
       "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 8",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "IF3",
+          "range": "I10:I59",
+          "records": [
+            [
+              176955.75
+            ],
+            [
+              105673.26
+            ],
+            [
+              110090.25
+            ],
+            [
+              98510.58
+            ],
+            [
+              21448.899999999998
+            ],
+            [
+              368686.5
+            ],
+            [
+              44586.43
+            ],
+            [
+              104027.21999999999
+            ],
+            [
+              118313.43000000001
+            ]
+          ],
+          "filtered": true
         }
       ]
     },
@@ -61,11 +193,32 @@
       "hint": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 9",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "IF4",
+          "range": "I10:I59",
+          "records": [
+            [
+              520605.0
+            ],
+            [
+              217397.37999999998
+            ],
+            [
+              404913.95
+            ],
+            [
+              368686.5
+            ],
+            [
+              485680.72000000003
+            ]
+          ],
+          "filtered": true
         }
       ]
     },
@@ -75,11 +228,623 @@
       "hint": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 10",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "IS1",
+          "range": "B10:K59",
+          "records": [
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Air",
+              "Building Toys",
+              "Building Blocks Small",
+              54.0,
+              269.46000000000004,
+              4.99,
+              0.17465000000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Books",
+              "to 3 months",
+              785.0,
+              4702.150000000001,
+              5.99,
+              0.20965000000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Books",
+              "3-6 months",
+              6582.0,
+              83262.3,
+              12.65,
+              0.44275000000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Books",
+              "Interactive",
+              584.0,
+              7002.16,
+              11.99,
+              0.41965
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Books",
+              "6-9 Months",
+              5102.0,
+              15254.980000000001,
+              2.99,
+              0.10465000000000002
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Books",
+              "9-12 Months",
+              2142.0,
+              98510.58,
+              45.99,
+              1.6096500000000002
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Books",
+              "12-18 Months",
+              415.0,
+              14856.999999999998,
+              35.8,
+              1.2530000000000001
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Building Toys",
+              "Building Blocks Medium",
+              2014.0,
+              30189.86,
+              14.99,
+              0.5246500000000001
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Dolls",
+              "Fabric",
+              546.0,
+              8184.54,
+              14.99,
+              0.5246500000000001
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Dolls",
+              "Heros",
+              548.0,
+              12056.0,
+              22.0,
+              0.77
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Learning",
+              "Interactive",
+              4057.0,
+              44586.43,
+              10.99,
+              0.38465000000000005
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Learning",
+              "Computer based",
+              58.0,
+              2623.3399999999997,
+              45.23,
+              1.58305
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Mat",
+              "Play Gym",
+              9054.0,
+              520605.0,
+              57.5,
+              2.0125
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Mobiles",
+              "Room",
+              8457.0,
+              50657.43,
+              5.99,
+              0.20965000000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Mobiles",
+              "Festive",
+              547.0,
+              10387.529999999999,
+              18.99,
+              0.66465
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Pushchair Toys",
+              "Mobiles",
+              935.0,
+              22019.25,
+              23.55,
+              0.8242500000000001
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Pushchair Toys",
+              "Small",
+              101.0,
+              1212.0,
+              12.0,
+              0.42000000000000004
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Pushchair Toys",
+              "Medium",
+              256.0,
+              3581.44,
+              13.99,
+              0.48965000000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Pushchair Toys",
+              "Large",
+              8565.0,
+              170443.5,
+              19.9,
+              0.6965
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Soft Toys",
+              "Small",
+              1025.0,
+              5114.75,
+              4.99,
+              0.17465000000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Soft Toys",
+              "Large",
+              3514.0,
+              124641.58,
+              35.47,
+              1.2414500000000002
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Soft Toys",
+              "Extra Large",
+              2035.0,
+              21448.899999999998,
+              10.54,
+              0.3689
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Wooden Toys",
+              "Train Sets",
+              589.0,
+              32100.5,
+              54.5,
+              1.9075000000000002
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Wooden Toys",
+              "Rocking Horses",
+              1023.0,
+              80305.5,
+              78.5,
+              2.7475
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Wooden Toys",
+              "Shapes",
+              658.0,
+              64181.32000000001,
+              97.54,
+              3.4139000000000004
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Wooden Toys",
+              "Animals",
+              7105.0,
+              404913.95,
+              56.99,
+              1.9946500000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Wooden Toys",
+              "Prestige",
+              8587.0,
+              485680.72000000003,
+              56.56,
+              1.9796000000000002
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Rail",
+              "Books",
+              "Learning",
+              542.0,
+              11132.68,
+              20.54,
+              0.7189
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Road",
+              "Building Toys",
+              "Building Blocks Large",
+              695.0,
+              9028.05,
+              12.99,
+              0.45465000000000005
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Sea",
+              "Learning",
+              "Communication",
+              658.0,
+              9863.42,
+              14.99,
+              0.5246500000000001
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Road",
+              "Mobiles",
+              "Animals",
+              8475.0,
+              110090.25,
+              12.99,
+              0.45465000000000005
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Road",
+              "Outdoor",
+              "Cars",
+              8103.0,
+              368686.5,
+              45.5,
+              1.5925000000000002
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Rail",
+              "Outdoor",
+              "Trampolines",
+              2560.0,
+              30412.800000000003,
+              11.88,
+              0.41580000000000006
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Sea",
+              "Soft Toys",
+              "Media Interest",
+              810.0,
+              14571.9,
+              17.99,
+              0.62965
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Air",
+              "Soft Toys",
+              "Spoken",
+              5842.0,
+              75887.58,
+              12.99,
+              0.45465000000000005
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Road",
+              "Wooden Toys",
+              "Large",
+              5478.0,
+              104027.21999999999,
+              18.99,
+              0.66465
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Sea",
+              "Wooden Toys",
+              "Interactive",
+              854.0,
+              15850.24,
+              18.56,
+              0.6496000000000001
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Air",
+              "Books",
+              "18-24 Months",
+              5784.0,
+              28862.16,
+              4.99,
+              0.17465000000000003
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Rail",
+              "Dolls",
+              "Film characters",
+              6520.0,
+              140180.0,
+              21.5,
+              0.7525000000000001
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Dolls",
+              "Action",
+              102.0,
+              4690.9800000000005,
+              45.99,
+              1.6096500000000002
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Rail",
+              "Dolls",
+              "Interactive",
+              472.0,
+              37052.0,
+              78.5,
+              2.7475
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Rail",
+              "Dolls",
+              "Well known charcters",
+              254.0,
+              14224.0,
+              56.0,
+              1.9600000000000002
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Air",
+              "Mat",
+              "Play Mat",
+              15.0,
+              44.85,
+              2.99,
+              0.10465000000000002
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Mobiles",
+              "Cot Hanging",
+              5874.0,
+              105673.26,
+              17.99,
+              0.62965
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Sea",
+              "Outdoor",
+              "Swings",
+              254.0,
+              11653.52,
+              45.88,
+              1.6058000000000003
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Outdoor",
+              "Slides",
+              5487.0,
+              176955.75,
+              32.25,
+              1.1287500000000001
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Sea",
+              "Outdoor",
+              "Playhouses",
+              5418.0,
+              176085.0,
+              32.5,
+              1.1375000000000002
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Outdoor",
+              "picnic set",
+              8457.0,
+              118313.43000000001,
+              13.99,
+              0.48965000000000003
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Sea",
+              "Soft Toys",
+              "Well known charcters",
+              9062.0,
+              217397.37999999998,
+              23.99,
+              0.83965
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Soft Toys",
+              "Interactive",
+              445.0,
+              8948.949999999999,
+              20.11,
+              0.7038500000000001
+            ]
+          ],
+          "sort": [
+            2
+          ],
+          "order": [
+            "Educational Fun, Ltd",
+            "Lucky Atlantic Imports"
+          ]
         }
       ]
     },
@@ -89,11 +854,621 @@
       "hint": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 11",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "IS2",
+          "range": "B10:K59",
+          "records": [
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Air",
+              "Building Toys",
+              "Building Blocks Small",
+              54.0,
+              269.46000000000004,
+              4.99,
+              0.17465000000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Books",
+              "to 3 months",
+              785.0,
+              4702.150000000001,
+              5.99,
+              0.20965000000000003
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Sea",
+              "Outdoor",
+              "Swings",
+              254.0,
+              11653.52,
+              45.88,
+              1.6058000000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Building Toys",
+              "Building Blocks Medium",
+              2014.0,
+              30189.86,
+              14.99,
+              0.5246500000000001
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Books",
+              "3-6 months",
+              6582.0,
+              83262.3,
+              12.65,
+              0.44275000000000003
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Outdoor",
+              "Slides",
+              5487.0,
+              176955.75,
+              32.25,
+              1.1287500000000001
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Air",
+              "Mat",
+              "Play Mat",
+              15.0,
+              44.85,
+              2.99,
+              0.10465000000000002
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Soft Toys",
+              "Small",
+              1025.0,
+              5114.75,
+              4.99,
+              0.17465000000000003
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Road",
+              "Building Toys",
+              "Building Blocks Large",
+              695.0,
+              9028.05,
+              12.99,
+              0.45465000000000005
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Books",
+              "Interactive",
+              584.0,
+              7002.16,
+              11.99,
+              0.41965
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Wooden Toys",
+              "Train Sets",
+              589.0,
+              32100.5,
+              54.5,
+              1.9075000000000002
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Mobiles",
+              "Cot Hanging",
+              5874.0,
+              105673.26,
+              17.99,
+              0.62965
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Books",
+              "6-9 Months",
+              5102.0,
+              15254.980000000001,
+              2.99,
+              0.10465000000000002
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Rail",
+              "Dolls",
+              "Film characters",
+              6520.0,
+              140180.0,
+              21.5,
+              0.7525000000000001
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Soft Toys",
+              "Large",
+              3514.0,
+              124641.58,
+              35.47,
+              1.2414500000000002
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Road",
+              "Mobiles",
+              "Animals",
+              8475.0,
+              110090.25,
+              12.99,
+              0.45465000000000005
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Books",
+              "9-12 Months",
+              2142.0,
+              98510.58,
+              45.99,
+              1.6096500000000002
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Wooden Toys",
+              "Rocking Horses",
+              1023.0,
+              80305.5,
+              78.5,
+              2.7475
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Sea",
+              "Outdoor",
+              "Playhouses",
+              5418.0,
+              176085.0,
+              32.5,
+              1.1375000000000002
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Mat",
+              "Play Gym",
+              9054.0,
+              520605.0,
+              57.5,
+              2.0125
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Books",
+              "12-18 Months",
+              415.0,
+              14856.999999999998,
+              35.8,
+              1.2530000000000001
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Wooden Toys",
+              "Shapes",
+              658.0,
+              64181.32000000001,
+              97.54,
+              3.4139000000000004
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Soft Toys",
+              "Extra Large",
+              2035.0,
+              21448.899999999998,
+              10.54,
+              0.3689
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Dolls",
+              "Action",
+              102.0,
+              4690.9800000000005,
+              45.99,
+              1.6096500000000002
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Air",
+              "Books",
+              "18-24 Months",
+              5784.0,
+              28862.16,
+              4.99,
+              0.17465000000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Mobiles",
+              "Room",
+              8457.0,
+              50657.43,
+              5.99,
+              0.20965000000000003
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Sea",
+              "Soft Toys",
+              "Well known charcters",
+              9062.0,
+              217397.37999999998,
+              23.99,
+              0.83965
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Wooden Toys",
+              "Animals",
+              7105.0,
+              404913.95,
+              56.99,
+              1.9946500000000003
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Road",
+              "Outdoor",
+              "Cars",
+              8103.0,
+              368686.5,
+              45.5,
+              1.5925000000000002
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Rail",
+              "Dolls",
+              "Interactive",
+              472.0,
+              37052.0,
+              78.5,
+              2.7475
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Mobiles",
+              "Festive",
+              547.0,
+              10387.529999999999,
+              18.99,
+              0.66465
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Sea",
+              "Soft Toys",
+              "Media Interest",
+              810.0,
+              14571.9,
+              17.99,
+              0.62965
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Pushchair Toys",
+              "Mobiles",
+              935.0,
+              22019.25,
+              23.55,
+              0.8242500000000001
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Learning",
+              "Interactive",
+              4057.0,
+              44586.43,
+              10.99,
+              0.38465000000000005
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Rail",
+              "Outdoor",
+              "Trampolines",
+              2560.0,
+              30412.800000000003,
+              11.88,
+              0.41580000000000006
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Pushchair Toys",
+              "Small",
+              101.0,
+              1212.0,
+              12.0,
+              0.42000000000000004
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Rail",
+              "Dolls",
+              "Well known charcters",
+              254.0,
+              14224.0,
+              56.0,
+              1.9600000000000002
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Learning",
+              "Computer based",
+              58.0,
+              2623.3399999999997,
+              45.23,
+              1.58305
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Air",
+              "Soft Toys",
+              "Spoken",
+              5842.0,
+              75887.58,
+              12.99,
+              0.45465000000000005
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Pushchair Toys",
+              "Medium",
+              256.0,
+              3581.44,
+              13.99,
+              0.48965000000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Dolls",
+              "Fabric",
+              546.0,
+              8184.54,
+              14.99,
+              0.5246500000000001
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Road",
+              "Wooden Toys",
+              "Large",
+              5478.0,
+              104027.21999999999,
+              18.99,
+              0.66465
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Pushchair Toys",
+              "Large",
+              8565.0,
+              170443.5,
+              19.9,
+              0.6965
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Soft Toys",
+              "Interactive",
+              445.0,
+              8948.949999999999,
+              20.11,
+              0.7038500000000001
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Rail",
+              "Books",
+              "Learning",
+              542.0,
+              11132.68,
+              20.54,
+              0.7189
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Dolls",
+              "Heros",
+              548.0,
+              12056.0,
+              22.0,
+              0.77
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Wooden Toys",
+              "Prestige",
+              8587.0,
+              485680.72000000003,
+              56.56,
+              1.9796000000000002
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Sea",
+              "Learning",
+              "Communication",
+              658.0,
+              9863.42,
+              14.99,
+              0.5246500000000001
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Outdoor",
+              "picnic set",
+              8457.0,
+              118313.43000000001,
+              13.99,
+              0.48965000000000003
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Sea",
+              "Wooden Toys",
+              "Interactive",
+              854.0,
+              15850.24,
+              18.56,
+              0.6496000000000001
+            ]
+          ],
+          "sort": [
+            2,
+            -7
+          ],
+          "order": []
         }
       ]
     },
@@ -103,11 +1478,624 @@
       "hint": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 12",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "IS3",
+          "range": "B10:K59",
+          "records": [
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Air",
+              "Building Toys",
+              "Building Blocks Small",
+              54.0,
+              269.46000000000004,
+              4.99,
+              0.17465000000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Books",
+              "to 3 months",
+              785.0,
+              4702.150000000001,
+              5.99,
+              0.20965000000000003
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Sea",
+              "Outdoor",
+              "Swings",
+              254.0,
+              11653.52,
+              45.88,
+              1.6058000000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Building Toys",
+              "Building Blocks Medium",
+              2014.0,
+              30189.86,
+              14.99,
+              0.5246500000000001
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Books",
+              "3-6 months",
+              6582.0,
+              83262.3,
+              12.65,
+              0.44275000000000003
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Outdoor",
+              "Slides",
+              5487.0,
+              176955.75,
+              32.25,
+              1.1287500000000001
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Air",
+              "Mat",
+              "Play Mat",
+              15.0,
+              44.85,
+              2.99,
+              0.10465000000000002
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Soft Toys",
+              "Small",
+              1025.0,
+              5114.75,
+              4.99,
+              0.17465000000000003
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Road",
+              "Building Toys",
+              "Building Blocks Large",
+              695.0,
+              9028.05,
+              12.99,
+              0.45465000000000005
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Books",
+              "Interactive",
+              584.0,
+              7002.16,
+              11.99,
+              0.41965
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Wooden Toys",
+              "Train Sets",
+              589.0,
+              32100.5,
+              54.5,
+              1.9075000000000002
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Mobiles",
+              "Cot Hanging",
+              5874.0,
+              105673.26,
+              17.99,
+              0.62965
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Books",
+              "6-9 Months",
+              5102.0,
+              15254.980000000001,
+              2.99,
+              0.10465000000000002
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Rail",
+              "Dolls",
+              "Film characters",
+              6520.0,
+              140180.0,
+              21.5,
+              0.7525000000000001
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Soft Toys",
+              "Large",
+              3514.0,
+              124641.58,
+              35.47,
+              1.2414500000000002
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Road",
+              "Mobiles",
+              "Animals",
+              8475.0,
+              110090.25,
+              12.99,
+              0.45465000000000005
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Books",
+              "9-12 Months",
+              2142.0,
+              98510.58,
+              45.99,
+              1.6096500000000002
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Wooden Toys",
+              "Rocking Horses",
+              1023.0,
+              80305.5,
+              78.5,
+              2.7475
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Sea",
+              "Outdoor",
+              "Playhouses",
+              5418.0,
+              176085.0,
+              32.5,
+              1.1375000000000002
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Mat",
+              "Play Gym",
+              9054.0,
+              520605.0,
+              57.5,
+              2.0125
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Books",
+              "12-18 Months",
+              415.0,
+              14856.999999999998,
+              35.8,
+              1.2530000000000001
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Wooden Toys",
+              "Shapes",
+              658.0,
+              64181.32000000001,
+              97.54,
+              3.4139000000000004
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Soft Toys",
+              "Extra Large",
+              2035.0,
+              21448.899999999998,
+              10.54,
+              0.3689
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Dolls",
+              "Action",
+              102.0,
+              4690.9800000000005,
+              45.99,
+              1.6096500000000002
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Air",
+              "Books",
+              "18-24 Months",
+              5784.0,
+              28862.16,
+              4.99,
+              0.17465000000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Mobiles",
+              "Room",
+              8457.0,
+              50657.43,
+              5.99,
+              0.20965000000000003
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Sea",
+              "Soft Toys",
+              "Well known charcters",
+              9062.0,
+              217397.37999999998,
+              23.99,
+              0.83965
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Wooden Toys",
+              "Animals",
+              7105.0,
+              404913.95,
+              56.99,
+              1.9946500000000003
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Road",
+              "Outdoor",
+              "Cars",
+              8103.0,
+              368686.5,
+              45.5,
+              1.5925000000000002
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Rail",
+              "Dolls",
+              "Interactive",
+              472.0,
+              37052.0,
+              78.5,
+              2.7475
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Mobiles",
+              "Festive",
+              547.0,
+              10387.529999999999,
+              18.99,
+              0.66465
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Sea",
+              "Soft Toys",
+              "Media Interest",
+              810.0,
+              14571.9,
+              17.99,
+              0.62965
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Pushchair Toys",
+              "Mobiles",
+              935.0,
+              22019.25,
+              23.55,
+              0.8242500000000001
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Learning",
+              "Interactive",
+              4057.0,
+              44586.43,
+              10.99,
+              0.38465000000000005
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Rail",
+              "Outdoor",
+              "Trampolines",
+              2560.0,
+              30412.800000000003,
+              11.88,
+              0.41580000000000006
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Pushchair Toys",
+              "Small",
+              101.0,
+              1212.0,
+              12.0,
+              0.42000000000000004
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Rail",
+              "Dolls",
+              "Well known charcters",
+              254.0,
+              14224.0,
+              56.0,
+              1.9600000000000002
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Learning",
+              "Computer based",
+              58.0,
+              2623.3399999999997,
+              45.23,
+              1.58305
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Air",
+              "Soft Toys",
+              "Spoken",
+              5842.0,
+              75887.58,
+              12.99,
+              0.45465000000000005
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Pushchair Toys",
+              "Medium",
+              256.0,
+              3581.44,
+              13.99,
+              0.48965000000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Dolls",
+              "Fabric",
+              546.0,
+              8184.54,
+              14.99,
+              0.5246500000000001
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Road",
+              "Wooden Toys",
+              "Large",
+              5478.0,
+              104027.21999999999,
+              18.99,
+              0.66465
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Pushchair Toys",
+              "Large",
+              8565.0,
+              170443.5,
+              19.9,
+              0.6965
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Soft Toys",
+              "Interactive",
+              445.0,
+              8948.949999999999,
+              20.11,
+              0.7038500000000001
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Rail",
+              "Books",
+              "Learning",
+              542.0,
+              11132.68,
+              20.54,
+              0.7189
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Dolls",
+              "Heros",
+              548.0,
+              12056.0,
+              22.0,
+              0.77
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Wooden Toys",
+              "Prestige",
+              8587.0,
+              485680.72000000003,
+              56.56,
+              1.9796000000000002
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Sea",
+              "Learning",
+              "Communication",
+              658.0,
+              9863.42,
+              14.99,
+              0.5246500000000001
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Outdoor",
+              "picnic set",
+              8457.0,
+              118313.43000000001,
+              13.99,
+              0.48965000000000003
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Sea",
+              "Wooden Toys",
+              "Interactive",
+              854.0,
+              15850.24,
+              18.56,
+              0.6496000000000001
+            ]
+          ],
+          "sort": [
+            5,
+            -9
+          ],
+          "order": [
+            "Wooden Toys",
+            "Soft Toys"
+          ]
         }
       ]
     },
@@ -117,11 +2105,622 @@
       "hint": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 13",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "IS4",
+          "range": "B10:K59",
+          "records": [
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Air",
+              "Building Toys",
+              "Building Blocks Small",
+              54.0,
+              269.46000000000004,
+              4.99,
+              0.17465000000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Books",
+              "to 3 months",
+              785.0,
+              4702.150000000001,
+              5.99,
+              0.20965000000000003
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Sea",
+              "Outdoor",
+              "Swings",
+              254.0,
+              11653.52,
+              45.88,
+              1.6058000000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Building Toys",
+              "Building Blocks Medium",
+              2014.0,
+              30189.86,
+              14.99,
+              0.5246500000000001
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Books",
+              "3-6 months",
+              6582.0,
+              83262.3,
+              12.65,
+              0.44275000000000003
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Outdoor",
+              "Slides",
+              5487.0,
+              176955.75,
+              32.25,
+              1.1287500000000001
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Air",
+              "Mat",
+              "Play Mat",
+              15.0,
+              44.85,
+              2.99,
+              0.10465000000000002
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Soft Toys",
+              "Small",
+              1025.0,
+              5114.75,
+              4.99,
+              0.17465000000000003
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Road",
+              "Building Toys",
+              "Building Blocks Large",
+              695.0,
+              9028.05,
+              12.99,
+              0.45465000000000005
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Books",
+              "Interactive",
+              584.0,
+              7002.16,
+              11.99,
+              0.41965
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Wooden Toys",
+              "Train Sets",
+              589.0,
+              32100.5,
+              54.5,
+              1.9075000000000002
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Mobiles",
+              "Cot Hanging",
+              5874.0,
+              105673.26,
+              17.99,
+              0.62965
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Books",
+              "6-9 Months",
+              5102.0,
+              15254.980000000001,
+              2.99,
+              0.10465000000000002
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Rail",
+              "Dolls",
+              "Film characters",
+              6520.0,
+              140180.0,
+              21.5,
+              0.7525000000000001
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Soft Toys",
+              "Large",
+              3514.0,
+              124641.58,
+              35.47,
+              1.2414500000000002
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Road",
+              "Mobiles",
+              "Animals",
+              8475.0,
+              110090.25,
+              12.99,
+              0.45465000000000005
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Books",
+              "9-12 Months",
+              2142.0,
+              98510.58,
+              45.99,
+              1.6096500000000002
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Wooden Toys",
+              "Rocking Horses",
+              1023.0,
+              80305.5,
+              78.5,
+              2.7475
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Sea",
+              "Outdoor",
+              "Playhouses",
+              5418.0,
+              176085.0,
+              32.5,
+              1.1375000000000002
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Mat",
+              "Play Gym",
+              9054.0,
+              520605.0,
+              57.5,
+              2.0125
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Books",
+              "12-18 Months",
+              415.0,
+              14856.999999999998,
+              35.8,
+              1.2530000000000001
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Wooden Toys",
+              "Shapes",
+              658.0,
+              64181.32000000001,
+              97.54,
+              3.4139000000000004
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Soft Toys",
+              "Extra Large",
+              2035.0,
+              21448.899999999998,
+              10.54,
+              0.3689
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Dolls",
+              "Action",
+              102.0,
+              4690.9800000000005,
+              45.99,
+              1.6096500000000002
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Air",
+              "Books",
+              "18-24 Months",
+              5784.0,
+              28862.16,
+              4.99,
+              0.17465000000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Mobiles",
+              "Room",
+              8457.0,
+              50657.43,
+              5.99,
+              0.20965000000000003
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Sea",
+              "Soft Toys",
+              "Well known charcters",
+              9062.0,
+              217397.37999999998,
+              23.99,
+              0.83965
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Wooden Toys",
+              "Animals",
+              7105.0,
+              404913.95,
+              56.99,
+              1.9946500000000003
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Road",
+              "Outdoor",
+              "Cars",
+              8103.0,
+              368686.5,
+              45.5,
+              1.5925000000000002
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Rail",
+              "Dolls",
+              "Interactive",
+              472.0,
+              37052.0,
+              78.5,
+              2.7475
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Mobiles",
+              "Festive",
+              547.0,
+              10387.529999999999,
+              18.99,
+              0.66465
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Sea",
+              "Soft Toys",
+              "Media Interest",
+              810.0,
+              14571.9,
+              17.99,
+              0.62965
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Pushchair Toys",
+              "Mobiles",
+              935.0,
+              22019.25,
+              23.55,
+              0.8242500000000001
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Learning",
+              "Interactive",
+              4057.0,
+              44586.43,
+              10.99,
+              0.38465000000000005
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Rail",
+              "Outdoor",
+              "Trampolines",
+              2560.0,
+              30412.800000000003,
+              11.88,
+              0.41580000000000006
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Road",
+              "Pushchair Toys",
+              "Small",
+              101.0,
+              1212.0,
+              12.0,
+              0.42000000000000004
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Rail",
+              "Dolls",
+              "Well known charcters",
+              254.0,
+              14224.0,
+              56.0,
+              1.9600000000000002
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Learning",
+              "Computer based",
+              58.0,
+              2623.3399999999997,
+              45.23,
+              1.58305
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Air",
+              "Soft Toys",
+              "Spoken",
+              5842.0,
+              75887.58,
+              12.99,
+              0.45465000000000005
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Pushchair Toys",
+              "Medium",
+              256.0,
+              3581.44,
+              13.99,
+              0.48965000000000003
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Sea",
+              "Dolls",
+              "Fabric",
+              546.0,
+              8184.54,
+              14.99,
+              0.5246500000000001
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Road",
+              "Wooden Toys",
+              "Large",
+              5478.0,
+              104027.21999999999,
+              18.99,
+              0.66465
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Rail",
+              "Pushchair Toys",
+              "Large",
+              8565.0,
+              170443.5,
+              19.9,
+              0.6965
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Soft Toys",
+              "Interactive",
+              445.0,
+              8948.949999999999,
+              20.11,
+              0.7038500000000001
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Rail",
+              "Books",
+              "Learning",
+              542.0,
+              11132.68,
+              20.54,
+              0.7189
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Dolls",
+              "Heros",
+              548.0,
+              12056.0,
+              22.0,
+              0.77
+            ],
+            [
+              2487.0,
+              "Toy Bucket Corporation",
+              "Gareth Tang",
+              "Air",
+              "Wooden Toys",
+              "Prestige",
+              8587.0,
+              485680.72000000003,
+              56.56,
+              1.9796000000000002
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Sea",
+              "Learning",
+              "Communication",
+              658.0,
+              9863.42,
+              14.99,
+              0.5246500000000001
+            ],
+            [
+              7845.0,
+              "Educational Fun, Ltd",
+              "Holly Dickson",
+              "Road",
+              "Outdoor",
+              "picnic set",
+              8457.0,
+              118313.43000000001,
+              13.99,
+              0.48965000000000003
+            ],
+            [
+              1258.0,
+              "Lucky Atlantic Imports",
+              "Leah Akkers",
+              "Sea",
+              "Wooden Toys",
+              "Interactive",
+              854.0,
+              15850.24,
+              18.56,
+              0.6496000000000001
+            ]
+          ],
+          "sort": [
+            2,
+            -4,
+            9
+          ],
+          "order": []
         }
       ]
     },
@@ -131,11 +2730,20 @@
       "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 14",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "subtotal",
+          "sheet": "CellRange",
+          "range": "C2:C120",
+          "function": 9
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm nhóm mặt hàng."
         }
       ]
     },
@@ -145,11 +2753,17 @@
       "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 15",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "Inventory",
+          "range": "I3",
+          "kind": 1,
+          "operator": 7,
+          "value": 100000
         }
       ]
     },
@@ -159,11 +2773,20 @@
       "hint": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 16",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "Inventory",
+          "range": "I10:I59",
+          "kind": 1,
+          "operator": 1,
+          "value": 10000,
+          "value2": 20000,
+          "fill": 13561798,
+          "font": 24832
         }
       ]
     },
@@ -173,11 +2796,21 @@
       "hint": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 17",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "Inventory",
+          "range": "J10:J59",
+          "kind": 4,
+          "bar": 0
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm màu xanh lá."
         }
       ]
     },

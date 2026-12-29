@@ -7,7 +7,7 @@
   "projectNumber": 17,
   "studyOnly": true,
   "title": "Tuần 5 · Tại lớp · Data2",
-  "description": "Tuần 5 · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 5 · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan5/BTTailop_2016_Tuan5.pdf",
   "template": "Resources/Data2_Tuan5.docx",
   "resourcesFolder": "Resources",
@@ -45,11 +45,26 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Tới:"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.TabStops.Count",
+              "min": 1
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 15 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -85,11 +100,18 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:numPr/w:numId[number(@w:val)>0])",
+          "message": "Kiểm tra lại d. Định dạng Numbering cho các nội dung tương ứng trong văn bản cho giống file…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 15 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -105,11 +127,26 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "content",
+          "label": "e. Chèn nội dung trong tập tin San pham ben A.docx vào văn bản tại vị trí tương…",
+          "texts": [
+            "Tên sản phẩm, dịch vụ",
+            "Tạo website và các dịch vụ giá trị gia tăng trên hệ thống.",
+            "Tạo website không nằm trên hệ thống.",
+            "Máy chủ riêng/Co-location.",
+            "Phần mềm/email server."
+          ],
+          "exclude": []
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 15 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí chèn."
         }
       ]
     }

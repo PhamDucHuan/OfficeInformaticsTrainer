@@ -7,7 +7,7 @@
   "projectNumber": 48,
   "studyOnly": true,
   "title": "Tuần 10 · Về nhà",
-  "description": "Tuần 10 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 10 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan10/BTVenha_2016_Tuan10.pdf",
   "template": "Resources/Data3_Tuan10.docx",
   "resourcesFolder": "Resources",
@@ -22,28 +22,50 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Result.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "page",
+          "label": "Mở file Data3_Tuan10.docx. Tạo ngắt trang (Page Break) ngay trước các tiêu đề…",
+          "texts": [
+            "Biểu trưng chính thức",
+            "Những tổ chức ủng hộ",
+            "Tham khảo"
+          ]
         }
       ]
     },
     {
       "title": "Tạo ghi chú cuối trang (Footnote) cho các nội dung sau:",
       "text": "Tạo ghi chú cuối trang (Footnote) cho các nội dung sau:\na. Nội dung “Giờ Trái Đất” ở đầu văn bản với giải thích “Tiếng Anh là Earth Hour”.\nb. Nội dung “CO2” đầu tiên ở trang 2 với giải thích “Khí Carbon Dioxide”.\nc. Nội dung “El Niño” với giải thích “Hiện tượng nước biển nóng lên”.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan10.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan10.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan10.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Footnotes.Count",
+              "min": 3
+            }
+          ],
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan10.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí và nội dung chú thích."
         }
       ]
     },
@@ -56,11 +78,25 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Footnotes.Count",
+              "equals": 2
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan10.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm đã xóa đúng chú thích thứ ba."
         }
       ]
     },
@@ -73,11 +109,24 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan10.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Footnotes.NumberStyle",
+              "equals": 3
+            },
+            {
+              "path": "Footnotes.StartingNumber",
+              "equals": 12
+            }
+          ]
         }
       ]
     },
@@ -90,11 +139,25 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Endnotes.Count",
+              "min": 4
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan10.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí và nội dung chú thích."
         }
       ]
     },
@@ -107,11 +170,25 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "TablesOfContents.Count",
+              "min": 1
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan10.pdf, trang 1, câu 6 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu và vị trí mục lục."
         }
       ]
     },
@@ -158,11 +235,20 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "field",
+          "label": "Chèn trích dẫn Tim13 phía sau nội dung “National Hockey League” theo chuẩn…",
+          "code": "CITATION",
+          "n": 1
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan10.pdf, trang 2, câu 9 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm nguồn và vị trí trích dẫn."
         }
       ]
     },
@@ -175,11 +261,20 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "field",
+          "label": "Chèn bảng tài liệu tham khảo (Bibliography) kiểu Works Cited vào sau tiêu đề…",
+          "code": "BIBLIOGRAPHY",
+          "n": 1
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan10.pdf, trang 2, câu 10 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu và vị trí danh mục."
         }
       ]
     },
@@ -192,11 +287,12 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan10.pdf, trang 2, câu 11 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Result.pdf."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "BTVN_Tuan10.docx"
         }
       ]
     }

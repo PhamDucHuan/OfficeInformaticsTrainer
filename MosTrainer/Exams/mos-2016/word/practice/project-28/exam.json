@@ -7,7 +7,7 @@
   "projectNumber": 28,
   "studyOnly": true,
   "title": "Tuần 6 · CLC · Về nhà",
-  "description": "Tuần 6 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 6 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan6/CLC_BTVN_Word2016_Tuan6.pdf",
   "template": "Resources/Data2_Tuan6_Input.docx",
   "resourcesFolder": "Resources",
@@ -22,28 +22,45 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//a14:sharpenSoften[@amount=\"50000\"])",
+          "message": "Kiểm tra lại Định dạng hình trang 2 của tập tin Data2_Tuan6_Input.docx giống với…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan6_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
     {
       "title": "Định dạng hình trang 2 của tập tin Data2_Tuan6_Input.docx giống với…",
       "text": "Định dạng hình trang 2 của tập tin Data2_Tuan6_Input.docx giống với Data2_Tuan6_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nb. Hình (shape) trái tim\no Chiều cao: 1.8”\no Chiều rộng: 2.4”\no Hình trái tim nằm phía dưới hình quay về tâm\no Màu nền hình trái tim: Vàng\no Màu viền hình trái tim: đỏ (Red)\no Nội dung chữ trong trái tim: “Hoạt động tại Trung tâm”\n▪ Canh giữa\n▪ Cỡ chữ: 16\n▪ Định dạng chữ theo kiểu WordArt: Fill – Purple, Accent 4, Soft Bevel\n▪ Hiệu ứng chữ: Transform Chevron Down",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan6_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan6_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan6.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "Định dạng hình trang 2 của tập tin Data2_Tuan6_Input.docx giống với…",
+          "kind": 15,
+          "n": 1,
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan6_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -56,11 +73,20 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "c. Nhóm tất cả hình lại thành 1 nhóm",
+          "kind": 6,
+          "group": 2
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan6_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm đủ các hình theo mẫu."
         }
       ]
     }

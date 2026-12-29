@@ -7,7 +7,7 @@
   "projectNumber": 4,
   "studyOnly": true,
   "title": "Tuần 3 · CLC · Tại lớp",
-  "description": "Tuần 3 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 3 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "excel/CLC_Tuan3_Excel/CLC_BTTL_Excel_Tuan3.xlsx",
   "template": "Resources/CLC_BTTL_Excel_Tuan3.xlsx",
   "resourcesFolder": "Resources",
@@ -33,11 +33,13 @@
       "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 7",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "absent",
+          "sheet": "Test"
         }
       ]
     },
@@ -173,11 +175,22 @@
       "hint": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 18",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Calendar",
+            "range": "C150"
+          },
+          "assert": [
+            {
+              "path": "Value2",
+              "equals": "Teacher's Day"
+            }
+          ]
         }
       ]
     },
@@ -187,11 +200,22 @@
       "hint": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 19",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Calendar",
+            "range": "J1:K3"
+          },
+          "assert": [
+            {
+              "path": "Font.Underline",
+              "equals": 2
+            }
+          ]
         }
       ]
     },
@@ -226,42 +250,72 @@
     {
       "title": "Thiết lập chế độ không gợi ý tên hàm.",
       "text": "Tùy chỉnh môi trường làm việc (thực hiện trên sổ tính mới)\nThiết lập chế độ không gợi ý tên hàm.",
-      "hint": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 23",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Application.DisplayFormulaAutoComplete",
+              "equals": false
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Thiết lập chế độ không gợi ý cấu trúc (dạng) hàm.",
       "text": "Tùy chỉnh môi trường làm việc (thực hiện trên sổ tính mới)\nThiết lập chế độ không gợi ý cấu trúc (dạng) hàm.",
-      "hint": "Xem trang “Yeu cau”, dòng 24 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 24 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 24",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 24 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Application.DisplayFunctionToolTips",
+              "equals": false
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Thiết lập chế độ sau khi nhấn Enter, hộp định vị vẫn nằm ở tại ô cũ.",
       "text": "Tùy chỉnh môi trường làm việc (thực hiện trên sổ tính mới)\nThiết lập chế độ sau khi nhấn Enter, hộp định vị vẫn nằm ở tại ô cũ.",
-      "hint": "Xem trang “Yeu cau”, dòng 25 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 25 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 25",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 25 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Application.MoveAfterReturn",
+              "equals": false
+            }
+          ],
+          "live": true
         }
       ]
     },
@@ -296,14 +350,24 @@
     {
       "title": "Thiết lập tần suất lưu tự động 6 phút 1 lần cho Excel.",
       "text": "Tùy chỉnh môi trường làm việc (thực hiện trên sổ tính mới)\nThiết lập tần suất lưu tự động 6 phút 1 lần cho Excel.",
-      "hint": "Xem trang “Yeu cau”, dòng 28 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 28 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 28",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 28 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Application.AutoRecover.Time",
+              "equals": 6
+            }
+          ],
+          "live": true
         }
       ]
     },
@@ -341,11 +405,12 @@
       "hint": "Xem trang “Yeu cau”, dòng 32 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 32",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 32 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "*.xls"
         }
       ]
     },
@@ -383,11 +448,12 @@
       "hint": "Xem trang “Yeu cau”, dòng 35 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 35",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 35 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "AllCalendar.pdf"
         }
       ]
     },
@@ -397,11 +463,12 @@
       "hint": "Xem trang “Yeu cau”, dòng 36 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 36",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 36 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "January.csv"
         }
       ]
     }

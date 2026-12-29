@@ -7,7 +7,7 @@
   "projectNumber": 51,
   "studyOnly": true,
   "title": "Tuần 10 · CLC · Về nhà",
-  "description": "Tuần 10 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 10 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan10/CLC_BTVN_Word2016_Tuan10.pdf",
   "template": "Resources/Data3_Tuan10_Input.docx",
   "resourcesFolder": "Resources",
@@ -22,11 +22,13 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:pgBorders[@w:display=\"firstPage\"])",
+          "message": "Kiểm tra lại Viền khung cho trang đầu tiên."
         }
       ]
     },
@@ -39,11 +41,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(.,\"XÂY DỰNG BỘ\")]//w14:textFill)",
+          "message": "Kiểm tra lại Chọn hiệu ứng văn bản (text effects) phù hợp cho dòng văn bản “XÂY DỰNG BỘ ĐỀ…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm hiệu ứng chữ."
         }
       ]
     },
@@ -56,11 +65,13 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(normalize-space(.),\"Kiểm tra, đánh giá kết quả học tập\") and w:pPr/w:pStyle[@w:val=\"Heading1\"]] and //w:body//w:p[contains(normalize-space(.),\"Ý nghĩa việc xây dựng ngân hàng câu hỏi trắc nghiệm\") and w:pPr/w:pStyle[@w:val=\"Heading1\"]] and //w:body//w:p[contains(normalize-space(.),\"Tiến trình xây dựng ngân hàng câu hỏi trắc nghiệm\") and w:pPr/w:pStyle[@w:val=\"Heading1\"]])",
+          "message": "Kiểm tra lại Nội dung tô màu vàng (highlight) kiểu (style) là heading 1."
         }
       ]
     },
@@ -73,11 +84,13 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(normalize-space(.),\"Định nghĩa\") and w:pPr/w:pStyle[@w:val=\"Heading2\"]] and //w:body//w:p[contains(normalize-space(.),\"Các lĩnh vực kiểm tra đánh giá\") and w:pPr/w:pStyle[@w:val=\"Heading2\"]] and //w:body//w:p[contains(normalize-space(.),\"Kiểm tra đánh giá bằng trắc nghiệm khách quan\") and w:pPr/w:pStyle[@w:val=\"Heading2\"]])",
+          "message": "Kiểm tra lại Nội dung tô màu hồng (highlight) kiểu (style) là heading 2."
         }
       ]
     },
@@ -90,11 +103,13 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(normalize-space(.),\"Kiểm tra\") and w:pPr/w:pStyle[@w:val=\"Heading3\"]] and //w:body//w:p[contains(normalize-space(.),\"Đánh giá\") and w:pPr/w:pStyle[@w:val=\"Heading3\"]] and //w:body//w:p[contains(normalize-space(.),\"Kiểm tra đánh giá kiến thức\") and w:pPr/w:pStyle[@w:val=\"Heading3\"]] and //w:body//w:p[contains(normalize-space(.),\"Kiểm tra đánh giá kỹ năng\") and w:pPr/w:pStyle[@w:val=\"Heading3\"]] and //w:body//w:p[contains(normalize-space(.),\"Kiểm tra đánh giá thái độ\") and w:pPr/w:pStyle[@w:val=\"Heading3\"]] and //w:body//w:p[contains(normalize-space(.),\"Khái niệm\") and w:pPr/w:pStyle[@w:val=\"Heading3\"]] and //w:body//w:p[contains(normalize-space(.),\"Các loại câu hỏi trắc nghiệm khách quan\") and w:pPr/w:pStyle[@w:val=\"Heading3\"]])",
+          "message": "Kiểm tra lại Nội dung tô màu xanh (highlight) kiểu (style) là heading 3."
         }
       ]
     },
@@ -107,11 +122,13 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 6 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(not(//w:body//w:highlight[not(@w:val=\"none\")]))",
+          "message": "Kiểm tra lại Bỏ tô màu (highlight) cho tất cả văn bản."
         }
       ]
     },
@@ -135,17 +152,32 @@
     {
       "title": "Tạo ghi chú cuối trang (Footnote) cho chuỗi “1.1.2 Đánh giá” với nội dung là “Là…",
       "text": "Tạo ghi chú cuối trang (Footnote) cho chuỗi “1.1.2 Đánh giá” với nội dung là “Là một khái niệm trong lĩnh vực giáo dục”",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 8 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 8 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 1, câu 8",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Footnotes.Count",
+              "min": 1
+            }
+          ],
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 8 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí và nội dung chú thích."
         }
       ]
     },
@@ -158,11 +190,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:footnote[contains(.,\"Là một khái niệm trong lĩnh vực giáo dục\")])",
+          "message": "Kiểm tra lại Sửa ghi chú cuối trang (Footnote) “1.1.1 Kiểm tra” với nội dung mới là “Là một…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 9 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí chú thích."
         }
       ]
     },
@@ -175,11 +214,25 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Endnotes.Count",
+              "min": 1
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 10 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí và nội dung chú thích."
         }
       ]
     },
@@ -192,11 +245,25 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "TablesOfContents.Count",
+              "min": 1
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 11 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu và vị trí mục lục."
         }
       ]
     },
@@ -209,11 +276,19 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 2, câu 12 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(count(//w:body//w:p[contains(.,\"Ý nghĩa việc xây dựng ngân hàng câu hỏi trắc nghiệm khách quan\")])>=2)",
+          "message": "Kiểm tra lại Thêm nội dung “khách quan” vào cuối tiêu đề “2. Ý nghĩa việc xây dựng ngân hàng…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(count(//w:body//w:p[contains(.,\"Tiến trình xây dựng ngân hàng câu hỏi trắc nghiệm khách quan\")])>=2)",
+          "message": "Kiểm tra lại Thêm nội dung “khách quan” vào cuối tiêu đề “2. Ý nghĩa việc xây dựng ngân hàng…."
         }
       ]
     },
@@ -226,11 +301,25 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Bibliography.Sources.Count",
+              "min": 2
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 2, câu 13 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm tác giả và năm."
         }
       ]
     },
@@ -243,11 +332,20 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "field",
+          "label": "Chèn tài liệu tham khảo (citation) của tác giả “Dương Thiệu Tống” vào sau dòng…",
+          "code": "CITATION",
+          "n": 1
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 2, câu 14 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm nguồn và vị trí trích dẫn."
         }
       ]
     },
@@ -277,11 +375,20 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "field",
+          "label": "Chèn danh mục tài liệu tham khảo kiểu Works Cited vào cuối tài liệu và cập nhật…",
+          "code": "BIBLIOGRAPHY",
+          "n": 1
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 2, câu 16 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu và vị trí danh mục."
         }
       ]
     }

@@ -7,7 +7,7 @@
   "projectNumber": 32,
   "studyOnly": true,
   "title": "Tuần 7 · CLC · Tại lớp · Data0",
-  "description": "Tuần 7 · CLC · Tại lớp · Data0. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 7 · CLC · Tại lớp · Data0. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan7/CLC_BTTL_Word2016_Tuan7.pdf",
   "template": "Resources/Data0_Tuan7_Input.docx",
   "resourcesFolder": "Resources",
@@ -22,11 +22,23 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data0_Tuan7_Output.pdf."
+          "type": "2016.layout",
+          "mosRequirement": true,
+          "pages": [
+            {
+              "width": 64,
+              "ratio": 1.4144221546228348,
+              "ink": "7Zj9T1tVGMfpvffcc889597bQgsFaumLLS30hdJSKrS8lZa1rBTrwotghMGcEMcPoHHRDGdMjEzUmeBiZCqJmI1lbnNmZtnGZmKMxsTNGH/xD9B/Qw9EE7duIyGG25n7yTc3T076w/c8/T739LSsTENDQ0NDQ2MHGElfvKgDfCl7Zk3V1DZntghuP+7OCZEOsTNLV5Spl3BuDIYTpGeAranTseyeWYKNYcEbZBQDsLnvbSYP+UCUkQ1sZQ3vCeKOjBiOo3Acun24PS33j8gD41K6wGAJuxpFbxOJJJT8uFyYIPuGgMOzN/6RL4LbeqXCJHZ65dFZRkBSZggl9qGu/eSpKUNrJ/RFtvYYS+r7R0hnFlofB0azYLExHKfT6e7ar07HMIxgdYq+MP+YY49izDDI6kB2N+0efiKp44DgaRIbQtgTIB0Zqa0XOb18VS0LAP0ks4fB+K92d9914Paz5Sa2shb5W6C/Bcf7aMxKdxdKOVdrEyMJFO0SqVWRGPqHSapAknmhOY6TeTk1yAqoFKwKdrcYamMNRhTvQ65GUB80TMyjYCtqisFgTPC30HlhMCGt3bzZwhIZmi2ASAwHSqTVnKynAyunC8rkPB0H6AkaU4O4IYQc9bixmeb/7pEtvahwgCMyi0ShslowVGjHtMbOmUEI1liAiB9R/xyEABN6dtpefce9ejnw1e36tau+Cz8ErvzsXb8RuHKnYeNb7+eb/ks/hjZ/e5DqXl5Syz8kUtn2ayWwcDx1+fueM9eT52/1bNxIffldz8Zm9uavvee/6T57ffD2HyO///kgtbz7iYpfAdYbFKvNlcnX5w7sTtWhqLopArKek2QY6+Ryo+DAJBifBWPPg/EZMDy9VVONHgaFZ/+ui8S1J1U0T386ctvzS2Id5tMX9C8cNS19aFperXj9vYpjbxvfPGVaPm1cXNbPvWK5+pPl2p1ilc+/pm7/RUUvyErd/oJ38YR3cemf57aOLbnmjv5r/T6qyQ+pfLcCvGCq4ojE3iNM2OLFYiFR3fywPNy6ztidSiYnpbNydkDJPSn39eNEl5zJGYaernjm4EMkxdrV7T8vCPRZF2trmjnin5gOTB32Do8FDj5H6+ChmdDsXPPcwkNk602reQTzEFus2GjieZ7bFax6VzOaHAZCmiF0aAG98YG4soFOfCyeOofeWkUn1/FHF/Ha1zsKTc+r9uZHIr1508I8dcS+8pnt5Kf2lXXXF7ds769tFWeveW7+sqOqXzyu2vDyUHK4REWpbI5WRdt3J8XpVs3/o/avgoaGhoaGhobG/4O/AA=="
+            },
+            {
+              "width": 64,
+              "ratio": 1.4144221546228348,
+              "ink": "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"
+            }
+          ]
         }
       ]
     }

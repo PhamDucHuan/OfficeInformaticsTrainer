@@ -7,7 +7,7 @@
   "projectNumber": 7,
   "studyOnly": true,
   "title": "Tuần 3 · Về nhà",
-  "description": "Tuần 3 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 3 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan3/BTVenha_2016_Tuan3.pdf",
   "template": "Resources/Data2_Tuan3.docx",
   "resourcesFolder": "Resources",
@@ -21,11 +21,14 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "section",
+          "label": "Mở file Data2_Tuan3.docx. Chèn ngắt phân vùng kiểu Next Page ngay trước tiêu đề…",
+          "text": "Thông tin thêm"
         }
       ]
     },
@@ -37,11 +40,20 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Sections[1].PageSetup.Orientation",
+              "equals": 1
+            }
+          ]
         }
       ]
     },
@@ -53,11 +65,36 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Sections[1].PageSetup.TopMargin",
+              "equals": 36.0,
+              "tolerance": 1
+            },
+            {
+              "path": "Sections[1].PageSetup.BottomMargin",
+              "equals": 36.0,
+              "tolerance": 1
+            },
+            {
+              "path": "Sections[1].PageSetup.LeftMargin",
+              "equals": 36.0,
+              "tolerance": 1
+            },
+            {
+              "path": "Sections[1].PageSetup.RightMargin",
+              "equals": 36.0,
+              "tolerance": 1
+            }
+          ]
         }
       ]
     },
@@ -69,11 +106,20 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.PaperSize",
+              "equals": 7
+            }
+          ]
         }
       ]
     },
@@ -85,11 +131,19 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "columns",
+          "label": "Chia các đoạn văn bản bắt đầu từ “Được mệnh danh là…” đến “…nước ấm quanh năm”…",
+          "n": 2
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí ngắt và kích thước cột."
         }
       ]
     },
@@ -101,11 +155,13 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 6 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//a:theme[@name=\"Metropolitan\"])",
+          "message": "Kiểm tra lại Áp dụng chủ đề Metropolitan cho văn bản."
         }
       ]
     },
@@ -117,11 +173,13 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 7 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//a:clrScheme[@name=\"Yellow\"])",
+          "message": "Kiểm tra lại Đổi màu của chủ đề thành Yellow."
         }
       ]
     },
@@ -133,11 +191,13 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 8 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//a:majorFont/a:latin[@typeface=\"Calibri Light\"] and //a:minorFont/a:latin[@typeface=\"Constantia\"])",
+          "message": "Kiểm tra lại Đổi kiểu chữ của chủ đề thành Calibri Light-Constantia."
         }
       ]
     },
@@ -149,11 +209,18 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:pgBorders[@w:offsetFrom=\"text\" or not(@w:offsetFrom)]/w:top[@w:shadow=\"1\" and @w:sz=\"24\" and @w:themeColor=\"accent1\"])",
+          "message": "Kiểm tra lại Viền trang văn bản với kiểu khung viền là Shadow, màu khung Gold, Accent 1,…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 9 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm sắc độ vàng và các cạnh."
         }
       ]
     },
@@ -165,11 +232,18 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:background//v:fill[contains(@type,\"gradient\")])",
+          "message": "Kiểm tra lại Định dạng nền trang văn bản với hai màu Red, Accent 5, Lighter 80% và White,…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 10 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm màu nền."
         }
       ]
     },
@@ -181,11 +255,20 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "watermark",
+          "label": "Thêm watermark cho văn bản với nội dung “Xách balo lên và đi”, chữ nằm ngang,…",
+          "text": "Xách balo lên và đi",
+          "size": 54
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 11 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm góc xoay và định dạng chữ."
         }
       ]
     },
@@ -197,11 +280,12 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "BTVN_Tuan3.docx"
         }
       ]
     }

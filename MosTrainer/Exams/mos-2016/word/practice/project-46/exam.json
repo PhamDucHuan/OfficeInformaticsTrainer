@@ -7,7 +7,7 @@
   "projectNumber": 46,
   "studyOnly": true,
   "title": "Tuần 10 · Tại lớp · Data1",
-  "description": "Tuần 10 · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 10 · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan10/BTTailop_2016_Tuan10.pdf",
   "template": "Resources/Data1_Tuan10.docx",
   "resourcesFolder": "Resources",
@@ -16,7 +16,7 @@
     {
       "title": "Mở file Data1_Tuan10.docx. Tạo ghi chú cuối trang (Footnote) cho các nội dung…",
       "text": "Mở file Data1_Tuan10.docx. Tạo ghi chú cuối trang (Footnote) cho các nội dung “Hiệu ứng nhà kính” và “El Niño” ở trang 5 cho giống hình sau:",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan10.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
@@ -24,11 +24,26 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Footnotes.Count",
+              "min": 2
+            }
+          ],
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí và nội dung chú thích."
         }
       ]
     },
@@ -43,11 +58,25 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Endnotes.Count",
+              "min": 1
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí và nội dung chú thích."
         }
       ]
     },
@@ -62,11 +91,25 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Endnotes.Count",
+              "min": 4
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí và nội dung chú thích."
         }
       ]
     },
@@ -119,11 +162,25 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "TablesOfContents.Count",
+              "min": 1
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu và vị trí mục lục."
         }
       ]
     },
@@ -176,11 +233,20 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "field",
+          "label": "Chèn trích dẫn của tác giả Thủy Tiên và Quốc Minh vào văn bản và chọn chuẩn trình…",
+          "code": "CITATION",
+          "n": 1
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 3, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm nguồn và vị trí trích dẫn."
         }
       ]
     },
@@ -195,11 +261,20 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "field",
+          "label": "Chèn bảng tài liệu tham khảo (Bibliography) vào sau tiêu đề “Tham khảo” cho giống…",
+          "code": "BIBLIOGRAPHY",
+          "n": 1
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu và vị trí danh mục."
         }
       ]
     },
@@ -214,11 +289,12 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "BTTL_Tuan10.docx"
         }
       ]
     }

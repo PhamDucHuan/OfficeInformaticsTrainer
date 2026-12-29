@@ -7,7 +7,7 @@
   "projectNumber": 44,
   "studyOnly": true,
   "title": "Tuần 9 · CLC · Tại lớp · Data2",
-  "description": "Tuần 9 · CLC · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 9 · CLC · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan9/CLC_BTTL_Word2016_Tuan9.pdf",
   "template": "Resources/Data2_Tuan9_Input.docx",
   "resourcesFolder": "Resources",
@@ -23,11 +23,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:hdr//w:p[contains(.,\"Phần Giới thiệu\") and .//w:i and .//w:jc[@w:val=\"center\"] and .//w:pBdr/w:bottom])",
+          "message": "Kiểm tra lại Định dạng Data2_Tuan9_Input.docx giống với Data2_Tuan9_Output.pdf dựa vào những…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 2, câu 2 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan9_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm màu đường viền và phân vùng."
         }
       ]
     },
@@ -41,11 +48,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:hdr//w:p[contains(.,\"Phần Nội dung\") and .//w:i and .//w:jc[@w:val=\"center\"] and .//w:pBdr/w:bottom])",
+          "message": "Kiểm tra lại Định dạng Data2_Tuan9_Input.docx giống với Data2_Tuan9_Output.pdf dựa vào những…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 2, câu 2 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan9_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm màu đường viền và phân vùng."
         }
       ]
     },
@@ -59,11 +73,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:hdr//w:p[contains(.,\"Phần Kết luận\") and .//w:i and .//w:jc[@w:val=\"center\"] and .//w:pBdr/w:bottom])",
+          "message": "Kiểm tra lại Định dạng Data2_Tuan9_Input.docx giống với Data2_Tuan9_Output.pdf dựa vào những…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 2, câu 2 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan9_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm màu đường viền và phân vùng."
         }
       ]
     },
@@ -77,11 +98,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:evenAndOddHeaders and //w:ftr//w:instrText[contains(.,\"PAGE\")])",
+          "message": "Kiểm tra lại Định dạng Data2_Tuan9_Input.docx giống với Data2_Tuan9_Output.pdf dựa vào những…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 2, câu 2 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan9_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí số trang."
         }
       ]
     }

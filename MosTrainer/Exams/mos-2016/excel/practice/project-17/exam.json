@@ -7,7 +7,7 @@
   "projectNumber": 17,
   "studyOnly": true,
   "title": "Tuần 7 · CLC · Về nhà",
-  "description": "Tuần 7 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 7 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "excel/CLC_BaiTap_Excel_Tuan7/CLC_BTVN_Excel_Tuan7.xlsx",
   "template": "Resources/CLC_BTVN_Excel_Tuan7.xlsx",
   "resourcesFolder": "Resources",
@@ -19,11 +19,18 @@
       "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 7",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "INTRODUCTION",
+          "range": "D3",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            77
+          ]
         }
       ]
     },
@@ -33,11 +40,24 @@
       "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 8",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "INTRODUCTION",
+          "range": "G6:G7",
+          "values": [
+            6,
+            6.333333333333333
+          ],
+          "formula": true,
+          "pattern": "[A-Z]{1,3}\\d+|\\["
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm trọng số nếu có trong đề gốc."
         }
       ]
     },
@@ -47,11 +67,19 @@
       "hint": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 9",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "INTRODUCTION",
+          "range": "F6:F7",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            "Tran The",
+            "Phan Sang"
+          ]
         }
       ]
     },
@@ -61,11 +89,29 @@
       "hint": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 10",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "INTRODUCTION",
+          "range": "E12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            -1
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "INTRODUCTION",
+          "range": "F12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            -4
+          ]
         }
       ]
     },
@@ -75,11 +121,18 @@
       "hint": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 12",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "2007",
+          "range": "B76",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            -278.38541427627206
+          ]
         }
       ]
     },
@@ -89,11 +142,18 @@
       "hint": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 13",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "2007",
+          "range": "B77",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            4.337381856852777
+          ]
         }
       ]
     },
@@ -103,11 +163,18 @@
       "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 14",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "2007",
+          "range": "M3",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            1699.1524489640142
+          ]
         }
       ]
     },
@@ -117,11 +184,18 @@
       "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 15",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "2007",
+          "range": "P6",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            2.0228005344809694
+          ]
         }
       ]
     },
@@ -131,11 +205,18 @@
       "hint": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 16",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "2007",
+          "range": "P3",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            298.1541911140084
+          ]
         }
       ]
     },
@@ -145,11 +226,18 @@
       "hint": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 17",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Inventory",
+          "range": "K10",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            0.17465000000000003
+          ]
         }
       ]
     },
@@ -159,11 +247,67 @@
       "hint": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 18",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Inventory",
+          "range": "I10:I59",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            269.46000000000004,
+            4702.150000000001,
+            11653.52,
+            30189.86,
+            83262.3,
+            176955.75,
+            44.85,
+            5114.75,
+            9028.05,
+            7002.16,
+            32100.5,
+            105673.26,
+            15254.980000000001,
+            140180,
+            124641.58,
+            110090.25,
+            98510.58,
+            80305.5,
+            176085,
+            520605,
+            14856.999999999998,
+            64181.32000000001,
+            21448.899999999998,
+            4690.9800000000005,
+            28862.16,
+            50657.43,
+            217397.37999999998,
+            404913.95,
+            368686.5,
+            37052,
+            10387.529999999999,
+            14571.9,
+            22019.25,
+            44586.43,
+            30412.800000000003,
+            1212,
+            14224,
+            2623.3399999999997,
+            75887.58,
+            3581.44,
+            8184.54,
+            104027.21999999999,
+            170443.5,
+            8948.949999999999,
+            11132.68,
+            12056,
+            485680.72000000003,
+            9863.42,
+            118313.43000000001,
+            15850.24
+          ]
         }
       ]
     },
@@ -173,11 +317,15 @@
       "hint": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 19",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Hiring Tracker",
+          "range": "B1",
+          "formula": true,
+          "pattern": "^=(?:TODAY|NOW)\\(\\)$"
         }
       ]
     },
@@ -187,11 +335,27 @@
       "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 20",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Hiring Tracker",
+          "range": "G4:G13",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            66,
+            2,
+            19,
+            28,
+            12,
+            4,
+            10,
+            5,
+            62,
+            9
+          ]
         }
       ]
     },
@@ -201,11 +365,15 @@
       "hint": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 21",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "named",
+          "sheet": "MultiplicationTable",
+          "name": "MultiplicationTable",
+          "range": "A1:T20"
         }
       ]
     },
@@ -215,11 +383,15 @@
       "hint": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 22",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "named",
+          "sheet": "MultiplicationTable",
+          "name": "FirstRow",
+          "range": "A1:T1"
         }
       ]
     }

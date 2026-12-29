@@ -7,7 +7,7 @@
   "projectNumber": 10,
   "studyOnly": true,
   "title": "Tuần 3 · CLC · Về nhà",
-  "description": "Tuần 3 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 3 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan3/CLC_BTVN_Word2016_Tuan3.pdf",
   "template": "Resources/Data2_Tuan3_Input.docx",
   "resourcesFolder": "Resources",
@@ -21,11 +21,14 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "section",
+          "label": "Chèn ngắt phân vùng dạng qua trang ( Next Page) ngay trước tiêu đề “Thông tin thêm”",
+          "text": "Thông tin thêm"
         }
       ]
     },
@@ -37,11 +40,14 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "orientation",
+          "label": "Hướng trang in của phân vùng thứ 2: Landscape",
+          "n": 2
         }
       ]
     },
@@ -53,11 +59,36 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Sections[1].PageSetup.TopMargin",
+              "equals": 36.0,
+              "tolerance": 1
+            },
+            {
+              "path": "Sections[1].PageSetup.BottomMargin",
+              "equals": 36.0,
+              "tolerance": 1
+            },
+            {
+              "path": "Sections[1].PageSetup.LeftMargin",
+              "equals": 36.0,
+              "tolerance": 1
+            },
+            {
+              "path": "Sections[1].PageSetup.RightMargin",
+              "equals": 36.0,
+              "tolerance": 1
+            }
+          ]
         }
       ]
     },
@@ -69,11 +100,20 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Sections[1].PageSetup.PaperSize",
+              "equals": 7
+            }
+          ]
         }
       ]
     },
@@ -85,11 +125,19 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "columns",
+          "label": "Chia các đoạn văn bản sau đoạn “Thông tin thêm” như sau:",
+          "n": 2
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí ngắt và kích thước cột."
         }
       ]
     },
@@ -101,11 +149,18 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//a:theme[@name=\"Facet\"] and //a:clrScheme[@name=\"Yellow\"])",
+          "message": "Kiểm tra lại Chủ đề (themes): Facet."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 6 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu chữ."
         }
       ]
     },
@@ -117,11 +172,18 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean((//w:body//w:sectPr)[1]/w:pgBorders[@w:offsetFrom=\"page\"]/w:top[@w:sz=\"24\" and @w:color=\"FF0000\"])",
+          "message": "Kiểm tra lại Viền trang cho vùng đầu tiên."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 7 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu khung 3-D."
         }
       ]
     },
@@ -133,11 +195,18 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:background[@w:themeColor=\"accent1\"])",
+          "message": "Kiểm tra lại Nền trang: Gold, Accent 1, Lighter 80%."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 8 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm sắc độ."
         }
       ]
     },
@@ -149,11 +218,20 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "watermark",
+          "label": "Watermark",
+          "text": "Du Lịch",
+          "size": 54
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 9 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm góc xoay và định dạng chữ."
         }
       ]
     }

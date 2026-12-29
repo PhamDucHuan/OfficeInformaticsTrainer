@@ -100,6 +100,7 @@ public static class Grader
         ExcelChecks.Register(Checks);
         PowerPointChecks.Register(Checks);
         MosRequirementChecks.Register(Checks);
+        Mos2016Checks.Register(Checks);
     }
 
     public static IEnumerable<string> KnownChecks => Checks.Keys.OrderBy(k => k);
@@ -163,7 +164,7 @@ public static class Grader
 
     public static List<TaskResult> GradeAll(Exam exam, object doc)
     {
-        if (exam.StudyOnly) throw new InvalidOperationException("Bộ đề này dùng để tự luyện theo hướng dẫn, chưa hỗ trợ chấm điểm tự động.");
+        if (exam.StudyOnly && !(exam.ProgramKey == ExamPrograms.Mos && exam.OfficeVersionKey == OfficeVersions.Office2016 && exam.Tasks.Any(NeedsDocument))) throw new InvalidOperationException("Bộ đề này dùng để tự luyện theo hướng dẫn, chưa hỗ trợ chấm điểm tự động.");
         return exam.Tasks.Select((t, i) => GradeTask(i, t, doc)).ToList();
     }
 

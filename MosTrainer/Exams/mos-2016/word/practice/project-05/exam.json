@@ -7,7 +7,7 @@
   "projectNumber": 5,
   "studyOnly": true,
   "title": "Tuần 2 · CLC · Về nhà",
-  "description": "Tuần 2 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 2 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan2/CLC_BTVN_Word2016_Tuan2.pdf",
   "template": "Resources/Data2_Tuan2_Input.docx",
   "resourcesFolder": "Resources",
@@ -69,11 +69,18 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(count(//w:body//w:drawing)>=4)",
+          "message": "Kiểm tra lại Mở file Data2_Tuan2_Input.docx. Chèn nội dung từ tập tin HinhAnh.docx vào văn bản…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 4 để xem bố cục và minh họa."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm ảnh và vị trí chèn."
         }
       ]
     },
@@ -85,11 +92,20 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Content.Text",
+              "regex": "Một số hình ảnh về trường\\s*©"
+            }
+          ]
         }
       ]
     },
@@ -101,11 +117,12 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 6 để xem bố cục và minh họa."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "Data2_Tuan2_Output.docx"
         }
       ]
     },
@@ -117,11 +134,12 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 7 để xem bố cục và minh họa."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "Data2_Tuan2.xps"
         }
       ]
     },
@@ -133,11 +151,12 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 8 để xem bố cục và minh họa."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "Data2_Tuan2.doc"
         }
       ]
     },
@@ -149,11 +168,20 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 9 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "RemovePersonalInformation",
+              "equals": true
+            }
+          ]
         }
       ]
     },
@@ -165,11 +193,20 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 10 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "BuiltInDocumentProperties[Title].Value",
+              "equals": "Đại học Tôn Đức Thắng"
+            }
+          ]
         }
       ]
     },
@@ -192,48 +229,71 @@
     {
       "title": "Thiết lập Word để tự động lưu văn bản thường xuyên nhất.",
       "text": "Thiết lập Word để tự động lưu văn bản thường xuyên nhất.",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 12 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 12 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan2.pdf · trang 1, câu 12",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 12 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Application.Options.SaveInterval",
+              "equals": 1
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Đổi thư mục lưu tự động thành thư mục “Van ban” (Cần tạo thư mục “Van ban”).",
       "text": "Đổi thư mục lưu tự động thành thư mục “Van ban” (Cần tạo thư mục “Van ban”).",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 13 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 13 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan2.pdf · trang 1, câu 13",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 13 để xem bố cục và minh họa."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "folder",
+          "label": "Đổi thư mục lưu tự động thành thư mục “Van ban” (Cần tạo thư mục “Van ban”)",
+          "live": true
         }
       ]
     },
     {
       "title": "Thiết lập Word để hiển thị ký tự đánh dấu đoạn trong văn bản.",
       "text": "Thiết lập Word để hiển thị ký tự đánh dấu đoạn trong văn bản.",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 14 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 14 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan2.pdf · trang 1, câu 14",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 14 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveWindow.View.ShowParagraphs",
+              "equals": true
+            }
+          ],
+          "live": true
         }
       ]
     }

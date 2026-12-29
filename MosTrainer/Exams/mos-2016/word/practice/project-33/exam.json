@@ -7,7 +7,7 @@
   "projectNumber": 33,
   "studyOnly": true,
   "title": "Tuần 7 · CLC · Tại lớp · Data1",
-  "description": "Tuần 7 · CLC · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 7 · CLC · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan7/CLC_BTTL_Word2016_Tuan7.pdf",
   "template": "Resources/Data1_Tuan7_Input.docx",
   "resourcesFolder": "Resources",
@@ -73,11 +73,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//dgm:relIds)",
+          "message": "Kiểm tra lại Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },

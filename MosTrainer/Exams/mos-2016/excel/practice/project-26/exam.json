@@ -7,7 +7,7 @@
   "projectNumber": 26,
   "studyOnly": true,
   "title": "Tuần 10 · Tại lớp",
-  "description": "Tuần 10 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 10 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "excel/BaiTap_Excel_Tuan10/Bai tap Tai lop Tuan 10.xlsx",
   "template": "Resources/Bai tap Tai lop Tuan 10.xlsx",
   "resourcesFolder": "Resources",
@@ -19,11 +19,19 @@
       "hint": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 8",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "bai 1",
+          "style": 51
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -33,11 +41,15 @@
       "hint": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 10",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "bai 1",
+          "style": 51,
+          "plot": 1
         }
       ]
     },
@@ -58,14 +70,18 @@
     {
       "title": "Lưu tập tin.",
       "text": "Biểu đồ: theo dạng Pie như các hình bên phải (Hình 4, Hình 5).\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 13 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 13 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 13",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 13 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "e61303be48bb6dd86494961ed5dc1c79645e8ac713782b93f02736c1943419ec",
+          "live": true
         }
       ]
     },
@@ -75,25 +91,38 @@
       "hint": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 15",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "bai 2",
+          "style": 51,
+          "title": "THÀNH TIỀN"
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
     {
       "title": "Thêm số liệu về số lượng của mặt hàng Xà bông LifeBoy và Súp Knor vào biểu đồ…",
       "text": "Biểu đồ: Trong trang tính bai 2, thực hiện các yêu cầu sau:\nThêm số liệu về số lượng của mặt hàng Xà bông LifeBoy và Súp Knor vào biểu đồ \"THÀNH TIỀN\".",
-      "hint": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 16",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "bai 2",
+          "series": "SL",
+          "live": true
         }
       ]
     },
@@ -103,11 +132,15 @@
       "hint": "Xem trang “Yêu cầu”, dòng 18 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 18",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 18 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "bai 2",
+          "kind": 3,
+          "range": "K1:O10"
         }
       ]
     },
@@ -131,11 +164,14 @@
       "hint": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 20",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chartSheet",
+          "sheet": "bai 2",
+          "name": "Bieu do Line"
         }
       ]
     },
@@ -145,53 +181,72 @@
       "hint": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 21",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "bai 2",
+          "title": "THÀNH TIỀN",
+          "legend": -4160
         }
       ]
     },
     {
       "title": "Áp dụng kiểu Style 3 cho biểu đồ pie.",
       "text": "Biểu đồ: Đặt tên cột mới sẽ hiển thị trong phần ghi chú là \"SL\".\nÁp dụng kiểu Style 3 cho biểu đồ pie.",
-      "hint": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 22",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "bai 2",
+          "style": 5,
+          "design": 3,
+          "live": true
         }
       ]
     },
     {
       "title": "Thêm tiêu đề \"BÁO CÁO THÁNG 10\" cho biểu đồ pie sao cho tiêu đề nằm phía trên…",
       "text": "Biểu đồ: Đặt tên cột mới sẽ hiển thị trong phần ghi chú là \"SL\".\nThêm tiêu đề \"BÁO CÁO THÁNG 10\" cho biểu đồ pie sao cho tiêu đề nằm phía trên biểu đồ (above).",
-      "hint": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 23",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "bai 2",
+          "style": 5,
+          "title": "BÁO CÁO THÁNG 10",
+          "live": true
         }
       ]
     },
     {
       "title": "Thêm Alt Text với tiêu đề là \"BÁO CÁO VỀ SỐ LƯỢNG\" cho biểu đồ pie.",
       "text": "Biểu đồ: Đặt tên cột mới sẽ hiển thị trong phần ghi chú là \"SL\".\nThêm Alt Text với tiêu đề là \"BÁO CÁO VỀ SỐ LƯỢNG\" cho biểu đồ pie.",
-      "hint": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 24",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "bai 2",
+          "kind": 3,
+          "title": "BÁO CÁO VỀ SỐ LƯỢNG",
+          "live": true
         }
       ]
     },
@@ -201,25 +256,32 @@
       "hint": "Xem trang “Yêu cầu”, dòng 25 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 25",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 25 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "bai 5",
+          "style": 5
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Biểu đồ: Đặt tên cột mới sẽ hiển thị trong phần ghi chú là \"SL\".\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 26",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "e61303be48bb6dd86494961ed5dc1c79645e8ac713782b93f02736c1943419ec",
+          "live": true
         }
       ]
     },
@@ -257,25 +319,34 @@
       "hint": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 31",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "sparks",
+          "sheet": "bai 3",
+          "style": 2,
+          "range": "K4",
+          "from": "C9:H9"
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Sparklines: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 32 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 32 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 32",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 32 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "e61303be48bb6dd86494961ed5dc1c79645e8ac713782b93f02736c1943419ec",
+          "live": true
         }
       ]
     },
@@ -310,14 +381,18 @@
     {
       "title": "Lưu tập tin.",
       "text": "Sparklines: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 36",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "e61303be48bb6dd86494961ed5dc1c79645e8ac713782b93f02736c1943419ec",
+          "live": true
         }
       ]
     },
@@ -327,11 +402,19 @@
       "hint": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 39",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "bai 5",
+          "kind": 13
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm ảnh ClipArt."
         }
       ]
     },
@@ -341,11 +424,16 @@
       "hint": "Xem trang “Yêu cầu”, dòng 40 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 40",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 40 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "bai 5",
+          "kind": 13,
+          "title": "Hình ClipArt",
+          "alt": "Công việc"
         }
       ]
     },
@@ -355,11 +443,19 @@
       "hint": "Xem trang “Yêu cầu”, dòng 41 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 41",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "bai 5",
+          "kind": 24
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 41 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -369,11 +465,20 @@
       "hint": "Xem trang “Yêu cầu”, dòng 42 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 42",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "bai 5",
+          "kind": 24,
+          "min": 2
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 42 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -383,11 +488,19 @@
       "hint": "Xem trang “Yêu cầu”, dòng 43 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 43",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "bai 2",
+          "kind": 1
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 43 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -397,11 +510,15 @@
       "hint": "Xem trang “Yêu cầu”, dòng 44 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 44",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 44 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "bai 5",
+          "kind": 13,
+          "range": "A25"
         }
       ]
     },
@@ -411,25 +528,35 @@
       "hint": "Xem trang “Yêu cầu”, dòng 45 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 45",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 45 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "bai 5",
+          "kind": 13,
+          "range": "A25",
+          "width": 2.7,
+          "height": 3
         }
       ]
     },
     {
       "title": "Lưu tập tin.",
       "text": "Các đối tượng minh họa: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nLưu tập tin.",
-      "hint": "Xem trang “Yêu cầu”, dòng 46 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 46 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 46",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 46 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yêu cầu",
+          "original": "e61303be48bb6dd86494961ed5dc1c79645e8ac713782b93f02736c1943419ec",
+          "live": true
         }
       ]
     }

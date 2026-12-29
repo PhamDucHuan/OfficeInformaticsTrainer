@@ -7,7 +7,7 @@
   "projectNumber": 38,
   "studyOnly": true,
   "title": "Tuần 8 · CLC · Tại lớp",
-  "description": "Tuần 8 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 8 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan8/CLC_BTTL_Word2016_Tuan8.pdf",
   "template": "Resources/Data1_Tuan8_Input.docx",
   "resourcesFolder": "Resources",
@@ -22,11 +22,20 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.table"
+          },
+          "assert": [
+            {
+              "path": "Style.NameLocal",
+              "regex": "Grid Table 4.*Accent 3"
+            }
+          ]
         }
       ]
     },
@@ -56,11 +65,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:tbl/w:tr[1]//w:jc[@w:val=\"center\"])",
+          "message": "Kiểm tra lại Canh giữa cho dòng tiêu đề bảng."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm tất cả các ô trên dòng."
         }
       ]
     },
@@ -90,28 +106,50 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(count(//w:tbl/w:tr[count(w:tc)=1])>=2)",
+          "message": "Kiểm tra lại Chèn 1 dòng dưới dòng tiêu đề và 1 dòng trên dòng 24, gộp các ô của mỗi dòng…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
     {
       "title": "Sao chép bảng thành 1 bảng mới đặt phía dưới bảng hiện tại, nhập nội dung phía…",
       "text": "Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Sao chép bảng thành 1 bảng mới đặt phía dưới bảng hiện tại, nhập nội dung phía trên bảng vừa sao chép là “Bảng 2”",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan8.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Tables.Count",
+              "min": 3
+            }
+          ],
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm nội dung bảng."
         }
       ]
     },
@@ -124,11 +162,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:tblPr[w:tblCaption/@w:val=\"Bảng có đơn giá nhỏ\" and w:tblDescription/@w:val=\"Là bảng có đơn giá nhỏ hơn hoặc bằng 60,000\"])",
+          "message": "Kiểm tra lại Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm các phần bảng sau khi tách."
         }
       ]
     },
@@ -158,11 +203,16 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "link",
+          "label": "Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những…",
+          "text": "Địa chỉ Website",
+          "url": "www.vppdieptienhuy.com",
+          "tip": "Bấm vào đây để liên kết đến Website"
         }
       ]
     },
@@ -175,11 +225,15 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "link",
+          "label": "Tạo liên kết cho nội dung diepha@vppdieptienhuy.com để liên kết đến chính email này",
+          "text": "diepha@vppdieptienhuy.com",
+          "url": "mailto:diepha@vppdieptienhuy.com"
         }
       ]
     },
@@ -192,11 +246,25 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Bookmarks.Count",
+              "min": 3
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm tên dấu trang."
         }
       ]
     },

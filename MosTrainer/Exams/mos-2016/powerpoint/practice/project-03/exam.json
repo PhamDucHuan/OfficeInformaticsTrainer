@@ -7,7 +7,7 @@
   "projectNumber": 3,
   "studyOnly": true,
   "title": "Tổng hợp 3 · Trình chiếu từ dàn bài Word",
-  "description": "Tổng hợp 3 · Trình chiếu từ dàn bài Word. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tổng hợp 3 · Trình chiếu từ dàn bài Word. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "pp/BT_Powerpoint2/BT_PowerPoint_2.docx",
   "template": "Resources/Bai-03.pptx",
   "resourcesFolder": "Resources",
@@ -33,11 +33,41 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3. Chọn Home → New Slide → Slides from Outline và chọn wordOutline.docx.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 2",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3. Chọn Home → New Slide → Slides from Outline và chọn wordOutline.docx."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "outline",
+          "label": "Tạo một bài thuyết trình với dàn bài lấy từ file wordOutline.docx",
+          "outline": true,
+          "count": 24,
+          "texts": [
+            "Giới Thiệu",
+            "Tạo bài thuyết trình từ tập tin dàn bài có sẵn",
+            "Slides Master",
+            "Mở và đóng chế độ Slide Master",
+            "Chỉnh sửa các layout trong Slide Master",
+            "Áp dụng các layout vào slide",
+            "Tạo các hiệu ứng trong slide",
+            "Background Style, mẫu định dạng Theme",
+            "Chèn file nhạc tự động mở khi thuyết trình",
+            "Chèn file nhạc chạy trong suốt quá trình trình chiếu",
+            "Tạo các clip trong slide",
+            "Phối kết hợp các hiệu ứng cho hình ảnh, text trong slide",
+            "Tạo các liên kết trong bài thuyết trình",
+            "Tạo các siêu liên kết và các nút lệnh điều hướng trong bài thuyết trình",
+            "Liên kết đến một địa chỉ thư điện tử",
+            "Tạo liên kết đến địa chỉ Web",
+            "Tạo liên kết đến tập tin đang lưu trên đĩa",
+            "Các hiệu chỉnh nâng cao",
+            "Ghi chú và nhận xét cho các slide",
+            "Chuyển bài thuyết trình sang video, PDF/XPS…",
+            "In bài thuyết trình ra giấy, ra đĩa…",
+            "Trình chiếu bài thuyết trình",
+            "Làm nổi nội dung trên slide trình chiếu",
+            "Trình chiếu bài thuyết trình với nhiều màn hình"
+          ]
         }
       ]
     },
@@ -47,11 +77,25 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 3",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "SlideMaster.Shapes.Title.TextFrame2.TextRange.Font.Fill.ForeColor.ObjectThemeColor",
+              "equals": 8
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm hiệu ứng Soft Bevel và các bố cục."
         }
       ]
     },
@@ -61,11 +105,19 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 4",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "layoutProperty",
+          "label": "Tùy chỉnh cho layout Title and Content với Background Style là Water droplets",
+          "property": "texture",
+          "names": [
+            "Title and Content",
+            "Title and Text",
+            "Tiêu đề và Nội dung"
+          ]
         }
       ]
     },
@@ -75,11 +127,19 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 5",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "layoutProperty",
+          "label": "Trên layout Title and Text chèn ngày tháng năm, số trang và vùng footer điền nội…",
+          "property": "footer",
+          "names": [
+            "Title and Content",
+            "Title and Text",
+            "Tiêu đề và Nội dung"
+          ]
         }
       ]
     },
@@ -103,11 +163,24 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 7",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "layout",
+          "label": "Áp dụng layout \"Title and Content\" cho các slide 1, 3, 7, 13, 18, 22",
+          "outline": true,
+          "slides": [
+            1,
+            3,
+            7,
+            13,
+            18,
+            22
+          ],
+          "layout": 2,
+          "name": "Title and Content"
         }
       ]
     },
@@ -117,11 +190,18 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 8",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "media",
+          "label": "Trên slide 1 chèn file âm thanh Audio.mp3 trong thư mục bài tập",
+          "outline": true,
+          "slide": 1,
+          "media": 2,
+          "auto": false,
+          "hide": false
         }
       ]
     },
@@ -131,11 +211,18 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 9",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "media",
+          "label": "Tùy chỉnh cho file âm thanh vừa chèn vào slide 1 tự động hát, và cho nó ẩn trong…",
+          "outline": true,
+          "slide": 1,
+          "media": 2,
+          "auto": true,
+          "hide": true
         }
       ]
     },
@@ -145,11 +232,19 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 10",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "layout",
+          "label": "Chèn thêm một slide mới sau slide 24 với layout Comparison",
+          "outline": true,
+          "slides": [
+            25
+          ],
+          "layout": 34,
+          "name": "Comparison"
         }
       ]
     },
@@ -159,11 +254,18 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 11",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "media",
+          "label": "Trên slide 25 bên trái chèn file video 20thTDT.wmv trong thư mục bài tập",
+          "outline": true,
+          "slide": 25,
+          "media": 3,
+          "auto": false,
+          "hide": false
         }
       ]
     },
@@ -173,11 +275,18 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 12",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "media",
+          "label": "Chỉnh cho video vừa chèn ở slide 25 tự động chạy",
+          "outline": true,
+          "slide": 25,
+          "media": 3,
+          "auto": true,
+          "hide": false
         }
       ]
     },
@@ -187,11 +296,24 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 13",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "layoutProperty",
+          "label": "Áp dụng hiệu ứng Entrance bất kỳ cho phần nội dung của layout Title and Text",
+          "property": "animation",
+          "names": [
+            "Title and Content",
+            "Title and Text",
+            "Tiêu đề và Nội dung"
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm hiệu ứng Entrance trên nội dung."
         }
       ]
     },
@@ -201,11 +323,24 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 14",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "links",
+          "label": "Trên slide 1 chèn các hyperlink các nội dung đến các slide  tương ứng",
+          "outline": true,
+          "count": 24,
+          "labels": [
+            "",
+            ""
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm các liên kết còn lại của mục lục."
         }
       ]
     },
@@ -215,11 +350,15 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 15",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "return",
+          "label": "Tạo hyperlink cho các tiêu đề của các slide 2; 3 để link đến slide 1",
+          "outline": true,
+          "count": 3
         }
       ]
     },
@@ -229,11 +368,19 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 16",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "layoutProperty",
+          "label": "Trên layout Title and Text chèn nút Next ở góc dưới bên phải và nút Back ở góc…",
+          "property": "buttons",
+          "names": [
+            "Title and Content",
+            "Title and Text",
+            "Tiêu đề và Nội dung"
+          ]
         }
       ]
     },
@@ -243,11 +390,20 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 17",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "topic",
+          "label": "Chèn một slide với layout Title ở trước slide số 1, nhập liệu vào khung tiêu đề…",
+          "count": 26,
+          "layout": 1,
+          "texts": [
+            "Bài giảng Powerpoint",
+            "Trường ĐH Tôn Đức Thắng",
+            "Trung Tâm Tin Học"
+          ]
         }
       ]
     },
@@ -257,11 +413,15 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 18",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "web",
+          "label": "Trên slide 1 tạo hyperlink cho đoạn \" Trường ĐH Tôn Đức Thắng\" để link tới trang…",
+          "host": "cait.tdtu.edu.vn",
+          "text": "Trường ĐH Tôn Đức Thắng"
         }
       ]
     },
@@ -271,11 +431,18 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 19",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.ppt",
+          "mosRequirement": true,
+          "mode": "ink",
+          "label": "Khi trình diễn dùng bút khoanh tròn hai đoạn \"Trường ĐH Tôn Đức Thắng\" và \"Trung…"
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí các vòng tròn."
         }
       ]
     },
@@ -285,11 +452,17 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 20",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "MyHandout.docx"
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm bố cục Blank lines below slides."
         }
       ]
     },
@@ -299,11 +472,12 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 21",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "MyPDF.pdf"
         }
       ]
     }

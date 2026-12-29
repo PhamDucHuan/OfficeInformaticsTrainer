@@ -77,7 +77,7 @@ public sealed class MosSetupDialog : Form
         page.Controls.Add(Theme.Label(L("Học viên:", "Student:")), 0, 3); _student.Text = student; _student.ReadOnly = accountNameLocked; _student.Dock = DockStyle.Fill; _student.MinimumSize = new Size(180, 0); page.Controls.Add(_student, 1, 3);
         var note = Theme.Label("", 9, color: Theme.Muted); note.Dock = DockStyle.Fill; note.AutoSize = false; page.Controls.Add(note, 0, 4); page.SetColumnSpan(note, 2);
         void ModeNote() => note.Text = Training ? L("Đào tạo: có hướng dẫn, kiểm tra từng câu và đồng hồ đếm lên.", "Training: view guidance, check individual questions, and track elapsed time.") : L("Kiểm tra: giới hạn thời gian, xem kết quả sau khi chấm bài.", "Testing: work within the time limit and see results after grading.");
-        bool selfReview = exam.OfficeVersionKey == OfficeVersions.Office2016 && exam.StudyOnly;
+        bool selfReview = exam.OfficeVersionKey == OfficeVersions.Office2016 && exam.StudyOnly && !exam.Tasks.Any(MosTrainer.Grading.Grader.NeedsDocument);
         if (selfReview)
             note.Text = exam.HasTemplate
                 ? L("Tự đối chiếu với đề và mẫu trong Tài nguyên. Bài này chưa chấm tự động.", "Compare your work with the original in Resources. Self-review only.")

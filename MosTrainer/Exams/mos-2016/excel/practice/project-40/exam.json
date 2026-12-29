@@ -7,7 +7,7 @@
   "projectNumber": 40,
   "studyOnly": true,
   "title": "Tuần 15 · Ôn tập",
-  "description": "Tuần 15 · Ôn tập. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 15 · Ôn tập. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "excel/BaiTap_On_Tuan15/BaiTap_On_Tuan15.xlsx",
   "template": "Resources/BaiTap_On_Tuan15.xlsx",
   "resourcesFolder": "Resources",
@@ -16,14 +16,31 @@
     {
       "title": "Định dạng sao cho nội dung trong mỗi ô của vùng A2:A6 trong trang tính \"Book…",
       "text": "Trang tính Book List\nĐịnh dạng sao cho nội dung trong mỗi ô của vùng A2:A6 trong trang tính \"Book List\" hiển thị trên 2 dòng (2 lines).",
-      "hint": "Xem trang “Book List”, dòng 12 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Book List”, dòng 12 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Book List · dòng 12",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Book List",
+            "range": "A2:A6"
+          },
+          "assert": [
+            {
+              "path": "WrapText",
+              "equals": true
+            }
+          ],
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Book List”, dòng 12 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm hiển thị đúng hai dòng."
         }
       ]
     },
@@ -33,11 +50,18 @@
       "hint": "Xem trang “Book List”, dòng 13 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Book List · dòng 13",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Book List”, dòng 13 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Book List",
+          "range": "A1:C1",
+          "values": [
+            "No.",
+            "Title",
+            "Title2"
+          ]
         }
       ]
     },
@@ -47,11 +71,21 @@
       "hint": "Xem trang “Book List”, dòng 14 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Book List · dòng 14",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Book List”, dòng 14 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Book List",
+          "range": "B2:B6",
+          "values": [
+            "Microsoft word 2016 step by step",
+            "windows 10 step by step",
+            "Microsoft excel 2016 step by step",
+            "MOS 2016 study guide for Microsoft excel expert",
+            "MOS 2016 study guide for Microsoft word expert"
+          ],
+          "caseSensitive": true
         }
       ]
     },
@@ -61,11 +95,19 @@
       "hint": "Xem trang “Book List”, dòng 15 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Book List · dòng 15",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Book List”, dòng 15 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Book List",
+          "range": "C2",
+          "values": [
+            "Microsoft Word 2016 Step By Step"
+          ],
+          "caseSensitive": true,
+          "formula": true,
+          "pattern": "PROPER\\("
         }
       ]
     },
@@ -75,11 +117,22 @@
       "hint": "Xem trang “Book List”, dòng 16 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Book List · dòng 16",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Book List”, dòng 16 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Book List",
+          "range": "C3:C6",
+          "values": [
+            "Windows 10 Step By Step",
+            "Microsoft Excel 2016 Step By Step",
+            "Mos 2016 Study Guide For Microsoft Excel Expert",
+            "Mos 2016 Study Guide For Microsoft Word Expert"
+          ],
+          "caseSensitive": true,
+          "formula": true,
+          "pattern": "PROPER\\("
         }
       ]
     },
@@ -89,11 +142,36 @@
       "hint": "Xem trang “Book List”, dòng 17 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Book List · dòng 17",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Book List”, dòng 17 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Book List",
+          "range": "B7:H9",
+          "values": [
+            "MOAC_Word_2016_Core",
+            "Craig",
+            "Zacker",
+            "",
+            "123-888-0167",
+            "Wiley",
+            2017.0,
+            "windows10_tutorial",
+            "",
+            "",
+            "",
+            "",
+            "Tutorials Point",
+            2011.0,
+            "MOS_2016_Study_Guide_for_Microsoft_Word",
+            "Joan",
+            "Lambert",
+            "",
+            "(800) 382-3419",
+            "Pearson Education",
+            2016.0
+          ]
         }
       ]
     },
@@ -103,11 +181,14 @@
       "hint": "Xem trang “Book List”, dòng 18 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Book List · dòng 18",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Book List”, dòng 18 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Book List",
+          "range": "A2:A6",
+          "sequence": 1
         }
       ]
     },
@@ -117,11 +198,22 @@
       "hint": "Xem trang “Employees”, dòng 20 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Employees · dòng 20",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Employees”, dòng 20 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Employees",
+            "range": "C3"
+          },
+          "assert": [
+            {
+              "path": "Value2",
+              "equals": "FullName"
+            }
+          ]
         }
       ]
     },
@@ -131,25 +223,54 @@
       "hint": "Xem trang “Employees”, dòng 21 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Employees · dòng 21",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Employees”, dòng 21 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Employees",
+          "range": "C4:C12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            "Karen, Berg",
+            "Kim, Akers",
+            "David J., Osborn",
+            "Chase, Carpenter",
+            "Kirk, DeGrasse",
+            "Nancy, Anderson",
+            "Michael, Emanuel",
+            "Karen, Furse",
+            "Sandeep, Katyal"
+          ]
         }
       ]
     },
     {
       "title": "Trên trang tính \"Employees\", thiết lập sao cho luôn hiển thị dòng 3 và WordArt…",
       "text": "Trang tính Employees\nTrên trang tính \"Employees\", thiết lập sao cho luôn hiển thị dòng 3 và WordArt khi cuộn trang tính theo chiều ngang.",
-      "hint": "Xem trang “Employees”, dòng 22 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Employees”, dòng 22 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Employees · dòng 22",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Employees”, dòng 22 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Windows[1].FreezePanes",
+              "equals": true
+            },
+            {
+              "path": "Windows[1].SplitRow",
+              "equals": 3
+            }
+          ],
+          "live": true
         }
       ]
     },
@@ -159,11 +280,15 @@
       "hint": "Xem trang “Employees”, dòng 23 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Employees · dòng 23",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Employees”, dòng 23 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "Employees",
+          "kind": 13,
+          "range": "D1"
         }
       ]
     },
@@ -187,39 +312,80 @@
       "hint": "Xem trang “Employees”, dòng 25 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Employees · dòng 25",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Employees”, dòng 25 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Employees",
+            "range": "A15"
+          },
+          "assert": [
+            {
+              "path": "Hyperlinks.Count",
+              "equals": 0
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Employees",
+            "range": "A15"
+          },
+          "assert": [
+            {
+              "path": "Value2",
+              "equals": "www.adventure-works.com"
+            }
+          ]
         }
       ]
     },
     {
       "title": "Trên trang tính \"Sales\", thay đổi định dạng bảng sang kiểu Table Style Medium 3.",
       "text": "Trang tính Sales\nTrên trang tính \"Sales\", thay đổi định dạng bảng sang kiểu Table Style Medium 3.",
-      "hint": "Xem trang “Sales”, dòng 20 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Sales”, dòng 20 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Sales · dòng 20",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Sales”, dòng 20 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "table",
+          "sheet": "Sales",
+          "style": "TableStyleMedium3",
+          "live": true
         }
       ]
     },
     {
       "title": "Trên trang tính \"Sales\", định dạng bảng sao cho các dòng chẵn lẻ được tô nền xen…",
       "text": "Trang tính Sales\nTrên trang tính \"Sales\", định dạng bảng sao cho các dòng chẵn lẻ được tô nền xen kẻ nhau. Sử dụng kỹ thuật để định dạng được cập nhật tự động khi chèn thêm dòng mới.",
-      "hint": "Xem trang “Sales”, dòng 21 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Sales”, dòng 21 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Sales · dòng 21",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Sales”, dòng 21 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.table",
+            "sheet": "Sales"
+          },
+          "assert": [
+            {
+              "path": "ShowTableStyleRowStripes",
+              "equals": true
+            }
+          ],
+          "live": true
         }
       ]
     },
@@ -229,11 +395,22 @@
       "hint": "Xem trang “Sales”, dòng 22 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Sales · dòng 22",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Sales”, dòng 22 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Sales",
+            "range": "B4:B8"
+          },
+          "assert": [
+            {
+              "path": "NumberFormat",
+              "regex": "\\.000(?!0)"
+            }
+          ]
         }
       ]
     },
@@ -243,11 +420,22 @@
       "hint": "Xem trang “Sales”, dòng 23 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Sales · dòng 23",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Sales”, dòng 23 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Sales",
+          "range": "C4:C8",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            56.475,
+            26.31,
+            89.26350000000001,
+            17.849999999999998,
+            20.145
+          ]
         }
       ]
     },
@@ -257,11 +445,21 @@
       "hint": "Xem trang “Sales”, dòng 24 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Sales · dòng 24",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Sales”, dòng 24 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Sales"
+          },
+          "assert": [
+            {
+              "path": "ListObjects.Count",
+              "equals": 0
+            }
+          ]
         }
       ]
     },
@@ -271,11 +469,14 @@
       "hint": "Xem trang “Sales”, dòng 25 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Sales · dòng 25",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Sales”, dòng 25 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "Sales",
+          "range": "B9:C9"
         }
       ]
     },
@@ -285,11 +486,132 @@
       "hint": "Xem trang “Menu Items”, dòng 30 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Menu Items · dòng 30",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Menu Items”, dòng 30 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "merged",
+          "sheet": "Menu Items",
+          "range": "J5:K5"
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Menu Items",
+            "range": "J5"
+          },
+          "assert": [
+            {
+              "path": "HorizontalAlignment",
+              "equals": -4131
+            }
+          ]
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "merged",
+          "sheet": "Menu Items",
+          "range": "J6:K6"
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Menu Items",
+            "range": "J6"
+          },
+          "assert": [
+            {
+              "path": "HorizontalAlignment",
+              "equals": -4131
+            }
+          ]
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "merged",
+          "sheet": "Menu Items",
+          "range": "J7:K7"
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Menu Items",
+            "range": "J7"
+          },
+          "assert": [
+            {
+              "path": "HorizontalAlignment",
+              "equals": -4131
+            }
+          ]
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "merged",
+          "sheet": "Menu Items",
+          "range": "J8:K8"
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Menu Items",
+            "range": "J8"
+          },
+          "assert": [
+            {
+              "path": "HorizontalAlignment",
+              "equals": -4131
+            }
+          ]
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "merged",
+          "sheet": "Menu Items",
+          "range": "J9:K9"
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Menu Items",
+            "range": "J9"
+          },
+          "assert": [
+            {
+              "path": "HorizontalAlignment",
+              "equals": -4131
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Menu Items",
+            "range": "J5"
+          },
+          "assert": [
+            {
+              "path": "Value2",
+              "equals": "Menu Category"
+            }
+          ]
         }
       ]
     },
@@ -299,11 +621,15 @@
       "hint": "Xem trang “Menu Items”, dòng 32 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Menu Items · dòng 32",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Menu Items”, dòng 32 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "Menu Items",
+          "x": "Category",
+          "y": "Sales"
         }
       ]
     },
@@ -313,25 +639,39 @@
       "hint": "Xem trang “Menu Items”, dòng 33 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Menu Items · dòng 33",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Menu Items”, dòng 33 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Menu Items",
+          "range": "G6:G9",
+          "formula": true,
+          "pattern": "MAX\\(",
+          "values": [
+            3780427,
+            2489316,
+            1280800,
+            1050253
+          ]
         }
       ]
     },
     {
       "title": "Trên trang tính \"Menu Items\", bổ sung thêm dữ liệu tháng 1,2,3 (Jan, Feb, Mar)…",
       "text": "Trang tính Menu Items\nTrên trang tính \"Menu Items\", bổ sung thêm dữ liệu tháng 1,2,3 (Jan, Feb, Mar) của mặt hàng Speciality vào biểu đồ.",
-      "hint": "Xem trang “Menu Items”, dòng 34 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Menu Items”, dòng 34 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Menu Items · dòng 34",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Menu Items”, dòng 34 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "Menu Items",
+          "range": "C6:E6",
+          "live": true
         }
       ]
     },
@@ -341,11 +681,14 @@
       "hint": "Xem trang “Menu Items”, dòng 35 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Menu Items · dòng 35",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Menu Items”, dòng 35 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "Menu Items",
+          "plot": 1
         }
       ]
     },
@@ -355,53 +698,117 @@
       "hint": "Xem trang “MOS Result”, dòng 84 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "MOS Result · dòng 84",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “MOS Result”, dòng 84 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "MOS Result"
+          },
+          "assert": [
+            {
+              "path": "ListObjects.Count",
+              "equals": 0
+            }
+          ]
         }
       ]
     },
     {
       "title": "Trên trang tính \"MOS Result\", sử dụng tính năng tổng hợp số liệu (subtotal) để…",
       "text": "Trang tính MOS Result\nTrên trang tính \"MOS Result\", sử dụng tính năng tổng hợp số liệu (subtotal) để hiển thị điểm (SCORE) lớn nhất theo từng môn thi (EXAM). Chụp ảnh giao diện màn hình và dán vào sheet RESULT.",
-      "hint": "Xem trang “MOS Result”, dòng 85 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “MOS Result”, dòng 85 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "MOS Result · dòng 85",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "subtotal",
+          "sheet": "MOS Result",
+          "range": "K7:K150",
+          "function": 4,
+          "live": true
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "RESULT",
+          "kind": 13,
+          "min": 1
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “MOS Result”, dòng 85 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm nhóm và hình chụp kết quả."
         }
       ]
     },
     {
       "title": "Trên trang tính \"MOS Result\", sử dụng tính năng tổng hợp số liệu (subtotal) để…",
       "text": "Trang tính MOS Result\nTrên trang tính \"MOS Result\", sử dụng tính năng tổng hợp số liệu (subtotal) để hiển thị điểm (SCORE) thấp nhất theo từng môn thi (EXAM). Chụp ảnh giao diện màn hình và dán vào sheet RESULT.",
-      "hint": "Xem trang “MOS Result”, dòng 86 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “MOS Result”, dòng 86 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "MOS Result · dòng 86",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "subtotal",
+          "sheet": "MOS Result",
+          "range": "K7:K150",
+          "function": 5,
+          "live": true
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "RESULT",
+          "kind": 13,
+          "min": 2
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “MOS Result”, dòng 86 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm nhóm và hình chụp kết quả."
         }
       ]
     },
     {
       "title": "Trên trang tính \"MOS Result\", sử dụng tính năng tổng hợp số liệu (subtotal) để…",
       "text": "Trang tính MOS Result\nTrên trang tính \"MOS Result\", sử dụng tính năng tổng hợp số liệu (subtotal) để hiển thị giá trị trung bình của cột điểm (SCORE) theo từng phòng thi (ROOM). Chụp ảnh giao diện màn hình và dán vào sheet RESULT.",
-      "hint": "Xem trang “MOS Result”, dòng 87 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “MOS Result”, dòng 87 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "MOS Result · dòng 87",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "subtotal",
+          "sheet": "MOS Result",
+          "range": "K7:K150",
+          "function": 1,
+          "live": true
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "RESULT",
+          "kind": 13,
+          "min": 3
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “MOS Result”, dòng 87 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm nhóm và hình chụp kết quả."
         }
       ]
     },

@@ -7,7 +7,7 @@
   "projectNumber": 29,
   "studyOnly": true,
   "title": "Tuần 10 · CLC · Về nhà",
-  "description": "Tuần 10 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 10 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "excel/CLC_Tuan10_Excel/CLC_BTVN_Excel_Tuan10.xlsx",
   "template": "Resources/CLC_BTVN_Excel_Tuan10.xlsx",
   "resourcesFolder": "Resources",
@@ -16,56 +16,74 @@
     {
       "title": "Sử dụng dữ liệu trong vùng ô A5:B23 vẽ biểu đồ 3-D Clustered Column.",
       "text": "Trong trang tính Sales, thực hiện các yêu cầu sau:\nSử dụng dữ liệu trong vùng ô A5:B23 vẽ biểu đồ 3-D Clustered Column.",
-      "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 7",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "Sales",
+          "style": 54,
+          "range": "B6:B23",
+          "live": true
         }
       ]
     },
     {
       "title": "Thay đổi biểu đồ sao cho tháng October nằm ở trục ngang biểu đồ",
       "text": "Trong trang tính Sales, thực hiện các yêu cầu sau:\nThay đổi biểu đồ sao cho tháng October nằm ở trục ngang biểu đồ",
-      "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 8",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "Sales",
+          "plot": 1,
+          "live": true
         }
       ]
     },
     {
       "title": "Thay đổi kiểu biểu đồ thành Style 10, thêm chú thích bên trái biểu đồ",
       "text": "Trong trang tính Sales, thực hiện các yêu cầu sau:\nThay đổi kiểu biểu đồ thành Style 10, thêm chú thích bên trái biểu đồ",
-      "hint": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 9",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "Sales",
+          "design": 10,
+          "legend": -4131,
+          "live": true
         }
       ]
     },
     {
       "title": "Thêm dữ liệu của vùng ô C5:C23 (November) vào biểu đồ",
       "text": "Trong trang tính Sales, thực hiện các yêu cầu sau:\nThêm dữ liệu của vùng ô C5:C23 (November) vào biểu đồ",
-      "hint": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 10",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "Sales",
+          "range": "C6:C23",
+          "live": true
         }
       ]
     },
@@ -75,11 +93,14 @@
       "hint": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 11",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "Sales",
+          "decimals": 0
         }
       ]
     },
@@ -117,11 +138,14 @@
       "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 15",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chartSheet",
+          "sheet": "Sales",
+          "name": "Chart"
         }
       ]
     },
@@ -131,11 +155,16 @@
       "hint": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 16",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "sparks",
+          "sheet": "Seattle",
+          "style": 1,
+          "range": "P4:P34",
+          "from": "C4:O34"
         }
       ]
     },
@@ -145,11 +174,16 @@
       "hint": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 17",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "sparks",
+          "sheet": "Seattle",
+          "style": 2,
+          "range": "C35:O35",
+          "from": "C4:O34"
         }
       ]
     },
@@ -159,11 +193,16 @@
       "hint": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 18",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "Sales",
+          "kind": 13,
+          "range": "A1:C2",
+          "title": "Company Logo"
         }
       ]
     },
@@ -173,11 +212,21 @@
       "hint": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 19",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "January",
+          "kind": 1,
+          "width": 2.5,
+          "height": 0.6
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -187,11 +236,19 @@
       "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 20",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "January",
+          "kind": 24
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     }

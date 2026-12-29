@@ -7,7 +7,7 @@
   "projectNumber": 2,
   "studyOnly": true,
   "title": "Tuần 2 · Tại lớp",
-  "description": "Tuần 2 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 2 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan2/BTTailop_2016_Tuan2.pdf",
   "template": "Resources/Data1_Tuan2.docx",
   "resourcesFolder": "Resources",
@@ -56,11 +56,28 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "content",
+          "label": "Mở file Data1_Tuan2.docx. Chèn nội dung từ tập tin Introduction.docx vào sau tiêu…",
+          "texts": [
+            "Ngày này 10 năm trước đây, Steve Jobs đã cho ra mắt chiếc iPhone đầu tiên tại hội chợ Macworld 2007, mở ra một kỷ nguyên thành công cho Apple nói riêng và giới công nghệ nói chung.",
+            "iPhone ngày nay đã trở thành một thiết bị quá đỗi quen thuộc với người dùng trên thế giới. Nhiều người ít tiếp cận công nghệ có thể sẽ không biết về khái niệm smartphone, nhưng nếu nói tới iPhone - thì chắc hẳn ai cũng mường tượng ngay đến hình ảnh chiếc điện thoại cảm ứng với logo hình quả táo.",
+            "Ngày 9/1/2017 là một ngày lịch sử đối với Apple, bởi vào đúng 10 năm trước đây, huyền thoại Steve Jobs đã cho ra mắt chiếc iPhone đầu tiên, mở ra một kỷ nguyên thành công cho Apple nói riêng và giới công nghệ nói chung.",
+            "Nhiều người có thể sẽ đặt câu hỏi rằng \"Nếu như không phải Steve Jobs, mà là một người khác hay một công ty khác đi trước ông, thì liệu thế giới giờ đây sẽ ra sao?\". Nhiều câu trả lời đã được đưa ra, nhưng có thể thấy rằng sự đổi thay của công nghệ trong vòng 10 năm qua là quá lớn, tới mức khó ai có thể chắc chắn với nhận định của mình.",
+            "Tim Cook - CEO kế nhiệm của Steve Jobs thì đang khiến cho tất cả các fan của Apple thêm phần háo hức trước lời hứa \"Chiếc iPhone tuyệt phẩm vẫn chưa ra mắt\" trong buổi lễ kỷ niệm hoành tráng của hãng.",
+            "iPhone đã thay đổi rất nhiều trong suốt những năm qua. Từ một chiếc điện thoại chậm chạp, bé xíu trong lòng bàn tay, và chưa thể thay thế các nhu cầu sử dụng máy tính; giờ đây iPhone đã sẵn sàng đối đầu với tất cả và thống lĩnh mọi thị trường trên thế giới với chiếc iPhone thế hệ mới nhất – iPhone X.",
+            "Apple sẽ tiếp tục 10 năm tới như thế nào? Có lẽ chỉ chính họ mới biết được câu trả lời."
+          ],
+          "exclude": []
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 1, câu 3 để xem bố cục và minh họa."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí chèn và ký tự đặc biệt theo đề."
         }
       ]
     },
@@ -73,11 +90,20 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 1, câu 4 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Content.Text",
+              "regex": "^\\s*©?\\s*iPhone\\s*™"
+            }
+          ]
         }
       ]
     },
@@ -90,11 +116,20 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 2, câu 5 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Content.Text",
+              "regex": "^\\s*©\\s*iPhone"
+            }
+          ]
         }
       ]
     },
@@ -107,11 +142,12 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 2, câu 6 để xem bố cục và minh họa."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "iPhone.docx"
         }
       ]
     },
@@ -124,11 +160,12 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 2, câu 7 để xem bố cục và minh họa."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "iPhone.pdf"
         }
       ]
     },
@@ -141,11 +178,12 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 2, câu 8 để xem bố cục và minh họa."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "iPhone.doc"
         }
       ]
     },
@@ -158,45 +196,79 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 2, câu 9 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "RemovePersonalInformation",
+              "equals": true
+            }
+          ]
         }
       ]
     },
     {
       "title": "Thiết lập Word để tự động lưu văn bản sau mỗi 10 phút (tần suất lưu tự động là 10…",
       "text": "Thiết lập Word để tự động lưu văn bản sau mỗi 10 phút (tần suất lưu tự động là 10 phút).",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 2, câu 10 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 2, câu 10 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan2.pdf · trang 2, câu 10",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Application.Options.SaveInterval",
+              "equals": 10
+            }
+          ],
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 2, câu 10 để xem bố cục và minh họa."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm tần suất 10 phút có thể đã được đặt sẵn."
         }
       ]
     },
     {
       "title": "Thiết lập Word để hiển thị ký tự đánh dấu đoạn trong văn bản.",
       "text": "Thiết lập Word để hiển thị ký tự đánh dấu đoạn trong văn bản.",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 2, câu 11 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 2, câu 11 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan2.pdf · trang 2, câu 11",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 2, câu 11 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveWindow.View.ShowParagraphs",
+              "equals": true
+            }
+          ],
+          "live": true
         }
       ]
     }

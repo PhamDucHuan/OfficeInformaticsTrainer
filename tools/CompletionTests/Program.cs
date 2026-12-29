@@ -15,7 +15,7 @@ internal static class Program
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         Application.SetHighDpiMode(HighDpiMode.PerMonitorV2); Application.EnableVisualStyles();
         Root = Path.GetFullPath(args[0]); Output = Path.Combine(Root, "artifacts", "completion", Guid.NewGuid().ToString("N")); Directory.CreateDirectory(Output);
-        try { if (args.Contains("--view-only")) NativeView(); else if (args.Contains("--office")) Native(); else { Scoring(); Submission(); Ui(); } }
+        try { if (args.Contains("--view-only")) NativeView(); else if (args.Contains("--office")) Native(); else { Scoring(); Submission(); Mos2016IntermediateSteps(); Ui(); } }
         catch (Exception ex) { Check("Run completes: " + ex, false); }
         File.WriteAllText(Path.Combine(Output, "results.json"), JsonSerializer.Serialize(new { checks = Rows.Count, failures = Failures, results = Rows }, new JsonSerializerOptions { WriteIndented = true }));
         Console.WriteLine($"DONE {Rows.Count} checks, {Failures} failures. {Output}"); return Failures == 0 ? 0 : 1;
@@ -47,6 +47,29 @@ internal static class Program
         Check("Missing result rows cannot reduce the exam denominator", ExamScoring.Evaluate(practice, Results(5,0,0)) is { Total:8, Score:63, Passed:false });
     }
     static StudyLaunchOptions Options(string name, Func<IStudyApplicationLauncher> launcher, Func<ISubmissionDocumentReader> reader) => new() { WorkspaceRoot = Path.Combine(Output,name,"work"), CheckpointRoot = Path.Combine(Output,name,"saved"), HistoryPath = Path.Combine(Output,name,"history.csv"), LauncherFactory = launcher, SubmissionReaderFactory = reader };
+    static void Mos2016IntermediateSteps()
+    {
+        var exam = Fixture("word", "practice", 1, 2);
+        exam.OfficeVersion = "2016";
+        exam.Tasks[0] = Question(new { type = "office.properties", live = true,
+            target = new { kind = "root" }, assert = new[] { new { path = "Answer", equals = "intermediate" } } });
+        var launcher = new Fake();
+        var options = Options("2016", () => launcher, () => new Reader(() => { }));
+        using var session = new StudyPracticeSession(exam, options, startFresh: true);
+        session.Open(exam);
+        launcher.Answers[launcher.Last] = "intermediate";
+        Check("2016: a completed step can be checked live", session.CheckQuestion(exam, 0).Passed == true);
+        session.ResetProject(exam);
+        Check("2016: reset clears the previous step", session.CheckQuestion(exam, 0).Passed == false);
+        launcher.Answers[launcher.Last] = "intermediate";
+        session.CheckQuestion(exam, 0);
+        launcher.Answers[launcher.Last] = "correct";
+        var submitted = session.Submit(exam, TimeSpan.FromMinutes(1));
+        var results = submitted.Grade();
+        Check("2016: live and saved steps combine once", results.Count == 2 && results.All(r => r.Passed)
+            && ExamScoring.Evaluate(exam, results) is { Score: 100, Maximum: 100, Passed: true });
+    }
+
     static void Submission()
     {
         var projects = Enumerable.Range(1,7).Select(i => Fixture("word","mock-1",i,5)).ToList(); var group = MosMockExams.ForCatalog(projects).Single(); var fake = new Fake(); int reads=0;
@@ -140,6 +163,7 @@ internal static class Program
     sealed class Fake:IStudyApplicationLauncher
     {
         public Dictionary<string,string> Answers=new();public bool Closed;public string Last;
+        public object GetDocument(Exam exam, string document) => new AnswerDocument { Answer = Answers[document] };
         public IReadOnlyList<string> OpenDocumentPaths=>Answers.Keys.ToList();
         public void Open(Exam exam,string folder,string document){Last=document;if(!Answers.ContainsKey(document)){if(!File.Exists(document))File.WriteAllText(document,"wrong");Answers[document]=File.ReadAllText(document);}}
         public void SaveDocuments(IReadOnlyDictionary<string,string> paths){foreach(var pair in paths)if(Answers.TryGetValue(pair.Key,out string text))File.WriteAllText(pair.Value,text);}

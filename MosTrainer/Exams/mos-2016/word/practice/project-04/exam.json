@@ -7,7 +7,7 @@
   "projectNumber": 4,
   "studyOnly": true,
   "title": "Tuần 2 · CLC · Tại lớp",
-  "description": "Tuần 2 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 2 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan2/CLC_BTTL_Word2016_Tuan2.pdf",
   "template": "Resources/Data1_Tuan2_Input.docx",
   "resourcesFolder": "Resources",
@@ -73,11 +73,29 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "content",
+          "label": "Mở file Data1_Tuan2_Input.docx. Sử dụng tập tin GioiThieu.docx để thêm nội dung…",
+          "texts": [
+            "Đại học Tôn Đức Thắng (TDTU) là đại học công lập thuộc Tổng Liên đoàn Lao động Việt Nam; thành lập ngày 24/9/1997; đến nay TDTU đã trở thành đại học Top 2 của Việt Nam và trên đường xác lập vị trí trong danh sách các đại học tốt nhất Châu Á.",
+            "Phương châm hành động của toàn thể giảng viên, viên chức và sinh viên TDTU là:",
+            "Không gì quan trọng hơn việc bảo đảm HIỆU QUẢ trong mọi hành động.",
+            "Không gì đáng quý hơn sự CÔNG BẰNG trong mọi ứng xử.",
+            "Không có gì đạo đức hơn TINH THẦN PHỤNG SỰ đất nước.",
+            "Hiện nhà trường có:",
+            "21,970 - SINH VIÊN; 1,335 - GIẢNG VIÊN/VIÊN CHỨC",
+            "17 - KHOA CHUYÊN MÔN; 55 - NHÓM NGHIÊN CỨU"
+          ],
+          "exclude": []
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí chèn và ký tự đặc biệt theo đề."
         }
       ]
     },
@@ -90,11 +108,12 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "TDTU.docx"
         }
       ]
     },
@@ -107,11 +126,12 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "TDTU.pdf"
         }
       ]
     },
@@ -124,28 +144,44 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "TDT.doc"
         }
       ]
     },
     {
       "title": "Tuỳ chỉnh chế độ lưu văn bản tự động sau 3 phút với thư mục lưu tự động là…",
       "text": "Tuỳ chỉnh chế độ lưu văn bản tự động sau 3 phút với thư mục lưu tự động là CLC_T2_HoTen_MSSV nằm trên ổ đĩa E:.",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan2.pdf · trang 2, câu 8",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Application.Options.SaveInterval",
+              "equals": 3
+            }
+          ],
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm thư mục sao lưu."
         }
       ]
     },
@@ -158,28 +194,47 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "RemovePersonalInformation",
+              "equals": true
+            }
+          ]
         }
       ]
     },
     {
       "title": "Thiết lập tùy chọn Word để hiển thị ký tự đánh dấu đoạn trong văn bản.",
       "text": "Thiết lập tùy chọn Word để hiển thị ký tự đánh dấu đoạn trong văn bản.",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan2.pdf · trang 2, câu 10",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveWindow.View.ShowParagraphs",
+              "equals": true
+            }
+          ],
+          "live": true
         }
       ]
     },

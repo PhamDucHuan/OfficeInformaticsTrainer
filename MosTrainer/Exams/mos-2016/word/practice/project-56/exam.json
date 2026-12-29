@@ -7,7 +7,7 @@
   "projectNumber": 56,
   "studyOnly": true,
   "title": "Tuần 11 · Về nhà · Data2",
-  "description": "Tuần 11 · Về nhà · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 11 · Về nhà · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan11/BTVenha_2016_Tuan11.pdf",
   "template": "Resources/Data2_Tuan11.docx",
   "resourcesFolder": "Resources",
@@ -22,11 +22,20 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Content.Text",
+              "regex": "\\x0c\\s*Open Letter"
+            }
+          ]
         }
       ]
     },
@@ -39,11 +48,25 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "TablesOfContents.Count",
+              "min": 1
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu và vị trí mục lục."
         }
       ]
     },
@@ -56,11 +79,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:footnote[contains(.,\"Ton Duc Thang University\")])",
+          "message": "Kiểm tra lại c. Chèn ghi chú cuối trang (footnote) ngay sau nội dung “About TDTU” với nội dung…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí chú thích."
         }
       ]
     },
@@ -73,11 +103,20 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ShowSpellingErrors",
+              "equals": false
+            }
+          ]
         }
       ]
     },
@@ -90,113 +129,170 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ShowGrammaticalErrors",
+              "equals": false
+            }
+          ]
         }
       ]
     },
     {
       "title": "f. Thiết lập tùy chọn sao cho Word KHÔNG tự động thay thế 2 ký tự đầu in hoa…",
       "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nf. Thiết lập tùy chọn sao cho Word KHÔNG tự động thay thế 2 ký tự đầu in hoa thành 1 ký tự đầu in hoa trong một từ (Ví dụ: INitial không thay thế thành Initial)",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 5",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Application.AutoCorrect.CorrectInitialCaps",
+              "equals": false
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "g. Thiết lập tùy chọn sao cho Word KHÔNG tự động viết hoa chữ cái đầu câu.",
       "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\ng. Thiết lập tùy chọn sao cho Word KHÔNG tự động viết hoa chữ cái đầu câu.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 5",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Application.AutoCorrect.CorrectSentenceCaps",
+              "equals": false
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "h. Thiết lập tùy chọn sao cho Word KHÔNG tự động viết hoa chữ cái đầu của các…",
       "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nh. Thiết lập tùy chọn sao cho Word KHÔNG tự động viết hoa chữ cái đầu của các ngày trong tuần (đối với tiếng Anh).",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 5",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Application.AutoCorrect.CorrectDays",
+              "equals": false
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "i. Thêm từ “Contoso” vào danh sách tất cả các ngoại lệ tự động sửa lỗi.",
       "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\ni. Thêm từ “Contoso” vào danh sách tất cả các ngoại lệ tự động sửa lỗi.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 5",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "exception",
+          "label": "i. Thêm từ “Contoso” vào danh sách tất cả các ngoại lệ tự động sửa lỗi",
+          "live": true
         }
       ]
     },
     {
       "title": "j. Thiết lập tùy chọn sao cho Word KHÔNG tự động thay thế nội dung khi nhập.",
       "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nj. Thiết lập tùy chọn sao cho Word KHÔNG tự động thay thế nội dung khi nhập.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 5",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Application.AutoCorrect.ReplaceText",
+              "equals": false
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "k. Thiết lập tùy chọn sao cho Word tự động thay thế từ “progrm” thành “program”…",
       "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nk. Thiết lập tùy chọn sao cho Word tự động thay thế từ “progrm” thành “program” khi nhập",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 5",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "entry",
+          "label": "k. Thiết lập tùy chọn sao cho Word tự động thay thế từ “progrm” thành “program”…",
+          "name": "progrm",
+          "value": "program",
+          "live": true
         }
       ]
     },
@@ -209,11 +305,12 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "BTVN2_Tuan11.docx"
         }
       ]
     }

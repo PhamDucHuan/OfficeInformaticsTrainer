@@ -7,7 +7,7 @@
   "projectNumber": 50,
   "studyOnly": true,
   "title": "Tuần 10 · CLC · Tại lớp · Data2",
-  "description": "Tuần 10 · CLC · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 10 · CLC · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan10/CLC_BTTL_Word2016_Tuan10.pdf",
   "template": "Resources/Data2_Tuan10_Input.docx",
   "resourcesFolder": "Resources",
@@ -22,11 +22,18 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:style[w:name/@w:val=\"Đề mục 1\" and @w:styleId=//w:body//w:pStyle/@w:val])",
+          "message": "Kiểm tra lại Nội dung highlight màu vàng kiểu (style) “Đề mục 1”."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 2, câu 2 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan10_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm các dòng màu tương ứng."
         }
       ]
     },
@@ -39,11 +46,18 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:style[w:name/@w:val=\"Đề mục 2\" and @w:styleId=//w:body//w:pStyle/@w:val])",
+          "message": "Kiểm tra lại Nội dung highlight màu xanh kiểu (style) “Đề mục 2”."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 2, câu 2 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan10_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm các dòng màu tương ứng."
         }
       ]
     },
@@ -56,11 +70,18 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:style[w:name/@w:val=\"Đề mục 3\" and @w:styleId=//w:body//w:pStyle/@w:val])",
+          "message": "Kiểm tra lại Nội dung highlight màu hồng kiểu (style) “Đề mục 3”."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 2, câu 2 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan10_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm các dòng màu tương ứng."
         }
       ]
     },
@@ -90,11 +111,18 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//a:prstGeom[@prst=\"hexagon\"])",
+          "message": "Kiểm tra lại Nội dung trong phần “Nội dung chương trình” của hình lục giác được chèn bằng cách…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 2, câu 2 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan10_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     }

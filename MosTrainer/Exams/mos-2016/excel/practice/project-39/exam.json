@@ -7,7 +7,7 @@
   "projectNumber": 39,
   "studyOnly": true,
   "title": "Tuần 14 · Ôn tập",
-  "description": "Tuần 14 · Ôn tập. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 14 · Ôn tập. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "excel/BaiTap_On_Tuan14/BaiTap on Tuan 14.xlsx",
   "template": "Resources/BaiTap on Tuan 14.xlsx",
   "resourcesFolder": "Resources",
@@ -19,11 +19,21 @@
       "hint": "Xem trang “Inventory”, dòng 56 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Inventory · dòng 56",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Inventory”, dòng 56 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Inventory"
+          },
+          "assert": [
+            {
+              "path": "ListObjects.Count",
+              "equals": 0
+            }
+          ]
         }
       ]
     },
@@ -33,11 +43,20 @@
       "hint": "Xem trang “Inventory”, dòng 57 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Inventory · dòng 57",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Inventory”, dòng 57 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Inventory",
+          "range": "G5",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            337.5
+          ],
+          "header": "Value",
+          "headerRow": 4
         }
       ]
     },
@@ -47,11 +66,63 @@
       "hint": "Xem trang “Inventory”, dòng 58 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Inventory · dòng 58",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Inventory”, dòng 58 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Inventory",
+          "range": "G6:G49",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            375,
+            0,
+            240.1875,
+            0,
+            0,
+            0,
+            697.5,
+            0,
+            0,
+            0,
+            0,
+            241.5,
+            0,
+            0,
+            11212.5,
+            0,
+            0,
+            315,
+            3420,
+            1170,
+            631.5,
+            1020,
+            0,
+            0,
+            585,
+            60,
+            250,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            25,
+            30
+          ],
+          "header": "Value",
+          "headerRow": 4
         }
       ]
     },
@@ -61,11 +132,18 @@
       "hint": "Xem trang “Inventory”, dòng 59 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Inventory · dòng 59",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Inventory”, dòng 59 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Inventory",
+          "range": "G1",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            1118
+          ]
         }
       ]
     },
@@ -75,11 +153,18 @@
       "hint": "Xem trang “Inventory”, dòng 60 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Inventory · dòng 60",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Inventory”, dòng 60 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Inventory",
+          "range": "G2",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            0
+          ]
         }
       ]
     },
@@ -89,11 +174,17 @@
       "hint": "Xem trang “Inventory”, dòng 61 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Inventory · dòng 61",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Inventory”, dòng 61 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Inventory",
+          "range": "G4:H4",
+          "values": [
+            "Discount",
+            "Value"
+          ]
         }
       ]
     },
@@ -103,11 +194,21 @@
       "hint": "Xem trang “Inventory”, dòng 62 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Inventory · dòng 62",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Inventory”, dòng 62 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Inventory"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.PrintTitleRows",
+              "equals": "$4:$4"
+            }
+          ]
         }
       ]
     },
@@ -117,11 +218,20 @@
       "hint": "Xem trang “Targets”, dòng 17 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Targets · dòng 17",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "Targets",
+          "style": 60,
+          "title": "Targets by Region"
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Targets”, dòng 17 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm dữ liệu loại Region3."
         }
       ]
     },
@@ -131,11 +241,14 @@
       "hint": "Xem trang “Targets”, dòng 18 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Targets · dòng 18",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Targets”, dòng 18 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chartSheet",
+          "sheet": "Targets",
+          "name": "Invoice Report"
         }
       ]
     },
@@ -145,11 +258,27 @@
       "hint": "Xem trang “Targets”, dòng 19 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Targets · dòng 19",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Targets”, dòng 19 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Targets",
+          "range": "A10:C13",
+          "values": [
+            "Region5",
+            -35.73951966653112,
+            67.2928149974905,
+            "Region6",
+            -85.60052032815292,
+            90.07975000306033,
+            "Region7",
+            208.37781681213528,
+            88.64,
+            "Region8",
+            203.7655872805044,
+            50.64
+          ]
         }
       ]
     },
@@ -159,11 +288,21 @@
       "hint": "Xem trang “Targets”, dòng 20 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Targets · dòng 20",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Targets”, dòng 20 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Targets"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.CenterFooter",
+              "regex": "&P.*&N"
+            }
+          ]
         }
       ]
     },
@@ -173,11 +312,25 @@
       "hint": "Xem trang “Targets”, dòng 21 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Targets · dòng 21",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Targets”, dòng 21 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.table",
+            "sheet": "Targets"
+          },
+          "assert": [
+            {
+              "path": "AlternativeText",
+              "equals": "Targets"
+            },
+            {
+              "path": "Summary",
+              "equals": "Regions"
+            }
+          ]
         }
       ]
     },
@@ -187,11 +340,14 @@
       "hint": "Xem trang “Expenses”, dòng 18 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Expenses · dòng 18",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Expenses”, dòng 18 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "Expenses",
+          "range": "C3:C7"
         }
       ]
     },
@@ -201,11 +357,15 @@
       "hint": "Xem trang “Expenses”, dòng 19 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Expenses · dòng 19",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Expenses”, dòng 19 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "Expenses",
+          "kind": 3,
+          "range": "G2:N17"
         }
       ]
     },
@@ -215,11 +375,15 @@
       "hint": "Xem trang “Expenses”, dòng 20 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Expenses · dòng 20",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Expenses”, dòng 20 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "Expenses",
+          "series": "Ad",
+          "plot": 1
         }
       ]
     },
@@ -229,11 +393,18 @@
       "hint": "Xem trang “Expenses”, dòng 21 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Expenses · dòng 21",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Expenses”, dòng 21 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Expenses",
+          "range": "C8",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            5896.8
+          ]
         }
       ]
     },
@@ -243,11 +414,20 @@
       "hint": "Xem trang “Expenses”, dòng 22 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Expenses · dòng 22",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Expenses”, dòng 22 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "RemovePersonalInformation",
+              "equals": true
+            }
+          ]
         }
       ]
     },
@@ -257,11 +437,20 @@
       "hint": "Xem trang “Tracker”, dòng 22 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Tracker · dòng 22",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "Tracker",
+          "style": -4102,
+          "range": "C2:C13"
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Tracker”, dòng 22 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí biểu đồ."
         }
       ]
     },
@@ -271,11 +460,20 @@
       "hint": "Xem trang “Tracker”, dòng 23 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Tracker · dòng 23",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "Tracker",
+          "style": 4,
+          "design": 3
+        },
+        {
           "type": "manual.review",
-          "reason": "Xem trang “Tracker”, dòng 23 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm màu Monochromatic 2."
         }
       ]
     },
@@ -285,11 +483,15 @@
       "hint": "Xem trang “Tracker”, dòng 24 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Tracker · dòng 24",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Tracker”, dòng 24 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "Tracker",
+          "style": 4,
+          "range": "C2:C13"
         }
       ]
     },
@@ -299,11 +501,16 @@
       "hint": "Xem trang “Tracker”, dòng 25 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Tracker · dòng 25",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Tracker”, dòng 25 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "sparks",
+          "sheet": "Tracker",
+          "style": 2,
+          "range": "C14",
+          "from": "C2:C13"
         }
       ]
     },
@@ -313,11 +520,37 @@
       "hint": "Xem trang “Tracker”, dòng 26 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Tracker · dòng 26",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Tracker”, dòng 26 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Tracker"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.TopMargin",
+              "equals": 54.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.BottomMargin",
+              "equals": 54.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.LeftMargin",
+              "equals": 18.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.RightMargin",
+              "equals": 18.0,
+              "tolerance": 1
+            }
+          ]
         }
       ]
     }

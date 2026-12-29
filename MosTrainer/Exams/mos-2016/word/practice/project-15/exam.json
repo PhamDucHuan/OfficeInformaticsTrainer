@@ -7,7 +7,7 @@
   "projectNumber": 15,
   "studyOnly": true,
   "title": "Tuần 4 · CLC · Về nhà",
-  "description": "Tuần 4 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 4 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan4/CLC_BTVN_Word2016_Tuan4.pdf",
   "template": "Resources/Data2_Tuan4_Input.docx",
   "resourcesFolder": "Resources",
@@ -22,11 +22,25 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan4.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan4_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(normalize-space(.),\"Mục tiêu\") and w:pPr/w:pStyle[@w:val=\"Heading1\"]] and //w:body//w:p[contains(normalize-space(.),\"Nội dung chương trình\") and w:pPr/w:pStyle[@w:val=\"Heading1\"]])",
+          "message": "Kiểm tra lại Định dạng trang 1 của tập tin Data2_Tuan4_Input.docx giống với…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(normalize-space(.),\"Thành phần nghệ sĩ\") and w:pPr/w:pStyle[@w:val=\"Heading2\"]] and //w:body//w:p[contains(normalize-space(.),\"Thời gian\") and w:pPr/w:pStyle[@w:val=\"Heading2\"]] and //w:body//w:p[contains(normalize-space(.),\"Địa điểm\") and w:pPr/w:pStyle[@w:val=\"Heading2\"]] and //w:body//w:p[contains(normalize-space(.),\"Đại học tôn đức thắng\") and w:pPr/w:pStyle[@w:val=\"Heading2\"]] and //w:body//w:p[contains(normalize-space(.),\"Website: www.tdtu.edu.vn\") and w:pPr/w:pStyle[@w:val=\"Heading2\"]])",
+          "message": "Kiểm tra lại Định dạng trang 1 của tập tin Data2_Tuan4_Input.docx giống với…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(not(//w:body//w:highlight[not(@w:val=\"none\")]))",
+          "message": "Kiểm tra lại Định dạng trang 1 của tập tin Data2_Tuan4_Input.docx giống với…."
         }
       ]
     },
@@ -39,11 +53,29 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan4.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan4_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Giới thiệu và biểu diễn"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.Alignment",
+              "equals": 1
+            },
+            {
+              "path": "Font.Size",
+              "equals": 42
+            },
+            {
+              "path": "Font.Underline",
+              "equals": 3
+            }
+          ]
         }
       ]
     },
@@ -56,11 +88,30 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Âm nhạc dân tộc việt nam"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.Alignment",
+              "equals": 1
+            },
+            {
+              "path": "Font.Size",
+              "equals": 56
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan4.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan4_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm chữ hoa và hiệu ứng chữ."
         }
       ]
     },
@@ -73,11 +124,13 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan4.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan4_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:style[@w:styleId=\"Heading1\"]/w:rPr[w:sz/@w:val=\"48\" and w:color/@w:val=\"C00000\"])",
+          "message": "Kiểm tra lại Định dạng trang 1 của tập tin Data2_Tuan4_Input.docx giống với…."
         }
       ]
     },
@@ -90,11 +143,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:style[@w:styleId=\"Heading2\"]/w:rPr[w:sz/@w:val=\"40\" and w:color/@w:val=\"000080\"])",
+          "message": "Kiểm tra lại Định dạng trang 1 của tập tin Data2_Tuan4_Input.docx giống với…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan4.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan4_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm hiệu ứng và căn lề."
         }
       ]
     },
@@ -107,45 +167,71 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:style[@w:styleId=\"Normal\"]/w:rPr[w:sz/@w:val=\"32\" and w:color/@w:val=\"7030A0\"])",
+          "message": "Kiểm tra lại Định dạng trang 1 của tập tin Data2_Tuan4_Input.docx giống với…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan4.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan4_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm hiệu ứng và căn lề."
         }
       ]
     },
     {
       "title": "Áp dụng các cách hiển thị khác nhau cho văn bản Data2_Tuan4_Output.docx như sau",
       "text": "Áp dụng các cách hiển thị khác nhau cho văn bản Data2_Tuan4_Output.docx như sau\na. Xem dưới chế độ Web Layout rồi xem lại văn bản dưới chế độ Print Layout\nb. Hiển thị thước định dạng (Ruler) và ẩn thước định dạng.\nc. Hiển thị kí tự không in và ẩn kí tự không in\nd. Phóng to văn bản lên 150% rồi sau đó thu nhỏ văn bản về 100%\ne. Tách văn bản thành 2 phần",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan4.pdf, trang 2, câu 2 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan4_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan4.pdf, trang 2, câu 2 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan4_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan4.pdf · trang 2, câu 2",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan4.pdf, trang 2, câu 2 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan4_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveWindow.Split",
+              "equals": true
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Điều hướng và tìm kiếm trong tài liệu Data2_Tuan4_Output.docx như sau",
       "text": "Điều hướng và tìm kiếm trong tài liệu Data2_Tuan4_Output.docx như sau\na. Hiển thị cửa sổ điều hướng (Navigation Pane)\nb. Di chuyển đến tiêu đề “Thời gian”\nc. Tìm từ “Đại học” và thay thế thành từ “ĐH”\nd. Tìm từ “ĐH” và thay thế thành từ “Đại học” chỉ trong đoạn văn bản thuộc tiêu đề “Mục tiêu”\ne. Dùng chức năng Go To để di chuyển đến bookmark có tên là “DHTDT”",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan4_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan4_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan4.pdf · trang 2, câu 3",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "navigate",
+          "label": "Điều hướng và tìm kiếm trong tài liệu Data2_Tuan4_Output.docx như sau",
+          "bookmark": "DHTDT",
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan4_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm những bước tìm kiếm trước đó."
         }
       ]
     }

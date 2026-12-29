@@ -500,7 +500,7 @@ public partial class MainForm : Form
         _cards.Invalidate(true);
         SelectExam(visible.FirstOrDefault(e => e.Id == _selected?.Id) ?? visible.FirstOrDefault());
         if (hasCollections && _officeVersion == OfficeVersions.Office2016)
-            _pageNote.Text = L("Chọn bài theo tuần. Mở Tài nguyên trong khi làm bài để đối chiếu với đề và mẫu. Bộ này chưa chấm tự động.", "Select a week. Open Resources during practice to compare your work with the source material. Self-review only.");
+            _pageNote.Text = L("Chọn bài theo tuần. Chấm từng câu khi ôn luyện hoặc hoàn thành để xem điểm trên thang 100. Đạt từ 70 điểm.", "Check questions during practice or submit for a score out of 100. Pass at 70.");
         else if (HasCollections) _pageNote.Text = visible.Any(e => e.IsMosMock)
             ? L("Mỗi bài thi gồm các project cùng môn. Bấm Làm bài rồi chọn project trên thanh đề để chuyển bài.", "Each exam contains projects for the same application. Select Start, then switch projects from the exam toolbar.")
             : L($"{OfficeVersions.Display(_officeVersion)} · {ExamCollections.Display(_collection)} · {visible.Count} project. Hoàn thành để xem điểm; ôn luyện 100 điểm, thi thử 1.000 điểm, đạt từ 70%.", $"{OfficeVersions.Display(_officeVersion)} · {ExamCollections.Display(_collection)} · {visible.Count} projects. Submit to see your score. Practice is out of 100, mock exams out of 1,000, with a 70% passing score.");
@@ -622,7 +622,7 @@ public partial class MainForm : Form
         sample.ShowDialog(this);
     }
 
-    private void UpdateModeInfo() => _modeInfo.Text = _selected?.StudyOnly == true && _selected.OfficeVersionKey == OfficeVersions.Office2016
+    private void UpdateModeInfo() => _modeInfo.Text = _selected?.StudyOnly == true && _selected.OfficeVersionKey == OfficeVersions.Office2016 && !_selected.Tasks.Any(MosTrainer.Grading.Grader.NeedsDocument)
         ? L("Tự đối chiếu từng câu với đề gốc trong Tài nguyên.", "Review each task against the original in Resources.")
         : _selected?.StudyOnly == true
         ? (_training.Checked ? L("Bấm Làm bài, dùng Chấm câu này trên thanh đề.", "Select Start, then Check question on the exam toolbar.") : L("Tự làm trước; kết thúc để xem hướng dẫn.", "Complete the exam, then view the guidance."))

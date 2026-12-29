@@ -7,7 +7,7 @@
   "projectNumber": 36,
   "studyOnly": true,
   "title": "Tuần 8 · Tại lớp · Data2",
-  "description": "Tuần 8 · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 8 · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan8/BTTailop_2016_Tuan8.pdf",
   "template": "Resources/Data2_Tuan8.docx",
   "resourcesFolder": "Resources",
@@ -25,11 +25,18 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:tbl/w:tr/w:tc[1]/w:tcPr/w:vMerge[@w:val=\"restart\"])",
+          "message": "Kiểm tra lại a. Chèn thêm một cột ở vị trí đầu tiên trong bảng, gộp các ô trong cột vừa chèn…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -125,11 +132,18 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:tbl//w:sym)",
+          "message": "Kiểm tra lại f. Chèn thêm các ký tự đặc biệt (Symbol) vào các vị trí tương ứng ở hai cột cuối…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     }

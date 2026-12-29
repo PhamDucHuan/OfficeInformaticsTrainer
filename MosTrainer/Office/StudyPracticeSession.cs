@@ -184,6 +184,8 @@ public sealed class StudyPracticeSession : IDisposable
         // grading and navigation connected to the student's previous work.
         _launcher.Open(part, fresh.Folder, fresh.Document);
         _files[part.Id] = fresh;
+        foreach (var task in part.Tasks) _milestones.Remove(task);
+        _recordedSaves.Remove(part.Id);
         UpdateResume(new Dictionary<string, string> { [part.Id] = fresh.Document });
     }
 
@@ -227,10 +229,16 @@ public sealed class StudyPracticeSession : IDisposable
         return root;
     }
 
+    // A later instruction can deliberately replace the result of a previous step.
+    private readonly Dictionary<ExamTask, TaskResult> _milestones = new();
+    private readonly Dictionary<string, HashSet<DateTime>> _recordedSaves = new();
+    private static bool IsSaveStep(ExamTask task) => task.Checks.Any(c => new CheckArgs(c).Str("mode") == "saved");
+    private static bool IsIntermediate(ExamTask task) => task.Checks.Any(c => new CheckArgs(c).Bool("live") == true);
+
     public StudySubmission Submit(Exam exam, TimeSpan elapsed)
     {
         // PowerPoint resets print options when the saved presentation is reopened.
-        var printResults = new Dictionary<ExamTask, TaskResult>();
+        var liveResults = new Dictionary<ExamTask, TaskResult>();
         if (exam.App == "powerpoint" && exam.ProgramKey == ExamPrograms.Mos && exam.OfficeVersionKey == "2019"
             && exam.Category == ExamCollections.Practice && _files.ContainsKey(exam.Id))
         {
@@ -239,10 +247,31 @@ public sealed class StudyPracticeSession : IDisposable
                 var task = exam.Tasks[i];
                 if (!task.Checks.Any(c => new CheckArgs(c).Get("target") is { } target &&
                     new CheckArgs(target).Str("path") == "PrintOptions")) continue;
-                try { printResults[task] = CheckQuestion(exam, i).Result; }
+                try { liveResults[task] = CheckQuestion(exam, i).Result; }
                 catch (Exception ex) when (ex is InvalidOperationException or System.Runtime.InteropServices.COMException)
                 {
-                    printResults[task] = null;
+                    liveResults[task] = null;
+                }
+            }
+        }
+        if (exam.OfficeVersionKey == OfficeVersions.Office2016 && _files.ContainsKey(exam.Id))
+        {
+            for (int i = 0; i < exam.Tasks.Count; i++)
+            {
+                var task = exam.Tasks[i];
+                if (!IsIntermediate(task)) continue;
+                // A single Ctrl+S cannot satisfy several separate save instructions.
+                if (IsSaveStep(task) && !_milestones.ContainsKey(task) && exam.Tasks.Skip(i + 1).Any(IsSaveStep))
+                {
+                    var pending = new TaskResult { Index = i, Task = task, RequiresReview = true };
+                    pending.Messages.Add("Chưa ghi nhận lần lưu riêng của bước này. Cần đối chiếu.");
+                    liveResults[task] = pending;
+                    continue;
+                }
+                try { liveResults[task] = CheckQuestion(exam, i).Result; }
+                catch (Exception ex) when (ex is InvalidOperationException or System.Runtime.InteropServices.COMException)
+                {
+                    liveResults[task] = null;
                 }
             }
         }
@@ -251,7 +280,7 @@ public sealed class StudyPracticeSession : IDisposable
             ? exam.Sections.Select((section, index) => section.ToStudyExam(exam, index)).ToList()
             : new List<Exam> { exam };
         var files = projects.Select(part => new SubmittedProject(part, _files.TryGetValue(part.Id, out var file) ? file.Document : null)).ToList();
-        return new StudySubmission(exam, folder, elapsed, files, _options.SubmissionReaderFactory) { PrintResults = printResults };
+        return new StudySubmission(exam, folder, elapsed, files, _options.SubmissionReaderFactory) { LiveResults = liveResults };
     }
 
     private void UpdateResume(IReadOnlyDictionary<string, string> updates)
@@ -279,7 +308,25 @@ public sealed class StudyPracticeSession : IDisposable
         if (!Grader.NeedsDocument(task)) return Grader.CheckQuestion(index, task, null);
         if (!_files.TryGetValue(part.Id, out var files)) throw new InvalidOperationException("Chưa mở bài thực hành. Hãy quay về danh sách đề và mở lại bài.");
         object document = _launcher.GetDocument(part, files.Document) ?? throw new InvalidOperationException("Không kết nối được với bài đang làm. Hãy quay về danh sách đề và mở lại bài.");
-        return Grader.CheckQuestion(index, task, document);
+        bool intermediate = part.OfficeVersionKey == OfficeVersions.Office2016 && IsIntermediate(task);
+        if (intermediate && _milestones.TryGetValue(task, out var saved))
+            return new(saved.Passed ? true : null, "Đã ghi nhận bước này trong lần kiểm tra trước. " + string.Join(" · ", saved.Messages), saved);
+        var checkedTask = Grader.CheckQuestion(index, task, document);
+        if (intermediate && checkedTask.Passed == true && IsSaveStep(task))
+        {
+            if (!_recordedSaves.TryGetValue(part.Id, out var stamps))
+                _recordedSaves[part.Id] = stamps = new HashSet<DateTime>();
+            if (!stamps.Add(File.GetLastWriteTimeUtc((string)((dynamic)document).FullName)))
+            {
+                var pending = new TaskResult { Index = index, Task = task, RequiresReview = true };
+                pending.Messages.Add("Lần lưu này đã ghi nhận cho câu khác. Lưu lại sau khi làm bước mới.");
+                return new(null, pending.Messages[0], pending);
+            }
+        }
+        if (intermediate && checkedTask.Result is { HasAutomaticFailure: false, AutomaticPassed: > 0 } result
+            && result.AutomaticPassed == task.Checks.Count(c => new CheckArgs(c).Type != "manual.review"))
+            _milestones[task] = result;
+        return checkedTask;
     }
 
     private static string BlankDocument(Exam part, string folder)

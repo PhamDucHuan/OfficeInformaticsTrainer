@@ -7,7 +7,7 @@
   "projectNumber": 42,
   "studyOnly": true,
   "title": "Tuần 9 · Về nhà",
-  "description": "Tuần 9 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 9 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan9/BTVenha_2016_Tuan9.pdf",
   "template": "Resources/Data3_Tuan9.docx",
   "resourcesFolder": "Resources",
@@ -37,11 +37,21 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan9.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Result.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "section",
+          "label": "Chèn ngắt phân vùng dạng qua trang (Next Page) ngay trước các tiêu đề “Biểu trưng…",
+          "text": "Biểu trưng chính thức"
+        },
+        {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "section",
+          "label": "Chèn ngắt phân vùng dạng qua trang (Next Page) ngay trước các tiêu đề “Biểu trưng…",
+          "text": "Tham khảo"
         }
       ]
     },
@@ -53,11 +63,14 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan9.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Result.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "Thay đổi Wrap Text của hình ảnh trong văn bản thành Tight",
+          "wrap": 1
         }
       ]
     },
@@ -69,11 +82,13 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan9.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Result.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//wp:positionH/wp:align[.=\"right\"])",
+          "message": "Kiểm tra lại Thay đổi vị trí của hình ảnh canh phải (Align Right) theo chiều ngang của lề…."
         }
       ]
     },
@@ -85,11 +100,13 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan9.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Result.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//wp:positionV/wp:align[.=\"top\"])",
+          "message": "Kiểm tra lại Thay đổi vị trí của hình ảnh nằm phía trên cùng (Align Top) theo chiều dọc của lề…."
         }
       ]
     },
@@ -101,11 +118,18 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:evenAndOddHeaders and //w:headerReference[@w:type=\"default\"])",
+          "message": "Kiểm tra lại Chèn tiêu đề đầu trang (Header) kiểu Motion (Odd Page) chỉ cho trang lẻ của văn bản."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan9.pdf, trang 1, câu 6 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu Motion."
         }
       ]
     },
@@ -117,11 +141,18 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:evenAndOddHeaders and //w:headerReference[@w:type=\"even\"])",
+          "message": "Kiểm tra lại Chèn tiêu đề đầu trang (Header) kiểu Motion (Even Page) chỉ cho trang chẵn của…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan9.pdf, trang 1, câu 7 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu Motion."
         }
       ]
     },
@@ -133,11 +164,29 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Sections.Count",
+              "min": 3
+            },
+            {
+              "path": "Sections[3].Footers[1].PageNumbers.StartingNumber",
+              "equals": 6
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan9.pdf, trang 1, câu 8 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm số trang các phần trước."
         }
       ]
     },
@@ -149,11 +198,18 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:ftr[.//w:t or .//w:drawing or .//w:instrText])",
+          "message": "Kiểm tra lại Chèn tiêu đề chân trang (Footer) kiểu Filigree cho văn bản."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan9.pdf, trang 1, câu 9 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm kiểu Filigree."
         }
       ]
     },
@@ -165,11 +221,12 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan9.pdf, trang 1, câu 10 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Result.pdf."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "BTVN_Tuan9.docx"
         }
       ]
     }

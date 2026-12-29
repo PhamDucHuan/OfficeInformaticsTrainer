@@ -7,7 +7,7 @@
   "projectNumber": 39,
   "studyOnly": true,
   "title": "Tuần 8 · CLC · Về nhà",
-  "description": "Tuần 8 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 8 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan8/CLC_BTVN_Word2016_Tuan8.pdf",
   "template": "Resources/Data2_Tuan8_Input.docx",
   "resourcesFolder": "Resources",
@@ -21,11 +21,18 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:tbl[contains(.,\"Mã HS\") and contains(.,\"0003\")])",
+          "message": "Kiểm tra lại a. Chuyển dữ liệu phía dưới “KẾT QUẢ THI ĐẦU VÀO ĐẠI HỌC” thành bảng với dấu phân…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm đủ hàng và cột."
         }
       ]
     },
@@ -37,11 +44,13 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:tblPr/w:tblStyle[contains(@w:val,\"GridTable4\") and contains(@w:val,\"Accent6\")])",
+          "message": "Kiểm tra lại b. Chọn kiểu định dạng bảng (table style) cho bảng là Grid Table 4, Accent 6."
         }
       ]
     },
@@ -53,11 +62,18 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:tr[contains(.,\"Mã HS\")]//w:color[@w:val=\"FFFFFF\"])",
+          "message": "Kiểm tra lại c. Màu chữ cho tiêu đề bảng: trắng."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm tất cả các ô của dòng."
         }
       ]
     },
@@ -101,11 +117,18 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:tbl/w:tr[1][count(w:tc)=1])",
+          "message": "Kiểm tra lại f. Chèn 1 dòng trên dòng tiêu đề cột của bảng, gộp các ô thành 1 ô và nhập nội…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -133,11 +156,16 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "link",
+          "label": "Định dạng Data2_Tuan8_Input.docx giống với Data2_Tuan8_Output.pdf dựa vào những…",
+          "text": "website",
+          "url": "www.tdtu.edu.vn",
+          "tip": "Bấm vào đây để đến trang web"
         }
       ]
     },
@@ -149,11 +177,25 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Tables.Count",
+              "min": 2
+            }
+          ]
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -165,11 +207,19 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "mark",
+          "label": "j. Tạo bookmark cho bảng “Bảng điểm chuẩn” với tên bookmark là “BDC”",
+          "name": "BDC"
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí bảng điểm chuẩn."
         }
       ]
     },
@@ -181,11 +231,15 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "link",
+          "label": "k. Tạo liên kết cho dòng văn bản đầu tài liệu “Vui lòng click vào đây để xem điểm…",
+          "text": "Vui lòng click vào đây để xem điểm chuẩn",
+          "bookmark": "BDC"
         }
       ]
     }

@@ -7,7 +7,7 @@
   "projectNumber": 62,
   "studyOnly": true,
   "title": "Tuần 11 · CLC · Về nhà · Data2",
-  "description": "Tuần 11 · CLC · Về nhà · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 11 · CLC · Về nhà · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan11/CLC_BTVN_Word2016_Tuan11.pdf",
   "template": "Resources/Data2_Tuan11.docx",
   "resourcesFolder": "Resources",
@@ -22,11 +22,20 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ShowSpellingErrors",
+              "equals": false
+            }
+          ]
         }
       ]
     },
@@ -39,113 +48,170 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ShowGrammaticalErrors",
+              "equals": false
+            }
+          ]
         }
       ]
     },
     {
       "title": "c. Thiết lập tùy chọn sao cho Word KHÔNG tự động thay thế 2 ký tự đầu in hoa…",
       "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nc. Thiết lập tùy chọn sao cho Word KHÔNG tự động thay thế 2 ký tự đầu in hoa thành 1 ký tự đầu in hoa trong một từ (Ví dụ: INitial không thay thế thành Initial).",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan11.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Application.AutoCorrect.CorrectInitialCaps",
+              "equals": false
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "d. Thiết lập tùy chọn sao cho Word KHÔNG tự động viết hoa chữ cái đầu câu.",
       "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nd. Thiết lập tùy chọn sao cho Word KHÔNG tự động viết hoa chữ cái đầu câu.",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan11.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Application.AutoCorrect.CorrectSentenceCaps",
+              "equals": false
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "e. Thiết lập tùy chọn sao cho Word KHÔNG tự động viết hoa chữ cái đầu của các…",
       "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\ne. Thiết lập tùy chọn sao cho Word KHÔNG tự động viết hoa chữ cái đầu của các ngày trong tuần (đối với tiếng Anh).",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan11.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Application.AutoCorrect.CorrectDays",
+              "equals": false
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "f. Thêm từ Contoso vào danh sách tất cả các ngoại lệ tự động sửa lỗi.",
       "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nf. Thêm từ Contoso vào danh sách tất cả các ngoại lệ tự động sửa lỗi.",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan11.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "exception",
+          "label": "f. Thêm từ Contoso vào danh sách tất cả các ngoại lệ tự động sửa lỗi",
+          "live": true
         }
       ]
     },
     {
       "title": "g. Thiết lập tùy chọn sao cho Word KHÔNG tự động thay thế nội dung khi nhập.",
       "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\ng. Thiết lập tùy chọn sao cho Word KHÔNG tự động thay thế nội dung khi nhập.",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan11.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Application.AutoCorrect.ReplaceText",
+              "equals": false
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "h. Thiết lập tùy chọn sao cho Word tự động thay thế từ progrm thành program khi…",
       "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nh. Thiết lập tùy chọn sao cho Word tự động thay thế từ progrm thành program khi nhập.",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan11.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "entry",
+          "label": "h. Thiết lập tùy chọn sao cho Word tự động thay thế từ progrm thành program khi…",
+          "name": "progrm",
+          "value": "program",
+          "live": true
         }
       ]
     }

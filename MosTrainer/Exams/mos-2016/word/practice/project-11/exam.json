@@ -7,7 +7,7 @@
   "projectNumber": 11,
   "studyOnly": true,
   "title": "Tuần 4 · Tại lớp",
-  "description": "Tuần 4 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 4 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/BT_Word_Tuan4/BTTailop_2016_Tuan4.pdf",
   "template": "Resources/Data1_Tuan4.docx",
   "resourcesFolder": "Resources",
@@ -22,11 +22,77 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Du lịch Đà Lạt"
+          },
+          "assert": [
+            {
+              "path": "Paragraphs[1].OutlineLevel",
+              "equals": 1
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Combo 3"
+          },
+          "assert": [
+            {
+              "path": "Paragraphs[1].OutlineLevel",
+              "equals": 2
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "HOẶC nâng cấp"
+          },
+          "assert": [
+            {
+              "path": "Paragraphs[1].OutlineLevel",
+              "equals": 2
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Điều kiện sử dụng"
+          },
+          "assert": [
+            {
+              "path": "Paragraphs[1].OutlineLevel",
+              "equals": 2
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Hướng dẫn cách đặt khuyến mãi này"
+          },
+          "assert": [
+            {
+              "path": "Paragraphs[1].OutlineLevel",
+              "equals": 2
+            }
+          ]
         }
       ]
     },
@@ -39,11 +105,24 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:style[@w:styleId=\"Heading1\"]/w:pPr/w:shd[@w:themeFill=\"accent6\"])",
+          "message": "Kiểm tra lại Thay đổi màu nền của kiểu Heading 1 là Green, Accent 6, màu nền của kiểu Heading…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:style[@w:styleId=\"Heading2\"]/w:pPr/w:shd[@w:themeFill=\"accent6\"])",
+          "message": "Kiểm tra lại Thay đổi màu nền của kiểu Heading 1 là Green, Accent 6, màu nền của kiểu Heading…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm phông chữ Tahoma và sắc độ."
         }
       ]
     },
@@ -56,11 +135,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:p[contains(.,\"Du lịch Đà Lạt\")]//w14:textFill | //w:p[contains(.,\"Du lịch Đà Lạt\")]//w14:scene3d)",
+          "message": "Kiểm tra lại Định dạng lại dòng tiêu đề “Du lịch Đà Lạt” sao cho hiệu ứng chữ (Text Effects…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm hiệu ứng chữ."
         }
       ]
     },
@@ -73,11 +159,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:framePr[@w:dropCap=\"drop\"])",
+          "message": "Kiểm tra lại Tạo Drop Cap cho đoạn văn bản sau dòng chữ “Du lịch Đà Lạt” như sau:."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -90,11 +183,15 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "highlight",
+          "label": "Tô nền (Highlight) màu xanh (green) cho dòng văn bản “Đặt online TẠI ĐÂY”:",
+          "text": "Đặt online TẠI ĐÂY",
+          "color": 11
         }
       ]
     },
@@ -107,11 +204,21 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "HƯỚNG DẪN CÁCH ĐẶT KHUYẾN MÃI NÀY"
+          },
+          "assert": [
+            {
+              "path": "Font.Spacing",
+              "equals": 8
+            }
+          ]
         }
       ]
     },
@@ -124,28 +231,48 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 2, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Du lịch Đà Lạt"
+          },
+          "assert": [
+            {
+              "path": "Font.Spacing",
+              "equals": 8
+            }
+          ]
         }
       ]
     },
     {
       "title": "Xem văn bản ở dạng Web layout, sau đó xem ở dạng Print Layout.",
       "text": "Xem văn bản ở dạng Web layout, sau đó xem ở dạng Print Layout.",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 2, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 2, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan4.pdf · trang 2, câu 8",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 2, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveWindow.View.Type",
+              "equals": 6
+            }
+          ],
+          "live": true
         }
       ]
     },
@@ -158,11 +285,24 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "content",
+          "label": "Chèn nội dung tập tin Tours.docx vào cuối văn bản",
+          "texts": [
+            "CÁC TOUR KHÁC",
+            "Da Lat 3N2Đ",
+            "Da Lat 3N4Đ"
+          ],
+          "exclude": []
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 2, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí và định dạng nội dung đã chèn."
         }
       ]
     },
@@ -175,62 +315,101 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 2, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.table"
+          },
+          "assert": [
+            {
+              "path": "Range.Text",
+              "regex": "(?s)^(?!.*3N2Đ).*3 ngày 2 đêm"
+            }
+          ]
         }
       ]
     },
     {
       "title": "Thay đổi độ phóng đại của văn bản để có thể nhìn thấy toàn cảnh một trang văn bản…",
       "text": "Thay đổi độ phóng đại của văn bản để có thể nhìn thấy toàn cảnh một trang văn bản trên màn hình.",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 2, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 2, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan4.pdf · trang 2, câu 11",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 2, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveWindow.View.Zoom.PageFit",
+              "equals": 1
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Tách văn bản thành 2 phần và bỏ tách.",
       "text": "Tách văn bản thành 2 phần và bỏ tách.",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 2, câu 12 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 2, câu 12 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan4.pdf · trang 2, câu 12",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 2, câu 12 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveWindow.Split",
+              "equals": true
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Mở một cửa sổ mới của tài liệu hiện tại và xem hai cửa sổ cạnh nhau.",
       "text": "Mở một cửa sổ mới của tài liệu hiện tại và xem hai cửa sổ cạnh nhau.",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 2, câu 13 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 2, câu 13 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan4.pdf · trang 2, câu 13",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 2, câu 13 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Windows.Count",
+              "min": 2
+            }
+          ],
+          "live": true
         }
       ]
     },
@@ -243,11 +422,12 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan4.pdf, trang 2, câu 14 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Result.pdf."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "BTTL_Tuan4.docx"
         }
       ]
     }

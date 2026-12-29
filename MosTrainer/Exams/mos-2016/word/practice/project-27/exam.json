@@ -7,7 +7,7 @@
   "projectNumber": 27,
   "studyOnly": true,
   "title": "Tuần 6 · CLC · Tại lớp · Data1",
-  "description": "Tuần 6 · CLC · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 6 · CLC · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan6/CLC_BTTL_Word2016_Tuan6.pdf",
   "template": "Resources/Data1_Tuan6_Input.docx",
   "resourcesFolder": "Resources",
@@ -22,11 +22,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//wp:docPr[@descr=\"Trưởng phái đoàn EU tại Việt Nam\"] | //*[local-name()=\"cNvPr\" and @descr=\"Trưởng phái đoàn EU tại Việt Nam\"])",
+          "message": "Kiểm tra lại Định dạng hình trang 2 của tập tin Data1_Tuan6_Input.docx giống với…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -39,11 +46,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//wp:docPr[@descr=\"Đại sứ đặc mệnh toàn quyền Cộng hòa Séc tại Việt Nam\"] | //*[local-name()=\"cNvPr\" and @descr=\"Đại sứ đặc mệnh toàn quyền Cộng hòa Séc tại Việt Nam\"])",
+          "message": "Kiểm tra lại Định dạng hình trang 2 của tập tin Data1_Tuan6_Input.docx giống với…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -56,11 +70,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(count(//w:body//w:txbxContent)>=2)",
+          "message": "Kiểm tra lại Hai text box với nội dung canh giữa, in nghiêng."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
@@ -90,11 +111,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//a14:backgroundRemoval)",
+          "message": "Kiểm tra lại Định dạng hình trang 2 của tập tin Data1_Tuan6_Input.docx giống với…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí và kích thước ảnh."
         }
       ]
     },
@@ -107,11 +135,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//*[local-name()=\"wgp\"] | //w:body//v:group)",
+          "message": "Kiểm tra lại Nhóm tất cả hình lại thành 1 nhóm."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     }

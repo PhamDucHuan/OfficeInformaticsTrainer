@@ -7,7 +7,7 @@
   "projectNumber": 13,
   "studyOnly": true,
   "title": "Tuần 4 · CLC · Tại lớp · Data0",
-  "description": "Tuần 4 · CLC · Tại lớp · Data0. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 4 · CLC · Tại lớp · Data0. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan4/CLC_BTTL_Word2016_Tuan4.pdf",
   "template": "Resources/Data0_Tuan4_Input.docx",
   "resourcesFolder": "Resources",
@@ -22,11 +22,23 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data0_Tuan4_Output.pdf."
+          "type": "2016.layout",
+          "mosRequirement": true,
+          "pages": [
+            {
+              "width": 48,
+              "ratio": 0.7727272727272727,
+              "ink": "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"
+            },
+            {
+              "width": 48,
+              "ratio": 0.7727272727272727,
+              "ink": "7ZZba9xADIWT+H4Zezy+r+3dTTfZbhLaQPP//1s/LDCFNnkobSBE52HQHGnOSLIGfHWl+JAIY7/s0nrKyzY1dVK0aXsoMDIbdccSPi0jAoLIwx6+2GrIiMxs3MzGD266QzGcbH9bcqSeDF4Y4jlLWLsvCFvjIwLcLi+axA6Z2Cj/no/n38wP9e6+mr46ZKsxO35vm8UsjzVq8AjCo0PA7uwI4K7xzh6fO2Qhb5874gleHhviuwMi+XypSQwvwehT43xxbEm4v7X1bJDKXfx3PUxMaPuMlMLEJwfqgkGZ3NAMYh8XjHGxdFi22Z/K/yfYPzWHby2fg+91+tHTaqrGmM6Oq/GeXvrxZO9eBrpEDDxNvr7+8MN87fmRbWM3BDS3qGPbYfhJHrs+aabQVF6UvHM+5fGpODzEVWeWc7475dMddrG/YJv5npTev0tpmiZJslvRdZ1zbhzHvu/btsW21sJvzDzPrFVV1XUN2a1omoaYZVkg8Y4rYPb7/TAM0zSJCAowchD7jZTiOOZqbinLsl6BwdYYgyGuPM+R5Xa82BJALWwxiCEr4alOmKIoIBFhZSsHWWWL97V8sixzK6TwagUlyJbSxEux5IMm+XMLaxRFrL7vs5JbGIYkA4kgRroCWz4BMQTg5ayEvZYPLqkIUCCZi4EOt0u2iIg4mv91fkgmCIKtHClE6pUOkBI5SCZSoJQPNn5riLROjrBu7YJkhZGYN4ryPI+G8y0Ilq9Mf2SEADPD595G69fBAHilk9wlpyBZ4WHgZaJk2DZNmUkufS0lkucV8DQYD6ZF5k0eDiSreJkoNFl5IDJXVIFBJAEbz1l5iTA8OhGR57m9UBn7Nz4ZIhxBmZWL0EdqWCHJyIPFRnBZIS3VfySFQqFQKBQKhUKhUCgUCoVCoVAoFIpPiJ8="
+            }
+          ]
         }
       ]
     }

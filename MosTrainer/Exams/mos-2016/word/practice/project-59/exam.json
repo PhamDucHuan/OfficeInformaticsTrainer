@@ -7,7 +7,7 @@
   "projectNumber": 59,
   "studyOnly": true,
   "title": "Tuần 11 · CLC · Tại lớp · Data2",
-  "description": "Tuần 11 · CLC · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 11 · CLC · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan11/CLC_BTTL_Word2016_Tuan11.pdf",
   "template": "Resources/Data2_Tuan11.docx",
   "resourcesFolder": "Resources",
@@ -16,17 +16,64 @@
     {
       "title": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:",
       "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\n• Thiết lập tùy chọn Word sao cho không còn nhìn thấy các lỗi như trong hình:\n• Thiết lập tùy chọn sao cho Word không tự động viết hoa chữ cái đầu câu.\n• Thiết lập tùy chọn sao cho Word tự động thay từ “HCMC” thành “Ho Chi Minh City”.\n• Thêm từ “Contoso” vào tất cả các ngoại lệ tự động sửa lỗi.\n• Thiết lập tùy chọn sao cho Word không tự động thay thế từ khi nhập.",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan11.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ShowSpellingErrors",
+              "equals": false
+            },
+            {
+              "path": "ShowGrammaticalErrors",
+              "equals": false
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Application.AutoCorrect.CorrectSentenceCaps",
+              "equals": false
+            },
+            {
+              "path": "Application.AutoCorrect.ReplaceText",
+              "equals": false
+            }
+          ],
+          "live": true
+        },
+        {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "entry",
+          "label": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:",
+          "name": "HCMC",
+          "value": "Ho Chi Minh City",
+          "live": true
+        },
+        {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "exception",
+          "label": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:",
+          "live": true
         }
       ]
     }

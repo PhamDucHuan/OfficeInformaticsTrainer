@@ -7,7 +7,7 @@
   "projectNumber": 14,
   "studyOnly": true,
   "title": "Tuần 4 · CLC · Tại lớp · Data1",
-  "description": "Tuần 4 · CLC · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 4 · CLC · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan4/CLC_BTTL_Word2016_Tuan4.pdf",
   "template": "Resources/Data1_Tuan4_Input.docx",
   "resourcesFolder": "Resources",
@@ -22,11 +22,14 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "section",
+          "label": "Chèn ngắt phân vùng (section) dạng qua trang (Next Page) trước đoạn “Những công…",
+          "text": "Những công việc cụ thể"
         }
       ]
     },
@@ -39,11 +42,21 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Công ty TNHH Phương Bắc"
+          },
+          "assert": [
+            {
+              "path": "Style.NameLocal",
+              "equals": "Tên Công ty"
+            }
+          ]
         }
       ]
     },
@@ -56,11 +69,43 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Biên bản ghi nhớ"
+          },
+          "assert": [
+            {
+              "path": "Font.Name",
+              "equals": "Times New Roman"
+            },
+            {
+              "path": "Font.Bold",
+              "equals": true
+            },
+            {
+              "path": "Font.Size",
+              "equals": 30
+            },
+            {
+              "path": "Font.Color",
+              "equals": 255
+            },
+            {
+              "path": "ParagraphFormat.Alignment",
+              "equals": 1
+            }
+          ]
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(.,\"BIÊN BẢN GHI NHỚ\")])",
+          "message": "Kiểm tra lại Định dạng trang 1 của tập tin Data1_Tuan4_Input.docx giống với…."
         }
       ]
     },
@@ -73,11 +118,25 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "BIÊN BẢN GHI NHỚ VIỆC CỘNG TÁC KINH DOANH với CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ DỊCH VỤ TÀI CHÍNH LONG THÀNH"
+          },
+          "assert": [
+            {
+              "path": "HighlightColorIndex",
+              "equals": 4
+            },
+            {
+              "path": "Font.Underline",
+              "equals": 1
+            }
+          ]
         }
       ]
     },
@@ -107,96 +166,163 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:framePr[@w:dropCap=\"drop\"])",
+          "message": "Kiểm tra lại Định dạng trang 1 của tập tin Data1_Tuan4_Input.docx giống với…."
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm vị trí."
         }
       ]
     },
     {
       "title": "Xem văn bản ở chế độ Web Layout, sau đó xem lại văn bản ở chế độ Print Layout",
       "text": "Áp dụng các cách hiển thị khác nhau cho văn bản Data1_Tuan4_Output.docx như sau\n• Xem văn bản ở chế độ Web Layout, sau đó xem lại văn bản ở chế độ Print Layout",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan4.pdf · trang 2, câu 3",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveWindow.View.Type",
+              "equals": 6
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Hiển thị thước định dạng và sau đó tắt thước định dạng (Ruler)",
       "text": "Áp dụng các cách hiển thị khác nhau cho văn bản Data1_Tuan4_Output.docx như sau\n• Hiển thị thước định dạng và sau đó tắt thước định dạng (Ruler)",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan4.pdf · trang 2, câu 3",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveWindow.DisplayRulers",
+              "equals": true
+            }
+          ],
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm ẩn lại thước sau khi kiểm tra."
         }
       ]
     },
     {
       "title": "Ẩn/hiện kí tự không in",
       "text": "Áp dụng các cách hiển thị khác nhau cho văn bản Data1_Tuan4_Output.docx như sau\n• Ẩn/hiện kí tự không in",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan4.pdf · trang 2, câu 3",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveWindow.View.ShowAll",
+              "equals": true
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Phóng to văn bản lên 200% rồi sau đó thu nhỏ văn bản về 100%",
       "text": "Áp dụng các cách hiển thị khác nhau cho văn bản Data1_Tuan4_Output.docx như sau\n• Phóng to văn bản lên 200% rồi sau đó thu nhỏ văn bản về 100%",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan4.pdf · trang 2, câu 3",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveWindow.View.Zoom.Percentage",
+              "equals": 200
+            }
+          ],
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm thu nhỏ lại."
         }
       ]
     },
     {
       "title": "Mở thêm một cửa sổ mới hiển thị văn bản Data1_Tuan4_Output.docx",
       "text": "Áp dụng các cách hiển thị khác nhau cho văn bản Data1_Tuan4_Output.docx như sau\n• Mở thêm một cửa sổ mới hiển thị văn bản Data1_Tuan4_Output.docx",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan4.pdf · trang 2, câu 3",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Windows.Count",
+              "min": 2
+            }
+          ],
+          "live": true
         }
       ]
     },
@@ -220,17 +346,27 @@
     {
       "title": "Tách văn bản thành 2 phần",
       "text": "Áp dụng các cách hiển thị khác nhau cho văn bản Data1_Tuan4_Output.docx như sau\n• Tách văn bản thành 2 phần",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan4.pdf · trang 2, câu 3",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveWindow.Split",
+              "equals": true
+            }
+          ],
+          "live": true
         }
       ]
     },
@@ -254,85 +390,116 @@
     {
       "title": "Hiển thị cửa sổ điều hướng (Navigation Pane)",
       "text": "Điều hướng và tìm kiếm trong tài liệu Data1_Tuan4_Output.docx như sau\n• Hiển thị cửa sổ điều hướng (Navigation Pane)",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan4.pdf · trang 2, câu 4",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveWindow.DocumentMap",
+              "equals": true
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Di chuyển đến tiêu đề “Biên bản ghi nhớ”",
       "text": "Điều hướng và tìm kiếm trong tài liệu Data1_Tuan4_Output.docx như sau\n• Di chuyển đến tiêu đề “Biên bản ghi nhớ”",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan4.pdf · trang 2, câu 4",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "navigate",
+          "label": "Di chuyển đến tiêu đề “Biên bản ghi nhớ”",
+          "text": "Biên bản ghi nhớ",
+          "live": true
         }
       ]
     },
     {
       "title": "Di chuyển đến trang 2 của văn bản",
       "text": "Điều hướng và tìm kiếm trong tài liệu Data1_Tuan4_Output.docx như sau\n• Di chuyển đến trang 2 của văn bản",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan4.pdf · trang 2, câu 4",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "navigate",
+          "label": "Di chuyển đến trang 2 của văn bản",
+          "page": 2,
+          "live": true
         }
       ]
     },
     {
       "title": "Tìm từ “kinh doanh” và tô màu (highlight) cho tất cả các từ tìm được",
       "text": "Điều hướng và tìm kiếm trong tài liệu Data1_Tuan4_Output.docx như sau\n• Tìm từ “kinh doanh” và tô màu (highlight) cho tất cả các từ tìm được",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan4.pdf · trang 2, câu 4",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "highlight",
+          "label": "Tìm từ “kinh doanh” và tô màu (highlight) cho tất cả các từ tìm được",
+          "text": "kinh doanh",
+          "live": true
         }
       ]
     },
     {
       "title": "Tìm từ “kinh doanh” và thay thế thành từ “buôn bán”",
       "text": "Điều hướng và tìm kiếm trong tài liệu Data1_Tuan4_Output.docx như sau\n• Tìm từ “kinh doanh” và thay thế thành từ “buôn bán”",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan4.pdf · trang 2, câu 4",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "content",
+          "label": "Tìm từ “kinh doanh” và thay thế thành từ “buôn bán”",
+          "texts": [
+            "buôn bán"
+          ],
+          "exclude": [
+            "kinh doanh"
+          ],
+          "live": true
         }
       ]
     },
@@ -345,28 +512,44 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "content",
+          "label": "Tìm từ “buôn bán” và thay thế thành từ “kinh doanh” chỉ trong đoạn văn bản có…",
+          "texts": [
+            "kinh doanh",
+            "buôn bán"
+          ],
+          "exclude": []
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm phạm vi đoạn Drop Cap."
         }
       ]
     },
     {
       "title": "Dùng chức năng Go To để di chuyển đến phân vùng (section) thứ 2 (section bắt đầu…",
       "text": "Điều hướng và tìm kiếm trong tài liệu Data1_Tuan4_Output.docx như sau\n• Dùng chức năng Go To để di chuyển đến phân vùng (section) thứ 2 (section bắt đầu bằng “Những công việc cụ thể sẽ được nêu rõ trong bản phụ lục đính kèm”)",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan4.pdf · trang 2, câu 4",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan4_Output.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "navigate",
+          "label": "Dùng chức năng Go To để di chuyển đến phân vùng (section) thứ 2 (section bắt đầu…",
+          "section": 2,
+          "live": true
         }
       ]
     }

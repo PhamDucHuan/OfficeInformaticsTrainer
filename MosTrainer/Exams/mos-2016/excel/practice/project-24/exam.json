@@ -7,7 +7,7 @@
   "projectNumber": 24,
   "studyOnly": true,
   "title": "Tuần 9 · CLC · Tại lớp",
-  "description": "Tuần 9 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 9 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "excel/CLC_Tuan9_Excel/CLC_BTTL_Excel_Tuan9.xlsx",
   "template": "Resources/CLC_BTTL_Excel_Tuan9.xlsx",
   "resourcesFolder": "Resources",
@@ -19,11 +19,41 @@
       "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 7",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "MOS Learning list",
+          "range": "C3:C26",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            "Cơ sở tin học 3",
+            "Cơ sở tin học 1",
+            "Cơ sở tin học 1",
+            "Cơ sở tin học 1",
+            "Cơ sở tin học 1",
+            "Cơ sở tin học 2",
+            "Cơ sở tin học 2",
+            "Cơ sở tin học 2",
+            "Cơ sở tin học 2",
+            "Cơ sở tin học 2",
+            "Cơ sở tin học 1",
+            "Cơ sở tin học 1",
+            "Cơ sở tin học 1",
+            "Cơ sở tin học 1",
+            "Cơ sở tin học 1",
+            "Cơ sở tin học 3",
+            "Cơ sở tin học 2",
+            "Cơ sở tin học 2",
+            "Cơ sở tin học 2",
+            "Cơ sở tin học 2",
+            "Cơ sở tin học 2",
+            "Cơ sở tin học 2",
+            "Cơ sở tin học 3",
+            "Cơ sở tin học 2"
+          ]
         }
       ]
     },
@@ -33,11 +63,41 @@
       "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 8",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "MOS Learning list",
+          "range": "J3:J26",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            "Điện-Điện Tử",
+            "Điện-Điện Tử",
+            "QTKD",
+            "QTKD",
+            "CNTT",
+            "Kế Toán",
+            "Kế Toán",
+            "Kế Toán",
+            "Kế Toán",
+            "Kế Toán",
+            "CNTT",
+            "Ngoại Ngữ",
+            "Ngoại Ngữ",
+            "Khoa Học ƯD",
+            "Khoa Học ƯD",
+            "Khoa Học ƯD",
+            "Khoa Học ƯD",
+            "Khoa Học ƯD",
+            "Khoa Học ƯD",
+            "QTKD",
+            "QTKD",
+            "Điện-Điện Tử",
+            "CNTT",
+            "CNTT"
+          ]
         }
       ]
     },
@@ -47,11 +107,41 @@
       "hint": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 9",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "MOS Learning list",
+          "range": "K3:K26",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            45,
+            35,
+            35,
+            35,
+            35,
+            40,
+            40,
+            40,
+            40,
+            40,
+            35,
+            35,
+            35,
+            35,
+            35,
+            45,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            45,
+            40
+          ]
         }
       ]
     },
@@ -61,11 +151,40 @@
       "hint": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 10",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "MOS Learning list",
+          "range": "I3:I26",
+          "values": [
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)",
+            "=PROPER(G3&\" \"&H3)"
+          ],
+          "caseSensitive": true
         }
       ]
     },
@@ -75,11 +194,52 @@
       "hint": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 12",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "MOS Score list",
+          "range": "F3:F37",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            31,
+            14,
+            7,
+            16,
+            18,
+            15,
+            11,
+            9,
+            25,
+            23,
+            33,
+            30,
+            34,
+            26,
+            34,
+            19,
+            1,
+            32,
+            5,
+            3,
+            8,
+            20,
+            12,
+            24,
+            10,
+            22,
+            17,
+            4,
+            6,
+            28,
+            27,
+            29,
+            13,
+            2,
+            20
+          ]
         }
       ]
     },
@@ -89,11 +249,52 @@
       "hint": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 13",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "MOS Score list",
+          "range": "G3:G37",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            750,
+            500,
+            400,
+            700,
+            750,
+            400,
+            500,
+            400,
+            700,
+            750,
+            700,
+            700,
+            500,
+            500,
+            700,
+            750,
+            500,
+            400,
+            500,
+            700,
+            400,
+            750,
+            400,
+            750,
+            750,
+            750,
+            500,
+            500,
+            750,
+            750,
+            700,
+            700,
+            750,
+            500,
+            750
+          ]
         }
       ]
     },
@@ -103,11 +304,52 @@
       "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 14",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "MOS Score list",
+          "range": "H3:H37",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            "MTCN",
+            "Kế Toán",
+            "MTCN",
+            "Ngoại Ngữ",
+            "MTCN",
+            "Điện-Điện Tử",
+            "KTCT",
+            "Điện-Điện Tử",
+            "CNTT",
+            "KTCT",
+            "CNTT",
+            "MTCN",
+            "MTCN",
+            "MTCN",
+            "Ngoại Ngữ",
+            "MTCN",
+            "KHXHNV",
+            "Ngoại Ngữ",
+            "Ngoại Ngữ",
+            "Luật",
+            "Khoa Học ƯD",
+            "MTCN",
+            "Luật",
+            "QTKD",
+            "KTCT",
+            "KHXHNV",
+            "Ngoại Ngữ",
+            "Ngoại Ngữ",
+            "KTCT",
+            "KHXHNV",
+            "Ngoại Ngữ",
+            "BHLĐ",
+            "Luật",
+            "QTKD",
+            "MTCN"
+          ]
         }
       ]
     },
@@ -117,11 +359,85 @@
       "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 15",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "MOS Result list",
+          "range": "D39:D41",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            9,
+            5,
+            4
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "MOS Result list",
+          "range": "E39:E41",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            370,
+            200,
+            112
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "MOS Result list",
+          "range": "F39:F41",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            754.6666666666666,
+            749.8,
+            550.25
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "MOS Result list",
+          "range": "I39:I41",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            9,
+            12,
+            3
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "MOS Result list",
+          "range": "J39:J41",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            287,
+            480,
+            135
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "MOS Result list",
+          "range": "K39:K41",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            630.8888888888889,
+            737.8333333333334,
+            773
+          ]
         }
       ]
     },
@@ -131,11 +447,40 @@
       "hint": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 16",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "MOS Result list",
+          "range": "I3:I26",
+          "values": [
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)",
+            "=UPPER(G3&\" \"&H3)"
+          ],
+          "caseSensitive": true
         }
       ]
     },
@@ -145,11 +490,27 @@
       "hint": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 18",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "CTP",
+          "range": "G3:G12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            66,
+            2,
+            19,
+            28,
+            12,
+            4,
+            10,
+            5,
+            62,
+            9
+          ]
         }
       ]
     },
@@ -159,11 +520,27 @@
       "hint": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 19",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "CTP",
+          "range": "H3:H12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            13000,
+            10000,
+            10000,
+            10000,
+            13000,
+            13500,
+            10500,
+            15000,
+            15000,
+            10000
+          ]
         }
       ]
     },
@@ -173,11 +550,27 @@
       "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 20",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "CTP",
+          "range": "I3:I12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            0.55,
+            0.14,
+            0.55,
+            0.55,
+            0.39,
+            0.14,
+            0.22,
+            0.19,
+            0.6,
+            0.25
+          ]
         }
       ]
     },
@@ -187,11 +580,27 @@
       "hint": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 21",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "CTP",
+          "range": "J3:J12",
+          "formula": true,
+          "pattern": "[A-Z]{1,3}[0-9]+|\\[[^\\]]+\\]",
+          "values": [
+            858000.55,
+            20000.14,
+            190000.55,
+            280000.55,
+            156000.39,
+            54000.14,
+            105000.22,
+            75000.19,
+            930000.6,
+            90000.25
+          ]
         }
       ]
     }

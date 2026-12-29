@@ -171,6 +171,20 @@ public sealed partial class StudyProjectForm
             buttons.Controls.Add(MosVisuals.Action(L("Tiếp tục", "Continue"), MosVisuals.Blue, (_, _) => dialog.Close()));
             if (_project.SelectedIndex + 1 < _projects.Count) buttons.Controls.Add(MosVisuals.Action(L("Project tiếp", "Next project"), MosVisuals.Blue, (_, _) => { dialog.DialogResult = DialogResult.Yes; }));
             dialog.Controls.Add(list); dialog.Controls.Add(buttons);
+            if (Current.OfficeVersionKey == OfficeVersions.Office2016 && Current.Tasks.Any(Grader.NeedsDocument))
+            {
+                var rows = _questionChecks[Current.Id].Select((check, i) => check.Result ??
+                    new TaskResult { Task = Current.Tasks[i], Index = i, RequiresReview = true }).ToArray();
+                var score = ExamScoring.Evaluate(Current, rows);
+                string summary = L($"{score.Score}/{score.Maximum} điểm    ·    Đúng {score.Correct}/{score.Total}    ·    Cần đối chiếu {score.Pending}",
+                    $"{score.Score}/{score.Maximum} points    ·    Correct {score.Correct}/{score.Total}    ·    Pending review {score.Pending}");
+                var label = Theme.Label(summary, 11);
+                label.Dock = DockStyle.Top;
+                label.AutoSize = false;
+                label.Height = 38;
+                label.TextAlign = ContentAlignment.MiddleCenter;
+                dialog.Controls.Add(label);
+            }
             if (dialog.ShowDialog(this) == DialogResult.Yes) { _project.SelectedIndex++; SelectDockQuestion(0); }
         }
         catch (Exception ex) { SetFeedback(L("Chưa chấm được project: ", "Could not grade the project: ") + ex.Message, Theme.Fail, true); }

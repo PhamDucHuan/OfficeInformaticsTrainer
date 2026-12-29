@@ -7,7 +7,7 @@
   "projectNumber": 34,
   "studyOnly": true,
   "title": "Tuần 7 · CLC · Về nhà",
-  "description": "Tuần 7 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "description": "Tuần 7 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "word/CLC_BT_Word_Tuan7/CLC_BTVN_Word2016_Tuan7.pdf",
   "template": "Resources/Data2_Tuan7_Input.docx",
   "resourcesFolder": "Resources",
@@ -67,17 +67,27 @@
     {
       "title": "Định dạng tập tin Data2_Tuan7_Input.docx giống với Data2_Tuan7_Output.pdf dựa vào…",
       "text": "Định dạng tập tin Data2_Tuan7_Input.docx giống với Data2_Tuan7_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nd. SmartArt 1\no Văn bản bao bọc quanh SmartArt (Wrap Text): Square\no Màu SmartArt: Colorful Range - Accent Colors 2 to 3\no Kiểu SmartArt (SmartARt Style): Cartoon",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan7.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "partial",
       "checks": [
         {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "Định dạng tập tin Data2_Tuan7_Input.docx giống với Data2_Tuan7_Output.pdf dựa vào…",
+          "kind": 24,
+          "n": 1,
+          "live": true
+        },
+        {
           "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Output.pdf."
+          "mosRequirement": true,
+          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
