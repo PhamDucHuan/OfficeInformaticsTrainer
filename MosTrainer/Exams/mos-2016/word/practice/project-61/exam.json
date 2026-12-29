@@ -1,0 +1,153 @@
+{
+  "id": "mos-2016-word-practice-61",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 61,
+  "studyOnly": true,
+  "title": "Tuần 11 · CLC · Về nhà · Data4",
+  "description": "Tuần 11 · CLC · Về nhà · Data4. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/CLC_BT_Word_Tuan11/CLC_BTVN_Word2016_Tuan11.pdf",
+  "template": "Resources/Data4_Tuan11_Input.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "a. Chèn tiêu đề đầu trang và cuối trang cho tài liệu.",
+      "text": "Định dạng Data4_Tuan11_Input.docx giống với Data4_Tuan11_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\na. Chèn tiêu đề đầu trang và cuối trang cho tài liệu.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data4_Tuan11_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan11.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data4_Tuan11_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "b. Tạo một nhãn mới cho hình với tên “Hình”.",
+      "text": "Định dạng Data4_Tuan11_Input.docx giống với Data4_Tuan11_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nb. Tạo một nhãn mới cho hình với tên “Hình”.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data4_Tuan11_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan11.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data4_Tuan11_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "c. Chèn hình “Hinh2.jpg” sau phần nội dung của đề mục “1.1.2 Đánh giá” và chèn…",
+      "text": "Định dạng Data4_Tuan11_Input.docx giống với Data4_Tuan11_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nc. Chèn hình “Hinh2.jpg” sau phần nội dung của đề mục “1.1.2 Đánh giá” và chèn chú thích (caption) cho hình với nhãn và nội dung “Hình 1. Mục đích của kiểm tra đánh giá”.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data4_Tuan11_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan11.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data4_Tuan11_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "d. Chèn và định dạng hình “Hinh3.jpg” sau phần nội dung của đề mục “1.3.1 Khái…",
+      "text": "Định dạng Data4_Tuan11_Input.docx giống với Data4_Tuan11_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nd. Chèn và định dạng hình “Hinh3.jpg” sau phần nội dung của đề mục “1.3.1 Khái niệm” và chèn chú thích (caption) cho hình với nhãn và nội dung “Hình 2. Trắc nghiệm khách quan”.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data4_Tuan11_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan11.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data4_Tuan11_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "e. Chèn và định dạng SmartArt sau phần nội dung của đề mục “3. Tiến trình xây…",
+      "text": "Định dạng Data4_Tuan11_Input.docx giống với Data4_Tuan11_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\ne. Chèn và định dạng SmartArt sau phần nội dung của đề mục “3. Tiến trình xây dựng ngân hàng câu hỏi trắc nghiệm khách quan” và chèn chú thích (caption) cho sơ đồ với nhãn và nội dung “Hình 3. Quy trình xây dựng ngân hàng TNKQ”.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data4_Tuan11_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan11.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data4_Tuan11_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "f. Tạo 1 trang mới sau trang mục lục. Nhập và chèn danh mục hình ảnh như trong…",
+      "text": "Định dạng Data4_Tuan11_Input.docx giống với Data4_Tuan11_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nf. Tạo 1 trang mới sau trang mục lục. Nhập và chèn danh mục hình ảnh như trong file Data4_Tuan11_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data4_Tuan11_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan11.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data4_Tuan11_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "g. Cập nhật lại số trang cho bảng MỤC LỤC.",
+      "text": "Định dạng Data4_Tuan11_Input.docx giống với Data4_Tuan11_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\ng. Cập nhật lại số trang cho bảng MỤC LỤC.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data4_Tuan11_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan11.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data4_Tuan11_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Mở file Data4_Tuan11_Input.docx. In các trang lẻ của văn bản thành tập tin…",
+      "text": "Mở file Data4_Tuan11_Input.docx. In các trang lẻ của văn bản thành tập tin Sample.pdf với hai trang trên một tờ giấy.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data4_Tuan11_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan11.pdf · trang 2, câu 3",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan11.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data4_Tuan11_Output.pdf."
+        }
+      ]
+    }
+  ]
+}

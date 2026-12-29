@@ -1,0 +1,199 @@
+{
+  "id": "mos-2016-excel-practice-24",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 24,
+  "studyOnly": true,
+  "title": "Tuần 9 · CLC · Tại lớp",
+  "description": "Tuần 9 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/CLC_Tuan9_Excel/CLC_BTTL_Excel_Tuan9.xlsx",
+  "template": "Resources/CLC_BTTL_Excel_Tuan9.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Dựa vào Mã môn học (CourseID) và Bảng 2 để tìm tên môn học (Subject) mà SV đăng kí",
+      "text": "Hàm Rank, Vlookup, Hlookup Trong trang tính MOS Learning list, kí tự thứ 3 của Mã Lớp (ClassID) cho biết bậc đào tạo của sinh viên, 0 - là ĐH, 8 - là CĐ. Thực hiện các yêu cầu sau:\nDựa vào Mã môn học (CourseID) và Bảng 2 để tìm tên môn học (Subject) mà SV đăng kí",
+      "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 7",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Dựa vào kí tự đầu của MSSV (StudentNo) và Bảng 1 để tìm Tên Khoa (Faculty) của SV.",
+      "text": "Hàm Rank, Vlookup, Hlookup Trong trang tính MOS Learning list, kí tự thứ 3 của Mã Lớp (ClassID) cho biết bậc đào tạo của sinh viên, 0 - là ĐH, 8 - là CĐ. Thực hiện các yêu cầu sau:\nDựa vào kí tự đầu của MSSV (StudentNo) và Bảng 1 để tìm Tên Khoa (Faculty) của SV.",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Dựa vào Mã môn học và Bảng 2 để tìm học phí cho từng môn học mà SV đăng kí, đối…",
+      "text": "Hàm Rank, Vlookup, Hlookup Trong trang tính MOS Learning list, kí tự thứ 3 của Mã Lớp (ClassID) cho biết bậc đào tạo của sinh viên, 0 - là ĐH, 8 - là CĐ. Thực hiện các yêu cầu sau:\nDựa vào Mã môn học và Bảng 2 để tìm học phí cho từng môn học mà SV đăng kí, đối với những sinh viên bậc Cao đẳng thì chỉ bằng 80% mức học phí của ĐH.",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tạo chuỗi Họ tên (Full Name) cho mỗi sinh viên gồm Họ (LastName) và Tên…",
+      "text": "Hàm Rank, Vlookup, Hlookup Trong trang tính MOS Learning list, kí tự thứ 3 của Mã Lớp (ClassID) cho biết bậc đào tạo của sinh viên, 0 - là ĐH, 8 - là CĐ. Thực hiện các yêu cầu sau:\nTạo chuỗi Họ tên (Full Name) cho mỗi sinh viên gồm Họ (LastName) và Tên (FirstName) viết hoa chữ cái đầu, cách nhau khoảng trắng (Ví dụ: Đỗ Bảo Nhi).",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Xếp hạng (Ranking) sinh viên dựa vào điểm thi MOS (Mos Score) (theo thứ tự giảm dần)",
+      "text": "Hàm Rank, Vlookup, Hlookup Trong trang tính MOS Score list, kí tự thứ 2 và 3 của mã số sinh viên (StudentNo) thể hiện năm nhập học. Thực hiện các yêu cầu sau:\nXếp hạng (Ranking) sinh viên dựa vào điểm thi MOS (Mos Score) (theo thứ tự giảm dần)",
+      "hint": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Dựa vào kí tự 2 và 3 của MSSV và Bảng 3, tìm điểm đạt (Required score) của mỗi…",
+      "text": "Hàm Rank, Vlookup, Hlookup Trong trang tính MOS Score list, kí tự thứ 2 và 3 của mã số sinh viên (StudentNo) thể hiện năm nhập học. Thực hiện các yêu cầu sau:\nDựa vào kí tự 2 và 3 của MSSV và Bảng 3, tìm điểm đạt (Required score) của mỗi sinh viên",
+      "hint": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Dựa vào kí tự đầu của MSSV và Bảng 4, tìm khoa (Faculty) cho sinh viên.",
+      "text": "Hàm Rank, Vlookup, Hlookup Trong trang tính MOS Score list, kí tự thứ 2 và 3 của mã số sinh viên (StudentNo) thể hiện năm nhập học. Thực hiện các yêu cầu sau:\nDựa vào kí tự đầu của MSSV và Bảng 4, tìm khoa (Faculty) cho sinh viên.",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính MOS Result list, thống kê số sinh viên, tổng học phí, điểm trung…",
+      "text": "Hàm Rank, Vlookup, Hlookup\nTrong trang tính MOS Result list, thống kê số sinh viên, tổng học phí, điểm trung bình trên Bảng 5 và Bảng 6",
+      "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính MOS Result list, tạo chuỗi Họ tên (FULL NAME) in hoa cho mỗi…",
+      "text": "Hàm Rank, Vlookup, Hlookup\nTrong trang tính MOS Result list, tạo chuỗi Họ tên (FULL NAME) in hoa cho mỗi sinh viên gồm Họ (LastName) và Tên (FirstName), cách nhau khoảng trắng (Ví dụ: ĐỖ BẢO NHI)",
+      "hint": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính số ngày đi công tác điền vào cột số ngày",
+      "text": "Hàm Rank, Vlookup, Hlookup Trong trang tính CTP, thực hiện các yêu cầu sau:\nTính số ngày đi công tác điền vào cột số ngày",
+      "hint": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Công tác phí ngày: Tra trên bảng A dựa vào chức vụ và khu vực",
+      "text": "Hàm Rank, Vlookup, Hlookup Trong trang tính CTP, thực hiện các yêu cầu sau:\nCông tác phí ngày: Tra trên bảng A dựa vào chức vụ và khu vực",
+      "hint": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "PHỤ CẤP CTP: Tra trên bảng B dựa vào số ngày và khu vực",
+      "text": "Hàm Rank, Vlookup, Hlookup Trong trang tính CTP, thực hiện các yêu cầu sau:\nPHỤ CẤP CTP: Tra trên bảng B dựa vào số ngày và khu vực",
+      "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính tổng cộng chi phí công tác phải trả của từng người",
+      "text": "Hàm Rank, Vlookup, Hlookup Trong trang tính CTP, thực hiện các yêu cầu sau:\nTính tổng cộng chi phí công tác phải trả của từng người",
+      "hint": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

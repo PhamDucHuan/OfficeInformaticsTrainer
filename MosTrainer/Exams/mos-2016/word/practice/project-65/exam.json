@@ -1,0 +1,521 @@
+{
+  "id": "mos-2016-word-practice-65",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 65,
+  "studyOnly": true,
+  "title": "Tuần 13 · Ôn tập (đọc đề)",
+  "description": "Chỉ có bảng câu hỏi. Thiếu các văn bản đầu vào ghi trong đề, cần bổ sung để thực hành.",
+  "sourceReference": "word/BT_On_Word_Tuan13.xlsx",
+  "template": "",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Bai_5.docx · Chèn kí tự đặc biệt Registered vào cuối tên công ty trong phần tiêu…",
+      "text": "Bai_5.docx · Chèn kí tự đặc biệt Registered vào cuối tên công ty trong phần tiêu đề đầu trang (header).",
+      "hint": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 1 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 2",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 1 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_5.docx · Chèn nội dung tập tin 5CamKet.rtf vào cuối tập tin văn bản.",
+      "text": "Bai_5.docx · Chèn nội dung tập tin 5CamKet.rtf vào cuối tập tin văn bản.",
+      "hint": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 2 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 3",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 2 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_5.docx · Định dạng danh sách không thứ tự kiểu hình vuông cho văn bản vừa…",
+      "text": "Bai_5.docx · Định dạng danh sách không thứ tự kiểu hình vuông cho văn bản vừa chèn và khoảng cách dòng của văn bản là 1.5 lines.",
+      "hint": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 3 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 4",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 3 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_5.docx · Cuối tài liệu, chèn SmartArt dạng “Vertical Box List”, lần lượt nhập…",
+      "text": "Bai_5.docx · Cuối tài liệu, chèn SmartArt dạng “Vertical Box List”, lần lượt nhập “Điều 1”, “Điều 2”, “Điều 3” và chỉnh chiều ngang của SmartArt là 2.8”.",
+      "hint": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 4 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 5",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 4 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_5.docx · Chèn hình trái tim (Heart) vào cuối văn bản, kích thước chiều ngang…",
+      "text": "Bai_5.docx · Chèn hình trái tim (Heart) vào cuối văn bản, kích thước chiều ngang và chiều cao của trái tim là 3”. Nhập văn bản “Cam kết” vào hình trái tim. Tô nền trái tim màu đỏ đậm (Dark Red).",
+      "hint": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 5 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 6",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 5 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_5.docx · Tạo bookmark cho từ “đảo Jeju” với tên là “Jeju”.",
+      "text": "Bai_5.docx · Tạo bookmark cho từ “đảo Jeju” với tên là “Jeju”.",
+      "hint": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 6 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 7",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 6 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_5.docx · Thay đổi hướng trang in cho toàn bộ văn bản là hướng ngang.",
+      "text": "Bai_5.docx · Thay đổi hướng trang in cho toàn bộ văn bản là hướng ngang.",
+      "hint": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 7 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 7 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_5.docx · Chèn hình green.jpg vào cuối văn bản, hiệu chỉnh văn bản bao bọc…",
+      "text": "Bai_5.docx · Chèn hình green.jpg vào cuối văn bản, hiệu chỉnh văn bản bao bọc hình (Wrap Text) dạng Square, chiều ngang hình là 3” và chiều cao hình là 2.5”.",
+      "hint": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 8 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 8 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_5.docx · Hiệu chỉnh vị trí hình vừa chèn vào văn bản sao cho hình nằm ở vị…",
+      "text": "Bai_5.docx · Hiệu chỉnh vị trí hình vừa chèn vào văn bản sao cho hình nằm ở vị trí tuyệt đối theo chiều ngang so với trang là 6.79” và vị trí tuyệt đối theo chiều dọc so với trang là 2.22”.",
+      "hint": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 9 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 9 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_5.docx · Định dạng vị trí hình trái tim tại cuối giữa của cửa sổ văn bản.",
+      "text": "Bai_5.docx · Định dạng vị trí hình trái tim tại cuối giữa của cửa sổ văn bản.",
+      "hint": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 10 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_5.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 10 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_6.docx · Định dạng dòng đầu tiên thành WordArt dạng Fill - White, Outline -…",
+      "text": "Bai_6.docx · Định dạng dòng đầu tiên thành WordArt dạng Fill - White, Outline - Accent 2, Hard Shadow - Accent 2 và cỡ chữ là 16.",
+      "hint": "Đề gốc yêu cầu Bai_6.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 11 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_6.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 11 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_6.docx · Chèn hình ảnh từ tập tin “CH.jpg” trong thư mục Documents vào cuối ô…",
+      "text": "Bai_6.docx · Chèn hình ảnh từ tập tin “CH.jpg” trong thư mục Documents vào cuối ô trên cột thứ 2 trong bảng và canh giữa ô theo chiều ngang.",
+      "hint": "Đề gốc yêu cầu Bai_6.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 12 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_6.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 12 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_6.docx · Chèn vào cuối văn bản hộp văn bản (Text Box) Slice Quote và cắt đoạn…",
+      "text": "Bai_6.docx · Chèn vào cuối văn bản hộp văn bản (Text Box) Slice Quote và cắt đoạn văn bản từ “Gỏi củ hũ….” đến “…bánh phồng tôm giòn béo.” chèn vào hộp văn bản sao cho vẫn giữ được định dạng của văn bản trong hộp văn bản.",
+      "hint": "Đề gốc yêu cầu Bai_6.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 13 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_6.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 13 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Annoucement Letter.docx · Thiết lập hiển thị thanh cuộn ngang (Horizontal scroll…",
+      "text": "Annoucement Letter.docx · Thiết lập hiển thị thanh cuộn ngang (Horizontal scroll bar) cho tài liệu.",
+      "hint": "Đề gốc yêu cầu Annoucement Letter.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 14 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Annoucement Letter.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 14 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Annoucement Letter.docx · Thêm văn bản thay thế (Alter Text) với tiêu đề (title)…",
+      "text": "Annoucement Letter.docx · Thêm văn bản thay thế (Alter Text) với tiêu đề (title) là “Mission” và nội dung mô tả (Description) là \"Price\" cho bảng.",
+      "hint": "Đề gốc yêu cầu Annoucement Letter.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 15 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Annoucement Letter.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 15 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Annoucement Letter.docx · Áp dụng kiểu định dạng Light Rid – Accent 1 cho bảng.",
+      "text": "Annoucement Letter.docx · Áp dụng kiểu định dạng Light Rid – Accent 1 cho bảng.",
+      "hint": "Đề gốc yêu cầu Annoucement Letter.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 16 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Annoucement Letter.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 16 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Annoucement Letter.docx · Thiết lập cho tất cả các cột của bảng có độ rộng bằng…",
+      "text": "Annoucement Letter.docx · Thiết lập cho tất cả các cột của bảng có độ rộng bằng nhau.",
+      "hint": "Đề gốc yêu cầu Annoucement Letter.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 17 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Annoucement Letter.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 17 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Annoucement Letter.docx · Gộp tất cả các ô ở dòng cuối cùng của bảng thành 1 ô.",
+      "text": "Annoucement Letter.docx · Gộp tất cả các ô ở dòng cuối cùng của bảng thành 1 ô.",
+      "hint": "Đề gốc yêu cầu Annoucement Letter.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 18 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Annoucement Letter.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 18 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Annoucement Letter.docx · Chèn kí tự Register Sign vào ngay sau tên công ty…",
+      "text": "Annoucement Letter.docx · Chèn kí tự Register Sign vào ngay sau tên công ty (company name) trong vùng tiêu đề đầu trang (header).",
+      "hint": "Đề gốc yêu cầu Annoucement Letter.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 19 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Annoucement Letter.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 19 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "coffee.docx · Thiết lập vị trí canh lề của hình tách cà phê trên cái dĩa nằm về…",
+      "text": "coffee.docx · Thiết lập vị trí canh lề của hình tách cà phê trên cái dĩa nằm về bên trái so với lề trang.",
+      "hint": "Đề gốc yêu cầu coffee.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 20 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu coffee.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 20 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "coffee.docx · Định dạng dòng tiêu đề “8 Outstanding Coffee” thành WordArt Fill –…",
+      "text": "coffee.docx · Định dạng dòng tiêu đề “8 Outstanding Coffee” thành WordArt Fill – Gold, Accent 4, Soft Bevel.",
+      "hint": "Đề gốc yêu cầu coffee.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 21 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu coffee.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 21 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "coffee.docx · Thay đổi vị trí sơ đồ (SmartArt) sao cho chuỗi “Coffee” nằm bên…",
+      "text": "coffee.docx · Thay đổi vị trí sơ đồ (SmartArt) sao cho chuỗi “Coffee” nằm bên trên (phía trước) chuỗi “Bread”.",
+      "hint": "Đề gốc yêu cầu coffee.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 22 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu coffee.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 22 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "coffee.docx · Chèn hình từ tập tin cup.jpg trong thư mục Documents vào vị trí…",
+      "text": "coffee.docx · Chèn hình từ tập tin cup.jpg trong thư mục Documents vào vị trí cuối trên hộp văn bản (side bar).",
+      "hint": "Đề gốc yêu cầu coffee.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 23 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu coffee.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 23 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Observation.docx · Chèn nội dung tập tin Research.txt ngay bên dưới đoạn văn bản…",
+      "text": "Observation.docx · Chèn nội dung tập tin Research.txt ngay bên dưới đoạn văn bản “This approach was… adult fantasy books.” bên dưới tiêu đề “Controlled Observation”.",
+      "hint": "Đề gốc yêu cầu Observation.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 24 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Observation.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 24 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Observation.docx · Chèn bảng gồm 8 dòng, 4 cột bên dưới đoạn văn bản “Compared…",
+      "text": "Observation.docx · Chèn bảng gồm 8 dòng, 4 cột bên dưới đoạn văn bản “Compared with controlled … their natural habitat.”.",
+      "hint": "Đề gốc yêu cầu Observation.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 25 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Observation.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 25 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Observation.docx · Thay đổi giá trị trường năm (year) của tài liệu tham khảo…",
+      "text": "Observation.docx · Thay đổi giá trị trường năm (year) của tài liệu tham khảo (Citation) của tác giả “Collin, Sean” thành năm 2001.",
+      "hint": "Đề gốc yêu cầu Observation.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 26 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 27",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Observation.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 26 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Observation.docx · Thiết lập thông tin thuộc tính trạng thái (status) của tập tin…",
+      "text": "Observation.docx · Thiết lập thông tin thuộc tính trạng thái (status) của tập tin văn bản là chuỗi “Reviewing”.",
+      "hint": "Đề gốc yêu cầu Observation.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 27 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 28",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Observation.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 27 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Observation.docx · Không hiển thị kí tự khoảng cách giữa các từ trong 2 đoạn văn…",
+      "text": "Observation.docx · Không hiển thị kí tự khoảng cách giữa các từ trong 2 đoạn văn bản đầu tiên. Thiết lập sao cho chỉ hiển thị kí tự tab và kí tự khoảng cách (spacing) để khắc phục khó khăn (troubleshoot problem). Không xóa kí tự tab và kí tự khoảng cách.",
+      "hint": "Đề gốc yêu cầu Observation.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 28 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 29",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Observation.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 28 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Observation.docx · Cập nhập toàn bộ bảng mục lục hiện có trong văn bản.",
+      "text": "Observation.docx · Cập nhập toàn bộ bảng mục lục hiện có trong văn bản.",
+      "hint": "Đề gốc yêu cầu Observation.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 29 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 30",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Observation.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 29 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Finding.docx · Thiết lập hướng trang in là Landscape cho trang văn bản nằm phía…",
+      "text": "Finding.docx · Thiết lập hướng trang in là Landscape cho trang văn bản nằm phía sau dấu ngắt vùng.",
+      "hint": "Đề gốc yêu cầu Finding.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 30 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 31",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Finding.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 30 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Finding.docx · Chèn trang bìa kiểu Grid vào văn bản.",
+      "text": "Finding.docx · Chèn trang bìa kiểu Grid vào văn bản.",
+      "hint": "Đề gốc yêu cầu Finding.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 31 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 32",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Finding.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 31 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Finding.docx · Áp dụng văn bản bản quyền (Watermark) kiểu “Do not copy 1” cho tất…",
+      "text": "Finding.docx · Áp dụng văn bản bản quyền (Watermark) kiểu “Do not copy 1” cho tất cả các trang trong tập tin văn bản.",
+      "hint": "Đề gốc yêu cầu Finding.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 32 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 33",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Finding.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 32 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Service.docx · Sao chép chuỗi“Tips for Cooking with Pressure Cooker” đến vị trí…",
+      "text": "Service.docx · Sao chép chuỗi“Tips for Cooking with Pressure Cooker” đến vị trí bên phải của chuỗi “INFORMATION ABOUT:” sao cho chuỗi văn bản vừa dán vẫn được canh trái và in đậm.",
+      "hint": "Đề gốc yêu cầu Service.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 33 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 34",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Service.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 33 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Service.docx · Áp dụng kiểu định dạng (style) Intense Reference cho chuỗi văn bản…",
+      "text": "Service.docx · Áp dụng kiểu định dạng (style) Intense Reference cho chuỗi văn bản “Tips for Cooking with Pressure Cooker” nằm bên dưới hình nồi áp suất.",
+      "hint": "Đề gốc yêu cầu Service.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 34 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 35",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Service.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 34 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Service.docx · Chèn sơ đồ (SmartArt) kiểu Vertical Bullet List bên dưới đoạn văn…",
+      "text": "Service.docx · Chèn sơ đồ (SmartArt) kiểu Vertical Bullet List bên dưới đoạn văn bản “Along with …so demanding.”. Nhập chuỗi “Trust” vào hộp văn bản màu xanh đầu tiên.",
+      "hint": "Đề gốc yêu cầu Service.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 35 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 36",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Service.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 35 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Service.docx · Sử dụng tính năng của Word để thay thế tất cả các chuỗi “cookware”…",
+      "text": "Service.docx · Sử dụng tính năng của Word để thay thế tất cả các chuỗi “cookware” thành chuỗi “pan”.",
+      "hint": "Đề gốc yêu cầu Service.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 36 trong BT_On_Word_Tuan13.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan13.xlsx · dòng 37",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Service.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 36 trong BT_On_Word_Tuan13.xlsx."
+        }
+      ]
+    }
+  ]
+}

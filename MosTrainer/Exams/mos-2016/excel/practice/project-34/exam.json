@@ -1,0 +1,409 @@
+{
+  "id": "mos-2016-excel-practice-34",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 34,
+  "studyOnly": true,
+  "title": "Tuần 12 · Tại lớp",
+  "description": "Tuần 12 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BaiTap_Excel_Tuan12/Bai tap Tai lop Tuan 12.xlsx",
+  "template": "Resources/Bai tap Tai lop Tuan 12.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Thiết lập trang in sao cho dòng tiêu đề của bảng tính (dòng 4) được in lặp lại ở…",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 1, thực hiện các yêu cầu sau:\nThiết lập trang in sao cho dòng tiêu đề của bảng tính (dòng 4) được in lặp lại ở đầu mỗi trang in. Bỏ thiết lập in lặp lại dòng tiêu đề của bảng tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập trang in sao cho chỉ 2 cột đầu của bảng tính được in lặp lại trên mỗi…",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 1, thực hiện các yêu cầu sau:\nThiết lập trang in sao cho chỉ 2 cột đầu của bảng tính được in lặp lại trên mỗi trang in. Bỏ thiết lập in lặp lại 2 cột đầu của bảng tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập trang in sao cho dòng tiêu đề của bảng tính và cả 2 cột đầu của bảng…",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 1, thực hiện các yêu cầu sau:\nThiết lập trang in sao cho dòng tiêu đề của bảng tính và cả 2 cột đầu của bảng tính được in lặp lại trên mỗi trang in.",
+      "hint": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tùy chỉnh tùy chọn in ấn (Print Settings) để chỉ in khối A4:E10 và có in các ô…",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Bỏ thiết lập in lặp lại các dòng và cột tiêu đề của bảng tính.\nTùy chỉnh tùy chọn in ấn (Print Settings) để chỉ in khối A4:E10 và có in các ô lưới và tiêu đề trang tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 12 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 12 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chèn ngắt trang trước dòng 22. Sau đó xem trang ở chế độ Page Break và đảm bảo…",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Chụp ảnh màn hình hiện tại và dán hình vừa chụp vào sheet KETQUA.\nChèn ngắt trang trước dòng 22. Sau đó xem trang ở chế độ Page Break và đảm bảo cột A đến E sẽ xuất hiện ở",
+      "hint": "Xem trang “Yêu cầu”, dòng 14 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 14 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập các tùy chọn trang in bao gồm:",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: trang đầu tiên. Trả về chế độ mặc định (Reset All Page Breaks).\nThiết lập các tùy chọn trang in bao gồm: Kích thước lề trang in dạng Narrow. Hướng in: theo chiều dọc.",
+      "hint": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Kích cỡ trang in (khổ giấy): A4.\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập vùng cần in (print area) là khối ô A2:M52.",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 2, thực hiện các yêu cầu sau:\nThiết lập vùng cần in (print area) là khối ô A2:M52.",
+      "hint": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập trang in sao cho chắc chắn rằng nội dung cần in sẽ được in theo hướng…",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 2, thực hiện các yêu cầu sau:\nThiết lập trang in sao cho chắc chắn rằng nội dung cần in sẽ được in theo hướng trang in ngang và in vừa đủ trong 1 trang A4.",
+      "hint": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 2, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập vùng cần in (print area) là khối ô A2:M52.",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 3, thực hiện các yêu cầu sau:\nThiết lập vùng cần in (print area) là khối ô A2:M52.",
+      "hint": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập trang in sao cho chắc chắn rằng nội dung trang tính sẽ được in theo…",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 3, thực hiện các yêu cầu sau:\nThiết lập trang in sao cho chắc chắn rằng nội dung trang tính sẽ được in theo kích cỡ 55% kích thước thật.",
+      "hint": "Xem trang “Yêu cầu”, dòng 27 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 27",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 27 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 3, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 28 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 28",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 28 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tạo tiêu đề đầu trang (Header) cho tất cả các trang ngoại trừ trang đầu tiên như…",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 4, thực hiện các yêu cầu sau:\nTạo tiêu đề đầu trang (Header) cho tất cả các trang ngoại trừ trang đầu tiên như sau: Vùng bên trái nhập ngày tháng hiện tại,",
+      "hint": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 30",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập vùng Header là 0.4\" và vùng Footer là 0.5\".",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: vùng ở giữa nhập tên của sổ tính và vùng bên phải nhập số thứ tự trang. Sau đó, thêm chân trang (Footer) hiển thị tên trang tính ở vùng bên trái.\nThiết lập vùng Header là 0.4\" và vùng Footer là 0.5\".",
+      "hint": "Xem trang “Yêu cầu”, dòng 32 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 32",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 32 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: vùng ở giữa nhập tên của sổ tính và vùng bên phải nhập số thứ tự trang. Sau đó, thêm chân trang (Footer) hiển thị tên trang tính ở vùng bên trái.\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 33 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 33",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 33 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Xóa các tiêu đề đầu trang (Header) và chân trang (Footer) đang có của trang tính.",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 5, thực hiện các yêu cầu sau:\nXóa các tiêu đề đầu trang (Header) và chân trang (Footer) đang có của trang tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 35",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chèn tiêu đề đầu trang (Header) cho trang tính theo dạng Tác giả, Số trang, ngày…",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 5, thực hiện các yêu cầu sau:\nChèn tiêu đề đầu trang (Header) cho trang tính theo dạng Tác giả, Số trang, ngày tháng.",
+      "hint": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 36",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chèn tiêu đề chân trang (Footer) hiển thị tên sổ tính ở vùng bên phải.",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 5, thực hiện các yêu cầu sau:\nChèn tiêu đề chân trang (Footer) hiển thị tên sổ tính ở vùng bên phải.",
+      "hint": "Xem trang “Yêu cầu”, dòng 37 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 37",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 37 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập các tùy chọn trang in bao gồm:",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 5, thực hiện các yêu cầu sau:\nThiết lập các tùy chọn trang in bao gồm: Kích thước lề trang in: Lề trên và lề dưới là 1.25\", lề trái và lề phải là 1.5\", Header và Footer là 0.7\" Hướng trang in: hướng in ngang. Kích cỡ trang in (khổ giấy): A4. Thiết lập vùng cần in: khối ô A3:K40. Thiết lập trang in sao cho dòng tiêu đề của bảng tính được in lặp lại trên mỗi trang.",
+      "hint": "Xem trang “Yêu cầu”, dòng 38 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 38",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 38 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tuỳ chọn in ấn sao cho toàn bộ trang tính chỉ in trên 1 trang (Fit Sheet on One…",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Dời các dấu ngắt trang sao cho trang 1 bao gồm dòng 3 đến dòng 22 và cột A đến cột G.\nTuỳ chọn in ấn sao cho toàn bộ trang tính chỉ in trên 1 trang (Fit Sheet on One Page)",
+      "hint": "Xem trang “Yêu cầu”, dòng 45 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 45",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 45 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập in ấn với các tùy chọn sau:",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: - Sử dụng lệnh Print để xem trang in, chụp ảnh giao diện màn hình và dán vào trang tính KETQUA.\nThiết lập in ấn với các tùy chọn sau: - Máy in: Microsoft XPS Document Writer - In toàn bộ sổ tính - In từ trang 3 đến trang 10 - In ra 3 bản và tuỳ chọn sao cho 3 bản của trang 1 được in trước sau đó mới đến 3 bản của các trang sau. - Hướng trang in: Hướng ngang - Khổ giấy: A4 - Dạng lề trang: Narrow",
+      "hint": "Xem trang “Yêu cầu”, dòng 47 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 47",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 47 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: - Chụp ảnh giao diện màn hình và dán vào trang tính KETQUA.\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 56 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 56",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 56 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Đối với bảng (Table) thì thêm Alt Text với tiêu đề là \"Phiếu giao nhận\"",
+      "text": "Kiểm soát sổ tính: Thực hiện kiểm tra sổ tính (Check Accessibility) và bổ sung tiêu đề Alt Text với nội dung như sau cho các đối tượng nếu có thông báo lỗi thiếu thuộc tính này:\nĐối với bảng (Table) thì thêm Alt Text với tiêu đề là \"Phiếu giao nhận\"",
+      "hint": "Xem trang “Yêu cầu”, dòng 59 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 59",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 59 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Đối với biểu đồ thì thêm Alt Text với tiêu đề là \"Thống kê theo sản phẩm\"",
+      "text": "Kiểm soát sổ tính: Thực hiện kiểm tra sổ tính (Check Accessibility) và bổ sung tiêu đề Alt Text với nội dung như sau cho các đối tượng nếu có thông báo lỗi thiếu thuộc tính này:\nĐối với biểu đồ thì thêm Alt Text với tiêu đề là \"Thống kê theo sản phẩm\"",
+      "hint": "Xem trang “Yêu cầu”, dòng 60 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 60",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 60 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Kiểm tra thông tin cá nhân và xóa tất cả các thông tin cá nhân và thuộc tính của…",
+      "text": "Kiểm soát sổ tính:\nKiểm tra thông tin cá nhân và xóa tất cả các thông tin cá nhân và thuộc tính của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 61 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 61",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 61 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thêm từ \"Bài tập tại lớp tuần 12\" vào thuộc tính tiêu đề (Title) của sổ tính.",
+      "text": "Kiểm soát sổ tính:\nThêm từ \"Bài tập tại lớp tuần 12\" vào thuộc tính tiêu đề (Title) của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 62 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 62",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 62 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Kiểm soát sổ tính:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 63 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 63",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 63 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

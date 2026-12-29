@@ -1,0 +1,36 @@
+{
+  "id": "mos-2016-word-practice-41",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 41,
+  "studyOnly": true,
+  "title": "Tuần 9 · Tại lớp · Data2",
+  "description": "Tuần 9 · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan9/BTTailop_2016_Tuan9.pdf",
+  "template": "Resources/Data2_Tuan9.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Mở file Data2_Tuan9.docx. Định dạng văn bản cho giống file Data2_Tuan9_Result.pdf.",
+      "text": "Mở file Data2_Tuan9.docx. Định dạng văn bản cho giống file Data2_Tuan9_Result.pdf.\na. Chèn trang bìa vào văn bản, nhập/chỉnh sửa thông tin trên trang bìa và di chuyển ảnh trong văn bản đến vị trí trên trang bìa cho giống file Data2_Tuan9_Result.pdf\nb. Chèn ngắt trang phù hợp và chèn tiêu đề đầu trang (Header) và tiêu đề chân trang (Footer) cho văn bản cho giống Data2_Tuan9_Result.pdf",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 4, câu 11 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan9_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan9.pdf · trang 4, câu 11",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 4, câu 11 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan9_Result.pdf."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "id": "mos-2016-excel-practice-10",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 10,
+  "studyOnly": true,
+  "title": "Tuần 6 · Tại lớp",
+  "description": "Tuần 6 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BaiTap_Excel_Tuan6/Bai tap Tai lop Tuan 6.xlsx",
+  "template": "Resources/Bai tap Tai lop Tuan 6.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Nhập dữ liệu và định dạng như hình bên phải bắt đầu từ ô A1.",
+      "text": "Nhập dữ liệu (Lưu lại bài) Trong trang tính Nhập, thực hiện các yêu cầu sau:\nNhập dữ liệu và định dạng như hình bên phải bắt đầu từ ô A1.",
+      "hint": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng cột Ngày bán có độ rộng 15, và kiểm tra xem có nhập đúng kiểu ngày không.",
+      "text": "Nhập dữ liệu (Lưu lại bài) Trong trang tính Nhập, thực hiện các yêu cầu sau:\nĐịnh dạng cột Ngày bán có độ rộng 15, và kiểm tra xem có nhập đúng kiểu ngày không.",
+      "hint": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chèn dữ liệu từ tập tin bt6.csv vào trang tính bắt đầu từ ô A5 với ký tự phân…",
+      "text": "Nhập dữ liệu (Lưu lại bài) Trong trang tính Nhập, thực hiện các yêu cầu sau:\nChèn dữ liệu từ tập tin bt6.csv vào trang tính bắt đầu từ ô A5 với ký tự phân cách là dấu phẩy \",\".",
+      "hint": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Nhập dữ liệu (Lưu lại bài) Trong trang tính Nhập, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 11 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 11 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "J5:O9: sao chép bình thường.",
+      "text": "Sao chép Trong trang tính Sao chép, thực hiện các yêu cầu sau: Sao chép khối C5:H9 sang các khối sau:\nJ5:O9: sao chép bình thường.",
+      "hint": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "J11:O15: sao chép chỉ công thức.",
+      "text": "Sao chép Trong trang tính Sao chép, thực hiện các yêu cầu sau: Sao chép khối C5:H9 sang các khối sau:\nJ11:O15: sao chép chỉ công thức.",
+      "hint": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Q11:U16: sao chép chuyển vị (chuyển dòng thành cột và ngược lại).",
+      "text": "Sao chép Trong trang tính Sao chép, thực hiện các yêu cầu sau: Sao chép khối C5:H9 sang các khối sau:\nQ11:U16: sao chép chuyển vị (chuyển dòng thành cột và ngược lại).",
+      "hint": "Xem trang “Yêu cầu”, dòng 17 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 17 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Cập nhật giá trị cột Đơn giá tăng 1 bằng cách cộng giá trị ô F12 vào từng ô trong…",
+      "text": "Sao chép Trong trang tính Sao chép, thực hiện các yêu cầu sau: Sử dụng sao chép đặc biệt để thực hiện:\nCập nhật giá trị cột Đơn giá tăng 1 bằng cách cộng giá trị ô F12 vào từng ô trong khối F14:F16.",
+      "hint": "Xem trang “Yêu cầu”, dòng 19 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 19 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Cập nhật giá trị cột Đơn giá giảm bằng cách trừ giá trị từng ô trong khối G14:G16…",
+      "text": "Sao chép Trong trang tính Sao chép, thực hiện các yêu cầu sau: Sử dụng sao chép đặc biệt để thực hiện:\nCập nhật giá trị cột Đơn giá giảm bằng cách trừ giá trị từng ô trong khối G14:G16 cho giá trị của ô G12.",
+      "hint": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Sao chép Trong trang tính Sao chép, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Xóa cùng lúc 2 cột J và K.",
+      "text": "Chèn và xóa Trong trang tính Chèn và xóa, thực hiện các yêu cầu sau:\nXóa cùng lúc 2 cột J và K.",
+      "hint": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong bảng PHIẾU GIAO NHẬN 1 di chuyển cột SỐ LƯỢNG ra phía sau cột ĐƠN GIÁ như…",
+      "text": "Chèn và xóa Trong trang tính Chèn và xóa, thực hiện các yêu cầu sau:\nTrong bảng PHIẾU GIAO NHẬN 1 di chuyển cột SỐ LƯỢNG ra phía sau cột ĐƠN GIÁ như HÌNH 2.",
+      "hint": "Xem trang “Yêu cầu”, dòng 25 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 25 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng dạng bảng cho các khối ô D12:E15, J11:O21, có thiết lập tiêu đề cho bảng.",
+      "text": "Chèn và xóa Trong trang tính Chèn và xóa, thực hiện các yêu cầu sau:\nĐịnh dạng dạng bảng cho các khối ô D12:E15, J11:O21, có thiết lập tiêu đề cho bảng.",
+      "hint": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chèn thêm khối ô bên trái khối ô J11:J21.",
+      "text": "Chèn và xóa Trong trang tính Chèn và xóa, thực hiện các yêu cầu sau:\nChèn thêm khối ô bên trái khối ô J11:J21.",
+      "hint": "Xem trang “Yêu cầu”, dòng 27 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 27",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 27 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tại ô J11 điền chuỗi STT, các ô trong khối J12:J21 điền các số thứ tự từ 1,2,3....",
+      "text": "Chèn và xóa Trong trang tính Chèn và xóa, thực hiện các yêu cầu sau:\nTại ô J11 điền chuỗi STT, các ô trong khối J12:J21 điền các số thứ tự từ 1,2,3....",
+      "hint": "Xem trang “Yêu cầu”, dòng 28 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 28",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 28 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chèn thêm 1 cột trước cột J sao cho cột mới chèn có định dạng tương tự cột bên…",
+      "text": "Chèn và xóa Trong trang tính Chèn và xóa, thực hiện các yêu cầu sau:\nChèn thêm 1 cột trước cột J sao cho cột mới chèn có định dạng tương tự cột bên phải của nó.",
+      "hint": "Xem trang “Yêu cầu”, dòng 29 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 29",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 29 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép cột Tên SP (khối ô D5:D9) trong bảng PHIẾU GIAO NHẬN 1 sang phía trước…",
+      "text": "Chèn và xóa Trong trang tính Chèn và xóa, thực hiện các yêu cầu sau:\nSao chép cột Tên SP (khối ô D5:D9) trong bảng PHIẾU GIAO NHẬN 1 sang phía trước cột Sản xuất (khối ô E25:E29) trong BẢNG GIÁ như HÌNH 1.",
+      "hint": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 30",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Chèn và xóa Trong trang tính Chèn và xóa, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 31",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tự động điền dữ liệu cho khối G2:N26, tùy chọn điền sao cho nội dung và định dạng…",
+      "text": "Điền tự động Trong trang tính Điền tự động, thực hiện các yêu cầu sau:\nTự động điền dữ liệu cho khối G2:N26, tùy chọn điền sao cho nội dung và định dạng giống các cột dữ liệu trên HÌNH 3.",
+      "hint": "Xem trang “Yêu cầu”, dòng 34 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 34",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 34 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tạo dãy tùy chỉnh tự động điền cho các thứ trong tuần của tiếng Việt: từ Thứ hai…",
+      "text": "Điền tự động Trong trang tính Điền tự động, thực hiện các yêu cầu sau:\nTạo dãy tùy chỉnh tự động điền cho các thứ trong tuần của tiếng Việt: từ Thứ hai đến Chủ nhật.",
+      "hint": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 35",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng dãy tuỳ chỉnh tự động điền của câu 2, điền dữ liệu cho khối ô O2:O26 như…",
+      "text": "Điền tự động Trong trang tính Điền tự động, thực hiện các yêu cầu sau:\nSử dụng dãy tuỳ chỉnh tự động điền của câu 2, điền dữ liệu cho khối ô O2:O26 như HÌNH 4.",
+      "hint": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 36",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Điền tự động Trong trang tính Điền tự động, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 37 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 37",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 37 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tìm ký tự \"X\" trong khối ô D4:D33.",
+      "text": "Tìm và thay thế Trong trang tính Tìm và thay thế, thực hiện các yêu cầu sau:\nTìm ký tự \"X\" trong khối ô D4:D33.",
+      "hint": "Xem trang “Yêu cầu”, dòng 40 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 40",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 40 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tìm từ \"máy\" trong khối ô I4:I33.",
+      "text": "Tìm và thay thế Trong trang tính Tìm và thay thế, thực hiện các yêu cầu sau:\nTìm từ \"máy\" trong khối ô I4:I33.",
+      "hint": "Xem trang “Yêu cầu”, dòng 41 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 41",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 41 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong cột THÀNH TIỀN, tìm và thay thế 60000 thành 70000.",
+      "text": "Tìm và thay thế Trong trang tính Tìm và thay thế, thực hiện các yêu cầu sau:\nTrong cột THÀNH TIỀN, tìm và thay thế 60000 thành 70000.",
+      "hint": "Xem trang “Yêu cầu”, dòng 42 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 42",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 42 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong cột NƠI ĐẶT HÀNG, tìm và thay thế TP thành Thành phố.",
+      "text": "Tìm và thay thế Trong trang tính Tìm và thay thế, thực hiện các yêu cầu sau:\nTrong cột NƠI ĐẶT HÀNG, tìm và thay thế TP thành Thành phố.",
+      "hint": "Xem trang “Yêu cầu”, dòng 43 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 43",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 43 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Tìm và thay thế Trong trang tính Tìm và thay thế, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 44 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 44",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 44 trong Bai tap Tai lop Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

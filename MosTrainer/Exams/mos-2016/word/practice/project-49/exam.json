@@ -1,0 +1,204 @@
+{
+  "id": "mos-2016-word-practice-49",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 49,
+  "studyOnly": true,
+  "title": "Tuần 10 · CLC · Tại lớp · Data1",
+  "description": "Tuần 10 · CLC · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/CLC_BT_Word_Tuan10/CLC_BTTL_Word2016_Tuan10.pdf",
+  "template": "Resources/Data1_Tuan10_Input.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Cắt nội dung “(Deep Neural Network)” ở trang 5 và Tạo ghi chú cuối trang…",
+      "text": "Định dạng Data1_Tuan10_Input.docx giống với Data1_Tuan10_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Cắt nội dung “(Deep Neural Network)” ở trang 5 và Tạo ghi chú cuối trang (Footnote) cho chuỗi “DNN” với nội dung là “Deep Neural Network”.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan10.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo ghi chú cuối trang (Footnote) cho chuỗi “Hill” ở trang 5 với nội dung là “Tên…",
+      "text": "Định dạng Data1_Tuan10_Input.docx giống với Data1_Tuan10_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Tạo ghi chú cuối trang (Footnote) cho chuỗi “Hill” ở trang 5 với nội dung là “Tên viết tắt của tác giả S. L. Hill”.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan10.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo ghi chú cuối tài liệu (Endnote) cho chuỗi “Học sâu” ở trang 7 với nội dung là…",
+      "text": "Định dạng Data1_Tuan10_Input.docx giống với Data1_Tuan10_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Tạo ghi chú cuối tài liệu (Endnote) cho chuỗi “Học sâu” ở trang 7 với nội dung là “Deep Learning”. Định dạng Endnote đánh số bắt đầu từ “b”.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan10.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Xoá ghi chú cuối trang (Footnote) của chuỗi “Convolutional Neural Network” ở trang 7",
+      "text": "Định dạng Data1_Tuan10_Input.docx giống với Data1_Tuan10_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Xoá ghi chú cuối trang (Footnote) của chuỗi “Convolutional Neural Network” ở trang 7",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan10.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo mục lục tự động kiểu Automatic Table 2 tại trang 3",
+      "text": "Định dạng Data1_Tuan10_Input.docx giống với Data1_Tuan10_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Tạo mục lục tự động kiểu Automatic Table 2 tại trang 3",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan10.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng Data1_Tuan10_Input.docx giống với Data1_Tuan10_Output.pdf dựa vào những…",
+      "text": "Định dạng Data1_Tuan10_Input.docx giống với Data1_Tuan10_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Tạo mục lục tùy chỉnh tại trang 2:\no Hiển thị 2 mức tiêu đề\no Định dạng kiểu: Distinctive\no Tab leader: gạch nối (dashed)",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan10.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chỉnh sửa tiêu đề “2.2 Convolutional neural network” thành “2.2 Convolutional…",
+      "text": "Định dạng Data1_Tuan10_Input.docx giống với Data1_Tuan10_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chỉnh sửa tiêu đề “2.2 Convolutional neural network” thành “2.2 Convolutional neural network (CNN)”. Cập nhật lại nội dung cho Mục lục tùy chỉnh",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan10.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo 2 tài liệu tham khảo (citation) như sau: Type of Source Author Title Year…",
+      "text": "Định dạng Data1_Tuan10_Input.docx giống với Data1_Tuan10_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Tạo 2 tài liệu tham khảo (citation) như sau: Type of Source Author Title Year Journal Name/Publisher Pages 1 Book Ian Goodfellow Deep Learning 2016 MIT Press 2 Journal Artical Shafiee, Mohammas Javad StochasticNet: Forming DNN via Stochastic Connectivity 2016 IEEE 1-10",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan10.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn tài liệu tham khảo (citation) của tác giả Ian Goodfellow vào sau chữ “đối…",
+      "text": "Định dạng Data1_Tuan10_Input.docx giống với Data1_Tuan10_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chèn tài liệu tham khảo (citation) của tác giả Ian Goodfellow vào sau chữ “đối tượng” ở trang 5.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan10.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tùy chỉnh năm cho tài liệu tham khảo (citation) của tác giả Shafiee, Mohammas…",
+      "text": "Định dạng Data1_Tuan10_Input.docx giống với Data1_Tuan10_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Tùy chỉnh năm cho tài liệu tham khảo (citation) của tác giả Shafiee, Mohammas Javad thành 2017",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan10.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn danh mục tài liệu tham khảo kiểu Bibliography cho tài liệu tại vị trí dưới…",
+      "text": "Định dạng Data1_Tuan10_Input.docx giống với Data1_Tuan10_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chèn danh mục tài liệu tham khảo kiểu Bibliography cho tài liệu tại vị trí dưới tiêu đề “TÀI LIỆU THAM KHẢO”",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan10.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Output.pdf."
+        }
+      ]
+    }
+  ]
+}

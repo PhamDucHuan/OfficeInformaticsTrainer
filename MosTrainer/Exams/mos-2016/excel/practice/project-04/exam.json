@@ -1,0 +1,409 @@
+{
+  "id": "mos-2016-excel-practice-04",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 4,
+  "studyOnly": true,
+  "title": "Tuần 3 · CLC · Tại lớp",
+  "description": "Tuần 3 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/CLC_Tuan3_Excel/CLC_BTTL_Excel_Tuan3.xlsx",
+  "template": "Resources/CLC_BTTL_Excel_Tuan3.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trong sổ tính CLC_BTTL_Excel_Tuan 3.xlsx, hiển thị lại tất cả các trang tính ẩn.",
+      "text": "Khởi tạo và định dạng trang tính (Nhớ lưu bài tập)\nTrong sổ tính CLC_BTTL_Excel_Tuan 3.xlsx, hiển thị lại tất cả các trang tính ẩn.",
+      "hint": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 6",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong sổ tính CLC_BTTL_Excel_Tuan 3.xlsx, xóa trang tính Test",
+      "text": "Khởi tạo và định dạng trang tính (Nhớ lưu bài tập)\nTrong sổ tính CLC_BTTL_Excel_Tuan 3.xlsx, xóa trang tính Test",
+      "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 7",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập các màu khác nhau cho các tên trang tính trong sổ tính…",
+      "text": "Khởi tạo và định dạng trang tính (Nhớ lưu bài tập)\nThiết lập các màu khác nhau cho các tên trang tính trong sổ tính CLC_BTTL_Excel_Tuan 3.xlsx",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tạo sổ tính mới từ mẫu Calendar trong thư mục bài tập",
+      "text": "Khởi tạo và định dạng trang tính (Nhớ lưu bài tập)\nTạo sổ tính mới từ mẫu Calendar trong thư mục bài tập",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong sổ tính mới, đổi màu chữ đỏ cho toàn bộ cột SUNDAY và SATURDAY của tất cả…",
+      "text": "Khởi tạo và định dạng trang tính (Nhớ lưu bài tập)\nTrong sổ tính mới, đổi màu chữ đỏ cho toàn bộ cột SUNDAY và SATURDAY của tất cả các trang tính",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong sổ tính mới, thiết lập màu Green cho thẻ tên 3 trang tính đầu tiên, màu Red…",
+      "text": "Khởi tạo và định dạng trang tính (Nhớ lưu bài tập)\nTrong sổ tính mới, thiết lập màu Green cho thẻ tên 3 trang tính đầu tiên, màu Red cho thẻ tên 3 trang tính tiếp theo, màu Yellow cho thẻ tên 3 trang tiếp theo nữa và màu Dark Blue cho thẻ tên 3 trang tính cuối.",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong sổ tính mới, thêm trang tính mới với tên New",
+      "text": "Khởi tạo và định dạng trang tính (Nhớ lưu bài tập)\nTrong sổ tính mới, thêm trang tính mới với tên New",
+      "hint": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong sổ tính CLC_BTTL_Excel_Tuan 3.xlsx, sao chép trang tính Yeu cau đến vị trí…",
+      "text": "Khởi tạo và định dạng trang tính (Nhớ lưu bài tập)\nTrong sổ tính CLC_BTTL_Excel_Tuan 3.xlsx, sao chép trang tính Yeu cau đến vị trí trang tính đầu tiên của sổ tính mới.",
+      "hint": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong sổ tính CLC_BTTL_Excel_Tuan 3.xlsx, di chuyển trang tính Calendar đến vị…",
+      "text": "Khởi tạo và định dạng trang tính (Nhớ lưu bài tập)\nTrong sổ tính CLC_BTTL_Excel_Tuan 3.xlsx, di chuyển trang tính Calendar đến vị trí trang tính cuối cùng của sổ tính mới. Đóng sổ tính CLC_BTTL_Excel_Tuan 3.xlsx",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong sổ tính mới, nhóm các trang tính Yeu cau, New and Calendar, thiết lập cùng…",
+      "text": "Khởi tạo và định dạng trang tính (Nhớ lưu bài tập)\nTrong sổ tính mới, nhóm các trang tính Yeu cau, New and Calendar, thiết lập cùng màu cho các thẻ tên trang tính của nhóm này.",
+      "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính Calendar, di chuyển đến khối ô có tên Calendar1Month, nhấp chọn…",
+      "text": "Điều hướng thông qua một trang tính (thực hiện trên sổ tính mới).\nTrên trang tính Calendar, di chuyển đến khối ô có tên Calendar1Month, nhấp chọn giá trị January.",
+      "hint": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính Calendar, di chuyển đến ô C150, nhập nội dung \"Teacher's Day\".",
+      "text": "Điều hướng thông qua một trang tính (thực hiện trên sổ tính mới).\nTrên trang tính Calendar, di chuyển đến ô C150, nhập nội dung \"Teacher's Day\".",
+      "hint": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính January, di chuyển đến khối ô J1:K3, gạch chân chữ trong khối ô.",
+      "text": "Điều hướng thông qua một trang tính (thực hiện trên sổ tính mới).\nTrên trang tính January, di chuyển đến khối ô J1:K3, gạch chân chữ trong khối ô.",
+      "hint": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính January, di chuyển đến ô cuối cùng, nhập nội dung \"Last cell\".",
+      "text": "Điều hướng thông qua một trang tính (thực hiện trên sổ tính mới).\nTrên trang tính January, di chuyển đến ô cuối cùng, nhập nội dung \"Last cell\".",
+      "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính January, di chuyển khối ô có tên Print_Area, in đậm và in nghiêng…",
+      "text": "Điều hướng thông qua một trang tính (thực hiện trên sổ tính mới).\nTrên trang tính January, di chuyển khối ô có tên Print_Area, in đậm và in nghiêng chữ trong khối ô",
+      "hint": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập chế độ không gợi ý tên hàm.",
+      "text": "Tùy chỉnh môi trường làm việc (thực hiện trên sổ tính mới)\nThiết lập chế độ không gợi ý tên hàm.",
+      "hint": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập chế độ không gợi ý cấu trúc (dạng) hàm.",
+      "text": "Tùy chỉnh môi trường làm việc (thực hiện trên sổ tính mới)\nThiết lập chế độ không gợi ý cấu trúc (dạng) hàm.",
+      "hint": "Xem trang “Yeu cau”, dòng 24 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 24 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập chế độ sau khi nhấn Enter, hộp định vị vẫn nằm ở tại ô cũ.",
+      "text": "Tùy chỉnh môi trường làm việc (thực hiện trên sổ tính mới)\nThiết lập chế độ sau khi nhấn Enter, hộp định vị vẫn nằm ở tại ô cũ.",
+      "hint": "Xem trang “Yeu cau”, dòng 25 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 25 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Calendar, tìm kiếm và thay thế tất cả chữ \"Notes\" thành chữ…",
+      "text": "Tùy chỉnh môi trường làm việc (thực hiện trên sổ tính mới)\nTrong trang tính Calendar, tìm kiếm và thay thế tất cả chữ \"Notes\" thành chữ \"Quotes\".",
+      "hint": "Xem trang “Yeu cau”, dòng 26 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 26 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập chế độ hiển thị công thức trong ô thay vì hiển thị kết quả.",
+      "text": "Tùy chỉnh môi trường làm việc (thực hiện trên sổ tính mới)\nThiết lập chế độ hiển thị công thức trong ô thay vì hiển thị kết quả.",
+      "hint": "Xem trang “Yeu cau”, dòng 27 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 27",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 27 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập tần suất lưu tự động 6 phút 1 lần cho Excel.",
+      "text": "Tùy chỉnh môi trường làm việc (thực hiện trên sổ tính mới)\nThiết lập tần suất lưu tự động 6 phút 1 lần cho Excel.",
+      "hint": "Xem trang “Yeu cau”, dòng 28 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 28",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 28 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hiện thẻ Developer trên thanh Ribbon của Excel",
+      "text": "Tùy chỉnh môi trường làm việc (thực hiện trên sổ tính mới)\nHiện thẻ Developer trên thanh Ribbon của Excel",
+      "hint": "Xem trang “Yeu cau”, dòng 29 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 29",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 29 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Di chuyển thanh Quick Access Toolbar xuống dưới thanh Ribbon",
+      "text": "Tùy chỉnh môi trường làm việc (thực hiện trên sổ tính mới)\nDi chuyển thanh Quick Access Toolbar xuống dưới thanh Ribbon",
+      "hint": "Xem trang “Yeu cau”, dòng 30 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 30",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 30 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu sổ tính hiện tại theo định dạng Excel 2003 với tên CalendarVer2003.",
+      "text": "Lưu sổ tính với nhiều định dạng khác nhau\nLưu sổ tính hiện tại theo định dạng Excel 2003 với tên CalendarVer2003.",
+      "hint": "Xem trang “Yeu cau”, dòng 32 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 32",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 32 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chuyển định dạng của sổ tính hiện tại về dạng Excel 2016 và lưu sổ tính với tên…",
+      "text": "Lưu sổ tính với nhiều định dạng khác nhau\nChuyển định dạng của sổ tính hiện tại về dạng Excel 2016 và lưu sổ tính với tên CalendarVer2016.",
+      "hint": "Xem trang “Yeu cau”, dòng 33 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 33",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 33 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu trang tính Calendar theo dạng PDF với tên mặc định, mở tập tin sau khi lưu.",
+      "text": "Lưu sổ tính với nhiều định dạng khác nhau\nLưu trang tính Calendar theo dạng PDF với tên mặc định, mở tập tin sau khi lưu.",
+      "hint": "Xem trang “Yeu cau”, dòng 34 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 34",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 34 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu toàn bộ sổ tính theo dạng pdf với tên AllCalendar, không mở tập tin sau khi lưu.",
+      "text": "Lưu sổ tính với nhiều định dạng khác nhau\nLưu toàn bộ sổ tính theo dạng pdf với tên AllCalendar, không mở tập tin sau khi lưu.",
+      "hint": "Xem trang “Yeu cau”, dòng 35 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 35",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 35 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu trang tính January theo dạng CSV (Comma delimited) với tên January.",
+      "text": "Lưu sổ tính với nhiều định dạng khác nhau\nLưu trang tính January theo dạng CSV (Comma delimited) với tên January.",
+      "hint": "Xem trang “Yeu cau”, dòng 36 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 36",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 36 trong CLC_BTTL_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

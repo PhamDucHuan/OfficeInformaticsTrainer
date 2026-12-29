@@ -1,0 +1,81 @@
+{
+  "id": "mos-2016-powerpoint-practice-02",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "powerpoint",
+  "category": "practice",
+  "projectNumber": 2,
+  "studyOnly": true,
+  "title": "Tổng hợp 2 · Trình chiếu trắc nghiệm",
+  "description": "Tổng hợp 2 · Trình chiếu trắc nghiệm. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "pp/BT_Powerpoint1/BT_PowerPoint_1.docx",
+  "template": "Resources/Bai-02.pptx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Soạn 6 Slide như hình vẽ",
+      "text": "Soạn 6 Slide như hình vẽ",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 2. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu.",
+      "sourceReference": "BT_PowerPoint_1.docx · bài 2, mục 1",
+      "images": [
+        "Mau/Slide-6.png"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 2. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+        }
+      ]
+    },
+    {
+      "title": "Cài đặt thời gian chạy tự động cho từng Slide khi trình chiếu như hình. Ví dụ…",
+      "text": "Cài đặt thời gian chạy tự động cho từng Slide khi trình chiếu như hình. Ví dụ Slide 1 là 5s, Slide 2 là 9s, Slide 3 là 15s …",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 2. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu.",
+      "sourceReference": "BT_PowerPoint_1.docx · bài 2, mục 2",
+      "images": [
+        "Mau/Slide-6.png"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 2. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+        }
+      ]
+    },
+    {
+      "title": "Xuất file sang .ppsx, thử chạy và chỉnh sửa nội dung của file này",
+      "text": "Xuất file sang .ppsx, thử chạy và chỉnh sửa nội dung của file này",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 2. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu.",
+      "sourceReference": "BT_PowerPoint_1.docx · bài 2, mục 3",
+      "images": [
+        "Mau/Slide-6.png"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 2. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+        }
+      ]
+    },
+    {
+      "title": "Xuất file sang .pdf dưới dạng Handout 4 slide trên 1 trang",
+      "text": "Xuất file sang .pdf dưới dạng Handout 4 slide trên 1 trang",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 2. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu.",
+      "sourceReference": "BT_PowerPoint_1.docx · bài 2, mục 4",
+      "images": [
+        "Mau/Slide-6.png"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 2. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+        }
+      ]
+    }
+  ]
+}

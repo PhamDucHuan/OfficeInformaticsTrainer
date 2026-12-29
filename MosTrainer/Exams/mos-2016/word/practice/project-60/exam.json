@@ -1,0 +1,34 @@
+{
+  "id": "mos-2016-word-practice-60",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 60,
+  "studyOnly": true,
+  "title": "Tuần 11 · CLC · Tại lớp · Data3",
+  "description": "Tuần 11 · CLC · Tại lớp · Data3. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/CLC_BT_Word_Tuan11/CLC_BTTL_Word2016_Tuan11.pdf",
+  "template": "Resources/Data3_Tuan11_Input.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Định dạng Data3_Tuan11_Input.docx giống với Data3_Tuan11_Output.pdf",
+      "text": "Định dạng Data3_Tuan11_Input.docx giống với Data3_Tuan11_Output.pdf",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan11.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan11_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan11.pdf · trang 2, câu 4",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan11.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan11_Output.pdf."
+        }
+      ]
+    }
+  ]
+}

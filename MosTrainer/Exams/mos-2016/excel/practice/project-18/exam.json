@@ -1,0 +1,549 @@
+{
+  "id": "mos-2016-excel-practice-18",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 18,
+  "studyOnly": true,
+  "title": "Tuần 8 · Tại lớp",
+  "description": "Tuần 8 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BaiTap_Excel_Tuan8/Bai tap Tai lop Tuan 8.xlsx",
+  "template": "Resources/Bai tap Tai lop Tuan 8.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Sử dụng hàm xử lý chuỗi là để lấy ký tự đầu của cột MÃ HÀNG điền vào cột KÝ TỰ ĐẦU.",
+      "text": "Hàm xử lý chuỗi và hàm luận lý: Trong trang tính bai 1, thực hiện các yêu cầu sau:\nSử dụng hàm xử lý chuỗi là để lấy ký tự đầu của cột MÃ HÀNG điền vào cột KÝ TỰ ĐẦU.",
+      "hint": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng hàm xử lý chuỗi là để lấy 2 ký tự cuối của cột MÃ HÀNG điền vào cột HAI…",
+      "text": "Hàm xử lý chuỗi và hàm luận lý: Trong trang tính bai 1, thực hiện các yêu cầu sau:\nSử dụng hàm xử lý chuỗi là để lấy 2 ký tự cuối của cột MÃ HÀNG điền vào cột HAI KÝ TỰ CUỐI.",
+      "hint": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng hàm xử lý chuỗi là để lấy ký tự thứ 2 của cột MÃ HÀNG điền vào cột KÝ TỰ…",
+      "text": "Hàm xử lý chuỗi và hàm luận lý: Trong trang tính bai 1, thực hiện các yêu cầu sau:\nSử dụng hàm xử lý chuỗi là để lấy ký tự thứ 2 của cột MÃ HÀNG điền vào cột KÝ TỰ THỨ 2.",
+      "hint": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng hàm xử lý chuỗi là để lấy ký tự thứ 3 và thứ 4 của cột MÃ HÀNG điền vào…",
+      "text": "Hàm xử lý chuỗi và hàm luận lý: Trong trang tính bai 1, thực hiện các yêu cầu sau:\nSử dụng hàm xử lý chuỗi là để lấy ký tự thứ 3 và thứ 4 của cột MÃ HÀNG điền vào cột 2 KÝ TỰ 3 VÀ 4.",
+      "hint": "Xem trang “Yêu cầu”, dòng 11 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 11 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng hàm xử lý chuỗi là để ghép nối ký tự đầu và ký tự cuối của cột MÃ HÀNG…",
+      "text": "Hàm xử lý chuỗi và hàm luận lý: Trong trang tính bai 1, thực hiện các yêu cầu sau:\nSử dụng hàm xử lý chuỗi là để ghép nối ký tự đầu và ký tự cuối của cột MÃ HÀNG điền vào cột NỐI KÝ TỰ ĐẦU VÀ CUỐI.",
+      "hint": "Xem trang “Yêu cầu”, dòng 12 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 12 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Viết biểu thức so sánh ký tự đầu của MÃ HÀNG có bằng ký tự \"A\" hay không và điền…",
+      "text": "Hàm xử lý chuỗi và hàm luận lý: Trong trang tính bai 1, thực hiện các yêu cầu sau:\nViết biểu thức so sánh ký tự đầu của MÃ HÀNG có bằng ký tự \"A\" hay không và điền vào cột ĐK1.",
+      "hint": "Xem trang “Yêu cầu”, dòng 13 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 13 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Viết biểu thức so sánh 2 ký tự thứ 3 và thứ 4 của MÃ HÀNG (chuyển sang dạng số)…",
+      "text": "Hàm xử lý chuỗi và hàm luận lý: Trong trang tính bai 1, thực hiện các yêu cầu sau:\nViết biểu thức so sánh 2 ký tự thứ 3 và thứ 4 của MÃ HÀNG (chuyển sang dạng số) có bằng số 12 hay không và điền vào cột ĐK2.",
+      "hint": "Xem trang “Yêu cầu”, dòng 14 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 14 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng hàm luận lý để viết công thức cho cột ĐK3 theo yêu cầu sau: 2 ký tự cuối…",
+      "text": "Hàm xử lý chuỗi và hàm luận lý: Trong trang tính bai 1, thực hiện các yêu cầu sau:\nSử dụng hàm luận lý để viết công thức cho cột ĐK3 theo yêu cầu sau: 2 ký tự cuối của MÃ HÀNG bằng 42 và SỐ LƯỢNG lớn hơn hoặc bằng 50.",
+      "hint": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng hàm luận lý để viết công thức cho cột ĐK4 theo yêu cầu sau: ĐƠN GIÁ lớn…",
+      "text": "Hàm xử lý chuỗi và hàm luận lý: Trong trang tính bai 1, thực hiện các yêu cầu sau:\nSử dụng hàm luận lý để viết công thức cho cột ĐK4 theo yêu cầu sau: ĐƠN GIÁ lớn hơn 500 và ký tự đầu của MÃ HÀNG bằng B.",
+      "hint": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Hàm xử lý chuỗi và hàm luận lý: Trong trang tính bai 1, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 17 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 17 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập sao cho không hiển thị bộ lọc ở dòng tiêu đề của bảng (Filter Button).",
+      "text": "Hàm IF và hàm thống kê nâng cao: Trong trang tính bai 2, thực hiện các yêu cầu sau:\nThiết lập sao cho không hiển thị bộ lọc ở dòng tiêu đề của bảng (Filter Button).",
+      "hint": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính cột Tên hàng sao cho:",
+      "text": "Hàm IF và hàm thống kê nâng cao: Trong trang tính bai 2, thực hiện các yêu cầu sau:\nTính cột Tên hàng sao cho:",
+      "hint": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính cột Đơn giá sao cho:",
+      "text": "Hàm IF và hàm thống kê nâng cao: Nếu Mã hàng là \"A\" thì Tên hàng là \"Trà\", ngược lại thì Tên hàng là \"Sữa\".\nTính cột Đơn giá sao cho:",
+      "hint": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trị giá = Số lượng * Đơn giá.",
+      "text": "Hàm IF và hàm thống kê nâng cao: Nếu Mã hàng là \"A\" thì Đơn giá là 2, ngược lại thì Đơn giá là 4.\nTrị giá = Số lượng * Đơn giá.",
+      "hint": "Xem trang “Yêu cầu”, dòng 25 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 25 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Dựa vào ô tỉ giá USD (ô G2) để tính DOANH THU 2016 (VND).",
+      "text": "Hàm IF và hàm thống kê nâng cao: Nhưng nếu Số lượng lớn hơn 100 và Mã hàng là \"A\" thì giảm 10% Trị giá.\nDựa vào ô tỉ giá USD (ô G2) để tính DOANH THU 2016 (VND).",
+      "hint": "Xem trang “Yêu cầu”, dòng 27 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 27",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 27 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hoàn chỉnh số liệu trên bảng thống kê.",
+      "text": "Hàm IF và hàm thống kê nâng cao: Nhưng nếu Số lượng lớn hơn 100 và Mã hàng là \"A\" thì giảm 10% Trị giá.\nHoàn chỉnh số liệu trên bảng thống kê.",
+      "hint": "Xem trang “Yêu cầu”, dòng 28 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 28",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 28 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tạo Alt Text cho bảng kê doanh thu với tiêu đề là: \"Bảng báo cáo doanh thu\"",
+      "text": "Hàm IF và hàm thống kê nâng cao: Nhưng nếu Số lượng lớn hơn 100 và Mã hàng là \"A\" thì giảm 10% Trị giá.\nTạo Alt Text cho bảng kê doanh thu với tiêu đề là: \"Bảng báo cáo doanh thu\"",
+      "hint": "Xem trang “Yêu cầu”, dòng 29 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 29",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 29 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tổng trị giá các mặt hàng có số lượng trên 100",
+      "text": "Hàm IF và hàm thống kê nâng cao: Nhưng nếu Số lượng lớn hơn 100 và Mã hàng là \"A\" thì giảm 10% Trị giá.\nTổng trị giá các mặt hàng có số lượng trên 100",
+      "hint": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 30",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Hàm IF và hàm thống kê nâng cao: Nhưng nếu Số lượng lớn hơn 100 và Mã hàng là \"A\" thì giảm 10% Trị giá.\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 31",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập sao cho không hiển thị bộ lọc ở dòng tiêu đề của bảng (Filter Button).",
+      "text": "Hàm IF và hàm thống kê nâng cao: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nThiết lập sao cho không hiển thị bộ lọc ở dòng tiêu đề của bảng (Filter Button).",
+      "hint": "Xem trang “Yêu cầu”, dòng 33 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 33",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 33 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "TÊN MÔN: Nếu ký tự đầu của MÃ SỐ MÔN THI là \"A\" thì TÊN MÔN là \"WORD\", ngược lại…",
+      "text": "Hàm IF và hàm thống kê nâng cao: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nTÊN MÔN: Nếu ký tự đầu của MÃ SỐ MÔN THI là \"A\" thì TÊN MÔN là \"WORD\", ngược lại là \"EXCEL\".",
+      "hint": "Xem trang “Yêu cầu”, dòng 34 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 34",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 34 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "ĐIỂM THÊM: Nếu ký tự cuối của MÃ SỐ MÔN THI là \"1\" thì ĐIỂM THÊM là 1, ngược lại…",
+      "text": "Hàm IF và hàm thống kê nâng cao: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nĐIỂM THÊM: Nếu ký tự cuối của MÃ SỐ MÔN THI là \"1\" thì ĐIỂM THÊM là 1, ngược lại là 0.",
+      "hint": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 35",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "TỔNG CỘNG = ĐIỂM + ĐIỂM THÊM.",
+      "text": "Hàm IF và hàm thống kê nâng cao: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nTỔNG CỘNG = ĐIỂM + ĐIỂM THÊM.",
+      "hint": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 36",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "KẾT QUẢ: Nếu TỔNG CỘNG > 5 thì ghi \"Qua môn\", ngược lại ghi \"Không\".",
+      "text": "Hàm IF và hàm thống kê nâng cao: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nKẾT QUẢ: Nếu TỔNG CỘNG > 5 thì ghi \"Qua môn\", ngược lại ghi \"Không\".",
+      "hint": "Xem trang “Yêu cầu”, dòng 37 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 37",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 37 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thêm 1 cột phía trước cột HỌ VÀ TÊN và đặt tên cột mới thêm này là HỌ TÊN ĐÚNG.",
+      "text": "Hàm IF và hàm thống kê nâng cao: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nThêm 1 cột phía trước cột HỌ VÀ TÊN và đặt tên cột mới thêm này là HỌ TÊN ĐÚNG.",
+      "hint": "Xem trang “Yêu cầu”, dòng 38 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 38",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 38 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Điền thông tin cho cột HỌ TÊN ĐÚNG bằng cách dùng hàm đổi thông tin trong cột HỌ…",
+      "text": "Hàm IF và hàm thống kê nâng cao: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nĐiền thông tin cho cột HỌ TÊN ĐÚNG bằng cách dùng hàm đổi thông tin trong cột HỌ TÊN sao cho kí tự đầu của mỗi từ in hoa, các kí tự còn lại của mỗi từ in thường.",
+      "hint": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 39",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Bỏ bớt các dòng dữ liệu bị trùng Họ và tên trong khối ô A3:I12.",
+      "text": "Hàm IF và hàm thống kê nâng cao: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nBỏ bớt các dòng dữ liệu bị trùng Họ và tên trong khối ô A3:I12.",
+      "hint": "Xem trang “Yêu cầu”, dòng 40 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 40",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 40 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chuyển đổi bảng về dạng khối ô và giữ nguyên các định dạng khác.",
+      "text": "Hàm IF và hàm thống kê nâng cao: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nChuyển đổi bảng về dạng khối ô và giữ nguyên các định dạng khác.",
+      "hint": "Xem trang “Yêu cầu”, dòng 41 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 41",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 41 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hoàn chỉnh số liệu trên các bảng thống kê.",
+      "text": "Hàm IF và hàm thống kê nâng cao: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nHoàn chỉnh số liệu trên các bảng thống kê.",
+      "hint": "Xem trang “Yêu cầu”, dòng 42 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 42",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 42 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Xác định số thí sinh có điểm từ 5 trở lên.",
+      "text": "Hàm IF và hàm thống kê nâng cao: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nXác định số thí sinh có điểm từ 5 trở lên.",
+      "hint": "Xem trang “Yêu cầu”, dòng 43 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 43",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 43 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Hàm IF và hàm thống kê nâng cao: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 44 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 44",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 44 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Số ngày ở = Ngày đi - Ngày đến, nhưng nếu Ngày đi = Ngày đến thì Số ngày ở là 1.",
+      "text": "Hàm IF và hàm thống kê nâng cao: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nSố ngày ở = Ngày đi - Ngày đến, nhưng nếu Ngày đi = Ngày đến thì Số ngày ở là 1.",
+      "hint": "Xem trang “Yêu cầu”, dòng 46 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 46",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 46 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tiền phòng = Số ngày ở * Đơn giá phòng.",
+      "text": "Hàm IF và hàm thống kê nâng cao: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nTiền phòng = Số ngày ở * Đơn giá phòng.",
+      "hint": "Xem trang “Yêu cầu”, dòng 47 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 47",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 47 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Giảm giá được tính như sau:",
+      "text": "Hàm IF và hàm thống kê nâng cao: Với Đơn giá phòng được tính là: Nếu 2 ký tự đầu của Mã phòng là \"L1\" thì Đơn giá phòng là 300000, ngược lại là 200000.\nGiảm giá được tính như sau:",
+      "hint": "Xem trang “Yêu cầu”, dòng 49 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 49",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 49 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tổng thu = Tiền phòng - Giảm giá.",
+      "text": "Hàm IF và hàm thống kê nâng cao: Nếu Ngày đến trước ngày 2/9/2016 và ký tự thứ 3 của Mã phòng là A thì giảm 10% Tiền phòng.\nTổng thu = Tiền phòng - Giảm giá.",
+      "hint": "Xem trang “Yêu cầu”, dòng 51 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 51",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 51 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Ghi chú hiển thị chuỗi \"Có\" nếu Số ngày ở lớn hơn 5, ngược lại hiển thị chuỗi…",
+      "text": "Hàm IF và hàm thống kê nâng cao: Nếu Ngày đến trước ngày 2/9/2016 và ký tự thứ 3 của Mã phòng là A thì giảm 10% Tiền phòng.\nGhi chú hiển thị chuỗi \"Có\" nếu Số ngày ở lớn hơn 5, ngược lại hiển thị chuỗi \"Không\".",
+      "hint": "Xem trang “Yêu cầu”, dòng 52 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 52",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 52 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hoàn chỉnh số liệu trên các bảng thống kê.",
+      "text": "Hàm IF và hàm thống kê nâng cao: Nếu Ngày đến trước ngày 2/9/2016 và ký tự thứ 3 của Mã phòng là A thì giảm 10% Tiền phòng.\nHoàn chỉnh số liệu trên các bảng thống kê.",
+      "hint": "Xem trang “Yêu cầu”, dòng 53 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 53",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 53 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Hàm IF và hàm thống kê nâng cao: Nếu Ngày đến trước ngày 2/9/2016 và ký tự thứ 3 của Mã phòng là A thì giảm 10% Tiền phòng.\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 54 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 54",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 54 trong Bai tap Tai lop Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

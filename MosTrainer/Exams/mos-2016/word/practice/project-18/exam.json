@@ -1,0 +1,193 @@
+{
+  "id": "mos-2016-word-practice-18",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 18,
+  "studyOnly": true,
+  "title": "Tuần 5 · Về nhà",
+  "description": "Tuần 5 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan5/BTVenha_2016_Tuan5.pdf",
+  "template": "Resources/Data3_Tuan5.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Mở file Data3_Tuan5.docx. Thay đổi khoảng cách sau của tất cả các đoạn thành 12pt…",
+      "text": "Mở file Data3_Tuan5.docx. Thay đổi khoảng cách sau của tất cả các đoạn thành 12pt nhưng không thêm khoảng cách giữa những đoạn có cùng kiểu định dạng.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan5.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi khoảng cách giữa các dòng trong đoạn của tất cả các đoạn thành 1.2.",
+      "text": "Thay đổi khoảng cách giữa các dòng trong đoạn của tất cả các đoạn thành 1.2.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan5.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng các đoạn bắt đầu từ “Lưu trú tại khách sạn…” đến “…suốt cả chuyến du…",
+      "text": "Định dạng các đoạn bắt đầu từ “Lưu trú tại khách sạn…” đến “…suốt cả chuyến du lịch” không bị ngắt trang giữa đoạn.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 3 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan5.pdf · trang 1, câu 3",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 3 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng các đoạn bắt đầu từ “Lưu trú tại khách sạn…” đến “…suốt cả chuyến du…",
+      "text": "Định dạng các đoạn bắt đầu từ “Lưu trú tại khách sạn…” đến “…suốt cả chuyến du lịch” luôn nằm cùng nhau trên một trang.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 4 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan5.pdf · trang 1, câu 4",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 4 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Thụt lề cho đoạn 2 và 3 trong văn bản theo yêu cầu sau: thụt lề trái và phải 1”,…",
+      "text": "Thụt lề cho đoạn 2 và 3 trong văn bản theo yêu cầu sau: thụt lề trái và phải 1”, thụt lề cho dòng đầu tiên 0.5”.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan5.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập điểm dừng (Tab) cho các đoạn sau tiêu đề “HƯỚNG DẪN CÁCH ĐẶT KHUYẾN MÃI…",
+      "text": "Thiết lập điểm dừng (Tab) cho các đoạn sau tiêu đề “HƯỚNG DẪN CÁCH ĐẶT KHUYẾN MÃI NÀY:” theo yêu cầu sau: 1 tab trái ở vị trí 1.5”, 1 tab trái ở vị trí 2.5” với leader dạng chấm, 1 tab phải ở vị trí 4.5” với leader dạng chấm.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 6 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan5.pdf · trang 1, câu 6",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 6 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Xóa điểm dừng (Tab) trái đầu tiên của các đoạn sau tiêu đề “HƯỚNG DẪN CÁCH ĐẶT…",
+      "text": "Xóa điểm dừng (Tab) trái đầu tiên của các đoạn sau tiêu đề “HƯỚNG DẪN CÁCH ĐẶT KHUYẾN MÃI NÀY:”.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 7 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan5.pdf · trang 1, câu 7",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 7 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Chuyển các đoạn từ “Combo bao gồm:…” đến “… hồ bơi nước ấm, phòng gym” thành danh…",
+      "text": "Chuyển các đoạn từ “Combo bao gồm:…” đến “… hồ bơi nước ấm, phòng gym” thành danh sách không có thứ tự. Giảm 1 cấp cho các dòng 2, 3, 4 và 5. Thay đổi kí tự đầu dòng của các dòng 2, 3, 4 và 5 thành hình LuckyStar.png.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 8 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan5.pdf · trang 1, câu 8",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 8 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng các đoạn từ “Vé máy bay khứ hồi…” đến “…bay cuối tuần” thành danh sách…",
+      "text": "Định dạng các đoạn từ “Vé máy bay khứ hồi…” đến “…bay cuối tuần” thành danh sách có thứ tự và việc đánh số bắt đầu từ số 3.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 9 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan5.pdf · trang 1, câu 9",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 9 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Chuyển danh sách từ “Áp dụng cho đặt phòng…” đến “…2/9/2018” thành văn bản bình…",
+      "text": "Chuyển danh sách từ “Áp dụng cho đặt phòng…” đến “…2/9/2018” thành văn bản bình thường.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 10 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan5.pdf · trang 1, câu 10",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 10 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên BTVN_Tuan5.docx.",
+      "text": "Lưu văn bản với tên BTVN_Tuan5.docx.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 11 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan5.pdf · trang 1, câu 11",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 11 để xem bố cục và minh họa."
+        }
+      ]
+    }
+  ]
+}

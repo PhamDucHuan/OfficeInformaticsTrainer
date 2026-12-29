@@ -1,0 +1,213 @@
+{
+  "id": "mos-2016-excel-practice-03",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 3,
+  "studyOnly": true,
+  "title": "Tuần 3 · Về nhà",
+  "description": "Tuần 3 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BaiTap_Excel_Tuan3/Bai tap Ve nha Tuan 3.xlsx",
+  "template": "Resources/Bai tap Ve nha Tuan 3.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Lưu tập tin bai tap ve nha tuan 3.xlsx vào thư mục vừa tạo với tên là BAITAP1.xlsx>.",
+      "text": "Lưu tập tin bai tap ve nha tuan 3.xlsx vào thư mục vừa tạo với tên là BAITAP1.xlsx>.",
+      "hint": "Xem trang “Yeu cau”, dòng 5 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 5",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 5 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tạo trang tính mới ngay sau trang tính Yeu cau. Đổi tên trang tính mới thành bai 5.",
+      "text": "Khởi tạo và định dạng trang tính:\nTạo trang tính mới ngay sau trang tính Yeu cau. Đổi tên trang tính mới thành bai 5.",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 8 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Di chuyển trang tính bai 5 đặt sau trang tính bai 4.",
+      "text": "Khởi tạo và định dạng trang tính:\nDi chuyển trang tính bai 5 đặt sau trang tính bai 4.",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép trang tính bai 5 đặt sau trang tính Yeu cau. Đổi tên trang tính vừa sao…",
+      "text": "Khởi tạo và định dạng trang tính:\nSao chép trang tính bai 5 đặt sau trang tính Yeu cau. Đổi tên trang tính vừa sao chép thành bai 1.",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 10 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập màu khác nhau cho phần tên trang tính. Lưu tập tin.",
+      "text": "Khởi tạo và định dạng trang tính:\nThiết lập màu khác nhau cho phần tên trang tính. Lưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 11 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép trang tính bai 3 trong sổ tính BAITAP1.xlsx đặt sau trang tính Sheet2…",
+      "text": "Khởi tạo và định dạng trang tính: Tạo 1 sổ tính mới và lưu với tên là BAITAP2.xlsx. Sau đó, chèn thêm 2 trang tính mới (sheet) vào vị trí cuối:\nSao chép trang tính bai 3 trong sổ tính BAITAP1.xlsx đặt sau trang tính Sheet2 trong sổ tính BAITAP2.xlsx.",
+      "hint": "Xem trang “Yeu cau”, dòng 13 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 13 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập sao cho trang tính bai 2 vẫn còn tồn tại trong sổ tính BAITAP1.xlsx…",
+      "text": "Khởi tạo và định dạng trang tính: Tạo 1 sổ tính mới và lưu với tên là BAITAP2.xlsx. Sau đó, chèn thêm 2 trang tính mới (sheet) vào vị trí cuối:\nThiết lập sao cho trang tính bai 2 vẫn còn tồn tại trong sổ tính BAITAP1.xlsx nhưng không nhìn thấy nó.",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 14 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tất cả các sổ tính đang làm việc và đóng sổ tính BAITAP2.xlsx.",
+      "text": "Khởi tạo và định dạng trang tính: Tạo 1 sổ tính mới và lưu với tên là BAITAP2.xlsx. Sau đó, chèn thêm 2 trang tính mới (sheet) vào vị trí cuối:\nLưu tất cả các sổ tính đang làm việc và đóng sổ tính BAITAP2.xlsx.",
+      "hint": "Xem trang “Yeu cau”, dòng 15 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 15 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Di chuyển đến khối ô có tên phieu và chụp lại toàn màn hình sau khi thực hiện lệnh.",
+      "text": "Điều hướng thông qua một trang tính:\nDi chuyển đến khối ô có tên phieu và chụp lại toàn màn hình sau khi thực hiện lệnh. Chèn hình chụp vào trang tính HINH. Lưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 17 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 17 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính bai 4, di chuyển đến ô cuối cùng có chứa dữ liệu và chụp lại toàn…",
+      "text": "Điều hướng thông qua một trang tính:\nTrên trang tính bai 4, di chuyển đến ô cuối cùng có chứa dữ liệu và chụp lại toàn màn hình sau khi thực hiện lệnh. Chèn hình chụp vào trang tính HINH. Lưu tập tin. Trên sổ tính BAITAP1.xlsx:",
+      "hint": "Xem trang “Yeu cau”, dòng 19 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 19 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu toàn bộ sổ tính theo dạng PDF với tên là BAITAP1.PDF, không mở tập tin PDF…",
+      "text": "Lưu sổ tính với nhiều định dạng khác nhau:\nLưu toàn bộ sổ tính theo dạng PDF với tên là BAITAP1.PDF, không mở tập tin PDF sau khi lưu.",
+      "hint": "Xem trang “Yeu cau”, dòng 23 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 23 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu toàn bộ sổ tính theo dạng XPS với tên là BAITAP1.XPS, không mở tập tin XPS…",
+      "text": "Lưu sổ tính với nhiều định dạng khác nhau:\nLưu toàn bộ sổ tính theo dạng XPS với tên là BAITAP1.XPS, không mở tập tin XPS sau khi lưu.",
+      "hint": "Xem trang “Yeu cau”, dòng 24 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 24 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu trang tính hiện tại theo dạng CSV (Comma delimited) với tên là BAITAP1.csv.",
+      "text": "Lưu sổ tính với nhiều định dạng khác nhau:\nLưu trang tính hiện tại theo dạng CSV (Comma delimited) với tên là BAITAP1.csv.",
+      "hint": "Xem trang “Yeu cau”, dòng 25 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 25 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu sổ tính theo định dạng Excel phiên bản cũ hơn với tên là BAITAP1.xls.",
+      "text": "Lưu sổ tính với nhiều định dạng khác nhau:\nLưu sổ tính theo định dạng Excel phiên bản cũ hơn với tên là BAITAP1.xls.",
+      "hint": "Xem trang “Yeu cau”, dòng 26 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 26 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

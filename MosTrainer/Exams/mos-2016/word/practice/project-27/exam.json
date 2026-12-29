@@ -1,0 +1,119 @@
+{
+  "id": "mos-2016-word-practice-27",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 27,
+  "studyOnly": true,
+  "title": "Tuần 6 · CLC · Tại lớp · Data1",
+  "description": "Tuần 6 · CLC · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/CLC_BT_Word_Tuan6/CLC_BTTL_Word2016_Tuan6.pdf",
+  "template": "Resources/Data1_Tuan6_Input.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Định dạng hình trang 2 của tập tin Data1_Tuan6_Input.docx giống với…",
+      "text": "Định dạng hình trang 2 của tập tin Data1_Tuan6_Input.docx giống với Data1_Tuan6_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Hình ngài Vítězslav Grepl\no Chiều cao hình: 1.5”\no Chiều rộng hình: 2.25”, vẫn duy trì tỉ lệ chiều rộng và chiều cao\no Wrap text: Square\no Cắt (xén) hình theo hình trái tim\no Màu nét viền khung: màu xanh\no Hiệu ứng hình (Picture Effects): Soft Edges 5 Point\no Văn bản thay thế (Alternative Text):\n▪ Tiêu đề (title): ngài Vítězslav Grepl\n▪ Mô tả (Description): Trưởng phái đoàn EU tại Việt Nam",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan6.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng hình trang 2 của tập tin Data1_Tuan6_Input.docx giống với…",
+      "text": "Định dạng hình trang 2 của tập tin Data1_Tuan6_Input.docx giống với Data1_Tuan6_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Hình ngài Bruno Angelet\no Chiều cao hình: 1.1”\no Chiều rộng hình: 2”\no Văn bản bao bọc xung quanh hình (Wrap text): Square\no Vị trí tương đối theo chiều ngang so với lề trang: 10%\no Vị trí tuyệt đối theo chiều dọc phía dưới đoạn : 0.8”\no Phong cách hình (Picture Styles): Beveled Oval, Black\no Màu nét viền khung hình: màu đỏ\no Độ đậm nét viền khung: 3pt\no Hiệu ứng nghệ thuật (artistic effect): photocopy\no Văn bản thay thế (Alternative Text):\n▪ Tiêu đề (title): ngài Bruno Angelet\n▪ Mô tả (Description): Đại sứ đặc mệnh toàn quyền Cộng hòa Séc tại Việt Nam",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan6.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Hai text box với nội dung canh giữa, in nghiêng",
+      "text": "Định dạng hình trang 2 của tập tin Data1_Tuan6_Input.docx giống với Data1_Tuan6_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Hai text box với nội dung canh giữa, in nghiêng",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan6.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng hình trang 2 của tập tin Data1_Tuan6_Input.docx giống với…",
+      "text": "Định dạng hình trang 2 của tập tin Data1_Tuan6_Input.docx giống với Data1_Tuan6_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Hình (shape): Cross\no Chiều cao hình: 0.9”\no Chiều rộng hình: 1.2”\no Hình nằm phía sau hình ngài Vítězslav Grepl và Bruno Angelet\no Nội dung chữ: Hợp tác\n▪ Canh giữa\n▪ Cỡ chữ (font size): 14\n▪ Màu chữ (Font color): trắng",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan6.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng hình trang 2 của tập tin Data1_Tuan6_Input.docx giống với…",
+      "text": "Định dạng hình trang 2 của tập tin Data1_Tuan6_Input.docx giống với Data1_Tuan6_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Hình “Bắt tay”\no Văn bản bao bọc xung quanh hình (Wrap text): behind text\no Xóa nền cho hình (Remove background)",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan6.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Nhóm tất cả hình lại thành 1 nhóm",
+      "text": "Định dạng hình trang 2 của tập tin Data1_Tuan6_Input.docx giống với Data1_Tuan6_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Nhóm tất cả hình lại thành 1 nhóm",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan6.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Output.pdf."
+        }
+      ]
+    }
+  ]
+}

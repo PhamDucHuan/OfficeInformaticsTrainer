@@ -401,6 +401,8 @@ public partial class MainForm : Form
 
     private void UpdateCollectionVisibility()
     {
+        foreach (var button in _collectionFilters)
+            button.Visible = _exams.Any(e => e.ProgramKey == _program && e.OfficeVersionKey == _officeVersion && e.Category == (string)button.Tag);
         _collectionBar.Visible = HasCollections;
         _collectionRow.Height = HasCollections ? UiScale.Pixels(this, 52) : 0;
         bool showSummary = HasCollections || _program != ExamPrograms.Mos;
@@ -435,6 +437,8 @@ public partial class MainForm : Form
         _cards.RowStyles.Clear();
         _cards.RowCount = 0;
         bool hasCollections = HasCollections;
+        if (hasCollections && !_exams.Any(e => e.ProgramKey == _program && e.OfficeVersionKey == _officeVersion && e.Category == _collection))
+            _collection = ExamCollections.Practice;
         var visible = MosMockExams.ForCatalog(_exams.Where(e => e.ProgramKey == _program && CanSee(e) &&
             (_program != ExamPrograms.Mos || e.OfficeVersionKey == _officeVersion) &&
             (!hasCollections || e.Category == _collection) &&
@@ -495,7 +499,9 @@ public partial class MainForm : Form
         if (_program != ExamPrograms.Mos) _catalogSummary.Text = L($"{visible.Count} bộ đề – {CnttExamStructure.RequiredApps(_program).Count} phần trong mỗi đề", $"{visible.Count} exams – {CnttExamStructure.RequiredApps(_program).Count} sections per exam");
         _cards.Invalidate(true);
         SelectExam(visible.FirstOrDefault(e => e.Id == _selected?.Id) ?? visible.FirstOrDefault());
-        if (HasCollections) _pageNote.Text = visible.Any(e => e.IsMosMock)
+        if (hasCollections && _officeVersion == OfficeVersions.Office2016)
+            _pageNote.Text = L("Chọn bài theo tuần. Mở Tài nguyên trong khi làm bài để đối chiếu với đề và mẫu. Bộ này chưa chấm tự động.", "Select a week. Open Resources during practice to compare your work with the source material. Self-review only.");
+        else if (HasCollections) _pageNote.Text = visible.Any(e => e.IsMosMock)
             ? L("Mỗi bài thi gồm các project cùng môn. Bấm Làm bài rồi chọn project trên thanh đề để chuyển bài.", "Each exam contains projects for the same application. Select Start, then switch projects from the exam toolbar.")
             : L($"{OfficeVersions.Display(_officeVersion)} · {ExamCollections.Display(_collection)} · {visible.Count} project. Hoàn thành để xem điểm; ôn luyện 100 điểm, thi thử 1.000 điểm, đạt từ 70%.", $"{OfficeVersions.Display(_officeVersion)} · {ExamCollections.Display(_collection)} · {visible.Count} projects. Submit to see your score. Practice is out of 100, mock exams out of 1,000, with a 70% passing score.");
         UpdateMosCatalog();
@@ -616,7 +622,9 @@ public partial class MainForm : Form
         sample.ShowDialog(this);
     }
 
-    private void UpdateModeInfo() => _modeInfo.Text = _selected?.StudyOnly == true
+    private void UpdateModeInfo() => _modeInfo.Text = _selected?.StudyOnly == true && _selected.OfficeVersionKey == OfficeVersions.Office2016
+        ? L("Tự đối chiếu từng câu với đề gốc trong Tài nguyên.", "Review each task against the original in Resources.")
+        : _selected?.StudyOnly == true
         ? (_training.Checked ? L("Bấm Làm bài, dùng Chấm câu này trên thanh đề.", "Select Start, then Check question on the exam toolbar.") : L("Tự làm trước; kết thúc để xem hướng dẫn.", "Complete the exam, then view the guidance."))
         : (_training.Checked ? L("Bấm Làm bài để mở Office và chấm từng câu.", "Select Start to open Office and check individual questions.") : L("Đếm ngược thời gian, xem điểm sau khi nộp.", "Take a timed exam and view your score after submitting."));
 

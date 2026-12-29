@@ -1,0 +1,3 @@
+MOAC_Word_2016_Core	Craig	Zacker		123-888-0167	Wiley	2017		
+windows10_tutorial					Tutorials Point	2011		
+MOS_2016_Study_Guide_for_Microsoft_Word	Joan	Lambert		(800) 382-3419	Pearson Education	2016		

@@ -1,0 +1,227 @@
+{
+  "id": "mos-2016-excel-practice-23",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 23,
+  "studyOnly": true,
+  "title": "Tuần 9 · Về nhà",
+  "description": "Tuần 9 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BaiTap_Excel_Tuan9/Bai tap Ve nha Tuan 9.xlsx",
+  "template": "Resources/Bai tap Ve nha Tuan 9.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Chèn vào trước cột Kết quả hai cột: Tổng cộng, Điểm chuẩn như HÌNH 1.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nChèn vào trước cột Kết quả hai cột: Tổng cộng, Điểm chuẩn như HÌNH 1.",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 8 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Nhập công thức điền dữ liệu cho các cột Ngành thi và Điểm chuẩn cho từng thí sinh…",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nNhập công thức điền dữ liệu cho các cột Ngành thi và Điểm chuẩn cho từng thí sinh dựa vào ký tự đầu của Mã số và tra cứu trong Bảng điểm chuẩn.",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Nhập công thức điền dữ liệu cho cột Khu vực là kí tự thứ 2 của Mã số.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nNhập công thức điền dữ liệu cho cột Khu vực là kí tự thứ 2 của Mã số.",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 10 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính Tổng cộng là tổng điểm của 3 môn.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nTính Tổng cộng là tổng điểm của 3 môn.",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 11 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hãy lập công thức điền thông tin cho cột Kết quả như sau:",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nHãy lập công thức điền thông tin cho cột Kết quả như sau: Nếu thí sinh có điểm Tổng cộng >= Điểm chuẩn thì kết quả là Đậu, ngược lại kết quả là Rớt.",
+      "hint": "Xem trang “Yeu cau”, dòng 12 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 12 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hoàn chỉnh số liệu bảng Thống kê.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nHoàn chỉnh số liệu bảng Thống kê.",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 14 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thêm cột Xếp hạng sau cột Kết quả để xếp hạng dựa trên Tổng điểm.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nThêm cột Xếp hạng sau cột Kết quả để xếp hạng dựa trên Tổng điểm.",
+      "hint": "Xem trang “Yeu cau”, dòng 15 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 15 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 16 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 16 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tên hàng: Dựa vào Mã hàng và tra cứu trong Bảng Hàng hóa.",
+      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau:\nTên hàng: Dựa vào Mã hàng và tra cứu trong Bảng Hàng hóa.",
+      "hint": "Xem trang “Yeu cau”, dòng 19 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 19 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Đơn giá (USD): Dựa vào Mã hàng và tra cứu trong Bảng Hàng hóa.",
+      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau:\nĐơn giá (USD): Dựa vào Mã hàng và tra cứu trong Bảng Hàng hóa.",
+      "hint": "Xem trang “Yeu cau”, dòng 20 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 20 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trị giá (VNĐ) = Số lượng * Đơn giá (USD) * Tỉ giá. Tuy nhiên nếu mặt hàng xuất…",
+      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau:\nTrị giá (VNĐ) = Số lượng * Đơn giá (USD) * Tỉ giá. Tuy nhiên nếu mặt hàng xuất trong ngày 20/01/2019 thì Đơn giá giảm 5%.",
+      "hint": "Xem trang “Yeu cau”, dòng 21 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 21 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Khuyến mãi: Nếu hàng xuất trong khoảng từ ngày 10 đến 20 của tháng 1 thì ghi là…",
+      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau:\nKhuyến mãi: Nếu hàng xuất trong khoảng từ ngày 10 đến 20 của tháng 1 thì ghi là Có khuyến mãi, ngược lại để trống.",
+      "hint": "Xem trang “Yeu cau”, dòng 23 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 23 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hoàn chỉnh số liệu của 2 BẢNG THỐNG KÊ (dựa vào Mã hàng).",
+      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau:\nHoàn chỉnh số liệu của 2 BẢNG THỐNG KÊ (dựa vào Mã hàng).",
+      "hint": "Xem trang “Yeu cau”, dòng 25 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 25 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hiển thị tất cả các công thức thay vì giá trị của công thức.",
+      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau:\nHiển thị tất cả các công thức thay vì giá trị của công thức.",
+      "hint": "Xem trang “Yeu cau”, dòng 26 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 26 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 27 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 27",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 27 trong Bai tap Ve nha Tuan 9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": "mos-2016-excel-practice-20",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 20,
+  "studyOnly": true,
+  "title": "Tuần 8 · CLC · Tại lớp",
+  "description": "Tuần 8 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/CLC_Tuan8_Excel/CLC_BTTL_Excel_Tuan8.xlsx",
+  "template": "Resources/CLC_BTTL_Excel_Tuan8.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Kết quả thi (Certificate Status) là \"PASS\" nếu điểm thi MOS>=700, ngược lại là…",
+      "text": "Hàm If, And, Or Trong trang tính MOS Score list, kí tự thứ 2 và 3 của mã số sinh viên (StudentNo) thể hiện năm nhập học. Thực hiện các yêu cầu sau:\nKết quả thi (Certificate Status) là \"PASS\" nếu điểm thi MOS>=700, ngược lại là \"FAIL\"",
+      "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 7",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Điểm đạt (Required score) là 400 nếu năm nhập học là 13, 500 nếu năm nhập học là…",
+      "text": "Hàm If, And, Or Trong trang tính MOS Score list, kí tự thứ 2 và 3 của mã số sinh viên (StudentNo) thể hiện năm nhập học. Thực hiện các yêu cầu sau:\nĐiểm đạt (Required score) là 400 nếu năm nhập học là 13, 500 nếu năm nhập học là 14, 700 nếu năm nhập học là 15 và 750 nếu năm nhập học là 16 trở lên.",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Kết quả môn học (Subject Result) là \"PASS\" nếu điểm thi MOS (MOS Score)>=điểm…",
+      "text": "Hàm If, And, Or Trong trang tính MOS Score list, kí tự thứ 2 và 3 của mã số sinh viên (StudentNo) thể hiện năm nhập học. Thực hiện các yêu cầu sau:\nKết quả môn học (Subject Result) là \"PASS\" nếu điểm thi MOS (MOS Score)>=điểm đạt, ngược lại là \"FAIL\"",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lệ phí thi lần 2 (2nd Test Fee) là 800000 nếu (điểm đạt - điểm thi MOS)>100,…",
+      "text": "Hàm If, And, Or Trong trang tính MOS Score list, kí tự thứ 2 và 3 của mã số sinh viên (StudentNo) thể hiện năm nhập học. Thực hiện các yêu cầu sau:\nLệ phí thi lần 2 (2nd Test Fee) là 800000 nếu (điểm đạt - điểm thi MOS)>100, 400000 (giảm 50%) nếu 0<(điểm đạt - điểm MOS)<=100, còn lại là 0.",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính IF And, kiểm tra các điều kiện L1, L2, L3 cho mỗi sinh viên.",
+      "text": "Hàm If, And, Or\nTrong trang tính IF And, kiểm tra các điều kiện L1, L2, L3 cho mỗi sinh viên.",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính IF And, Result là \"ĐĐKDT\" nếu đủ 3 điều kiện L1, L2 và L3, ngược…",
+      "text": "Hàm If, And, Or\nTrong trang tính IF And, Result là \"ĐĐKDT\" nếu đủ 3 điều kiện L1, L2 và L3, ngược lại Result là \"KĐĐKDT\"",
+      "hint": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính IF Or, kiểm tra các điều kiện L1, L2, L3 cho mỗi sinh viên.",
+      "text": "Hàm If, And, Or\nTrong trang tính IF Or, kiểm tra các điều kiện L1, L2, L3 cho mỗi sinh viên.",
+      "hint": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính IF Or, cột Learning Result ghi \"KĐĐKDT\" nếu có ít nhất 1 trong 3…",
+      "text": "Hàm If, And, Or\nTrong trang tính IF Or, cột Learning Result ghi \"KĐĐKDT\" nếu có ít nhất 1 trong 3 điều kiện L1, L2 hoặc L3 đúng, ngược lại Learning Result là \"ĐĐKDT\" II Các hàm thống kê Sumif, AverageIf, CountIf",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính MOS Score list, thống kê số sinh viên có chứng chỉ, không có…",
+      "text": "Hàm If, And, Or\nTrong trang tính MOS Score list, thống kê số sinh viên có chứng chỉ, không có chứng chỉ, đạt môn học và không đạt môn học, tổng lệ phí thi của sinh viên được giảm, không được giảm khi thi lần 2.",
+      "hint": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính IF And, thống kê số sinh viên đủ điều kiện dự thi, không đủ điều…",
+      "text": "Hàm If, And, Or\nTrong trang tính IF And, thống kê số sinh viên đủ điều kiện dự thi, không đủ điều kiện dự thi, điểm trung bình kiểm tra của từng nhóm.",
+      "hint": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Loại Phòng (Room type): Nếu khu A và lầu từ 5 đến 7 thì là Phòng Máy Tính, khu A,…",
+      "text": "Hàm If, And, Or Trong trang tính IF OR AND, thực hiện các yêu cầu sau:\nLoại Phòng (Room type): Nếu khu A và lầu từ 5 đến 7 thì là Phòng Máy Tính, khu A, lầu 8 là Thư viện, còn lại là Phòng Học Lý Thuyết",
+      "hint": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Máy lạnh (Air Conditioner) (Có/ Không): ở tất cả các lầu của Khu A hoặc lầu 2 của…",
+      "text": "Hàm If, And, Or Trong trang tính IF OR AND, thực hiện các yêu cầu sau:\nMáy lạnh (Air Conditioner) (Có/ Không): ở tất cả các lầu của Khu A hoặc lầu 2 của Khu B thì có máy lạnh",
+      "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Máy Chiếu (Projector) (Có/ Không): Phòng nào cũng có máy chiếu trừ phòng máy tính",
+      "text": "Hàm If, And, Or Trong trang tính IF OR AND, thực hiện các yêu cầu sau:\nMáy Chiếu (Projector) (Có/ Không): Phòng nào cũng có máy chiếu trừ phòng máy tính",
+      "hint": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Mạng nội bộ (LAN) (Có/ Không):Chỉ Phòng Học Lý Thuyết là không có mạng nội bộ",
+      "text": "Hàm If, And, Or Trong trang tính IF OR AND, thực hiện các yêu cầu sau:\nMạng nội bộ (LAN) (Có/ Không):Chỉ Phòng Học Lý Thuyết là không có mạng nội bộ",
+      "hint": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Wifi (Có/ Không): Khu A hoặc Lầu 1 Khu B là có Wifi",
+      "text": "Hàm If, And, Or Trong trang tính IF OR AND, thực hiện các yêu cầu sau:\nWifi (Có/ Không): Khu A hoặc Lầu 1 Khu B là có Wifi",
+      "hint": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

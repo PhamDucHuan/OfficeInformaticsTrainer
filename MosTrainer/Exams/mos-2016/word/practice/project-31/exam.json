@@ -1,0 +1,238 @@
+{
+  "id": "mos-2016-word-practice-31",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 31,
+  "studyOnly": true,
+  "title": "Tuần 7 · Về nhà",
+  "description": "Tuần 7 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan7/BTVenha_2016_Tuan7.pdf",
+  "template": "Resources/Data3_Tuan7.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "a. Đổi Wrap Text thành Tight.",
+      "text": "Mở file Data3_Tuan7.docx, chuyển nội dung “Du lịch Đà Lạt” thành WordArt kiểu “Gradient Fill – Dark Teal, Accent 4, Outline – Accent 4” và định dạng theo yêu cầu sau:\na. Đổi Wrap Text thành Tight.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan7.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "b. Canh giữa theo chiều ngang trang giấy.",
+      "text": "Mở file Data3_Tuan7.docx, chuyển nội dung “Du lịch Đà Lạt” thành WordArt kiểu “Gradient Fill – Dark Teal, Accent 4, Outline – Accent 4” và định dạng theo yêu cầu sau:\nb. Canh giữa theo chiều ngang trang giấy.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan7.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "c. Áp dụng hiệu ứng chữ cho WordArt (Text Effects → Reflection) kiểu Tight…",
+      "text": "Mở file Data3_Tuan7.docx, chuyển nội dung “Du lịch Đà Lạt” thành WordArt kiểu “Gradient Fill – Dark Teal, Accent 4, Outline – Accent 4” và định dạng theo yêu cầu sau:\nc. Áp dụng hiệu ứng chữ cho WordArt (Text Effects → Reflection) kiểu Tight Reflection, 4 pt offset.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan7.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "d. Áp dụng hiệu ứng Text Effects Transform Can Down.",
+      "text": "Mở file Data3_Tuan7.docx, chuyển nội dung “Du lịch Đà Lạt” thành WordArt kiểu “Gradient Fill – Dark Teal, Accent 4, Outline – Accent 4” và định dạng theo yêu cầu sau:\nd. Áp dụng hiệu ứng Text Effects Transform Can Down.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan7.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "e. Đổi Wrap Text thành Square.",
+      "text": "Mở file Data3_Tuan7.docx, chuyển nội dung “Du lịch Đà Lạt” thành WordArt kiểu “Gradient Fill – Dark Teal, Accent 4, Outline – Accent 4” và định dạng theo yêu cầu sau:\ne. Đổi Wrap Text thành Square.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan7.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "a. Chèn hình “king.jpg” vào Text Box, chiều ngang ảnh 2.2”.",
+      "text": "Chèn Text Box ở cuối trang 1 và định dạng theo yêu cầu sau:\na. Chèn hình “king.jpg” vào Text Box, chiều ngang ảnh 2.2”.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan7.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "b. Kích thước Text Box: ngang 2.4”, cao 3.1”.",
+      "text": "Chèn Text Box ở cuối trang 1 và định dạng theo yêu cầu sau:\nb. Kích thước Text Box: ngang 2.4”, cao 3.1”.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan7.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "c. Nhập nội dung sau vào Text Box với cỡ chữ 10 pt: Phòng Deluxe King Số người:…",
+      "text": "Chèn Text Box ở cuối trang 1 và định dạng theo yêu cầu sau:\nc. Nhập nội dung sau vào Text Box với cỡ chữ 10 pt: Phòng Deluxe King Số người: Tối đa 2 người lớn Hướng: Hướng núi Diện tích phòng: 35m² Số giường: 1 giường King",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan7.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "d. Đổi màu Text Box thành Green, Accent 1, Lighter 80%.",
+      "text": "Chèn Text Box ở cuối trang 1 và định dạng theo yêu cầu sau:\nd. Đổi màu Text Box thành Green, Accent 1, Lighter 80%.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan7.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "e. Đổi màu viền khung Text Box thành Green, Accent 1, Lighter 40%.",
+      "text": "Chèn Text Box ở cuối trang 1 và định dạng theo yêu cầu sau:\ne. Đổi màu viền khung Text Box thành Green, Accent 1, Lighter 40%.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan7.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "f. Đổi vị trí tuyệt đối của Text Box thành 1.5” theo chiều ngang của trang giấy…",
+      "text": "Chèn Text Box ở cuối trang 1 và định dạng theo yêu cầu sau:\nf. Đổi vị trí tuyệt đối của Text Box thành 1.5” theo chiều ngang của trang giấy và 6.9” theo chiều dọc của trang giấy.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan7.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép Text Box vừa tạo ở câu 2 và định dạng theo yêu cầu sau:",
+      "text": "Sao chép Text Box vừa tạo ở câu 2 và định dạng theo yêu cầu sau:\na. Thay đổi hình ảnh trong Text Box thành hình “twin.jpg”\nb. Thay đổi nội dung Text Box thành: Phòng Deluxe Twin Số người: Tối đa 2 người lớn Hướng: Hướng núi Diện tích phòng: 35m² Số giường: 2 giường đơn\nc. Đổi vị trí tuyệt đối của Text Box sao chép này thành 4.6” theo chiều ngang của trang giấy và 6.9” theo chiều dọc của trang giấy.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan7.pdf · trang 1, câu 3",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên BTVN_Tuan7.docx.",
+      "text": "Lưu văn bản với tên BTVN_Tuan7.docx.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan7.pdf · trang 2, câu 4",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+        }
+      ]
+    }
+  ]
+}

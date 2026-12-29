@@ -1,0 +1,102 @@
+{
+  "id": "mos-2016-word-practice-20",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 20,
+  "studyOnly": true,
+  "title": "Tuần 5 · CLC · Tại lớp · Data1",
+  "description": "Tuần 5 · CLC · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/CLC_BT_Word_Tuan5/CLC_BTTL_Word2016_Tuan5.pdf",
+  "template": "Resources/Data1_Tuan5_Input.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Định dạng trang 1 của tập tin Data1_Tuan5_Input.docx giống với…",
+      "text": "Định dạng trang 1 của tập tin Data1_Tuan5_Input.docx giống với Data1_Tuan5_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Đoạn văn bản “Giới thiệu ... cộng đồng EU”\no Thụ lề dòng đầu tiên (First line): 0.5”\no Khoảng cách giữa các dòng (Line Spacing): 1.5 lines\no Khoảng cách trước đoạn văn bản (Before Spacing): 18pt",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan5.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng trang 1 của tập tin Data1_Tuan5_Input.docx giống với…",
+      "text": "Định dạng trang 1 của tập tin Data1_Tuan5_Input.docx giống với Data1_Tuan5_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Đoạn văn bản “Đại học Tôn Đức Thắng (TDTU) ... World Today\".”\no Lề trái đoạn văn bản (Left Indentation): 0.5”\no Lề trái các dòng trừ dòng đầu tiên (Hanging): 0.5”\no Khoảng cách giữa các dòng (Line Spacing): 3.2 lines\no Khoảng cách trước (Before) và sau đoạn (After Spacing): 12pt",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan5.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng trang 1 của tập tin Data1_Tuan5_Input.docx giống với…",
+      "text": "Định dạng trang 1 của tập tin Data1_Tuan5_Input.docx giống với Data1_Tuan5_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• 2 đoạn văn bản thuộc tiêu đề “Nội dung chính”:\no Định dạng sao cho mỗi đoạn không bị ngắt trang giữa đoạn (Keep lines together)\no Đoạn thứ nhất luôn đi cùng với đoạn văn bản thứ hai trên 1 trang (Keep with next)\no Lề trái của đoạn văn bản (Left Intentation): 0.5”\no Khoảng cách giữa các dòng (Line Spacing): 1.5 lines\no Khoảng cách trước (Before) và sau đoạn (After Spacing): 12pt\no Định dạng kí tự đầu dòng (Bullets)",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan5.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng trang 1 của tập tin Data1_Tuan5_Input.docx giống với…",
+      "text": "Định dạng trang 1 của tập tin Data1_Tuan5_Input.docx giống với Data1_Tuan5_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Đoạn văn bản dưới tiêu đề “Báo cáo chuyên đề: Khởi nghiệp và cuộc thi khởi nghiệp Vietnam Startup Wheel 2018”:\no Điểm dừng tab giữa (Center tab)\n▪ Vị trí điểm dừng tab (Tab stop position): 2.5”\n▪ Kí tự trước điểm dừng tab (Leader): Dotted\no Điểm dừng tab phải (Right tab)\n▪ Vị trí điểm dừng tab (Tab stop position): 4.5”\n▪ Kí tự trước điểm dừng tab (Leader): hyphen",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan5.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng trang 1 của tập tin Data1_Tuan5_Input.docx giống với…",
+      "text": "Định dạng trang 1 của tập tin Data1_Tuan5_Input.docx giống với Data1_Tuan5_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• “Đăng ký”, “Tham gia”\no Định dạng danh sách có thứ tự (Numbering): dạng 1.2.3.\no Số bắt đầu từ 4",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan5.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan5.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Output.pdf."
+        }
+      ]
+    }
+  ]
+}

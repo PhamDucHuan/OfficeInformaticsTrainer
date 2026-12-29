@@ -1,0 +1,437 @@
+{
+  "id": "mos-2016-excel-practice-30",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 30,
+  "studyOnly": true,
+  "title": "Tuần 11 · Tại lớp",
+  "description": "Tuần 11 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BaiTap_Excel_Tuan11/Bai tap Tai lop Tuan 11.xlsx",
+  "template": "Resources/Bai tap Tai lop Tuan 11.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Lọc những dòng thông tin của khách hàng quốc tịch Korea hoặc Pháp. Sao chép kết…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 1, thực hiện các yêu cầu sau:\nLọc những dòng thông tin của khách hàng quốc tịch Korea hoặc Pháp. Sao chép kết quả lọc sang Sheet KET QUA. Bỏ lọc.",
+      "hint": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lọc những dòng thông tin của khách hàng có quốc tịch không phải Việt Nam và ngày…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 1, thực hiện các yêu cầu sau:\nLọc những dòng thông tin của khách hàng có quốc tịch không phải Việt Nam và ngày đến là ngày 11 và 12 tháng 9. Sao chép kết quả lọc sang Sheet KET QUA. Bỏ lọc.",
+      "hint": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lọc những dòng có tô màu vàng trong cột Ngày đi. Sao chép kết quả lọc sang Sheet…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 1, thực hiện các yêu cầu sau:\nLọc những dòng có tô màu vàng trong cột Ngày đi. Sao chép kết quả lọc sang Sheet KET QUA. Bỏ lọc.",
+      "hint": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lọc những dòng không tô màu trong cột Ngày đi. Sao chép kết quả lọc sang Sheet…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 1, thực hiện các yêu cầu sau:\nLọc những dòng không tô màu trong cột Ngày đi. Sao chép kết quả lọc sang Sheet KET QUA. Bỏ lọc.",
+      "hint": "Xem trang “Yêu cầu”, dòng 11 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 11 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sắp xếp dữ liệu của BẢNG TÍNH TIỀN KHÁCH SẠN tăng dần theo cột Quốc tịch và giảm…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 1, thực hiện các yêu cầu sau:\nSắp xếp dữ liệu của BẢNG TÍNH TIỀN KHÁCH SẠN tăng dần theo cột Quốc tịch và giảm dần theo cột Tiền phòng. Sao chép dữ liệu sắp xếp sang Sheet KET QUA.",
+      "hint": "Xem trang “Yêu cầu”, dòng 12 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 12 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng có điều kiện với kiểu tô nền màu vàng (Yellow) cho những ô Tiền phòng…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 1, thực hiện các yêu cầu sau:\nĐịnh dạng có điều kiện với kiểu tô nền màu vàng (Yellow) cho những ô Tiền phòng có giá trị >200.",
+      "hint": "Xem trang “Yêu cầu”, dòng 13 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 13 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng có điều kiện với kiểu hiển thị icon Three Arrows (Colored) cho tất cả…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 1, thực hiện các yêu cầu sau:\nĐịnh dạng có điều kiện với kiểu hiển thị icon Three Arrows (Colored) cho tất cả giá trị của cột Số ngày ở.",
+      "hint": "Xem trang “Yêu cầu”, dòng 14 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 14 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng có điều kiện theo mẫu Green Data Bar Gradient Fill cho tất cả giá trị…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 1, thực hiện các yêu cầu sau:\nĐịnh dạng có điều kiện theo mẫu Green Data Bar Gradient Fill cho tất cả giá trị của cột Tiền phòng.",
+      "hint": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "*Định dạng có điều kiện với kiểu màu chữ là đỏ (Red) cho những ô có Mã phòng bắt…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 1, thực hiện các yêu cầu sau:\n*Định dạng có điều kiện với kiểu màu chữ là đỏ (Red) cho những ô có Mã phòng bắt đầu là L2.",
+      "hint": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "*Tô màu xanh (Blue) cho những ô trên cột Tên KH và Quốc tịch mà giá trị trên cột…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 1, thực hiện các yêu cầu sau:\n*Tô màu xanh (Blue) cho những ô trên cột Tên KH và Quốc tịch mà giá trị trên cột Tiền phòng < 180.",
+      "hint": "Xem trang “Yêu cầu”, dòng 17 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 17 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "*Sắp xếp dữ liệu của BẢNG TÍNH TIỀN KHÁCH SẠN dựa vào cột Quốc tịch sao cho Việt…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 1, thực hiện các yêu cầu sau:\n*Sắp xếp dữ liệu của BẢNG TÍNH TIỀN KHÁCH SẠN dựa vào cột Quốc tịch sao cho Việt nam đứng trước tiên, sau đó đến Mỹ, kế đến là Pháp và cuối cùng là Korea. Sao chép dữ liệu sắp xếp sang Sheet KET QUA.",
+      "hint": "Xem trang “Yêu cầu”, dòng 18 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 18 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 1, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 19 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 19 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lọc 5% số dòng có giá trị Thành tiền cao nhất. Sao chép kết quả lọc sang Sheet…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 2, thực hiện các yêu cầu sau:\nLọc 5% số dòng có giá trị Thành tiền cao nhất. Sao chép kết quả lọc sang Sheet KETQUA 2. Bỏ lọc.",
+      "hint": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lọc những dòng thông tin có Số lượng lớn nhất là 20 và có Đơn giá nhỏ nhất là…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 2, thực hiện các yêu cầu sau:\nLọc những dòng thông tin có Số lượng lớn nhất là 20 và có Đơn giá nhỏ nhất là 3000. Sao chép kết quả lọc sang Sheet KETQUA 2. Bỏ lọc.",
+      "hint": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lọc những dòng thông tin của Tên SP có chứa ký tự ô. Sao chép kết quả lọc sang…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 2, thực hiện các yêu cầu sau:\nLọc những dòng thông tin của Tên SP có chứa ký tự ô. Sao chép kết quả lọc sang Sheet KETQUA 2. Bỏ lọc.",
+      "hint": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lọc những dòng thông tin của Nơi đặt hàng có ký tự đầu là T và có Số lượng > 30.…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 2, thực hiện các yêu cầu sau:\nLọc những dòng thông tin của Nơi đặt hàng có ký tự đầu là T và có Số lượng > 30. Sao chép kết quả lọc sang Sheet KETQUA 2. Bỏ lọc.",
+      "hint": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng có điều kiện với kiểu tô nền theo màu mặc định cho những ô Số lượng có…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 2, thực hiện các yêu cầu sau:\nĐịnh dạng có điều kiện với kiểu tô nền theo màu mặc định cho những ô Số lượng có giá trị trong khoảng từ 30 đến 40.",
+      "hint": "Xem trang “Yêu cầu”, dòng 25 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 25 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sắp xếp dữ liệu của bảng PHIẾU GIAO NHẬN tăng dần theo cột Tên SP và giảm dần…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 2, thực hiện các yêu cầu sau:\nSắp xếp dữ liệu của bảng PHIẾU GIAO NHẬN tăng dần theo cột Tên SP và giảm dần theo cột Nơi đặt hàng. Sao chép kết quả lọc sang Sheet KETQUA.",
+      "hint": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng có điều kiện với màu chữ là đỏ (Red) cho những ô mà Phương pháp vận…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 2, thực hiện các yêu cầu sau:\nĐịnh dạng có điều kiện với màu chữ là đỏ (Red) cho những ô mà Phương pháp vận chuyển có ký tự cuối cùng là i.",
+      "hint": "Xem trang “Yêu cầu”, dòng 27 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 27",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 27 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng có điều kiện với kiểu hiển thị icon Three Arrows (Colored) cho tất cả…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 2, thực hiện các yêu cầu sau:\nĐịnh dạng có điều kiện với kiểu hiển thị icon Three Arrows (Colored) cho tất cả giá trị của cột Thành tiền.",
+      "hint": "Xem trang “Yêu cầu”, dòng 28 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 28",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 28 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng có điều kiện với kiểu Green Data Bar Solid Fill cho tất cả giá trị của…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 2, thực hiện các yêu cầu sau:\nĐịnh dạng có điều kiện với kiểu Green Data Bar Solid Fill cho tất cả giá trị của cột Thành tiền.",
+      "hint": "Xem trang “Yêu cầu”, dòng 29 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 29",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 29 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng có điều kiện với kiểu tô màu xanh (Blue) cho những ô trên cột Thành…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 2, thực hiện các yêu cầu sau:\nĐịnh dạng có điều kiện với kiểu tô màu xanh (Blue) cho những ô trên cột Thành Tiền có giá trị trên trung bình (Above Average)",
+      "hint": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 30",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 2, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 31",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Áp dụng kiểu định dạng có điều kiện Below Average cho vùng ô (khối ô) C5:H32 với…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 3, thực hiện các yêu cầu sau:\nÁp dụng kiểu định dạng có điều kiện Below Average cho vùng ô (khối ô) C5:H32 với màu mặc định.",
+      "hint": "Xem trang “Yêu cầu”, dòng 33 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 33",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 33 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tại ô K5, tính Tổng lợi nhuận của tất cả các mặt hàng trong tất cả các tháng.",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 3, thực hiện các yêu cầu sau:\nTại ô K5, tính Tổng lợi nhuận của tất cả các mặt hàng trong tất cả các tháng.",
+      "hint": "Xem trang “Yêu cầu”, dòng 34 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 34",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 34 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi định dạng có điều kiện tại ô K5 sao cho định dạng tô màu đỏ cho ô chỉ áp…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 3, thực hiện các yêu cầu sau:\nThay đổi định dạng có điều kiện tại ô K5 sao cho định dạng tô màu đỏ cho ô chỉ áp dụng khi giá trị >= 20000.",
+      "hint": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 35",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính Bai 3, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 36",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng tính năng tự tổng hợp số liệu (Subtotal) để hiển thị tổng THÀNH TIỀN theo…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính PhieuGN, thực hiện các yêu cầu sau:\nSử dụng tính năng tự tổng hợp số liệu (Subtotal) để hiển thị tổng THÀNH TIỀN theo từng TÊN SP. Chụp ảnh giao diện màn hình kết quả dán vào trang tính KETQUA 2.",
+      "hint": "Xem trang “Yêu cầu”, dòng 38 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 38",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 38 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng tính năng tự tổng hợp số liệu (Subtotal) để hiển thị trung bình THÀNH…",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính PhieuGN, thực hiện các yêu cầu sau:\nSử dụng tính năng tự tổng hợp số liệu (Subtotal) để hiển thị trung bình THÀNH TIỀN theo từng NƠI ĐẶT HÀNG. Chụp ảnh giao diện màn hình kết quả dán vào trang tính KETQUA 2.",
+      "hint": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 39",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Phân tích và tổ chức dữ liệu Trong trang tính PhieuGN, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 40 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 40",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 40 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

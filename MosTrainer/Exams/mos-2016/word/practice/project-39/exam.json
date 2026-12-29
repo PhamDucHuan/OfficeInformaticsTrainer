@@ -1,0 +1,193 @@
+{
+  "id": "mos-2016-word-practice-39",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 39,
+  "studyOnly": true,
+  "title": "Tuần 8 · CLC · Về nhà",
+  "description": "Tuần 8 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/CLC_BT_Word_Tuan8/CLC_BTVN_Word2016_Tuan8.pdf",
+  "template": "Resources/Data2_Tuan8_Input.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "a. Chuyển dữ liệu phía dưới “KẾT QUẢ THI ĐẦU VÀO ĐẠI HỌC” thành bảng với dấu phân…",
+      "text": "Định dạng Data2_Tuan8_Input.docx giống với Data2_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\na. Chuyển dữ liệu phía dưới “KẾT QUẢ THI ĐẦU VÀO ĐẠI HỌC” thành bảng với dấu phân cách là Tab.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "b. Chọn kiểu định dạng bảng (table style) cho bảng là Grid Table 4, Accent 6.",
+      "text": "Định dạng Data2_Tuan8_Input.docx giống với Data2_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nb. Chọn kiểu định dạng bảng (table style) cho bảng là Grid Table 4, Accent 6.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "c. Màu chữ cho tiêu đề bảng: trắng.",
+      "text": "Định dạng Data2_Tuan8_Input.docx giống với Data2_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nc. Màu chữ cho tiêu đề bảng: trắng.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "d. Tuỳ chỉnh kích thước và canh chỉnh lề cho nội dung của các cột tương tự tập…",
+      "text": "Định dạng Data2_Tuan8_Input.docx giống với Data2_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nd. Tuỳ chỉnh kích thước và canh chỉnh lề cho nội dung của các cột tương tự tập tin Data2_Tuan8_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "e. Sắp xếp bảng tăng dần theo “Mã HS”.",
+      "text": "Định dạng Data2_Tuan8_Input.docx giống với Data2_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\ne. Sắp xếp bảng tăng dần theo “Mã HS”.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "f. Chèn 1 dòng trên dòng tiêu đề cột của bảng, gộp các ô thành 1 ô và nhập nội…",
+      "text": "Định dạng Data2_Tuan8_Input.docx giống với Data2_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nf. Chèn 1 dòng trên dòng tiêu đề cột của bảng, gộp các ô thành 1 ô và nhập nội dung như file Data2_Tuan8_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "g. Tô màu nền và chỉnh hướng văn bản (Text direction) cho các nội dung “Toán”,…",
+      "text": "Định dạng Data2_Tuan8_Input.docx giống với Data2_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\ng. Tô màu nền và chỉnh hướng văn bản (Text direction) cho các nội dung “Toán”, “Lý”, “Hoá”.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng Data2_Tuan8_Input.docx giống với Data2_Tuan8_Output.pdf dựa vào những…",
+      "text": "Định dạng Data2_Tuan8_Input.docx giống với Data2_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nh. Nhập nội dung phía dưới dòng tựa đề “KẾT QUẢ THI ĐẦU VÀO ĐẠI HỌC” như file Data2_Tuan8_Output.pdf\no Tạo liên kết cho nội dung “website” để liên kết đến trang web www.tdtu.edu.vn với dòng gợi ý (screentip) là “Bấm vào đây để đến trang web”.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "i. Tạo bảng “Bảng điểm chuẩn” như trong file Data2_Tuan8_Output.pdf.",
+      "text": "Định dạng Data2_Tuan8_Input.docx giống với Data2_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\ni. Tạo bảng “Bảng điểm chuẩn” như trong file Data2_Tuan8_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "j. Tạo bookmark cho bảng “Bảng điểm chuẩn” với tên bookmark là “BDC”.",
+      "text": "Định dạng Data2_Tuan8_Input.docx giống với Data2_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nj. Tạo bookmark cho bảng “Bảng điểm chuẩn” với tên bookmark là “BDC”.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "k. Tạo liên kết cho dòng văn bản đầu tài liệu “Vui lòng click vào đây để xem điểm…",
+      "text": "Định dạng Data2_Tuan8_Input.docx giống với Data2_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nk. Tạo liên kết cho dòng văn bản đầu tài liệu “Vui lòng click vào đây để xem điểm chuẩn” để liên kết đến bookmark BDC.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+        }
+      ]
+    }
+  ]
+}

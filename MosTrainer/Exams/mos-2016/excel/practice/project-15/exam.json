@@ -1,0 +1,283 @@
+{
+  "id": "mos-2016-excel-practice-15",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 15,
+  "studyOnly": true,
+  "title": "Tuần 7 · Về nhà",
+  "description": "Tuần 7 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BaiTap_Excel_Tuan7/Bai tapVe nha Tuan 7.xlsx",
+  "template": "Resources/Bai tapVe nha Tuan 7.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Điền số thứ tự cho các cột STT (A4:A10 và K4:K10) (autofill).",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nĐiền số thứ tự cho các cột STT (A4:A10 và K4:K10) (autofill).",
+      "hint": "Xem trang “Yeu cau”, dòng 7 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 7",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 7 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trị giá = Số lượng * Đơn giá.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nTrị giá = Số lượng * Đơn giá.",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 8 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thuế = Trị giá * 5%.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nThuế = Trị giá * 5%.",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Cước chuyên chở = Số lượng * 1500.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nCước chuyên chở = Số lượng * 1500.",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 10 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Cộng USD = Trị giá + Thuế + Cước chuyên chở.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nCộng USD = Trị giá + Thuế + Cước chuyên chở.",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 11 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Cộng VNĐ được qui đổi dựa vào cột Cộng USD và Tỉ giá..",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nCộng VNĐ được qui đổi dựa vào cột Cộng USD và Tỉ giá..",
+      "hint": "Xem trang “Yeu cau”, dòng 12 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 12 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tổng lợi nhuận THÁNG 1 của từng mặt hàng được tính bằng lợi nhuận tháng 1 trong…",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nTổng lợi nhuận THÁNG 1 của từng mặt hàng được tính bằng lợi nhuận tháng 1 trong các năm 2014, 2015 và 2016 của mặt hàng tương ứng.",
+      "hint": "Xem trang “Yeu cau”, dòng 13 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 13 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép công thức sao cho có thể xác định được tổng lợi nhuận của từng mặt hàng…",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nSao chép công thức sao cho có thể xác định được tổng lợi nhuận của từng mặt hàng trong từng tháng của cả 3 năm.",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 14 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính tổng lợi nhuận cho từng tháng của tất cả các mặt hàng.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nTính tổng lợi nhuận cho từng tháng của tất cả các mặt hàng.",
+      "hint": "Xem trang “Yeu cau”, dòng 15 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 15 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Xác định giá trị lỗ lớn nhất của tất cả các mặt hàng trong tháng 1.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nXác định giá trị lỗ lớn nhất của tất cả các mặt hàng trong tháng 1.",
+      "hint": "Xem trang “Yeu cau”, dòng 16 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 16 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Xác định giá trị lãi lớn nhất của tất cả các mặt hàng trong tháng 3.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nXác định giá trị lãi lớn nhất của tất cả các mặt hàng trong tháng 3.",
+      "hint": "Xem trang “Yeu cau”, dòng 17 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 17 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Xác định giá trị lợi nhuận trung bình của tất cả các mặt hàng trong tháng 5.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nXác định giá trị lợi nhuận trung bình của tất cả các mặt hàng trong tháng 5.",
+      "hint": "Xem trang “Yeu cau”, dòng 18 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 18 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 19 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 19 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Đặt tên cho khối ô C3:H9 là DATA.",
+      "text": "Trong trang tính 2016 thực hiện các yêu cầu sau:\nĐặt tên cho khối ô C3:H9 là DATA.",
+      "hint": "Xem trang “Yeu cau”, dòng 21 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 21 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng tên khối DATA, xác định tổng lợi nhuận của tất cả các mặt hàng trong tất…",
+      "text": "Trong trang tính 2016 thực hiện các yêu cầu sau:\nSử dụng tên khối DATA, xác định tổng lợi nhuận của tất cả các mặt hàng trong tất cả các tháng.",
+      "hint": "Xem trang “Yeu cau”, dòng 22 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 22 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng tên khối DATA, xác định giá trị lợi nhuận lớn nhất của tất cả các mặt…",
+      "text": "Trong trang tính 2016 thực hiện các yêu cầu sau:\nSử dụng tên khối DATA, xác định giá trị lợi nhuận lớn nhất của tất cả các mặt hàng trong tất cả các tháng",
+      "hint": "Xem trang “Yeu cau”, dòng 23 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 23 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng tên khối DATA, xác định giá trị lợi nhuận trung bình của tất cả các mặt…",
+      "text": "Trong trang tính 2016 thực hiện các yêu cầu sau:\nSử dụng tên khối DATA, xác định giá trị lợi nhuận trung bình của tất cả các mặt hàng trong tất cả các tháng",
+      "hint": "Xem trang “Yeu cau”, dòng 24 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 24 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hiển thị các công thức thay vì giá trị của công thức.",
+      "text": "Trong trang tính 2016 thực hiện các yêu cầu sau:\nHiển thị các công thức thay vì giá trị của công thức.",
+      "hint": "Xem trang “Yeu cau”, dòng 25 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 25 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Trong trang tính 2016 thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 26 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 26 trong Bai tapVe nha Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

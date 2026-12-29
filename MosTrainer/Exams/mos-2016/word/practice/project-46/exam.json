@@ -1,0 +1,226 @@
+{
+  "id": "mos-2016-word-practice-46",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 46,
+  "studyOnly": true,
+  "title": "Tuần 10 · Tại lớp · Data1",
+  "description": "Tuần 10 · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan10/BTTailop_2016_Tuan10.pdf",
+  "template": "Resources/Data1_Tuan10.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Mở file Data1_Tuan10.docx. Tạo ghi chú cuối trang (Footnote) cho các nội dung…",
+      "text": "Mở file Data1_Tuan10.docx. Tạo ghi chú cuối trang (Footnote) cho các nội dung “Hiệu ứng nhà kính” và “El Niño” ở trang 5 cho giống hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan10.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo ghi chú cuối tài liệu (Endnote) cho nội dung “UNESCO”, cắt đoạn cuối cùng…",
+      "text": "Tạo ghi chú cuối tài liệu (Endnote) cho nội dung “UNESCO”, cắt đoạn cuối cùng trong tiêu đề “Những tổ chức ủng hộ” để làm nội dung mô tả cho ghi chú cuối tài liệu vừa tạo.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan10.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo ghi chú cuối tài liệu (Endnote) cho các nội dung “HSBC”, “FIFA”, “UEFA” cho…",
+      "text": "Tạo ghi chú cuối tài liệu (Endnote) cho các nội dung “HSBC”, “FIFA”, “UEFA” cho giống hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan10.pdf · trang 1, câu 3",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Xóa ghi chú cuối trang (Footnote) cho giống hình sau:",
+      "text": "Xóa ghi chú cuối trang (Footnote) cho giống hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan10.pdf · trang 1, câu 4",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi định dạng của ghi chú cuối tài liệu (Endnote) cho giống hình sau:",
+      "text": "Thay đổi định dạng của ghi chú cuối tài liệu (Endnote) cho giống hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 2, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan10.pdf · trang 2, câu 5",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 2, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn mục lục vào văn bản sau nội dung “Mục lục” cho giống hình sau:",
+      "text": "Chèn mục lục vào văn bản sau nội dung “Mục lục” cho giống hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan10.pdf · trang 2, câu 6",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chỉnh sửa và cập nhật mục lục sao chỉ chỉ hiển thị tiêu đề mức 1 và mức 3.",
+      "text": "Chỉnh sửa và cập nhật mục lục sao chỉ chỉ hiển thị tiêu đề mức 1 và mức 3.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 3, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan10.pdf · trang 3, câu 7",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 3, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chỉnh sửa và cập nhật mục lục cho giống hình sau:",
+      "text": "Chỉnh sửa và cập nhật mục lục cho giống hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 3, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan10.pdf · trang 3, câu 8",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 3, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn trích dẫn của tác giả Thủy Tiên và Quốc Minh vào văn bản và chọn chuẩn trình…",
+      "text": "Chèn trích dẫn của tác giả Thủy Tiên và Quốc Minh vào văn bản và chọn chuẩn trình bày tài liệu tham khảo kiểu (Style) kiểu IEEE sao cho giống hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 3, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan10.pdf · trang 3, câu 9",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 3, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn bảng tài liệu tham khảo (Bibliography) vào sau tiêu đề “Tham khảo” cho giống…",
+      "text": "Chèn bảng tài liệu tham khảo (Bibliography) vào sau tiêu đề “Tham khảo” cho giống hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan10.pdf · trang 4, câu 10",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên BTTL_Tuan10.docx.",
+      "text": "Lưu văn bản với tên BTTL_Tuan10.docx.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan10.pdf · trang 4, câu 11",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan10_Result.pdf."
+        }
+      ]
+    }
+  ]
+}

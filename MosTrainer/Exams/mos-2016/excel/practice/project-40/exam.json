@@ -1,0 +1,423 @@
+{
+  "id": "mos-2016-excel-practice-40",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 40,
+  "studyOnly": true,
+  "title": "Tuần 15 · Ôn tập",
+  "description": "Tuần 15 · Ôn tập. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BaiTap_On_Tuan15/BaiTap_On_Tuan15.xlsx",
+  "template": "Resources/BaiTap_On_Tuan15.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Định dạng sao cho nội dung trong mỗi ô của vùng A2:A6 trong trang tính \"Book…",
+      "text": "Trang tính Book List\nĐịnh dạng sao cho nội dung trong mỗi ô của vùng A2:A6 trong trang tính \"Book List\" hiển thị trên 2 dòng (2 lines).",
+      "hint": "Xem trang “Book List”, dòng 12 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Book List · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Book List”, dòng 12 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Book List\", thêm cột \"No.\" trước cột \"Title\" và cột \"Title2\" sau…",
+      "text": "Trang tính Book List\nTrên trang tính \"Book List\", thêm cột \"No.\" trước cột \"Title\" và cột \"Title2\" sau cột Title.",
+      "hint": "Xem trang “Book List”, dòng 13 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Book List · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Book List”, dòng 13 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Book List\", thay thế tất cả từ \"ms\" thành \"Microsoft\".",
+      "text": "Trang tính Book List\nTrên trang tính \"Book List\", thay thế tất cả từ \"ms\" thành \"Microsoft\".",
+      "hint": "Xem trang “Book List”, dòng 14 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Book List · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Book List”, dòng 14 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Book List\", tại ô C2, nhập công thức để đổi chuỗi trong ô B2 sao…",
+      "text": "Trang tính Book List\nTrên trang tính \"Book List\", tại ô C2, nhập công thức để đổi chuỗi trong ô B2 sao cho các kí tự đầu tiên của mỗi từ được viết hoa và các kí tự còn lại của mỗi từ viết thường.",
+      "hint": "Xem trang “Book List”, dòng 15 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Book List · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Book List”, dòng 15 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Điền công thức trong ô C2 xuống các ô còn lại trên cột \"Title2\".",
+      "text": "Trang tính Book List\nĐiền công thức trong ô C2 xuống các ô còn lại trên cột \"Title2\".",
+      "hint": "Xem trang “Book List”, dòng 16 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Book List · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Book List”, dòng 16 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Book List\", bắt đầu từ ô B7 thêm dữ liệu từ tập tin MOAC.txt…",
+      "text": "Trang tính Book List\nTrên trang tính \"Book List\", bắt đầu từ ô B7 thêm dữ liệu từ tập tin MOAC.txt dùng dấu tách là Tab, chấp nhận tất cả các mặc định khác.",
+      "hint": "Xem trang “Book List”, dòng 17 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Book List · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Book List”, dòng 17 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Điền số thứ tự 1,2,… cho các ô trên cột \"No.\".",
+      "text": "Trang tính Book List\nĐiền số thứ tự 1,2,… cho các ô trên cột \"No.\".",
+      "hint": "Xem trang “Book List”, dòng 18 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Book List · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Book List”, dòng 18 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Employees\", thêm cột \"FullName\" trước cột \"Description\".",
+      "text": "Trang tính Employees\nTrên trang tính \"Employees\", thêm cột \"FullName\" trước cột \"Description\".",
+      "hint": "Xem trang “Employees”, dòng 20 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Employees · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Employees”, dòng 20 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Employees\", nhập công thức tại ô C4 bằng cách nối chuỗi…",
+      "text": "Trang tính Employees\nTrên trang tính \"Employees\", nhập công thức tại ô C4 bằng cách nối chuỗi FirstName với LastName, thêm dấu phẩy và khoảng trắng ở giữa 2 chuỗi này. Sau đó, sao chép công thức đến cho các ô còn lại trên cột \"FullName\" (Ví dụ: \"Karen, Berg\")",
+      "hint": "Xem trang “Employees”, dòng 21 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Employees · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Employees”, dòng 21 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Employees\", thiết lập sao cho luôn hiển thị dòng 3 và WordArt…",
+      "text": "Trang tính Employees\nTrên trang tính \"Employees\", thiết lập sao cho luôn hiển thị dòng 3 và WordArt khi cuộn trang tính theo chiều ngang.",
+      "hint": "Xem trang “Employees”, dòng 22 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Employees · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Employees”, dòng 22 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Employees\", tại ô D1 chèn tập tin hình ảnh team.jpg. (bên phải…",
+      "text": "Trang tính Employees\nTrên trang tính \"Employees\", tại ô D1 chèn tập tin hình ảnh team.jpg. (bên phải tiêu đề Our Team)",
+      "hint": "Xem trang “Employees”, dòng 23 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Employees · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Employees”, dòng 23 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập trang in sao cho mỗi trang tính được in vừa đủ trên 1 trang, có thể in…",
+      "text": "Trang tính Employees\nThiết lập trang in sao cho mỗi trang tính được in vừa đủ trên 1 trang, có thể in sổ tính thành 3 bản ( 3 copies) và tất cả các bản in của trang 1 được in trước sau đó mới in đến các bản in của những trang sau.",
+      "hint": "Xem trang “Employees”, dòng 24 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Employees · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Employees”, dòng 24 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Employees\", xóa liên kết (hyperlink) tại ô A15 nhưng vẫn giữ…",
+      "text": "Trang tính Employees\nTrên trang tính \"Employees\", xóa liên kết (hyperlink) tại ô A15 nhưng vẫn giữ nguyên nội dung trong ô này.",
+      "hint": "Xem trang “Employees”, dòng 25 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Employees · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Employees”, dòng 25 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Sales\", thay đổi định dạng bảng sang kiểu Table Style Medium 3.",
+      "text": "Trang tính Sales\nTrên trang tính \"Sales\", thay đổi định dạng bảng sang kiểu Table Style Medium 3.",
+      "hint": "Xem trang “Sales”, dòng 20 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Sales · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Sales”, dòng 20 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Sales\", định dạng bảng sao cho các dòng chẵn lẻ được tô nền xen…",
+      "text": "Trang tính Sales\nTrên trang tính \"Sales\", định dạng bảng sao cho các dòng chẵn lẻ được tô nền xen kẻ nhau. Sử dụng kỹ thuật để định dạng được cập nhật tự động khi chèn thêm dòng mới.",
+      "hint": "Xem trang “Sales”, dòng 21 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Sales · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Sales”, dòng 21 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Sales\",định dạng cột \"Sales\" sao cho có 3 chữ số thập phân.",
+      "text": "Trang tính Sales\nTrên trang tính \"Sales\",định dạng cột \"Sales\" sao cho có 3 chữ số thập phân.",
+      "hint": "Xem trang “Sales”, dòng 22 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Sales · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Sales”, dòng 22 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Sales\", mỗi mặt hàng được giảm 15%, hãy tính giá giảm (Discount)…",
+      "text": "Trang tính Sales\nTrên trang tính \"Sales\", mỗi mặt hàng được giảm 15%, hãy tính giá giảm (Discount) cho các mặt hàng.",
+      "hint": "Xem trang “Sales”, dòng 23 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Sales · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Sales”, dòng 23 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Sales\", chuyển bảng \"Table1\" về dạng khối ô, giữ nguyên các định…",
+      "text": "Trang tính Sales\nTrên trang tính \"Sales\", chuyển bảng \"Table1\" về dạng khối ô, giữ nguyên các định dạng khác.",
+      "hint": "Xem trang “Sales”, dòng 24 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Sales · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Sales”, dòng 24 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Sales\", thêm dãy giá trị dòng Total (A9:C9) vào biểu đồ cột…",
+      "text": "Trang tính Sales\nTrên trang tính \"Sales\", thêm dãy giá trị dòng Total (A9:C9) vào biểu đồ cột (Column).",
+      "hint": "Xem trang “Sales”, dòng 25 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Sales · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Sales”, dòng 25 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Menu Items\", gộp các dòng từ 5 đến 9 trên 2 cột \"Category\" và…",
+      "text": "Trang tính Menu Items\nTrên trang tính \"Menu Items\", gộp các dòng từ 5 đến 9 trên 2 cột \"Category\" và \"Bonus Column\" của vùng dữ liệu thuộc bảng Cali Sold để tạo thành một cột duy nhất gồm 5 dòng với tên cột là \"Menu Category\". Dữ liệu sau khi trộn vẫn duy trì canh trái.",
+      "hint": "Xem trang “Menu Items”, dòng 30 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Menu Items · dòng 30",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Menu Items”, dòng 30 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Menu Items\", thay đổi biểu đồ sao cho hiển thị tiêu đề trục dọc…",
+      "text": "Trang tính Menu Items\nTrên trang tính \"Menu Items\", thay đổi biểu đồ sao cho hiển thị tiêu đề trục dọc dạng Vertical Title với nội dung tiêu đề \"Sales\" và tiêu đề trục ngang với nội dung tiêu đề là \"Category\"",
+      "hint": "Xem trang “Menu Items”, dòng 32 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Menu Items · dòng 32",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Menu Items”, dòng 32 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Menu Items\", tại ô G6 sử dụng hàm xác định giá trị lớn nhất…",
+      "text": "Trang tính Menu Items\nTrên trang tính \"Menu Items\", tại ô G6 sử dụng hàm xác định giá trị lớn nhất trong các ô C6:F6, sau đó sao chép công thức xuống khối ô G7:G9.",
+      "hint": "Xem trang “Menu Items”, dòng 33 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Menu Items · dòng 33",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Menu Items”, dòng 33 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Menu Items\", bổ sung thêm dữ liệu tháng 1,2,3 (Jan, Feb, Mar)…",
+      "text": "Trang tính Menu Items\nTrên trang tính \"Menu Items\", bổ sung thêm dữ liệu tháng 1,2,3 (Jan, Feb, Mar) của mặt hàng Speciality vào biểu đồ.",
+      "hint": "Xem trang “Menu Items”, dòng 34 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Menu Items · dòng 34",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Menu Items”, dòng 34 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Menu Items\", tùy chỉnh biếu đồ sao cho Tháng hiển thị trên trục…",
+      "text": "Trang tính Menu Items\nTrên trang tính \"Menu Items\", tùy chỉnh biếu đồ sao cho Tháng hiển thị trên trục ngang thay vì hiển thị trong phần chú thích.",
+      "hint": "Xem trang “Menu Items”, dòng 35 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Menu Items · dòng 35",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Menu Items”, dòng 35 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chuyển bảng trên trang tính \"MOS Result\" về dạng khối ô.",
+      "text": "Trang tính MOS Result\nChuyển bảng trên trang tính \"MOS Result\" về dạng khối ô.",
+      "hint": "Xem trang “MOS Result”, dòng 84 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "MOS Result · dòng 84",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “MOS Result”, dòng 84 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"MOS Result\", sử dụng tính năng tổng hợp số liệu (subtotal) để…",
+      "text": "Trang tính MOS Result\nTrên trang tính \"MOS Result\", sử dụng tính năng tổng hợp số liệu (subtotal) để hiển thị điểm (SCORE) lớn nhất theo từng môn thi (EXAM). Chụp ảnh giao diện màn hình và dán vào sheet RESULT.",
+      "hint": "Xem trang “MOS Result”, dòng 85 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "MOS Result · dòng 85",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “MOS Result”, dòng 85 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"MOS Result\", sử dụng tính năng tổng hợp số liệu (subtotal) để…",
+      "text": "Trang tính MOS Result\nTrên trang tính \"MOS Result\", sử dụng tính năng tổng hợp số liệu (subtotal) để hiển thị điểm (SCORE) thấp nhất theo từng môn thi (EXAM). Chụp ảnh giao diện màn hình và dán vào sheet RESULT.",
+      "hint": "Xem trang “MOS Result”, dòng 86 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "MOS Result · dòng 86",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “MOS Result”, dòng 86 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"MOS Result\", sử dụng tính năng tổng hợp số liệu (subtotal) để…",
+      "text": "Trang tính MOS Result\nTrên trang tính \"MOS Result\", sử dụng tính năng tổng hợp số liệu (subtotal) để hiển thị giá trị trung bình của cột điểm (SCORE) theo từng phòng thi (ROOM). Chụp ảnh giao diện màn hình và dán vào sheet RESULT.",
+      "hint": "Xem trang “MOS Result”, dòng 87 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "MOS Result · dòng 87",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “MOS Result”, dòng 87 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin",
+      "text": "Trang tính MOS Result\nLưu tập tin Hướng dẫn: Tính năng Subtoal Xem bài giảng Tuan 11- Chuong7_Phan tich va to chuc du lieu",
+      "hint": "Xem trang “MOS Result”, dòng 88 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "MOS Result · dòng 88",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “MOS Result”, dòng 88 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

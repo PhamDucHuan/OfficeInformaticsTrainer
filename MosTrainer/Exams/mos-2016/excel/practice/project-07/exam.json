@@ -1,0 +1,283 @@
+{
+  "id": "mos-2016-excel-practice-07",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 7,
+  "studyOnly": true,
+  "title": "Tuần 5 · Về nhà",
+  "description": "Tuần 5 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BaiTap_Excel_Tuan5/Bai tap Ve nha Tuan 5.xlsx",
+  "template": "Resources/Bai tap Ve nha Tuan 5.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Thiết lập độ cao các dòng 3 và dòng 15 là 40.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau: Định dạng theo 1 số yêu cầu sau như hình bên phải:\nThiết lập độ cao các dòng 3 và dòng 15 là 40.",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trộn và canh giữa các ô trong khối ô A3:H3.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau: Định dạng theo 1 số yêu cầu sau như hình bên phải:\nTrộn và canh giữa các ô trong khối ô A3:H3.",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 10 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng nội dung trong khối ô vừa gộp có cỡ chữ 20, in đậm.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau: Định dạng theo 1 số yêu cầu sau như hình bên phải:\nĐịnh dạng nội dung trong khối ô vừa gộp có cỡ chữ 20, in đậm.",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 11 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hiển thị nội dung các ô trong khối ô A5:H5 trên 2 dòng.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau: Định dạng theo 1 số yêu cầu sau như hình bên phải:\nHiển thị nội dung các ô trong khối ô A5:H5 trên 2 dòng.",
+      "hint": "Xem trang “Yeu cau”, dòng 12 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 12 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Canh giữa phần nội dung cho khối ô A5:H5 theo chiều ngang và chiều cao.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau: Định dạng theo 1 số yêu cầu sau như hình bên phải:\nCanh giữa phần nội dung cho khối ô A5:H5 theo chiều ngang và chiều cao.",
+      "hint": "Xem trang “Yeu cau”, dòng 13 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 13 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tô nền cho khối ô A5:H5 với màu vàng, chữ màu đỏ và in đậm.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau: Định dạng theo 1 số yêu cầu sau như hình bên phải:\nTô nền cho khối ô A5:H5 với màu vàng, chữ màu đỏ và in đậm.",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 14 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Đường viền khung cho khối A5:H13 có màu Red, Accent 2, Lighter 40%",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau: Định dạng theo 1 số yêu cầu sau như hình bên phải:\nĐường viền khung cho khối A5:H13 có màu Red, Accent 2, Lighter 40%",
+      "hint": "Xem trang “Yeu cau”, dòng 15 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 15 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng khối ô C18:D22 có dạng số Accounting và 1 số lẻ phần thập phân.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau: cho cả viền ngoài (Outline) và viền trong (Inside).\nĐịnh dạng khối ô C18:D22 có dạng số Accounting và 1 số lẻ phần thập phân.",
+      "hint": "Xem trang “Yeu cau”, dòng 17 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 17 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Áp dụng kiểu ô Accent 2 cho khối ô A16:D22.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau: cho cả viền ngoài (Outline) và viền trong (Inside).\nÁp dụng kiểu ô Accent 2 cho khối ô A16:D22.",
+      "hint": "Xem trang “Yeu cau”, dòng 18 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 18 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chỉnh sửa kiểu ô Accent 2 sao cho cỡ chữ là 10.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau: cho cả viền ngoài (Outline) và viền trong (Inside).\nChỉnh sửa kiểu ô Accent 2 sao cho cỡ chữ là 10.",
+      "hint": "Xem trang “Yeu cau”, dòng 19 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 19 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 20 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 20 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng khối B12:J21 theo dạng bảng (Format as Table) kiểu Table Style Medium 3.",
+      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau: Định dạng dữ liệu với một số định dạng bắt buộc sao cho giống như hình bên phải:\nĐịnh dạng khối B12:J21 theo dạng bảng (Format as Table) kiểu Table Style Medium 3.",
+      "hint": "Xem trang “Yeu cau”, dòng 23 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 23 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi độ rộng cột C sao cho vừa với nội dung lớn nhất trong cột.",
+      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau: Định dạng dữ liệu với một số định dạng bắt buộc sao cho giống như hình bên phải:\nThay đổi độ rộng cột C sao cho vừa với nội dung lớn nhất trong cột.",
+      "hint": "Xem trang “Yeu cau”, dòng 24 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 24 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Độ cao dòng 10 là 40, độ cao dòng 11 là 4.",
+      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau: Định dạng dữ liệu với một số định dạng bắt buộc sao cho giống như hình bên phải:\nĐộ cao dòng 10 là 40, độ cao dòng 11 là 4.",
+      "hint": "Xem trang “Yeu cau”, dòng 25 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 25 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Bỏ chế độ tự động tô màu xen kẽ dòng của bảng vừa tạo.",
+      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau: Định dạng dữ liệu với một số định dạng bắt buộc sao cho giống như hình bên phải:\nBỏ chế độ tự động tô màu xen kẽ dòng của bảng vừa tạo.",
+      "hint": "Xem trang “Yeu cau”, dòng 26 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 26 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Bỏ các dòng có chứa dữ liệu trùng nhau (xét trên tất cả các cột) của bảng vừa tạo.",
+      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau: Định dạng dữ liệu với một số định dạng bắt buộc sao cho giống như hình bên phải:\nBỏ các dòng có chứa dữ liệu trùng nhau (xét trên tất cả các cột) của bảng vừa tạo.",
+      "hint": "Xem trang “Yeu cau”, dòng 27 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 27",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 27 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thêm dòng tổng cho bảng vừa tạo để tự động tính tổng cho cột Tổng cộng điểm.",
+      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau: Định dạng dữ liệu với một số định dạng bắt buộc sao cho giống như hình bên phải:\nThêm dòng tổng cho bảng vừa tạo để tự động tính tổng cho cột Tổng cộng điểm.",
+      "hint": "Xem trang “Yeu cau”, dòng 28 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 28",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 28 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chuyển bảng về dạng khối ô, giữ nguyên định dạng.",
+      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau:\nChuyển bảng về dạng khối ô, giữ nguyên định dạng.",
+      "hint": "Xem trang “Yeu cau”, dòng 29 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 29",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 29 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 30 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 30",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 30 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

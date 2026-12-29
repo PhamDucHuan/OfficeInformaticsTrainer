@@ -1,0 +1,255 @@
+{
+  "id": "mos-2016-word-practice-03",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 3,
+  "studyOnly": true,
+  "title": "Tuần 2 · Về nhà",
+  "description": "Tuần 2 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan2/BTVenha_2016_Tuan2.pdf",
+  "template": "Resources/Data2_Tuan2.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Mở Microsoft Word 2016 và mở rộng thanh Ribbon.",
+      "text": "Mở Microsoft Word 2016 và mở rộng thanh Ribbon.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan2.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Tùy chỉnh thanh Ribbon cho giống hình sau: Chụp giao diện màn hình Word hiện tại…",
+      "text": "Tùy chỉnh thanh Ribbon cho giống hình sau: Chụp giao diện màn hình Word hiện tại và lưu thành tập tin Cau2.docx trong thư mục T2_HoTen_MSSV",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 2 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan2.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 2 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Thu gọn thanh Ribbon.",
+      "text": "Thu gọn thanh Ribbon.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 3 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan2.pdf · trang 1, câu 3",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 3 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Mở file Data2_Tuan2.docx. Chèn nội dung từ tập tin History.docx vào văn bản ở vị…",
+      "text": "Mở file Data2_Tuan2.docx. Chèn nội dung từ tập tin History.docx vào văn bản ở vị trí giữa đoạn “Lịch sử ra đời iPhone” và đoạn “Bảng giá iPhone chính hãng”.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 4 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan2.pdf · trang 1, câu 4",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 4 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Chèn ký tự đặc biệt Trade Mark vào sau chữ “iPhone” ở đầu văn bản.",
+      "text": "Chèn ký tự đặc biệt Trade Mark vào sau chữ “iPhone” ở đầu văn bản.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan2.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên iPhone.docx.",
+      "text": "Lưu văn bản với tên iPhone.docx.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 6 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan2.pdf · trang 1, câu 6",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 6 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên iPhone.xps.",
+      "text": "Lưu văn bản với tên iPhone.xps.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 7 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan2.pdf · trang 1, câu 7",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 7 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên iPhone sao cho tương thích với các phiên bản cũ hơn.",
+      "text": "Lưu văn bản với tên iPhone sao cho tương thích với các phiên bản cũ hơn.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 8 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan2.pdf · trang 1, câu 8",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 8 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Kiểm tra văn bản và xóa các thông tin thuộc tính và thông tin cá nhân trong văn bản.",
+      "text": "Kiểm tra văn bản và xóa các thông tin thuộc tính và thông tin cá nhân trong văn bản.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 9 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan2.pdf · trang 1, câu 9",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 9 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Thêm thuộc tính tiêu đề (Title) với nội dung “iPhone” cho văn bản.",
+      "text": "Thêm thuộc tính tiêu đề (Title) với nội dung “iPhone” cho văn bản.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 10 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan2.pdf · trang 1, câu 10",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 10 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Kiểm tra sự tương thích của văn bản với phiên bản Microsoft Word 2007 và…",
+      "text": "Kiểm tra sự tương thích của văn bản với phiên bản Microsoft Word 2007 và Microsoft Word 2010.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 11 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan2.pdf · trang 1, câu 11",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 11 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập Word để tự động lưu văn bản thường xuyên nhất (tần suất lưu tự động 1…",
+      "text": "Thiết lập Word để tự động lưu văn bản thường xuyên nhất (tần suất lưu tự động 1 phút).",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 12 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan2.pdf · trang 1, câu 12",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 12 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Đổi thư mục lưu tự động thành thư mục “Van ban” (Cần tạo thư mục “Van ban” trong…",
+      "text": "Đổi thư mục lưu tự động thành thư mục “Van ban” (Cần tạo thư mục “Van ban” trong thư mục T2_HoTen_MSSV).",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 13 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan2.pdf · trang 1, câu 13",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 13 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập Word để hiển thị ký tự đánh dấu đoạn trong văn bản.",
+      "text": "Thiết lập Word để hiển thị ký tự đánh dấu đoạn trong văn bản.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 2, câu 14 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan2.pdf · trang 2, câu 14",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 2, câu 14 để xem bố cục và minh họa."
+        }
+      ]
+    }
+  ]
+}

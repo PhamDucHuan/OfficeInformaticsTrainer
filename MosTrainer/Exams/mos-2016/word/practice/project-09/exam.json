@@ -1,0 +1,221 @@
+{
+  "id": "mos-2016-word-practice-09",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 9,
+  "studyOnly": true,
+  "title": "Tuần 3 · CLC · Tại lớp · Data1",
+  "description": "Tuần 3 · CLC · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/CLC_BT_Word_Tuan3/CLC_BTTL_Word2016_Tuan3.pdf",
+  "template": "Resources/Data1_Tuan3_Input.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Hướng in: Landscape",
+      "text": "Định dạng tập tin Data1_Tuan3_Input.docx giống với Data1_Tuan3_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Hướng in: Landscape",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan3.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng tập tin Data1_Tuan3_Input.docx giống với Data1_Tuan3_Output.pdf dựa vào…",
+      "text": "Định dạng tập tin Data1_Tuan3_Input.docx giống với Data1_Tuan3_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Lề trang:\no Lề trên (Top), lề dưới (Bottom): 1”\no Lề trái (Left), lề phải (Right): 0.5”",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan3.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Khổ giấy (Page size): A4",
+      "text": "Định dạng tập tin Data1_Tuan3_Input.docx giống với Data1_Tuan3_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Khổ giấy (Page size): A4",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan3.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng tập tin Data1_Tuan3_Input.docx giống với Data1_Tuan3_Output.pdf dựa vào…",
+      "text": "Định dạng tập tin Data1_Tuan3_Input.docx giống với Data1_Tuan3_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chia làm 2 cột cho phần nội dung của tiêu đề “NỘI DUNG CHÍNH”\no Độ rộng 2 cột không bằng nhau\no Cột 1 có kích thước 7”\no Chèn ngắt cột ngay trước chữ “Ngài Vítězslav Grepl”",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan3.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn ngắt vùng dạng qua trang (Next Page) ngay trước đoạn “BẠN MUỐN TỰ TẠO CƠ…",
+      "text": "Định dạng tập tin Data1_Tuan3_Input.docx giống với Data1_Tuan3_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chèn ngắt vùng dạng qua trang (Next Page) ngay trước đoạn “BẠN MUỐN TỰ TẠO CƠ HỘI CHO MÌNH?”",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan3.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Hướng in của phân vùng cuối (section): in đứng (Portrait)",
+      "text": "Định dạng tập tin Data1_Tuan3_Input.docx giống với Data1_Tuan3_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Hướng in của phân vùng cuối (section): in đứng (Portrait)",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan3.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chủ đề (Themes): Facet",
+      "text": "Định dạng tập tin Data1_Tuan3_Input.docx giống với Data1_Tuan3_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chủ đề (Themes): Facet",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan3.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Màu nền trang: Red, Accent 5, Lighter 80%",
+      "text": "Định dạng tập tin Data1_Tuan3_Input.docx giống với Data1_Tuan3_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Màu nền trang: Red, Accent 5, Lighter 80%",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan3.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Viền trang: Chỉ viền trang đầu tiên",
+      "text": "Định dạng tập tin Data1_Tuan3_Input.docx giống với Data1_Tuan3_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Viền trang: Chỉ viền trang đầu tiên",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan3.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng tập tin Data1_Tuan3_Input.docx giống với Data1_Tuan3_Output.pdf dựa vào…",
+      "text": "Định dạng tập tin Data1_Tuan3_Input.docx giống với Data1_Tuan3_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Watermark\no Nội dung: TDTU\no Cỡ chữ (font size): 90 Lưu tập tin tin với tên là BT2.docx.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan3.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Mở BT2.docx (nếu tập tin chưa mở). Đổi màu chủ đề thành Violet II. Đổi font chủ…",
+      "text": "Mở BT2.docx (nếu tập tin chưa mở). Đổi màu chủ đề thành Violet II. Đổi font chủ đề thành Georgia. Lưu chủ đề vừa thay đổi trong thư mục CLC_T3_HoTen_MSSV với tên là MyTheme. Lưu tập tin với tên mới là BT3.docx.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan3.pdf · trang 2, câu 3",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn trang bìa Motion vào tập tin BT3.docx.",
+      "text": "Chèn trang bìa Motion vào tập tin BT3.docx.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan3.pdf · trang 2, câu 4",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf."
+        }
+      ]
+    }
+  ]
+}

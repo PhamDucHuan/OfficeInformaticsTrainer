@@ -1,0 +1,325 @@
+{
+  "id": "mos-2016-excel-practice-39",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 39,
+  "studyOnly": true,
+  "title": "Tuần 14 · Ôn tập",
+  "description": "Tuần 14 · Ôn tập. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BaiTap_On_Tuan14/BaiTap on Tuan 14.xlsx",
+  "template": "Resources/BaiTap on Tuan 14.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trên trang tính \"Inventory\", chuyển bảng về dạng khối ô (Giữ nguyên các định dạng…",
+      "text": "Trang tính Inventory\nTrên trang tính \"Inventory\", chuyển bảng về dạng khối ô (Giữ nguyên các định dạng khác).",
+      "hint": "Xem trang “Inventory”, dòng 56 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Inventory · dòng 56",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Inventory”, dòng 56 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Inventory\", tại ô G5, nhập công thức tính Value = Qty On Hand *…",
+      "text": "Trang tính Inventory\nTrên trang tính \"Inventory\", tại ô G5, nhập công thức tính Value = Qty On Hand * Standard Cost.",
+      "hint": "Xem trang “Inventory”, dòng 57 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Inventory · dòng 57",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Inventory”, dòng 57 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Inventory\", sử dụng tính năng sao chép công thức của Excel để…",
+      "text": "Trang tính Inventory\nTrên trang tính \"Inventory\", sử dụng tính năng sao chép công thức của Excel để sao chép công thức từ ô G5 xuống khối ô G6:G49.",
+      "hint": "Xem trang “Inventory”, dòng 58 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Inventory · dòng 58",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Inventory”, dòng 58 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Inventory\", trong ô G1, sử dụng hàm tính tổng giá trị các ô…",
+      "text": "Trang tính Inventory\nTrên trang tính \"Inventory\", trong ô G1, sử dụng hàm tính tổng giá trị các ô trong cột Qty on Hand.",
+      "hint": "Xem trang “Inventory”, dòng 59 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Inventory · dòng 59",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Inventory”, dòng 59 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Inventory\", trong ô G2, sử dụng hàm xác định giá trị nhỏ nhất…",
+      "text": "Trang tính Inventory\nTrên trang tính \"Inventory\", trong ô G2, sử dụng hàm xác định giá trị nhỏ nhất của các ô trong cột Qty on Hand.",
+      "hint": "Xem trang “Inventory”, dòng 60 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Inventory · dòng 60",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Inventory”, dòng 60 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Inventory\", chèn cột tên \"Discount\" vào bên trái cột \"Value\" sao…",
+      "text": "Trang tính Inventory\nTrên trang tính \"Inventory\", chèn cột tên \"Discount\" vào bên trái cột \"Value\" sao cho không làm thay đổi các dòng trên và dưới bảng dữ liệu.",
+      "hint": "Xem trang “Inventory”, dòng 61 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Inventory · dòng 61",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Inventory”, dòng 61 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Cấu hình trang tính \"Inventory\" sao cho dòng tiêu đề của bảng (dòng 4) được in…",
+      "text": "Trang tính Inventory\nCấu hình trang tính \"Inventory\" sao cho dòng tiêu đề của bảng (dòng 4) được in lặp lại ở đầu mỗi trang in.",
+      "hint": "Xem trang “Inventory”, dòng 62 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Inventory · dòng 62",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Inventory”, dòng 62 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Targets\", tạo một biểu đồ 3D-Clustered Bar sao cho biểu đồ hiển…",
+      "text": "Trang tính Targets\nTrên trang tính \"Targets\", tạo một biểu đồ 3D-Clustered Bar sao cho biểu đồ hiển thị Target của các Region, ngoại trừ Region3 của tháng 1 (January) và tháng 2 (February). Thay đổi tiêu đề biểu đồ thành \"Targets by Region\".",
+      "hint": "Xem trang “Targets”, dòng 17 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Targets · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Targets”, dòng 17 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Targets\", di chuyển biểu đồ dạng đường thẳng (line) sang trang…",
+      "text": "Trang tính Targets\nTrên trang tính \"Targets\", di chuyển biểu đồ dạng đường thẳng (line) sang trang tính mới có tên là \"Invoice Report\".",
+      "hint": "Xem trang “Targets”, dòng 18 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Targets · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Targets”, dòng 18 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép khối ô A1:C4 trên trang tính \"Sheet1\" sang khối ô A10:C13 trên trang…",
+      "text": "Trang tính Targets\nSao chép khối ô A1:C4 trên trang tính \"Sheet1\" sang khối ô A10:C13 trên trang tính \"Targets\", .",
+      "hint": "Xem trang “Targets”, dòng 19 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Targets · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Targets”, dòng 19 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Targets\", thêm chân trang kiểu Page 1 of ? ở giữa trang in.",
+      "text": "Trang tính Targets\nTrên trang tính \"Targets\", thêm chân trang kiểu Page 1 of ? ở giữa trang in.",
+      "hint": "Xem trang “Targets”, dòng 20 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Targets · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Targets”, dòng 20 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Targets\", thêm Alt Text (văn bản thay thế) cho bảng với tiêu đề…",
+      "text": "Trang tính Targets\nTrên trang tính \"Targets\", thêm Alt Text (văn bản thay thế) cho bảng với tiêu đề (title) là Targets và mô tả (description) là Regions.",
+      "hint": "Xem trang “Targets”, dòng 21 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Targets · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Targets”, dòng 21 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Expenses\", bổ sung số liệu của khối ô C3:C7 vào biểu đồ…",
+      "text": "Trang tính Expenses\nTrên trang tính \"Expenses\", bổ sung số liệu của khối ô C3:C7 vào biểu đồ \"Expenses By Month\".",
+      "hint": "Xem trang “Expenses”, dòng 18 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Expenses · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Expenses”, dòng 18 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Expenses\", thay đổi kích thước biểu đồ \"Expenses By Month\" sao…",
+      "text": "Trang tính Expenses\nTrên trang tính \"Expenses\", thay đổi kích thước biểu đồ \"Expenses By Month\" sao cho nó lấp đầy các ô G2:N17.",
+      "hint": "Xem trang “Expenses”, dòng 19 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Expenses · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Expenses”, dòng 19 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Expenses\", hiệu chỉnh biểu đồ \"Expenses By Month\" để nó hiển thị…",
+      "text": "Trang tính Expenses\nTrên trang tính \"Expenses\", hiệu chỉnh biểu đồ \"Expenses By Month\" để nó hiển thị tháng trên trục ngang và loại chi phí hiển thị trên phần ghi chú. Thay đổi chú thích \"Advertising\" thành \"Ad\"",
+      "hint": "Xem trang “Expenses”, dòng 20 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Expenses · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Expenses”, dòng 20 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Expenses\", tại ô C8 nhập công thức tính giá trị trung bình của…",
+      "text": "Trang tính Expenses\nTrên trang tính \"Expenses\", tại ô C8 nhập công thức tính giá trị trung bình của các giá trị trên cột \"Feb\".",
+      "hint": "Xem trang “Expenses”, dòng 21 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Expenses · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Expenses”, dòng 21 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Kiểm tra thông tin cá nhân và xóa thuộc tính của sổ tính.",
+      "text": "Trang tính Expenses\nKiểm tra thông tin cá nhân và xóa thuộc tính của sổ tính.",
+      "hint": "Xem trang “Expenses”, dòng 22 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Expenses · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Expenses”, dòng 22 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Tracker\", tạo 1 biểu đồ mới dạng 3-D Pie cho cột \"Discount 2009\"…",
+      "text": "Trang tính Tracker\nTrên trang tính \"Tracker\", tạo 1 biểu đồ mới dạng 3-D Pie cho cột \"Discount 2009\" trên tất cả các tháng, sau đó di chuyển biểu đồ sang bên phải của biểu đồ dạng Line.",
+      "hint": "Xem trang “Tracker”, dòng 22 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Tracker · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Tracker”, dòng 22 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Tracker\", định dạng biểu đồ dạng Line với kiểu Style 3 và màu là…",
+      "text": "Trang tính Tracker\nTrên trang tính \"Tracker\", định dạng biểu đồ dạng Line với kiểu Style 3 và màu là Monochromatic 2.",
+      "hint": "Xem trang “Tracker”, dòng 23 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Tracker · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Tracker”, dòng 23 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Tracker\", thay đổi biểu đồ dạng Line để bổ sung thêm cột…",
+      "text": "Trang tính Tracker\nTrên trang tính \"Tracker\", thay đổi biểu đồ dạng Line để bổ sung thêm cột \"Discount 2009\".",
+      "hint": "Xem trang “Tracker”, dòng 24 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Tracker · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Tracker”, dòng 24 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Tracker\", tại ô C14, chèn sparkline dạng cột thể hiện sự thay…",
+      "text": "Trang tính Tracker\nTrên trang tính \"Tracker\", tại ô C14, chèn sparkline dạng cột thể hiện sự thay đổi của cột \"Discount 2009\".",
+      "hint": "Xem trang “Tracker”, dòng 25 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Tracker · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Tracker”, dòng 25 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính \"Tracker\", thiết lập lề trang dạng Narrow.",
+      "text": "Trang tính Tracker\nTrên trang tính \"Tracker\", thiết lập lề trang dạng Narrow.",
+      "hint": "Xem trang “Tracker”, dòng 26 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Tracker · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Tracker”, dòng 26 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

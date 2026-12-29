@@ -72,6 +72,8 @@ public sealed partial class StudyProjectForm
         _mosNext = MosVisuals.Action(L("Câu tiếp", "Next"), MosVisuals.Tab, (_, _) => MoveMosQuestion(1));
         _mosReviewButton = MosVisuals.Action(L("Đánh dấu xem lại", "Flag for review"), Color.FromArgb(238, 156, 34), (_, _) => { int i = _questions.SelectedIndex; if (i < 0 || _overview) return; _mosReview[Current.Id][i] = !_mosReview[Current.Id][i]; RefreshMosNavigation(); UpdateDockTabs(); });
         _mosActions.Controls.Add(_mosPrevious); _mosActions.Controls.Add(_mark); _mosActions.Controls.Add(_mosReviewButton); _mosActions.Controls.Add(_mosNext); _mosActions.Controls.Add(_hint); _mosActions.Controls.Add(_check); _mosActions.Controls.Add(_exportFolder);
+        if (_projects.Any(p => p.OfficeVersionKey == OfficeVersions.Office2016 && p.StudyOnly))
+            _mosActions.Controls.Add(MosVisuals.Action(L("Tài nguyên", "Resources"), MosVisuals.Blue, (_, _) => OpenPracticeFolder()));
         foreach (Button b in _mosActions.Controls) { b.AutoSize = false; b.MinimumSize = Size.Empty; b.Size = new Size(b == _mark || b == _mosReviewButton ? 154 : b == _exportFolder ? 135 : 104, 24); b.Margin = new Padding(2, 0, 2, 0); b.Padding = Padding.Empty; }
         Theme.Solid(_mark, Color.FromArgb(25, 174, 151)); Theme.Solid(_hint, Color.FromArgb(0, 120, 220)); Theme.Solid(_check, MosVisuals.Blue);
         Controls.Add(_finish); _finish.Hide();
@@ -86,6 +88,22 @@ public sealed partial class StudyProjectForm
         _elapsed.Reset();
         _mosTimer.Tick += (_, _) => TickMosClock(); _mosTimer.Start(); TickMosClock();
     }
+    private void OpenPracticeFolder()
+    {
+        if (_openingDocument || _savingProject || Current == null) return;
+        try
+        {
+            // Open the working copy so imported material and saved work stay together.
+            var folder = _practiceSession.FilesFor(Current).Folder;
+            if (!Directory.Exists(folder)) throw new DirectoryNotFoundException(folder);
+            System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(folder) { UseShellExecute = true });
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or System.ComponentModel.Win32Exception)
+        {
+            MessageBox.Show(this, ex.Message, L("Tài nguyên", "Resources"), MessageBoxButtons.OK, MessageBoxIcon.Warning);
+        }
+    }
+
     private void FitMosQuestionTabs()
     {
         var tabs = _dockTabs.Controls.Cast<Control>().ToArray();

@@ -1,0 +1,289 @@
+{
+  "id": "mos-2016-word-practice-51",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 51,
+  "studyOnly": true,
+  "title": "Tuần 10 · CLC · Về nhà",
+  "description": "Tuần 10 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/CLC_BT_Word_Tuan10/CLC_BTVN_Word2016_Tuan10.pdf",
+  "template": "Resources/Data3_Tuan10_Input.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Viền khung cho trang đầu tiên",
+      "text": "Viền khung cho trang đầu tiên",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chọn hiệu ứng văn bản (text effects) phù hợp cho dòng văn bản “XÂY DỰNG BỘ ĐỀ…",
+      "text": "Chọn hiệu ứng văn bản (text effects) phù hợp cho dòng văn bản “XÂY DỰNG BỘ ĐỀ KIỂM TRA ĐÁNH GIÁ THỰC HÀNH MÔN KỸ THUẬT LẬP TRÌNH”",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Nội dung tô màu vàng (highlight) kiểu (style) là heading 1",
+      "text": "Nội dung tô màu vàng (highlight) kiểu (style) là heading 1",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 1, câu 3",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Nội dung tô màu hồng (highlight) kiểu (style) là heading 2",
+      "text": "Nội dung tô màu hồng (highlight) kiểu (style) là heading 2",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 1, câu 4",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Nội dung tô màu xanh (highlight) kiểu (style) là heading 3",
+      "text": "Nội dung tô màu xanh (highlight) kiểu (style) là heading 3",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Bỏ tô màu (highlight) cho tất cả văn bản",
+      "text": "Bỏ tô màu (highlight) cho tất cả văn bản",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 6 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 1, câu 6",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 6 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Áp dụng danh sách nhiều cấp (multilevel list) cho các dòng tiêu đề (heading) như sau",
+      "text": "Áp dụng danh sách nhiều cấp (multilevel list) cho các dòng tiêu đề (heading) như sau\no Heading 1 định dạng là 1, 2, 3 ...\no Heading 2 định dạng 1.1, 1.2 ...\no Heading 3 định dạng 1.1.1, 1.1.2 ...",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 7 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 1, câu 7",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 7 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo ghi chú cuối trang (Footnote) cho chuỗi “1.1.2 Đánh giá” với nội dung là “Là…",
+      "text": "Tạo ghi chú cuối trang (Footnote) cho chuỗi “1.1.2 Đánh giá” với nội dung là “Là một khái niệm trong lĩnh vực giáo dục”",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 8 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 1, câu 8",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 8 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Sửa ghi chú cuối trang (Footnote) “1.1.1 Kiểm tra” với nội dung mới là “Là một…",
+      "text": "Sửa ghi chú cuối trang (Footnote) “1.1.1 Kiểm tra” với nội dung mới là “Là một khái niệm trong lĩnh vực giáo dục”",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 9 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 1, câu 9",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 9 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo ghi chú cuối tài liệu (Endnote) cho chuỗi “Trắc nghiệm khách quan (TNKQ –…",
+      "text": "Tạo ghi chú cuối tài liệu (Endnote) cho chuỗi “Trắc nghiệm khách quan (TNKQ – Objective test)” với nội dung là “Cần xây dựng ngân hàng câu hỏi”.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 10 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 1, câu 10",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 10 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo mục lục tùy chỉnh tại trang 2",
+      "text": "Tạo mục lục tùy chỉnh tại trang 2\no Hiển thị 3 mức tiêu đề\no Định dạng kiểu: Classic\no Tab leader: gạch nối (-----)",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 11 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 1, câu 11",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 11 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Thêm nội dung “khách quan” vào cuối tiêu đề “2. Ý nghĩa việc xây dựng ngân hàng…",
+      "text": "Thêm nội dung “khách quan” vào cuối tiêu đề “2. Ý nghĩa việc xây dựng ngân hàng câu hỏi trắc nghiệm” và cuối tiêu đề “3. Tiến trình xây dựng ngân hàng câu hỏi trắc nghiệm”. Cập nhật lại nội dung cho Mục lục tùy chỉnh",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 2, câu 12 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 2, câu 12",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 2, câu 12 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo 2 tài liệu tham khảo (citation) như sau: Type of Source Author Title Year…",
+      "text": "Tạo 2 tài liệu tham khảo (citation) như sau: Type of Source Author Title Year Journal Name/Publisher 1 Book Đặng Quốc Bảo – Nguyễn Đắc Hưng Giáo dục Việt Nam hướng tới tương lai vấn đề và giải pháp 2004 NXB Chính trị Quốc gia Hà Nội 2 Book Dương Thiệu Tống Trắc nghiệm và đo lường thành quả học tập 2015 Khoa học xã hội",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 2, câu 13 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 2, câu 13",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 2, câu 13 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn tài liệu tham khảo (citation) của tác giả “Dương Thiệu Tống” vào sau dòng…",
+      "text": "Chèn tài liệu tham khảo (citation) của tác giả “Dương Thiệu Tống” vào sau dòng chữ “hệ thống âu hỏi trắc nghiệm”",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 2, câu 14 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 2, câu 14",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 2, câu 14 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tùy chỉnh năm cho tài liệu tham khảo (citation) của tác giả “Đặng Quốc Bảo –…",
+      "text": "Tùy chỉnh năm cho tài liệu tham khảo (citation) của tác giả “Đặng Quốc Bảo – Nguyễn Đắ Hưng” thành 2014",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 2, câu 15 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 2, câu 15",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 2, câu 15 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn danh mục tài liệu tham khảo kiểu Works Cited vào cuối tài liệu và cập nhật…",
+      "text": "Chèn danh mục tài liệu tham khảo kiểu Works Cited vào cuối tài liệu và cập nhật lại bảng mục lục của tài liệu.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 2, câu 16 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 2, câu 16",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 2, câu 16 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+        }
+      ]
+    }
+  ]
+}

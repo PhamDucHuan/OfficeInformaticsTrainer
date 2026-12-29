@@ -1,0 +1,171 @@
+{
+  "id": "mos-2016-excel-practice-21",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 21,
+  "studyOnly": true,
+  "title": "Tuần 8 · CLC · Về nhà",
+  "description": "Tuần 8 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/CLC_Tuan8_Excel/CLC_BTVN_Excel_Tuan8.xlsx",
+  "template": "Resources/CLC_BTVN_Excel_Tuan8.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trong ô C25, sử dụng hàm AND để xác định ô I20 (Entertainment) có nhỏ hơn $200.00…",
+      "text": "Trong trang tính ConditionalFormula, thực hiện các yêu cầu sau:\nTrong ô C25, sử dụng hàm AND để xác định ô I20 (Entertainment) có nhỏ hơn $200.00 và ô J20 (Misc.) có nhỏ hơn $100.00 hay không.",
+      "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 7",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong ô C26, sử dụng hàm OR để xác định ô I20 (Entertainment) có lớn hơn $200.00…",
+      "text": "Trong trang tính ConditionalFormula, thực hiện các yêu cầu sau:\nTrong ô C26, sử dụng hàm OR để xác định ô I20 (Entertainment) có lớn hơn $200.00 hoặc ô J20 (Misc.) có lớn hơn $100.00 hay không.",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong ô L10, sử dụng hàm IF để hiển thị giá trị của ô I10 nếu I10 lớn hơn J10,…",
+      "text": "Trong trang tính ConditionalFormula, thực hiện các yêu cầu sau:\nTrong ô L10, sử dụng hàm IF để hiển thị giá trị của ô I10 nếu I10 lớn hơn J10, ngược lại hiển thị giá trị ô J10.",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong ô L11, sử dụng hàm IF để hiển thị chữ \"Equal\" nếu ô I11 bằng J11, ngược lại…",
+      "text": "Trong trang tính ConditionalFormula, thực hiện các yêu cầu sau:\nTrong ô L11, sử dụng hàm IF để hiển thị chữ \"Equal\" nếu ô I11 bằng J11, ngược lại hiển thị chữ \"Not Equal\"",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong ô L12, sửa hàm IF để hiển thị chữ \"Difference\" nếu ô I12 khác J12.",
+      "text": "Trong trang tính ConditionalFormula, thực hiện các yêu cầu sau:\nTrong ô L12, sửa hàm IF để hiển thị chữ \"Difference\" nếu ô I12 khác J12.",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tiền phụ cấp (Benefit) là 200 nếu ngày làm việc (working days) > 25 và số con…",
+      "text": "Trong trang tính Salary, thực hiện các yêu cầu sau:\nTiền phụ cấp (Benefit) là 200 nếu ngày làm việc (working days) > 25 và số con (children) >2, còn lại phụ cấp là 100",
+      "hint": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tiền thưởng (Bonus) là 250 nếu làm ở phòng (Division) A, 200 nếu ở phòng B, còn…",
+      "text": "Trong trang tính Salary, thực hiện các yêu cầu sau:\nTiền thưởng (Bonus) là 250 nếu làm ở phòng (Division) A, 200 nếu ở phòng B, còn lại tiền thưởng là 100",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính lương (Salary) = phụ cấp + tiền thưởng + lương cơ bản (Base salary) * số…",
+      "text": "Trong trang tính Salary, thực hiện các yêu cầu sau:\nTính lương (Salary) = phụ cấp + tiền thưởng + lương cơ bản (Base salary) * số ngày làm việc.",
+      "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính lương trung bình của nhân viên phòng A, B, C",
+      "text": "Trong trang tính Salary, thực hiện các yêu cầu sau:\nTính lương trung bình của nhân viên phòng A, B, C",
+      "hint": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính tổng lương của phòng A, B, C",
+      "text": "Trong trang tính Salary, thực hiện các yêu cầu sau:\nTính tổng lương của phòng A, B, C",
+      "hint": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính số nhân viên của phòng A, B, C",
+      "text": "Trong trang tính Salary, thực hiện các yêu cầu sau:\nTính số nhân viên của phòng A, B, C",
+      "hint": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTVN_Excel_Tuan8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

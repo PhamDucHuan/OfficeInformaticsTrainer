@@ -1,0 +1,381 @@
+{
+  "id": "mos-2016-word-practice-64",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 64,
+  "studyOnly": true,
+  "title": "Tuần 12 · Ôn tập (đọc đề)",
+  "description": "Chỉ có bảng câu hỏi. Thiếu các văn bản đầu vào ghi trong đề, cần bổ sung để thực hành.",
+  "sourceReference": "word/BT_On_Word_Tuan12.xlsx",
+  "template": "",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Bai_1.docx · Tạo ghi chú cuối trang (Foonote) cuối nội dung “…with a friend”, sau…",
+      "text": "Bai_1.docx · Tạo ghi chú cuối trang (Foonote) cuối nội dung “…with a friend”, sau đó sao chép các đoạn văn từ “TAGS:…” cho đến “…Third Wave Coffee.” làm nội dung của ghi chú cuối trang.",
+      "hint": "Đề gốc yêu cầu Bai_1.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 1 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 2",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_1.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 1 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_1.docx · Định dạng hình ly cà phê với hiệu ứng Bevel Soft Round.",
+      "text": "Bai_1.docx · Định dạng hình ly cà phê với hiệu ứng Bevel Soft Round.",
+      "hint": "Đề gốc yêu cầu Bai_1.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 2 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 3",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_1.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 2 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_1.docx · Chèn hình HINH1.JPG vào cuối văn bản trong hộp văn bản (sidebar).",
+      "text": "Bai_1.docx · Chèn hình HINH1.JPG vào cuối văn bản trong hộp văn bản (sidebar).",
+      "hint": "Đề gốc yêu cầu Bai_1.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 3 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 4",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_1.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 3 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_1.docx · Di chuyển hình ly cà phê lên vị trí phía dưới tiêu đề “13 SEP…",
+      "text": "Bai_1.docx · Di chuyển hình ly cà phê lên vị trí phía dưới tiêu đề “13 SEP DOC.U.MENT COFFEE BAR”.",
+      "hint": "Đề gốc yêu cầu Bai_1.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 4 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 5",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_1.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 4 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_1.docx · Chèn trang bìa kiểu “Grid” vào văn bản và xóa trường thông tin…",
+      "text": "Bai_1.docx · Chèn trang bìa kiểu “Grid” vào văn bản và xóa trường thông tin (place holder) “Abstract”",
+      "hint": "Đề gốc yêu cầu Bai_1.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 5 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 6",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_1.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 5 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_1.docx · Định dạng khoảng cách dòng cho đoạn văn bản đầu tiên sau tiêu đề là…",
+      "text": "Bai_1.docx · Định dạng khoảng cách dòng cho đoạn văn bản đầu tiên sau tiêu đề là 1.15 lines.",
+      "hint": "Đề gốc yêu cầu Bai_1.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 6 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 7",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_1.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 6 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_1.docx · Định dạng nền trang kiểu hoa văn Parchment.",
+      "text": "Bai_1.docx · Định dạng nền trang kiểu hoa văn Parchment.",
+      "hint": "Đề gốc yêu cầu Bai_1.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 7 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_1.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 7 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_2.docx · Định dạng để tất cả các đoạn không bị ngắt trang giữa đoạn.",
+      "text": "Bai_2.docx · Định dạng để tất cả các đoạn không bị ngắt trang giữa đoạn.",
+      "hint": "Đề gốc yêu cầu Bai_2.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 8 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_2.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 8 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_2.docx · Di chuyển tới tiêu đề mức 2 (Heading 2) thứ 6 và gạch chân tiêu đề này.",
+      "text": "Bai_2.docx · Di chuyển tới tiêu đề mức 2 (Heading 2) thứ 6 và gạch chân tiêu đề này.",
+      "hint": "Đề gốc yêu cầu Bai_2.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 9 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_2.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 9 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_2.docx · Chọn câu văn “Other companies … you with a uniform” định dạng theo…",
+      "text": "Bai_2.docx · Chọn câu văn “Other companies … you with a uniform” định dạng theo kiểu (styles) Subtle Emphasis. Chọn đoạn thứ 2 phía dưới tiêu đề của đoạn này và di chuyển xuống ngay dưới tiêu đề “Related Articles”",
+      "hint": "Đề gốc yêu cầu Bai_2.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 10 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_2.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 10 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_2.docx · Tạo ngắt vùng dạng qua trang tại tiêu đề “Expected hours”.",
+      "text": "Bai_2.docx · Tạo ngắt vùng dạng qua trang tại tiêu đề “Expected hours”.",
+      "hint": "Đề gốc yêu cầu Bai_2.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 11 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_2.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 11 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_2.docx · Định dạng danh sách không có thứ tự (bullet) kiểu đường tròn…",
+      "text": "Bai_2.docx · Định dạng danh sách không có thứ tự (bullet) kiểu đường tròn (circle) cho các đoạn từ “Restaurant manager …” đến hết đoạn “Medical clinic manager …70,000/year)”.",
+      "hint": "Đề gốc yêu cầu Bai_2.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 12 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_2.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 12 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_2.docx · Thay đổi kí tự đầu dòng của tất cả các danh sách không thứ tự…",
+      "text": "Bai_2.docx · Thay đổi kí tự đầu dòng của tất cả các danh sách không thứ tự (bullet) kiểu chấm tròn thành dạng mũi tên (arrow).",
+      "hint": "Đề gốc yêu cầu Bai_2.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 13 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_2.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 13 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_2.docx · Thay đổi định dạng danh sách có thự tự (numbering) về dạng 1. 2. 3.",
+      "text": "Bai_2.docx · Thay đổi định dạng danh sách có thự tự (numbering) về dạng 1. 2. 3.",
+      "hint": "Đề gốc yêu cầu Bai_2.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 14 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_2.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 14 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_3.docx · Sắp xếp lại bảng “May sales report” tăng dần theo cột Freight.",
+      "text": "Bai_3.docx · Sắp xếp lại bảng “May sales report” tăng dần theo cột Freight.",
+      "hint": "Đề gốc yêu cầu Bai_3.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 15 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_3.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 15 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_3.docx · Thiết lập văn bản thay thế (Alt text) cho bảng với tiêu đề (Title)…",
+      "text": "Bai_3.docx · Thiết lập văn bản thay thế (Alt text) cho bảng với tiêu đề (Title) là “May sales report” và mô tả (Description) là “Delivery in May”.",
+      "hint": "Đề gốc yêu cầu Bai_3.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 16 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_3.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 16 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_3.docx · Chọn dòng bắt đầu bởi từ “THOJU” tô nền (hightlight) với màu Turquoise.",
+      "text": "Bai_3.docx · Chọn dòng bắt đầu bởi từ “THOJU” tô nền (hightlight) với màu Turquoise.",
+      "hint": "Đề gốc yêu cầu Bai_3.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 17 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_3.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 17 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_3.docx · Định dạng danh sách có thứ tự (numbering) dưới tiêu đề “HOUSEWARE”…",
+      "text": "Bai_3.docx · Định dạng danh sách có thứ tự (numbering) dưới tiêu đề “HOUSEWARE” thành dạng A,B,C….",
+      "hint": "Đề gốc yêu cầu Bai_3.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 18 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_3.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 18 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_3.docx · Định dạng danh sách có thứ tự (numbering) dưới tiêu đề “TABLEWARE”…",
+      "text": "Bai_3.docx · Định dạng danh sách có thứ tự (numbering) dưới tiêu đề “TABLEWARE” sao cho số bắt đầu từ 2012.",
+      "hint": "Đề gốc yêu cầu Bai_3.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 19 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_3.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 19 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_3.docx · Chuyển văn bản dưới tiêu đề “TABLEWARE” thành dạng bảng với kí tự…",
+      "text": "Bai_3.docx · Chuyển văn bản dưới tiêu đề “TABLEWARE” thành dạng bảng với kí tự phân cách là kí tự tab và thay thế chữ “music” thành “musical”.",
+      "hint": "Đề gốc yêu cầu Bai_3.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 20 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_3.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 20 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_3.docx · Hiển thị các ký tự tab mà không hiển thị các ký hiệu đặc biệt khác.",
+      "text": "Bai_3.docx · Hiển thị các ký tự tab mà không hiển thị các ký hiệu đặc biệt khác.",
+      "hint": "Đề gốc yêu cầu Bai_3.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 21 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_3.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 21 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_4.docx · Chuyển đoạn văn bản từ “Educational level … 100.00” thành dạng bảng…",
+      "text": "Bai_4.docx · Chuyển đoạn văn bản từ “Educational level … 100.00” thành dạng bảng có 4 cột với kí tự phân cách là kí tự tab và dùng chức năng của Word để thay thế tất cả các số 41 thành 45.",
+      "hint": "Đề gốc yêu cầu Bai_4.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 22 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_4.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 22 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_4.docx · Định dạng bảng TABLE 2 theo kiểu List Table 2 – Accent 1.",
+      "text": "Bai_4.docx · Định dạng bảng TABLE 2 theo kiểu List Table 2 – Accent 1.",
+      "hint": "Đề gốc yêu cầu Bai_4.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 23 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_4.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 23 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_4.docx · Tạo tiêu đề đầu trang (header) dạng Banded sao cho tiêu đề đầu trang…",
+      "text": "Bai_4.docx · Tạo tiêu đề đầu trang (header) dạng Banded sao cho tiêu đề đầu trang không xuất hiện ở trang đầu tiên.",
+      "hint": "Đề gốc yêu cầu Bai_4.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 24 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_4.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 24 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_4.docx · Chuyển bảng TABLE 3 thành dạng văn bản (chấp nhận tất cả các mặc định).",
+      "text": "Bai_4.docx · Chuyển bảng TABLE 3 thành dạng văn bản (chấp nhận tất cả các mặc định).",
+      "hint": "Đề gốc yêu cầu Bai_4.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 25 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_4.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 25 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Bai_4.docx · Tạo số trang ở cuối trang theo dạng Bold Number 2 sao cho số trang…",
+      "text": "Bai_4.docx · Tạo số trang ở cuối trang theo dạng Bold Number 2 sao cho số trang bắt đầu từ 0 và xuất hiện ở tất cả các trang.",
+      "hint": "Đề gốc yêu cầu Bai_4.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 26 trong BT_On_Word_Tuan12.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan12.xlsx · dòng 27",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Bai_4.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 26 trong BT_On_Word_Tuan12.xlsx."
+        }
+      ]
+    }
+  ]
+}

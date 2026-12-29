@@ -29,7 +29,8 @@ internal static class Program
         if (errors.Count > 0) throw new InvalidDataException(string.Join("\n", errors));
         try
         {
-            if (args.Contains("--question-check-office")) RunQuestionCheckOffice(exams);
+            if (args.Contains("--mos-2016")) RunMos2016(root, exams);
+            else if (args.Contains("--question-check-office")) RunQuestionCheckOffice(exams);
             else if (args.Contains("--graded-office")) RunGradedOffice(exams);
             else if (args.Contains("--cntt-office")) RunCnttOffice(exams);
             else if (args.Contains("--mos-office")) RunMosOffice(exams);
@@ -42,6 +43,7 @@ internal static class Program
             Console.WriteLine(ex);
         }
         string report = args.Contains("--question-check-office") ? "question-check-office-results.json" : args.Contains("--graded-office") ? "graded-office-results.json" : args.Contains("--cntt-office") ? "cntt-office-results.json" : args.Contains("--mos-office") ? "mos-office-results.json" : args.Contains("--office") ? "office-results.json" : "ui-results.json";
+        if (args.Contains("--mos-2016")) report = "mos2016-results.json";
         File.WriteAllText(Path.Combine(_output, report), JsonSerializer.Serialize(new { Total = Results.Count, Failures = _failures, Results }, new JsonSerializerOptions { WriteIndented = true }), new UTF8Encoding(false));
         Console.WriteLine($"DONE {Results.Count} checks; {_failures} failures.");
         return _failures == 0 ? 0 : 1;
@@ -98,11 +100,7 @@ internal static class Program
         foreach (var bank in new[] { (ExamPrograms.Basic, OfficeVersions.Office365), (ExamPrograms.Advanced, OfficeVersions.Office365), (ExamPrograms.Mos, OfficeVersions.Office365), (ExamPrograms.Mos, OfficeVersions.Office2019) })
             RunCatalog(root, bank.Item1, bank.Item2, size);
 
-        using (var empty = new MainForm(Path.Combine(root, "MosTrainer", "Exams"), initialOfficeVersion: OfficeVersions.Office2016))
-        {
-            empty.Show(); Application.DoEvents();
-            Check("Empty Office 2016 bank disables both actions", All(empty).OfType<Button>().Where(b => b.AccessibleName is "Mở bài mẫu" or "Làm bài").All(b => !b.Enabled));
-        }
+        RunMos2016(root, exams);
 
         var parent = exams.Single(e => e.Id == "cntt-basic-de-01");
         var word = parent.Sections.Single(s => s.AppKey == "word").ToStudyExam(parent, 1);
@@ -465,6 +463,48 @@ internal static class Program
 
     [StructLayout(LayoutKind.Sequential)] private struct NativeRect { public int Left, Top, Right, Bottom; }
     [DllImport("user32.dll")] private static extern bool GetWindowRect(IntPtr window, out NativeRect rect);
+
+    private static void RunMos2016(string root, List<Exam> exams)
+    {
+        var bank = exams.Where(e => e.OfficeVersionKey == OfficeVersions.Office2016 && e.ProgramKey == ExamPrograms.Mos).ToList();
+        Check("2016: IDs are unique and separate from other banks", bank.Count == 110 && exams.Select(e => e.Id).Distinct().Count() == exams.Count);
+        Check("2016: every question has a source and manual review", bank.All(e => e.StudyOnly && e.Tasks.Count > 0 &&
+            e.Tasks.All(t => t.Text.Length > 0 && t.SourceReference.Length > 0 && t.Images.All(i => File.Exists(Path.Combine(e.Folder, i))) &&
+                t.GradingStatus == "review" && Grader.CheckQuestion(0, t, null).Passed == null)));
+        Check("2016: four Word question lists lack original documents", bank.Count(e => !e.HasTemplate) == 4 &&
+            bank.Where(e => !e.HasTemplate).All(e => e.App == "word" && Directory.GetFiles(e.ResourcesPath, "*.xlsx").Length == 1));
+        using var main = new MainForm(Path.Combine(root, "MosTrainer", "Exams"), initialOfficeVersion: OfficeVersions.Office2016);
+        main.Show(); Application.DoEvents();
+        Check("2016: all exercises appear in the catalog", All(main).Count(c => c.GetType().Name == "ExamTile") == bank.Count);
+        Check("2016: practice and preview enabled", All(main).OfType<Button>().Count(b => b.AccessibleName is "Mở bài mẫu" or "Làm bài" && b.Enabled) == 2);
+        main.Hide();
+        foreach (var (app, count) in new[] { ("word", 67), ("excel", 40), ("powerpoint", 3) })
+        {
+            var projects = bank.Where(e => e.App == app).OrderBy(e => e.ProjectNumber).ToList();
+            Check("2016: project numbering " + app, projects.Select(p => p.ProjectNumber).SequenceEqual(Enumerable.Range(1, count)));
+            var first = projects.Where(e => e.HasTemplate).OrderByDescending(e => e.Tasks.Count(t => t.Images.Count > 0)).ThenByDescending(e => e.Tasks.Count).First();
+            var launcher = new RecordingLauncher();
+            using var study = new StudyProjectForm(projects, first, true, launchOptions: new StudyLaunchOptions {
+                LauncherFactory = () => launcher, WorkspaceRoot = Path.Combine(_output, "mos2016")
+            }, startFresh: true);
+            study.Show(); Application.DoEvents();
+            var call = launcher.Calls.Single();
+            Check("2016: opens a working copy with resources " + app, call.App == app && File.Exists(call.Document) && call.Document != first.TemplatePath &&
+                All(study).OfType<Button>().Any(b => b.Visible && b.Text == "Tài nguyên"));
+            if (app != "excel")
+            {
+                var tabs = All(study).OfType<TabControl>().Single();
+                tabs.SelectedTab = tabs.TabPages.Cast<TabPage>().Single(p => p.Text == "Mẫu đề gốc");
+                Application.DoEvents();
+                Check("2016: original question image loads " + app, All(tabs).OfType<PictureBox>().Any(p => p.Visible && p.Image != null));
+                tabs.SelectedIndex = 0;
+            }
+            All(study).OfType<Button>().Single(b => b.AccessibleName == "Câu " + first.Tasks.Count).PerformClick();
+            Application.DoEvents();
+            Check("2016: last prompt accessible " + app, All(study).OfType<RichTextBox>().Single().Text.Contains(first.Tasks[^1].Text));
+            study.Close();
+        }
+    }
 
     private static void RunCatalog(string root, string program, string version, Size size)
     {

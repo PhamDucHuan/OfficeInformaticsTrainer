@@ -1,0 +1,177 @@
+{
+  "id": "mos-2016-powerpoint-practice-01",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "powerpoint",
+  "category": "practice",
+  "projectNumber": 1,
+  "studyOnly": true,
+  "title": "Tổng hợp 1 · Giới thiệu PowerPoint 2016",
+  "description": "Tổng hợp 1 · Giới thiệu PowerPoint 2016. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "pp/BT_Powerpoint1/BT_PowerPoint_1.docx",
+  "template": "Resources/Bai-01.pptx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Thiết kế một bài trình diễn gồm 8 slide với chủ đề về phần mềm Microsoft…",
+      "text": "Thiết kế một bài trình diễn gồm 8 slide với chủ đề về phần mềm Microsoft Powerpoint 2016, cần nhập thông tin Họ tên và Tổ",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu.",
+      "sourceReference": "BT_PowerPoint_1.docx · bài 1, mục 1",
+      "images": [
+        "Mau/Slide-1.png",
+        "Mau/Slide-2.png",
+        "Mau/Slide-3.png",
+        "Mau/Slide-4.png",
+        "Mau/Slide-5.png"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+        }
+      ]
+    },
+    {
+      "title": "Dùng lệnh View – Master – Slide Master, định dạng vùng tiêu đề trong Silde Maste…",
+      "text": "Dùng lệnh View – Master – Slide Master, định dạng vùng tiêu đề trong Silde Maste như sau: Font Arial, Size 44, Kiểu chữ đậm đóng khung vùng tiêu đề.",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu.",
+      "sourceReference": "BT_PowerPoint_1.docx · bài 1, mục 2",
+      "images": [
+        "Mau/Slide-1.png",
+        "Mau/Slide-2.png",
+        "Mau/Slide-3.png",
+        "Mau/Slide-4.png",
+        "Mau/Slide-5.png"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+        }
+      ]
+    },
+    {
+      "title": "Tạo - Header and Footer, nhập ngày vào mục Fixed, nhập Họ tên vào mục Footer,…",
+      "text": "Tạo - Header and Footer, nhập ngày vào mục Fixed, nhập Họ tên vào mục Footer, chèn slide number, Date anh Time cho tất cả các silde (trừ slide đầu)",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu.",
+      "sourceReference": "BT_PowerPoint_1.docx · bài 1, mục 3",
+      "images": [
+        "Mau/Slide-1.png",
+        "Mau/Slide-2.png",
+        "Mau/Slide-3.png",
+        "Mau/Slide-4.png",
+        "Mau/Slide-5.png"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+        }
+      ]
+    },
+    {
+      "title": "Tạo background cho các slide: màu tùy ý.",
+      "text": "Tạo background cho các slide: màu tùy ý.",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu.",
+      "sourceReference": "BT_PowerPoint_1.docx · bài 1, mục 4",
+      "images": [
+        "Mau/Slide-1.png",
+        "Mau/Slide-2.png",
+        "Mau/Slide-3.png",
+        "Mau/Slide-4.png",
+        "Mau/Slide-5.png"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+        }
+      ]
+    },
+    {
+      "title": "Nhập nội dung và tạo liên kết (hyperlink) cho slide 2 như sau:",
+      "text": "Nhập nội dung và tạo liên kết (hyperlink) cho slide 2 như sau:\n• Dòng “Hình ảnh” liên kết đến slide 3\n• Dòng “Biểu đồ” liên kết đến slide 4\n• Dòng “Chia cột” liên kết đến slide 5\n• Dòng “Chèn bảng” liên kết đến slide 6\n• Dòng “Video” liên kết đến slide 7\n• Dòng “WordArt” liên kết đến slide 8\n• Dòng “Kết thúc” kết thúc trình diễn",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu.",
+      "sourceReference": "BT_PowerPoint_1.docx · bài 1, mục 5",
+      "images": [
+        "Mau/Slide-1.png",
+        "Mau/Slide-2.png",
+        "Mau/Slide-3.png",
+        "Mau/Slide-4.png",
+        "Mau/Slide-5.png"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+        }
+      ]
+    },
+    {
+      "title": "Tạo 1 bộ gồm 5 nút lệnh liên kết giữa các slide (trừ Slide 1)",
+      "text": "Tạo 1 bộ gồm 5 nút lệnh liên kết giữa các slide (trừ Slide 1)",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu.",
+      "sourceReference": "BT_PowerPoint_1.docx · bài 1, mục 6",
+      "images": [
+        "Mau/Slide-1.png",
+        "Mau/Slide-2.png",
+        "Mau/Slide-3.png",
+        "Mau/Slide-4.png",
+        "Mau/Slide-5.png"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+        }
+      ]
+    },
+    {
+      "title": "Tạo hiệu ứng chuyển tiếp Slide Transition cho tất cả các slide: Tùy ý",
+      "text": "Tạo hiệu ứng chuyển tiếp Slide Transition cho tất cả các slide: Tùy ý",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu.",
+      "sourceReference": "BT_PowerPoint_1.docx · bài 1, mục 7",
+      "images": [
+        "Mau/Slide-1.png",
+        "Mau/Slide-2.png",
+        "Mau/Slide-3.png",
+        "Mau/Slide-4.png",
+        "Mau/Slide-5.png"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng chức năng Custom Animation để tạo các hiệu ứng xuất hiện và kết thúc hợp…",
+      "text": "Sử dụng chức năng Custom Animation để tạo các hiệu ứng xuất hiện và kết thúc hợp lý, ấn tượng cho tất cả các đối tượng trong slide 2 đến slide 8.",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu.",
+      "sourceReference": "BT_PowerPoint_1.docx · bài 1, mục 8",
+      "images": [
+        "Mau/Slide-1.png",
+        "Mau/Slide-2.png",
+        "Mau/Slide-3.png",
+        "Mau/Slide-4.png",
+        "Mau/Slide-5.png"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu."
+        }
+      ]
+    }
+  ]
+}

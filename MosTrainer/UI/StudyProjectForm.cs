@@ -616,6 +616,8 @@ public sealed partial class StudyProjectForm : Form
         var title = task.TitleFor(EnglishQuestions);
         _questionTitle.Text = _combinedExam == null ? L($"Câu {index + 1}/{Current.Tasks.Count}: {title}", $"Question {index + 1}/{Current.Tasks.Count}: {title}") : Current.Title + L(": yêu cầu đề gốc", ": original requirements");
         _text.Text = task.PromptFor(EnglishQuestions);
+        if (Current.OfficeVersionKey == OfficeVersions.Office2016 && Current.StudyOnly && !Current.HasTemplate)
+            _text.Text = L("Đọc đề · Thiếu tệp Word gốc. ", "Reading only · Missing original Word file. ") + _text.Text;
         if (_answersUnlocked && _showHint && task.Guidance.Length > 0)
         {
             string heading = EnglishQuestions ? L("HƯỚNG DẪN (TIẾNG VIỆT)", "GUIDANCE (VIETNAMESE)") : L("HƯỚNG DẪN", "GUIDANCE");

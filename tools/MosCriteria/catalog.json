@@ -1501,19 +1501,19 @@
             ],
             [
               "Tiktok",
-              "https://www.tiktok.com/@tinhocsaoviet"
+              "https://www.tiktok.com/@tinhoccantho"
             ],
             [
               "Facebook",
-              "https://www.facebook.com/daotaotinhocsaoviet"
+              "https://www.facebook.com/daotaotinhoccantho"
             ],
             [
               "Instagram",
-              "https://www.instagram.com/tinhocsaoviet/"
+              "https://www.instagram.com/tinhoccantho/"
             ],
             [
               "Website",
-              "https://blogdaytinhoc.com/"
+              "https://tinhoccantho.vn/"
             ]
           ]
         }
@@ -4260,7 +4260,7 @@
   ],
   "mos-2019-powerpoint-practice-01": [
     {
-      "questionSha256": "5f785424e9321d2963ad6e9ed39fba9622a513b61b4724be768df04210a3fd93",
+      "questionSha256": "32f3022b32046c7c2cb04653f9e839ad4bcd2c236ce84b087383f95d017aae78",
       "checks": [
         {
           "type": "office.properties",
@@ -4269,22 +4269,18 @@
             "kind": "ppt.shape",
             "slide": 6,
             "shape": "picture",
-            "position": "top_right"
+            "name": "Picture 14",
+            "include_grouped": true
           },
           "assert": [
             {
               "path": "AlternativeText",
-              "equals": "Tin Hoc Sao Viet"
+              "equals": "Tin Học Cần Thơ"
             }
           ]
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Thiếu file đầu vào Project 1 để xác định đúng ảnh góc trên phải khi có nhiều ảnh."
         }
       ],
-      "gradingStatus": "partial"
+      "gradingStatus": "automatic"
     },
     {
       "questionSha256": "435801655a939310bf1ca0dc086ae0da267bf4e27854738faa380eb6698727c1",
@@ -4334,18 +4330,17 @@
             "slide": 3,
             "shape": "picture"
           },
-          "min": 2,
+          "count": 2,
           "equal": [
             "Top"
-          ]
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Cần file gốc để đối chiếu tọa độ ngang của từng ảnh không bị thay đổi."
+          ],
+          "preserve_left": {
+            "Content Placeholder 7": 53.625,
+            "Content Placeholder 13": 449.42
+          }
         }
       ],
-      "gradingStatus": "partial"
+      "gradingStatus": "automatic"
     },
     {
       "questionSha256": "5ad7b44bb5131dac469b1c5c780d938655e9282460c6e69acc8d1e5a40c4e984",
@@ -4383,34 +4378,54 @@
             "shape": "group"
           },
           "count": 1,
-          "group_pictures": 4
+          "group_pictures": 4,
+          "picture_names": [
+            "Picture 6",
+            "Picture 8",
+            "Picture 12",
+            "Picture 14"
+          ]
         }
       ],
       "gradingStatus": "automatic"
     },
     {
-      "questionSha256": "765d75f1df5c06ffd4ea5a99cb9bd66c8fad7d73329c1a06c102fea9456e037f",
+      "questionSha256": "17b8fd5dd416528c753cce2ea00e29811f226df23aade466f43a0cd93e347ed4",
       "checks": [
         {
           "type": "ppt.geometry_rule",
           "mosRequirement": true,
           "target": {
             "kind": "ppt.shape",
-            "shape": "star"
+            "slide": 7,
+            "auto_shape": 90
           },
-          "min": 2,
-          "equal": [
-            "Width",
-            "Height"
-          ]
+          "count": 3
         },
         {
-          "type": "manual.review",
+          "type": "office.properties",
           "mosRequirement": true,
-          "reason": "Đề chưa chỉ rõ slide và các ngôi sao cần so kích thước; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+          "target": {
+            "kind": "ppt.shape",
+            "slide": 7,
+            "auto_shape": 90
+          },
+          "assert": [
+            {
+              "path": "Width",
+              "equals": 312,
+              "tolerance": 1
+            },
+            {
+              "path": "Height",
+              "equals": 116.8,
+              "tolerance": 1
+            }
+          ],
+          "match": "all"
         }
       ],
-      "gradingStatus": "partial"
+      "gradingStatus": "automatic"
     },
     {
       "questionSha256": "51ea5a917f02830f95d72e1b698b51496cc492f2f7ed1fc7946cdfbbd3c611f8",
@@ -5293,12 +5308,12 @@
   ],
   "mos-2019-powerpoint-practice-06": [
     {
-      "questionSha256": "40ef20a28a4fb734b5d00e70d9fff1d94e4ef9a2449f5f39eebd15d6217084a9",
+      "questionSha256": "1138d3722ce58af1e9e8fc972fb3c266ab579a7a75c9fdc9194fb1450409d85e",
       "checks": [
         {
           "type": "manual.review",
           "mosRequirement": true,
-          "reason": "Đề chưa có nội dung Header/Footer bên trái Handout Master. Cần chuỗi chính xác để chấm nội dung và vị trí."
+          "reason": "Đối chiếu Header “Tin Học Cần Thơ Channel” và Footer “https://tinhoccantho.vn/” ở bên trái Handout Master."
         }
       ],
       "gradingStatus": "review"
@@ -5592,12 +5607,12 @@
   ],
   "mos-2019-powerpoint-practice-08": [
     {
-      "questionSha256": "b41714b4c822167319e6628cc92a782ddf7d3a434776070f0b4098728962894f",
+      "questionSha256": "1782a164a0402c6e18b65042e4b8349106a678f872b468c43322751a0969fd32",
       "checks": [
         {
           "type": "manual.review",
           "mosRequirement": true,
-          "reason": "Cần file Slide Master và ảnh CheckBox nguồn để đối chiếu đúng Picture Bullet cho Level 1."
+          "reason": "Đối chiếu dấu đầu dòng cấp 1 trên bố cục Candidated trong Slide Master với ảnh CheckBox.png."
         }
       ],
       "gradingStatus": "review"
@@ -5609,7 +5624,11 @@
           "type": "ppt.import_slides_rule",
           "mosRequirement": true,
           "filename": "Achievements",
-          "append": true
+          "append": true,
+          "expected_slides": [
+            "Achievements\nOrganization chart\nMirjam \nNilsson\nPresident\nAugust Bergqvist\nVP Finance\nAlexander Martensson\nAccounting Manager\nJens Martensson\nAccounting Manager\nAllan Mattsson\nVP Technology\nAngelica Astrom\nEngineering Director\nAngelica Hansson\nEngineering Director\nIan Hansson\nEngineering Director\nJens Martensson\nEngineering Director\nFlora Berggren\nVP Operations\nIan Hansson\nFacilities Manager\nMira Karlsson\nVP Marketing\nApril Hansson\nMarketing Manager\nKalle Persson\nVP Product\nJens Martensson\nProduct Manager \nAlexander Martensson\nProduct Manager \nIan Hansson\nProduct Manager \nAlexander Persson\nVP Human Resources\nAngelica Hansson\nHR Manager",
+            "Final Report \nOrganization chart\nDomestic\nNational\nInternational"
+          ]
         }
       ],
       "gradingStatus": "review"
@@ -5626,14 +5645,9 @@
             "Green",
             "Blue"
           ]
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Thiếu file Project 8 để nhận diện các shape Orange/Green/Blue khi tên đối tượng chưa đặt theo màu."
         }
       ],
-      "gradingStatus": "partial"
+      "gradingStatus": "automatic"
     },
     {
       "questionSha256": "c91294e3bd8c5b23c8a72603a16f458562cce73b7d7c8e7a96dead8ed7cc8644",
@@ -5644,7 +5658,7 @@
           "target": {
             "kind": "ppt.shape",
             "slide": 3,
-            "text_body": true
+            "name": "Candidate checklist"
           },
           "direction": 4,
           "duration": 1.5,

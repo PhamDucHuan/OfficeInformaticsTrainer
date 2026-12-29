@@ -1,0 +1,221 @@
+{
+  "id": "mos-2016-word-practice-56",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 56,
+  "studyOnly": true,
+  "title": "Tuần 11 · Về nhà · Data2",
+  "description": "Tuần 11 · Về nhà · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan11/BTVenha_2016_Tuan11.pdf",
+  "template": "Resources/Data2_Tuan11.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "a. Chèn ngắt trang ngay trước tiêu đề “Open Letter”.",
+      "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\na. Chèn ngắt trang ngay trước tiêu đề “Open Letter”.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "b. Chèn bảng mục lục kiểu Automatic Table 2 vào văn bản thay thế cho dòng chữ…",
+      "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nb. Chèn bảng mục lục kiểu Automatic Table 2 vào văn bản thay thế cho dòng chữ “Insert Table of content here”.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "c. Chèn ghi chú cuối trang (footnote) ngay sau nội dung “About TDTU” với nội dung…",
+      "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nc. Chèn ghi chú cuối trang (footnote) ngay sau nội dung “About TDTU” với nội dung ghi chú là “Ton Duc Thang University”.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "d. Thiết lập tùy chọn sao cho Word ẩn các lỗi chính tả trong văn bản.",
+      "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nd. Thiết lập tùy chọn sao cho Word ẩn các lỗi chính tả trong văn bản.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "e. Thiết lập tùy chọn sao cho Word ẩn các lỗi ngữ pháp trong văn bản.",
+      "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\ne. Thiết lập tùy chọn sao cho Word ẩn các lỗi ngữ pháp trong văn bản.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "f. Thiết lập tùy chọn sao cho Word KHÔNG tự động thay thế 2 ký tự đầu in hoa…",
+      "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nf. Thiết lập tùy chọn sao cho Word KHÔNG tự động thay thế 2 ký tự đầu in hoa thành 1 ký tự đầu in hoa trong một từ (Ví dụ: INitial không thay thế thành Initial)",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "g. Thiết lập tùy chọn sao cho Word KHÔNG tự động viết hoa chữ cái đầu câu.",
+      "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\ng. Thiết lập tùy chọn sao cho Word KHÔNG tự động viết hoa chữ cái đầu câu.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "h. Thiết lập tùy chọn sao cho Word KHÔNG tự động viết hoa chữ cái đầu của các…",
+      "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nh. Thiết lập tùy chọn sao cho Word KHÔNG tự động viết hoa chữ cái đầu của các ngày trong tuần (đối với tiếng Anh).",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "i. Thêm từ “Contoso” vào danh sách tất cả các ngoại lệ tự động sửa lỗi.",
+      "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\ni. Thêm từ “Contoso” vào danh sách tất cả các ngoại lệ tự động sửa lỗi.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "j. Thiết lập tùy chọn sao cho Word KHÔNG tự động thay thế nội dung khi nhập.",
+      "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nj. Thiết lập tùy chọn sao cho Word KHÔNG tự động thay thế nội dung khi nhập.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "k. Thiết lập tùy chọn sao cho Word tự động thay thế từ “progrm” thành “program”…",
+      "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nk. Thiết lập tùy chọn sao cho Word tự động thay thế từ “progrm” thành “program” khi nhập",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "l. Lưu văn bản với tên BTVN2_Tuan11.docx",
+      "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nl. Lưu văn bản với tên BTVN2_Tuan11.docx",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 5 để xem bố cục và minh họa."
+        }
+      ]
+    }
+  ]
+}

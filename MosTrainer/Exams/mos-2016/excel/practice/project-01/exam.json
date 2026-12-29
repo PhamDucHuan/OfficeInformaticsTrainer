@@ -1,0 +1,311 @@
+{
+  "id": "mos-2016-excel-practice-01",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 1,
+  "studyOnly": true,
+  "title": "Làm quen với Excel",
+  "description": "Làm quen với Excel. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BT_LamQuenExcel.xlsx",
+  "template": "Resources/BT_LamQuenExcel.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Nhập dữ liệu cho bảng tính đúng vị trí như hình bên dưới:",
+      "text": "Trang tính Bai 1\nNhập dữ liệu cho bảng tính đúng vị trí như hình bên dưới:",
+      "hint": "Xem trang “Bai 1”, dòng 14 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 1 · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 1”, dòng 14 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trị giá = Số lượng * Đơn giá",
+      "text": "Trang tính Bai 1\nTrị giá = Số lượng * Đơn giá",
+      "hint": "Xem trang “Bai 1”, dòng 24 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 1 · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 1”, dòng 24 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chuyên chở = 1%*Trị giá",
+      "text": "Trang tính Bai 1\nChuyên chở = 1%*Trị giá",
+      "hint": "Xem trang “Bai 1”, dòng 25 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 1 · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 1”, dòng 25 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Giảm giá = 10% Trị giá",
+      "text": "Trang tính Bai 1\nGiảm giá = 10% Trị giá",
+      "hint": "Xem trang “Bai 1”, dòng 26 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 1 · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 1”, dòng 26 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thành tiền = Trị giá + Chuyên chở - Giảm giá",
+      "text": "Trang tính Bai 1\nThành tiền = Trị giá + Chuyên chở - Giảm giá",
+      "hint": "Xem trang “Bai 1”, dòng 27 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 1 · dòng 27",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 1”, dòng 27 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính dòng tổng cộng",
+      "text": "Trang tính Bai 1\nTính dòng tổng cộng",
+      "hint": "Xem trang “Bai 1”, dòng 28 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 1 · dòng 28",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 1”, dòng 28 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng bảng tính giống như hình.",
+      "text": "Trang tính Bai 1\nĐịnh dạng bảng tính giống như hình.",
+      "hint": "Xem trang “Bai 1”, dòng 29 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 1 · dòng 29",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 1”, dòng 29 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Nhập dữ liệu cho bảng tính đúng vị trí như hình bên dưới:",
+      "text": "Trang tính Bai 2\nNhập dữ liệu cho bảng tính đúng vị trí như hình bên dưới:",
+      "hint": "Xem trang “Bai 2”, dòng 18 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 2 · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 2”, dòng 18 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lương = Lương căn bản * Hệ số lương * Ngày công",
+      "text": "Trang tính Bai 2\nLương = Lương căn bản * Hệ số lương * Ngày công",
+      "hint": "Xem trang “Bai 2”, dòng 35 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 2 · dòng 35",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 2”, dòng 35 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Bảo hiểm = 12% * Lương",
+      "text": "Trang tính Bai 2\nBảo hiểm = 12% * Lương",
+      "hint": "Xem trang “Bai 2”, dòng 36 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 2 · dòng 36",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 2”, dòng 36 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tạm ứng = 1/3 * Lương",
+      "text": "Trang tính Bai 2\nTạm ứng = 1/3 * Lương",
+      "hint": "Xem trang “Bai 2”, dòng 37 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 2 · dòng 37",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 2”, dòng 37 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Còn lại = Lương - Tạm ứng - Bảo hiểm",
+      "text": "Trang tính Bai 2\nCòn lại = Lương - Tạm ứng - Bảo hiểm",
+      "hint": "Xem trang “Bai 2”, dòng 38 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 2 · dòng 38",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 2”, dòng 38 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính dòng tổng cộng",
+      "text": "Trang tính Bai 2\nTính dòng tổng cộng",
+      "hint": "Xem trang “Bai 2”, dòng 39 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 2 · dòng 39",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 2”, dòng 39 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng bảng tính giống như hình.",
+      "text": "Trang tính Bai 2\nĐịnh dạng bảng tính giống như hình.",
+      "hint": "Xem trang “Bai 2”, dòng 40 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 2 · dòng 40",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 2”, dòng 40 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Nhập dữ liệu cho bảng tính đúng vị trí như hình bên dưới:",
+      "text": "Trang tính Bai 3\nNhập dữ liệu cho bảng tính đúng vị trí như hình bên dưới:",
+      "hint": "Xem trang “Bai 3”, dòng 16 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 3 · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 3”, dòng 16 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Số ngày ở = Ngày đi - Ngày đến",
+      "text": "Trang tính Bai 3\nSố ngày ở = Ngày đi - Ngày đến",
+      "hint": "Xem trang “Bai 3”, dòng 32 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 3 · dòng 32",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 3”, dòng 32 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tiền phòng = Số ngày ở * Giá tiền phòng",
+      "text": "Trang tính Bai 3\nTiền phòng = Số ngày ở * Giá tiền phòng",
+      "hint": "Xem trang “Bai 3”, dòng 33 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 3 · dòng 33",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 3”, dòng 33 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Giảm giá = 5% * Tiền phòng",
+      "text": "Trang tính Bai 3\nGiảm giá = 5% * Tiền phòng",
+      "hint": "Xem trang “Bai 3”, dòng 34 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 3 · dòng 34",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 3”, dòng 34 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thành tiền = Tiền phòng - Giảm giá",
+      "text": "Trang tính Bai 3\nThành tiền = Tiền phòng - Giảm giá",
+      "hint": "Xem trang “Bai 3”, dòng 35 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 3 · dòng 35",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 3”, dòng 35 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính dòng tổng cộng",
+      "text": "Trang tính Bai 3\nTính dòng tổng cộng",
+      "hint": "Xem trang “Bai 3”, dòng 36 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 3 · dòng 36",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 3”, dòng 36 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng bảng tính giống như hình.",
+      "text": "Trang tính Bai 3\nĐịnh dạng bảng tính giống như hình.",
+      "hint": "Xem trang “Bai 3”, dòng 37 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Bai 3 · dòng 37",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Bai 3”, dòng 37 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

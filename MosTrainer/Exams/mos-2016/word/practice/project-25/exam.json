@@ -1,0 +1,238 @@
+{
+  "id": "mos-2016-word-practice-25",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 25,
+  "studyOnly": true,
+  "title": "Tuần 6 · Về nhà",
+  "description": "Tuần 6 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan6/BTVenha_2016_Tuan6.pdf",
+  "template": "Resources/Data3_Tuan6.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "a. Đổi chiều ngang ảnh thành 4”, giữnguyên tỉ lệ ảnh (Lock aspect ratio).",
+      "text": "Mở file Data3_Tuan6.docx. Chèn hình Maze.jpg vào văn bản và định dạng theo yêu cầu sau:\na. Đổi chiều ngang ảnh thành 4”, giữnguyên tỉ lệ ảnh (Lock aspect ratio).",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan6.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "b. Thêm thông tin mô tả ảnh (Alt Text) với tiêu đề (Title) là “Mê cung tình yêu”,…",
+      "text": "Mở file Data3_Tuan6.docx. Chèn hình Maze.jpg vào văn bản và định dạng theo yêu cầu sau:\nb. Thêm thông tin mô tả ảnh (Alt Text) với tiêu đề (Title) là “Mê cung tình yêu”, nội dung mô tả (Desciption) là “Mê cung tình yêu ở Thung lũng tình yêu – Đà Lạt”.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan6.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "c. Wrap Text kiểu Through.",
+      "text": "Mở file Data3_Tuan6.docx. Chèn hình Maze.jpg vào văn bản và định dạng theo yêu cầu sau:\nc. Wrap Text kiểu Through.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan6.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "d. Vị trí hình nằm giữa trang (theo cả chiều ngang và chiều dọc).",
+      "text": "Mở file Data3_Tuan6.docx. Chèn hình Maze.jpg vào văn bản và định dạng theo yêu cầu sau:\nd. Vị trí hình nằm giữa trang (theo cả chiều ngang và chiều dọc).",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan6.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "e. Kiểu định dạng hình (Picture Styles) là Rounded Diagonal Corner, White.",
+      "text": "Mở file Data3_Tuan6.docx. Chèn hình Maze.jpg vào văn bản và định dạng theo yêu cầu sau:\ne. Kiểu định dạng hình (Picture Styles) là Rounded Diagonal Corner, White.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan6.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "f. Xoay hình 350o.",
+      "text": "Mở file Data3_Tuan6.docx. Chèn hình Maze.jpg vào văn bản và định dạng theo yêu cầu sau:\nf. Xoay hình 350o.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan6.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "g. Màu sắc hình là Saturation 400%.",
+      "text": "Mở file Data3_Tuan6.docx. Chèn hình Maze.jpg vào văn bản và định dạng theo yêu cầu sau:\ng. Màu sắc hình là Saturation 400%.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan6.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "h. Artistic Effects là Light Screen.",
+      "text": "Mở file Data3_Tuan6.docx. Chèn hình Maze.jpg vào văn bản và định dạng theo yêu cầu sau:\nh. Artistic Effects là Light Screen.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan6.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "i. Tăng độ tương phản 40%.",
+      "text": "Mở file Data3_Tuan6.docx. Chèn hình Maze.jpg vào văn bản và định dạng theo yêu cầu sau:\ni. Tăng độ tương phản 40%.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan6.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "j. Không sử dụng viền khung.",
+      "text": "Mở file Data3_Tuan6.docx. Chèn hình Maze.jpg vào văn bản và định dạng theo yêu cầu sau:\nj. Không sử dụng viền khung.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan6.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "k. Xóa nền của hình.",
+      "text": "Mở file Data3_Tuan6.docx. Chèn hình Maze.jpg vào văn bản và định dạng theo yêu cầu sau:\nk. Xóa nền của hình.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan6.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Chèn shape 32-Point Star ở cuối văn bản và định dạng theo yêu cầu sau:",
+      "text": "Chèn shape 32-Point Star ở cuối văn bản và định dạng theo yêu cầu sau:\na. Nhập nội dung “Đặt ngay để được giảm 10%” vào shape.\nb. Kiểu định dạng shape là Intense Effect – Green, Accent 1.\nc. Kiểu định dạng chữ là Fill – White, Outline - Accent 2, Hard Shadow – Accent 2.\nd. Canh giữa nội dung văn bản trong shape.\ne. Đổi dạng shape thành Explosion 2.\nf. Áp dụng hiệu ứng Preset 5 cho shape.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan6.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên BTVN_Tuan6.docx.",
+      "text": "Lưu văn bản với tên BTVN_Tuan6.docx.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 2, câu 3 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan6.pdf · trang 2, câu 3",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 2, câu 3 để xem bố cục và minh họa."
+        }
+      ]
+    }
+  ]
+}

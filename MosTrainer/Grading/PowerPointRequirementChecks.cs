@@ -41,6 +41,12 @@ internal static class PowerPointRequirementChecks
         foreach (dynamic slide in Slides(presentation, a))
         {
             if (a.Str("kind") == "ppt.slide") { yield return slide; continue; }
+            if (a.Bool("include_grouped") == true && a.Str("shape") == "picture" && a.Str("name") is string original)
+            {
+                foreach (dynamic picture in Pictures((object)slide.Shapes))
+                    if (Com.Str((object)picture.Name).Equals(original, StringComparison.OrdinalIgnoreCase)) yield return picture;
+                continue;
+            }
             if (a.Str("position") == "top_right" && a.Str("shape") == "picture")
             {
                 // Grouping the pictures in a later task must not hide the earlier Alt Text.
@@ -115,7 +121,7 @@ internal static class PowerPointRequirementChecks
             "smartart" => Com.True(s.HasSmartArt),
             "chart" => Com.True(s.HasChart),
             "table" => Com.True(s.HasTable),
-            "model3d" => type is 30 or 31,
+            "model3d" => type is 30 or 31 || type == 14 && Com.Int((object)s.PlaceholderFormat.ContainedType) is 30 or 31,
             "video" => type == 16 && Com.Int(s.MediaType) == 3,
             "audio" => type == 16 && Com.Int(s.MediaType) == 2,
             "text" => Com.True(s.HasTextFrame) && !string.IsNullOrWhiteSpace(Text(shape)),
@@ -230,6 +236,17 @@ internal static class PowerPointRequirementChecks
     private static CheckResult Geometry(dynamic pres, CheckArgs a)
     {
         var shapes = Shapes((object)pres, a);
+        var members = a.List("picture_names");
+        if (members.Count > 0)
+        {
+            // A decorative group already exists behind the four instructor portraits.
+            shapes = shapes.Where(group =>
+            {
+                var names = Pictures((object)((dynamic)group).GroupItems)
+                    .Select(pic => Com.Str((object)((dynamic)pic).Name));
+                return new HashSet<string>(names, StringComparer.OrdinalIgnoreCase).SetEquals(members);
+            }).ToList();
+        }
         if (shapes.Count < (a.Int("min") ?? 1)) return CheckResult.Fail("Chưa đủ số hình cần kiểm tra.");
         if (a.Int("count") is int count && shapes.Count != count) return CheckResult.Fail("Số đối tượng chưa đúng yêu cầu.");
         var properties = a.List("equal");

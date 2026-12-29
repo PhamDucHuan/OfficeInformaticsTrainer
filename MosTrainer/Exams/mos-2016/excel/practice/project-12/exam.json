@@ -1,0 +1,367 @@
+{
+  "id": "mos-2016-excel-practice-12",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 12,
+  "studyOnly": true,
+  "title": "Tuần 6 · CLC · Tại lớp",
+  "description": "Tuần 6 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/CLC_Tuan6_Excel/CLC_BTTL_Excel_Tuan6.xlsx",
+  "template": "Resources/CLC_BTTL_Excel_Tuan6.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Nhập dữ liệu từ tập tin Q3Data.csv vào trang tính Menu Items bắt đầu từ ô D21. Sử…",
+      "text": "Tạo dữ liệu từ tập tin văn bản\nNhập dữ liệu từ tập tin Q3Data.csv vào trang tính Menu Items bắt đầu từ ô D21. Sử dụng dấu phẩy là dấu tách dữ liệu (chấp nhận tất cả các thiết lập khác).",
+      "hint": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 6",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Nhập dữ liệu từ tập tin Q4Data.txt vào trang tính Menu Items bắt đầu từ ô D25. Sử…",
+      "text": "Tạo dữ liệu từ tập tin văn bản\nNhập dữ liệu từ tập tin Q4Data.txt vào trang tính Menu Items bắt đầu từ ô D25. Sử dụng dấu Tab là dấu tách dữ liệu (chấp nhận tất cả các thiết lập khác).",
+      "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 7",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Menu Items, tìm và thay thế tất cả chữ \"Total\" thành \"TOTAL\"",
+      "text": "Tạo dữ liệu từ tập tin văn bản\nTrong trang tính Menu Items, tìm và thay thế tất cả chữ \"Total\" thành \"TOTAL\"",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép chỉ độ rộng cột từ ô C13 sang vùng ô D13:H13",
+      "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nSao chép chỉ độ rộng cột từ ô C13 sang vùng ô D13:H13",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép toàn bộ vùng ô C13:E17 sang vùng ô B5:D9 trừ đường viền ô",
+      "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nSao chép toàn bộ vùng ô C13:E17 sang vùng ô B5:D9 trừ đường viền ô",
+      "hint": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép chỉ giá trị vùng ô F13:H17 sang vùng ô G5:I9",
+      "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nSao chép chỉ giá trị vùng ô F13:H17 sang vùng ô G5:I9",
+      "hint": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép định dạng vùng ô A5:D10 sang vùng ô F5:I10",
+      "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nSao chép định dạng vùng ô A5:D10 sang vùng ô F5:I10",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép công thức từ ô B10 sang vùng ô G10:I10",
+      "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nSao chép công thức từ ô B10 sang vùng ô G10:I10",
+      "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép ghi chú từ ô G14 sang các ô D6, I6.",
+      "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nSao chép ghi chú từ ô G14 sang các ô D6, I6.",
+      "hint": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép chỉ giá trị từ ô B21 cộng vào vùng ô B6:B9",
+      "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nSao chép chỉ giá trị từ ô B21 cộng vào vùng ô B6:B9",
+      "hint": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép toàn bộ ô B22 trừ vào vùng ô C6:C9",
+      "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nSao chép toàn bộ ô B22 trừ vào vùng ô C6:C9",
+      "hint": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chỉnh độ rộng cột F khít với nội dung trong cột",
+      "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nChỉnh độ rộng cột F khít với nội dung trong cột",
+      "hint": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chèn thêm 1 dòng tại dòng 11, định dạng giống dòng bên dưới",
+      "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nChèn thêm 1 dòng tại dòng 11, định dạng giống dòng bên dưới",
+      "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chèm thêm các ô tại vị trí I13:I19, dịch chuyển các ô hiện hành sang phải, định…",
+      "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nChèm thêm các ô tại vị trí I13:I19, dịch chuyển các ô hiện hành sang phải, định dạng các ô mới thêm giống vùng ô bên trái",
+      "hint": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chèn thêm 2 cột J và K, định dạng các cột mới chèn giống với cột bên trái",
+      "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nChèn thêm 2 cột J và K, định dạng các cột mới chèn giống với cột bên trái",
+      "hint": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Xóa vùng ô J5:K5, di chuyển các ô sang trái",
+      "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nXóa vùng ô J5:K5, di chuyển các ô sang trái",
+      "hint": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép chuyển vị chỉ giá trị từ vùng ô D22:H24 vào vùng ô I14:K18",
+      "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nSao chép chuyển vị chỉ giá trị từ vùng ô D22:H24 vào vùng ô I14:K18",
+      "hint": "Xem trang “Yeu cau”, dòng 24 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 24 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Cắt vùng ô D25:F31 chèn vào vùng ô L13:N19, di chuyển các ô hiện hành sang phải",
+      "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nCắt vùng ô D25:F31 chèn vào vùng ô L13:N19, di chuyển các ô hiện hành sang phải",
+      "hint": "Xem trang “Yeu cau”, dòng 25 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 25 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Menu Items, tự động điền chỉ định dạng (Formating Only) từ vùng…",
+      "text": "Tự động điền\nTrong trang tính Menu Items, tự động điền chỉ định dạng (Formating Only) từ vùng ô H13:H19 đến hết vùng ô N13:N19",
+      "hint": "Xem trang “Yeu cau”, dòng 27 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 27",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 27 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Menu Items, tự động điền theo dãy (Series) từ ô H14 đến ô N14.",
+      "text": "Tự động điền\nTrong trang tính Menu Items, tự động điền theo dãy (Series) từ ô H14 đến ô N14.",
+      "hint": "Xem trang “Yeu cau”, dòng 28 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 28",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 28 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Menu Items, tự động điền sao chép (Copy Cell) từ ô H19 đến ô N19.",
+      "text": "Tự động điền\nTrong trang tính Menu Items, tự động điền sao chép (Copy Cell) từ ô H19 đến ô N19.",
+      "hint": "Xem trang “Yeu cau”, dòng 29 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 29",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 29 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Unit Sold, tự động đánh số thứ tự cho các mặt hàng trong cột…",
+      "text": "Tự động điền\nTrong trang tính Unit Sold, tự động đánh số thứ tự cho các mặt hàng trong cột No., không sao chép định dạng",
+      "hint": "Xem trang “Yeu cau”, dòng 30 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 30",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 30 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Unit Sold, tự động điền tăng theo tháng trong năm từ ô D5 đến ô…",
+      "text": "Tự động điền\nTrong trang tính Unit Sold, tự động điền tăng theo tháng trong năm từ ô D5 đến ô O5, bắt đầu từ 31/1/2007.",
+      "hint": "Xem trang “Yeu cau”, dòng 31 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 31",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 31 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Orders, tự động điền cột ShippedDate bắt đầu từ ô D2, tăng dần…",
+      "text": "Tự động điền\nTrong trang tính Orders, tự động điền cột ShippedDate bắt đầu từ ô D2, tăng dần theo ngày nhưng chỉ điền ngày làm việc.",
+      "hint": "Xem trang “Yeu cau”, dòng 32 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 32",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 32 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Working Schedule, tạo bảng phân công nhiệm vụ xoay tua cho 6…",
+      "text": "Tự động điền\nTrong trang tính Working Schedule, tạo bảng phân công nhiệm vụ xoay tua cho 6 người trong 2 tuần bằng cách tạo danh sách tự động điền gồm {Mai, Lan, Cúc, Trúc, Sen, Đào} sau đó sử dụng chức năng tự động điền để điền dữ liệu cho bảng như hình.",
+      "hint": "Xem trang “Yeu cau”, dòng 33 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 33",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 33 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

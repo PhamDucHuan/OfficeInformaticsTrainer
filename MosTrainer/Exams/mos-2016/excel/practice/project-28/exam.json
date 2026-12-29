@@ -1,0 +1,283 @@
+{
+  "id": "mos-2016-excel-practice-28",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 28,
+  "studyOnly": true,
+  "title": "Tuần 10 · CLC · Tại lớp",
+  "description": "Tuần 10 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/CLC_Tuan10_Excel/CLC_BTTL_Excel_Tuan10.xlsx",
+  "template": "Resources/CLC_BTTL_Excel_Tuan10.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trong trang tính Qtr1, sử dụng biểu đồ 3D-Pie phân tích tổng doanh số (Total) của…",
+      "text": "Tạo và định dạng biểu đồ\nTrong trang tính Qtr1, sử dụng biểu đồ 3D-Pie phân tích tổng doanh số (Total) của các mặt hàng (Items) trong nhóm Speciality. Định dạng biểu đồ như Hình 1 trong trang tính Results",
+      "hint": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 6",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Qtr1, sử dụng biểu đồ 2D - Pie phân tích tổng doanh số (Total)…",
+      "text": "Tạo và định dạng biểu đồ\nTrong trang tính Qtr1, sử dụng biểu đồ 2D - Pie phân tích tổng doanh số (Total) của các mặt hàng (Items) trong nhóm Smoothies. Định dạng biểu đồ như Hình 2 trong trang tính Results",
+      "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 7",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thêm tiêu đề trục ngang biểu đồ là \"Items\", tiêu đề trục đứng biểu đồ là \"Sales\",…",
+      "text": "Tạo và định dạng biểu đồ Trong trang tính Qtr2, thực hiện các yêu cầu sau cho Biểu đồ 1 (tham khảo Hình 3 trên trang tính Results)\nThêm tiêu đề trục ngang biểu đồ là \"Items\", tiêu đề trục đứng biểu đồ là \"Sales\", chỉnh cỡ chữ thành 13pts.",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi vị trí chú thích sang phải biểu đồ",
+      "text": "Tạo và định dạng biểu đồ Trong trang tính Qtr2, thực hiện các yêu cầu sau cho Biểu đồ 1 (tham khảo Hình 3 trên trang tính Results)\nThay đổi vị trí chú thích sang phải biểu đồ",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi loại (Type) biểu đồ thành 3D - Clustered Column mặc định.",
+      "text": "Tạo và định dạng biểu đồ Trong trang tính Qtr2, thực hiện các yêu cầu sau cho Biểu đồ 1 (tham khảo Hình 3 trên trang tính Results)\nThay đổi loại (Type) biểu đồ thành 3D - Clustered Column mặc định.",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi kiểu biểu đồ thành Style 11, thay đổi tiêu đề biểu đồ thành Speciality.",
+      "text": "Tạo và định dạng biểu đồ Trong trang tính Qtr2, thực hiện các yêu cầu sau cho Biểu đồ 1 (tham khảo Hình 3 trên trang tính Results)\nThay đổi kiểu biểu đồ thành Style 11, thay đổi tiêu đề biểu đồ thành Speciality.",
+      "hint": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Đổi đơn vị hiển thị trên trục đứng là Thousands.",
+      "text": "Tạo và định dạng biểu đồ Trong trang tính Qtr2, thực hiện các yêu cầu sau cho Biểu đồ 1 (tham khảo Hình 3 trên trang tính Results)\nĐổi đơn vị hiển thị trên trục đứng là Thousands.",
+      "hint": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thêm dữ liệu vùng ô F6:F9 vào biểu đồ, đặt tên chú thích cho vùng dữ liệu mới…",
+      "text": "Tạo và định dạng biểu đồ Trong trang tính Qtr2, thực hiện các yêu cầu sau cho Biểu đồ 1 (tham khảo Hình 3 trên trang tính Results)\nThêm dữ liệu vùng ô F6:F9 vào biểu đồ, đặt tên chú thích cho vùng dữ liệu mới trong biểu đồ là TOTAL, tô màu cho cột hiển thị TOTAL thành màu Orange.",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi kiểu chữ của toàn bộ biểu đồ thành Fill - Black, Text 1, Shadow.",
+      "text": "Tạo và định dạng biểu đồ Trong trang tính Qtr2, thực hiện các yêu cầu sau cho Biểu đồ 1 (tham khảo Hình 3 trên trang tính Results)\nThay đổi kiểu chữ của toàn bộ biểu đồ thành Fill - Black, Text 1, Shadow.",
+      "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi biểu đồ sao cho biểu đồ biểu thị cho số lượng các mặt hàng (Items), trục…",
+      "text": "Tạo và định dạng biểu đồ Trong trang tính Qtr2, thực hiện các yêu cầu sau cho Biểu đồ 2 (tham khảo Hình 4 trên trang tính Results)\nThay đổi biểu đồ sao cho biểu đồ biểu thị cho số lượng các mặt hàng (Items), trục ngang của biểu đồ là các tháng.",
+      "hint": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thêm mặt hàng Caramel Blender và số liệu tháng 6 (June) của cả 4 mặt hàng vào…",
+      "text": "Tạo và định dạng biểu đồ Trong trang tính Qtr2, thực hiện các yêu cầu sau cho Biểu đồ 2 (tham khảo Hình 4 trên trang tính Results)\nThêm mặt hàng Caramel Blender và số liệu tháng 6 (June) của cả 4 mặt hàng vào biểu đồ",
+      "hint": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi màu biểu đồ là dải màu thứ 4 trong bảng màu Colorful",
+      "text": "Tạo và định dạng biểu đồ Trong trang tính Qtr2, thực hiện các yêu cầu sau cho Biểu đồ 2 (tham khảo Hình 4 trên trang tính Results)\nThay đổi màu biểu đồ là dải màu thứ 4 trong bảng màu Colorful",
+      "hint": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi dải giá trị trục đứng biểu đồ từ 0 đến 10.000, bước nhảy là 2000.",
+      "text": "Tạo và định dạng biểu đồ Trong trang tính Qtr2, thực hiện các yêu cầu sau cho Biểu đồ 2 (tham khảo Hình 4 trên trang tính Results)\nThay đổi dải giá trị trục đứng biểu đồ từ 0 đến 10.000, bước nhảy là 2000.",
+      "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Whole Year, phân tích dữ liệu cho mỗi mặt hàng qua các tháng sử…",
+      "text": "Biểu đồ Sparkline\nTrong trang tính Whole Year, phân tích dữ liệu cho mỗi mặt hàng qua các tháng sử dụng Sparklines dạng Line, đánh dấu điểm cao màu đỏ (Red), điểm thấp màu vàng (Yellow).",
+      "hint": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Whole Year, phân tích dữ liệu cho mỗi tháng của tất cả các mặt…",
+      "text": "Biểu đồ Sparkline\nTrong trang tính Whole Year, phân tích dữ liệu cho mỗi tháng của tất cả các mặt hàng sử dụng Sparklines dạng Column, đánh dấu đầu, điểm cuối.",
+      "hint": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Results, chỉnh kích thước Hình 2 với chiều cao là 3, chiều rộng…",
+      "text": "Các đối tượng minh họa\nTrong trang tính Results, chỉnh kích thước Hình 2 với chiều cao là 3, chiều rộng là 5. Canh thẳng hàng phía trên cho Hình 1 và 2, phía trái cho Hình 1 và 3, phía phải cho Hình 2 và 4",
+      "hint": "Xem trang “Yeu cau”, dòng 25 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 25 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Results, chuyển Hình 1 ra phía sau hình khác (sau 1 Shape nằm…",
+      "text": "Các đối tượng minh họa\nTrong trang tính Results, chuyển Hình 1 ra phía sau hình khác (sau 1 Shape nằm phía sau nó), bỏ tô màu cho Shape, sau đó cắt chữ Hình 1 trong ô D17 và dán vào trong Shape.",
+      "hint": "Xem trang “Yeu cau”, dòng 26 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 26 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Results, thiết lập Alt Text cho Hình 1 với tựa đề (Title) là…",
+      "text": "Các đối tượng minh họa\nTrong trang tính Results, thiết lập Alt Text cho Hình 1 với tựa đề (Title) là Chart1 và mô tả (Description) là 3D-Pie Chart",
+      "hint": "Xem trang “Yeu cau”, dòng 27 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 27",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 27 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Whole Year, thêm một sơ đồ (SmartArt) kiểu Horizontal…",
+      "text": "Các đối tượng minh họa\nTrong trang tính Whole Year, thêm một sơ đồ (SmartArt) kiểu Horizontal Multi-Level Hierarchy cho các mặt hàng (Items) như Hình 5 trong trang tính Results. Thêm Alt Text cho sơ đồ với tựa đề (Title) là Coffee Items.",
+      "hint": "Xem trang “Yeu cau”, dòng 28 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 28",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 28 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

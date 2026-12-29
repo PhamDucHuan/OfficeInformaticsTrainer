@@ -1,0 +1,38 @@
+{
+  "id": "mos-2016-word-practice-24",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 24,
+  "studyOnly": true,
+  "title": "Tuần 6 · Tại lớp · Quảng cáo",
+  "description": "Tuần 6 · Tại lớp · Quảng cáo. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan6/BTTailop_2016_Tuan6.pdf",
+  "template": "Resources/Bai-24.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Mở một văn bản mới và xây dựng một mẫu quảng cáo giống như file…",
+      "text": "Mở một văn bản mới và xây dựng một mẫu quảng cáo giống như file Data4_Tuan6_Result.pdf. Gợi ý: Sử dụng các hình ảnh đi kèm trong thư mục “iPhone11”, xóa nền ảnh (Remove Background), xén ảnh (Crop) và định dạng cho phù hợp. Chèn các Shape và định dạng cho phù hợp.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 6, câu 13 để xem bố cục và minh họa. Đối chiếu với Data4_Tuan6_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 6, câu 13",
+      "images": [
+        "Mau/Trang-6.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 6, câu 13 để xem bố cục và minh họa. Đối chiếu với Data4_Tuan6_Result.pdf."
+        }
+      ]
+    }
+  ]
+}

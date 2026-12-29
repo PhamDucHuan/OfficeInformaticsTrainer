@@ -7,16 +7,16 @@
   "projectNumber": 1,
   "studyOnly": true,
   "title": "Project 1 – MOS",
-  "description": "PowerPoint 2019. Ôn luyện. 8 câu theo Giao_trinh_MOS_2019.docx, mục P6. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "description": "PowerPoint 2019. Ôn luyện 8 câu trên bài trình chiếu gồm 10 slide. Đối chiếu thêm góc nhìn mô hình 3D ở câu 8.",
   "sourceReference": "P6, Ôn luyện, Project 1",
-  "template": "",
+  "template": "Resources/PowerPoint - Project 01.pptx",
   "resourcesFolder": "Resources",
   "timeMinutes": 0,
   "tasks": [
     {
       "title": "Văn bản thay thế cho ảnh",
-      "text": "Thêm Alt Text Tin Hoc Sao Viet cho hình ảnh phía trên bên phải Slide 6.",
-      "hint": "Đến slide 6, chọn riêng ảnh ở góc trên bên phải. Nhấp phải > Edit Alt Text, nhập Tin Hoc Sao Viet vào ô mô tả; nếu giao diện dùng Format Picture > Alt Text, nhập ở Description. Không nhập vào Notes hoặc vẽ chữ lên ảnh. Bỏ chọn rồi chọn lại ảnh, mở alt text để kiểm tra đúng chuỗi và đúng ảnh; giữ nguyên nội dung hiển thị của slide.",
+      "text": "Thêm Alt Text Tin Học Cần Thơ cho hình ảnh phía trên bên phải Slide 6.",
+      "hint": "Đến slide 6, chọn riêng ảnh ở góc trên bên phải. Nhấp phải > Edit Alt Text, nhập Tin Học Cần Thơ vào ô mô tả; nếu giao diện dùng Format Picture > Alt Text, nhập ở Description. Không nhập vào Notes hoặc vẽ chữ lên ảnh. Bỏ chọn rồi chọn lại ảnh, mở alt text để kiểm tra đúng chuỗi và đúng ảnh; giữ nguyên nội dung hiển thị của slide.",
       "sourceReference": "P6, Ôn luyện, Project 1, Câu 1",
       "checks": [
         {
@@ -26,22 +26,18 @@
             "kind": "ppt.shape",
             "slide": 6,
             "shape": "picture",
-            "position": "top_right"
+            "name": "Picture 14",
+            "include_grouped": true
           },
           "assert": [
             {
               "path": "AlternativeText",
-              "equals": "Tin Hoc Sao Viet"
+              "equals": "Tin Học Cần Thơ"
             }
           ]
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Thiếu file đầu vào Project 1 để xác định đúng ảnh góc trên phải khi có nhiều ảnh."
         }
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
     },
     {
@@ -103,18 +99,17 @@
             "slide": 3,
             "shape": "picture"
           },
-          "min": 2,
+          "count": 2,
           "equal": [
             "Top"
-          ]
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Cần file gốc để đối chiếu tọa độ ngang của từng ảnh không bị thay đổi."
+          ],
+          "preserve_left": {
+            "Content Placeholder 7": 53.625,
+            "Content Placeholder 13": 449.42
+          }
         }
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
     },
     {
@@ -160,7 +155,13 @@
             "shape": "group"
           },
           "count": 1,
-          "group_pictures": 4
+          "group_pictures": 4,
+          "picture_names": [
+            "Picture 6",
+            "Picture 8",
+            "Picture 12",
+            "Picture 14"
+          ]
         }
       ],
       "gradingStatus": "automatic",
@@ -168,7 +169,7 @@
     },
     {
       "title": "Làm ngôi sao nhỏ bằng các ngôi sao khác",
-      "text": "Phóng to ngôi sao nhỏ nhất để bằng kích thước các ngôi sao còn lại.",
+      "text": "Trên slide Modern facilities, phóng to ngôi sao nhỏ nhất để bằng kích thước hai ngôi sao còn lại.",
       "hint": "Chọn một ngôi sao chuẩn, đọc Height và Width ở Drawing Tools > Format > Size hoặc Size and Position. Chọn ngôi sao nhỏ nhất, đặt các kích thước bằng ngôi sao chuẩn; kiểm tra Lock aspect ratio để nhập không làm giá trị kia lệch. Giữ vị trí nếu đề chỉ yêu cầu kích thước. Đề bài không nêu số đo, nên phải đọc trên hình chuẩn của project.",
       "sourceReference": "P6, Ôn luyện, Project 1, Câu 7",
       "checks": [
@@ -177,21 +178,35 @@
           "mosRequirement": true,
           "target": {
             "kind": "ppt.shape",
-            "shape": "star"
+            "slide": 7,
+            "auto_shape": 90
           },
-          "min": 2,
-          "equal": [
-            "Width",
-            "Height"
-          ]
+          "count": 3
         },
         {
-          "type": "manual.review",
+          "type": "office.properties",
           "mosRequirement": true,
-          "reason": "Đề chưa chỉ rõ slide và các ngôi sao cần so kích thước; cần xác định từ đề/tệp đầy đủ để tránh chấm nhầm đối tượng."
+          "target": {
+            "kind": "ppt.shape",
+            "slide": 7,
+            "auto_shape": 90
+          },
+          "assert": [
+            {
+              "path": "Width",
+              "equals": 312,
+              "tolerance": 1
+            },
+            {
+              "path": "Height",
+              "equals": 116.8,
+              "tolerance": 1
+            }
+          ],
+          "match": "all"
         }
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
     },
     {

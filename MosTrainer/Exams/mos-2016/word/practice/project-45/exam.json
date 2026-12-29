@@ -1,0 +1,81 @@
+{
+  "id": "mos-2016-word-practice-45",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 45,
+  "studyOnly": true,
+  "title": "Tuần 9 · CLC · Về nhà",
+  "description": "Tuần 9 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/CLC_BT_Word_Tuan9/CLC_BTVN_Word2016_Tuan9.pdf",
+  "template": "Resources/Data3_Tuan9_Input.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những…",
+      "text": "Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\na. Chèn trang bìa (cover page) kiểu Grid\no Trường tiêu đề tài liệu (Document Title): nhập “Tôn Đức Thắng”",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan9.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những…",
+      "text": "Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nb. Chèn tiêu đề đầu trang (header)\no Không hiển thị tiêu đề đầu trang (header) ở trang bìa\no Có sự khác nhau giữa tiêu đề đầu trang (header) ở trang chẵn và trang lẻ\no Chèn tiêu đề đầu trang (header) kiểu Facet cho trang chẵn và trang lẻ tương ứng\no Định dạng số trang kiểu la mã nhỏ (i, ii, iii ...)",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan9.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những…",
+      "text": "Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nc. Chèn tiêu đề chân trang (Footer) kiểu Crop\no Chỉ xuất hiện ở trang chẵn\no Trường tiêu đề (Title): nhập “Điểm trúng tuyển”",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan9.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng các hình TDT0, TDT1, TDT2, TDT3 để định dạng như phần cuối văn bản…",
+      "text": "Sử dụng các hình TDT0, TDT1, TDT2, TDT3 để định dạng như phần cuối văn bản Data3_Tuan9_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan9.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan9.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan9.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Output.pdf."
+        }
+      ]
+    }
+  ]
+}

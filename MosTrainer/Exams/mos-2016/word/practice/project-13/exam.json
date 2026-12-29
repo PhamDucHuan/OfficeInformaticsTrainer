@@ -1,0 +1,34 @@
+{
+  "id": "mos-2016-word-practice-13",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 13,
+  "studyOnly": true,
+  "title": "Tuần 4 · CLC · Tại lớp · Data0",
+  "description": "Tuần 4 · CLC · Tại lớp · Data0. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/CLC_BT_Word_Tuan4/CLC_BTTL_Word2016_Tuan4.pdf",
+  "template": "Resources/Data0_Tuan4_Input.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Sinh viên tự phân tích và định dạng văn bản Data0_Tuan4_Input.docx giống với…",
+      "text": "Sinh viên tự phân tích và định dạng văn bản Data0_Tuan4_Input.docx giống với Data0_Tuan4_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data0_Tuan4_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan4.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan4.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data0_Tuan4_Output.pdf."
+        }
+      ]
+    }
+  ]
+}

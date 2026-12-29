@@ -1,0 +1,549 @@
+{
+  "id": "mos-2016-excel-practice-14",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 14,
+  "studyOnly": true,
+  "title": "Tuần 7 · Tại lớp",
+  "description": "Tuần 7 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BaiTap_Excel_Tuan7/Bai tap Tai lop Tuan 7.xlsx",
+  "template": "Resources/Bai tap Tai lop Tuan 7.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Thực hiện công thức phù hợp cho các cột chưa có số liệu.",
+      "text": "Tạo công thức: Trong trang tính bai 1, thực hiện các yêu cầu sau:\nThực hiện công thức phù hợp cho các cột chưa có số liệu.",
+      "hint": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Tạo công thức: Trong trang tính bai 1, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hoàn chỉnh số liệu bảng cửu chương trong khối ô B3:K12 bằng cách chỉ sử dụng một…",
+      "text": "Tạo công thức: Trong trang tính bai 2, thực hiện các yêu cầu sau:\nHoàn chỉnh số liệu bảng cửu chương trong khối ô B3:K12 bằng cách chỉ sử dụng một công thức tại ô B3 và sao chép công thức cho tất cả các ô còn lại.",
+      "hint": "Xem trang “Yêu cầu”, dòng 11 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 11 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Đặt tên cho khối ô B16:K16 là DONG_1 và khối ô A17:A26 là COT_1.",
+      "text": "Tạo công thức: Trong trang tính bai 2, thực hiện các yêu cầu sau:\nĐặt tên cho khối ô B16:K16 là DONG_1 và khối ô A17:A26 là COT_1.",
+      "hint": "Xem trang “Yêu cầu”, dòng 12 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 12 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hoàn chỉnh số liệu bảng cửu chương trong khối ô B17:K26 bằng cách sử dụng các tên…",
+      "text": "Tạo công thức: Trong trang tính bai 2, thực hiện các yêu cầu sau:\nHoàn chỉnh số liệu bảng cửu chương trong khối ô B17:K26 bằng cách sử dụng các tên khối ô vừa tạo để viết công thức tại ô B17 và sao chép công thức cho tất cả các ô còn lại.",
+      "hint": "Xem trang “Yêu cầu”, dòng 13 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 13 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sửa tên phạm vi ô (vùng ô) Bang1 thành BangCuuChuong1 và vùng tham chiếu là…",
+      "text": "Tạo công thức: Trong trang tính bai 2, thực hiện các yêu cầu sau:\nSửa tên phạm vi ô (vùng ô) Bang1 thành BangCuuChuong1 và vùng tham chiếu là A2:K12 thay vì A1:K12.",
+      "hint": "Xem trang “Yêu cầu”, dòng 14 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 14 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin",
+      "text": "Tạo công thức: Trong trang tính bai 2, thực hiện các yêu cầu sau:\nLưu tập tin",
+      "hint": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Điền số thứ tự cho cột STT (sử dụng mốc điền-Fill handle).",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nĐiền số thứ tự cho cột STT (sử dụng mốc điền-Fill handle).",
+      "hint": "Xem trang “Yêu cầu”, dòng 18 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 18 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng bảng cho khối G3:H10 theo kiểu Table Style Light 7, có thiết lập dòng…",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nĐịnh dạng bảng cho khối G3:H10 theo kiểu Table Style Light 7, có thiết lập dòng tiêu đề bảng .",
+      "hint": "Xem trang “Yêu cầu”, dòng 19 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 19 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tăng giá = Giá mua * % tăng giá.",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nTăng giá = Giá mua * % tăng giá.",
+      "hint": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thành tiền = Số lượng * (Giá mua + Tăng giá).",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nThành tiền = Số lượng * (Giá mua + Tăng giá).",
+      "hint": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Cước chuyên chở = Số lượng * 1500.",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nCước chuyên chở = Số lượng * 1500.",
+      "hint": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Doanh thu = Thành tiền + Cước chuyên chở.",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nDoanh thu = Thành tiền + Cước chuyên chở.",
+      "hint": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính số ô chỉ chứa số trong khối B4:D11.",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nTính số ô chỉ chứa số trong khối B4:D11.",
+      "hint": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính số ô không rỗng trong khối B4:D11.",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nTính số ô không rỗng trong khối B4:D11.",
+      "hint": "Xem trang “Yêu cầu”, dòng 25 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 25 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính số ô rỗng trong khối B4:D11.",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nTính số ô rỗng trong khối B4:D11.",
+      "hint": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính số ô chỉ chứa chuỗi trong khối B4:D11.",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nTính số ô chỉ chứa chuỗi trong khối B4:D11.",
+      "hint": "Xem trang “Yêu cầu”, dòng 27 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 27",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 27 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 28 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 28",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 28 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng tính năng tự động điền để điền giá trị cho các cột STT (autofill).",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nSử dụng tính năng tự động điền để điền giá trị cho các cột STT (autofill).",
+      "hint": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 30",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng khối ô A2:H9 theo dạng bảng bất kỳ, có thiết lập dòng tiêu đề bảng.",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nĐịnh dạng khối ô A2:H9 theo dạng bảng bất kỳ, có thiết lập dòng tiêu đề bảng.",
+      "hint": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 31",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Xác định giá trị lỗ lớn nhất của tháng 1 NĂM 2015.",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nXác định giá trị lỗ lớn nhất của tháng 1 NĂM 2015.",
+      "hint": "Xem trang “Yêu cầu”, dòng 32 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 32",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 32 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Xác định giá trị lãi lớn nhất của tháng 3 NĂM 2015.",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nXác định giá trị lãi lớn nhất của tháng 3 NĂM 2015.",
+      "hint": "Xem trang “Yêu cầu”, dòng 33 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 33",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 33 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Xác định giá trị lợi nhuận trung bình của tháng 5 NĂM 2015.",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nXác định giá trị lợi nhuận trung bình của tháng 5 NĂM 2015.",
+      "hint": "Xem trang “Yêu cầu”, dòng 34 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 34",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 34 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 35",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lợi nhuận tháng 1 của mặt hàng A1 được tính bằng lợi nhuận tháng 1 của mặt hàng…",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nLợi nhuận tháng 1 của mặt hàng A1 được tính bằng lợi nhuận tháng 1 của mặt hàng A1 trong năm 2015 cộng với lợi nhuận tháng 1 của mặt hàng A1 trong năm 2016 trên trang tính bai 4.",
+      "hint": "Xem trang “Yêu cầu”, dòng 37 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 37",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 37 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép công thức sao cho lợi nhuận của các mặt hàng còn lại ứng với từng tháng…",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nSao chép công thức sao cho lợi nhuận của các mặt hàng còn lại ứng với từng tháng cũng được tính tương tự mặt hàng A1.",
+      "hint": "Xem trang “Yêu cầu”, dòng 38 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 38",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 38 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Hàm thống kê đơn giản: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 39",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng khối ô A1:G8 theo dạng bảng bất kỳ, có thiết lập dòng tiêu đề bảng.",
+      "text": "Hàm về chuỗi: Trong trang tính bai 6, thực hiện các yêu cầu sau:\nĐịnh dạng khối ô A1:G8 theo dạng bảng bất kỳ, có thiết lập dòng tiêu đề bảng.",
+      "hint": "Xem trang “Yêu cầu”, dòng 42 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 42",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 42 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Điền dữ liệu cho cột TÊN HÀNG ĐÚNG bằng cách dùng hàm chuyển đổi tất cả các kí tự…",
+      "text": "Hàm về chuỗi: Trong trang tính bai 6, thực hiện các yêu cầu sau:\nĐiền dữ liệu cho cột TÊN HÀNG ĐÚNG bằng cách dùng hàm chuyển đổi tất cả các kí tự đầu từ của cột TÊN HÀNG sang chữ hoa (Hướng dẫn: Dùng hàm PROPER).",
+      "hint": "Xem trang “Yêu cầu”, dòng 43 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 43",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 43 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Viết công thức phù hợp cho các cột KÝ TỰ ĐẦU, KÝ TỰ CUỐI, KÝ TỰ THỨ 2, 2 KÝ TỰ…",
+      "text": "Hàm về chuỗi: Trong trang tính bai 6, thực hiện các yêu cầu sau:\nViết công thức phù hợp cho các cột KÝ TỰ ĐẦU, KÝ TỰ CUỐI, KÝ TỰ THỨ 2, 2 KÝ TỰ THỨ 3 VÀ 4, NỐI KÝ TỰ ĐẦU VÀ CUỐI dựa vào cột MÃ HÀNG.",
+      "hint": "Xem trang “Yêu cầu”, dòng 44 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 44",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 44 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Viết công thức xác định chiều dài của từng chuỗi mã hàng.",
+      "text": "Hàm về chuỗi: Trong trang tính bai 6, thực hiện các yêu cầu sau:\nViết công thức xác định chiều dài của từng chuỗi mã hàng.",
+      "hint": "Xem trang “Yêu cầu”, dòng 45 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 45",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 45 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Hàm về chuỗi: Trong trang tính bai 6, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 46 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 46",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 46 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Ở ô D2, xác định Ngày Tháng Năm hiện tại.",
+      "text": "Hàm về ngày tháng: Trong trang tính bai 7, viết các công thức sau:\nỞ ô D2, xác định Ngày Tháng Năm hiện tại.",
+      "hint": "Xem trang “Yêu cầu”, dòng 49 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 49",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 49 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Ở ô D3, xác định Ngày Hiện Tại.",
+      "text": "Hàm về ngày tháng: Trong trang tính bai 7, viết các công thức sau:\nỞ ô D3, xác định Ngày Hiện Tại.",
+      "hint": "Xem trang “Yêu cầu”, dòng 50 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 50",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 50 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Ở ô D4, xác định Tháng Hiện Tại.",
+      "text": "Hàm về ngày tháng: Trong trang tính bai 7, viết các công thức sau:\nỞ ô D4, xác định Tháng Hiện Tại.",
+      "hint": "Xem trang “Yêu cầu”, dòng 51 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 51",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 51 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Ở ô D5, xác định Năm Hiện Tại.",
+      "text": "Hàm về ngày tháng: Trong trang tính bai 7, viết các công thức sau:\nỞ ô D5, xác định Năm Hiện Tại.",
+      "hint": "Xem trang “Yêu cầu”, dòng 52 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 52",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 52 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính THÀNH TIỀN của từng mặt hàng đã được mua theo yêu cầu sau:",
+      "text": "Hàm về ngày tháng: Trong trang tính bai 7, viết các công thức sau:\nTính THÀNH TIỀN của từng mặt hàng đã được mua theo yêu cầu sau:",
+      "hint": "Xem trang “Yêu cầu”, dòng 53 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 53",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 53 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Hàm về ngày tháng: Trong trang tính bai 7, viết các công thức sau: Thành Tiền= Trị Giá+Phí Vận Chuyển, nhưng giảm 10% cho những mặt hàng nào bán vào tháng 4.\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 55 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 55",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 55 trong Bai tap Tai lop Tuan 7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

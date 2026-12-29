@@ -1,0 +1,269 @@
+{
+  "id": "mos-2016-excel-practice-11",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 11,
+  "studyOnly": true,
+  "title": "Tuần 6 · Về nhà",
+  "description": "Tuần 6 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BaiTap_Excel_Tuan6/Bai tap Ve nha Tuan 6.xlsx",
+  "template": "Resources/Bai tap Ve nha Tuan 6.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "J5:O9: sao chép bình thường.",
+      "text": "Trong trang tính Sao chép thực hiện các yêu cầu sau: Sao chép khối C5:H9 sang khối:\nJ5:O9: sao chép bình thường.",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 8 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "J11:N16: sao chép chuyển vị (chuyển dòng thành cột và cột thành dòng).",
+      "text": "Trong trang tính Sao chép thực hiện các yêu cầu sau: Sao chép khối C5:H9 sang khối:\nJ11:N16: sao chép chuyển vị (chuyển dòng thành cột và cột thành dòng).",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Gộp và canh giữa các ô trong khối ô C3:H3.",
+      "text": "Trong trang tính Sao chép thực hiện các yêu cầu sau:\nGộp và canh giữa các ô trong khối ô C3:H3.",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 10 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chuyển cột Số lượng D5:D9 ra trước cột Đơn Giá.",
+      "text": "Trong trang tính Sao chép thực hiện các yêu cầu sau:\nChuyển cột Số lượng D5:D9 ra trước cột Đơn Giá.",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 11 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Bắt đầu từ ô C10, chèn thêm dữ liệu từ tập tin btvnt6.csv vào trang tính với ký…",
+      "text": "Trong trang tính Sao chép thực hiện các yêu cầu sau:\nBắt đầu từ ô C10, chèn thêm dữ liệu từ tập tin btvnt6.csv vào trang tính với ký tự phân cách là dấu phẩy \",\".",
+      "hint": "Xem trang “Yeu cau”, dòng 12 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 12 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Trong trang tính Sao chép thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 13 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 13 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chèn thêm cột Ngày bán bên phải cột SỐ LƯỢNG.",
+      "text": "Trong trang tính Chèn và xóa thực hiện các yêu cầu sau:\nChèn thêm cột Ngày bán bên phải cột SỐ LƯỢNG.",
+      "hint": "Xem trang “Yeu cau”, dòng 15 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 15 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng khối ô C5:I9 thành dạng bảng với kiểu Table Style Medium 14, có thiết…",
+      "text": "Trong trang tính Chèn và xóa thực hiện các yêu cầu sau:\nĐịnh dạng khối ô C5:I9 thành dạng bảng với kiểu Table Style Medium 14, có thiết lập dòng tiêu đề.",
+      "hint": "Xem trang “Yeu cau”, dòng 16 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 16 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Xóa cột KHUYẾN MÃI trong bảng vừa tạo.",
+      "text": "Trong trang tính Chèn và xóa thực hiện các yêu cầu sau:\nXóa cột KHUYẾN MÃI trong bảng vừa tạo.",
+      "hint": "Xem trang “Yeu cau”, dòng 17 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 17 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Trong trang tính Chèn và xóa thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 18 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 18 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng tự động điền dữ liệu (autofill) cho khối A2:A26 bắt đầu từ 1, 2, cho đến 25,",
+      "text": "Trong trang tính Điền tự động thực hiện các yêu cầu sau (HÌNH 5):\nSử dụng tự động điền dữ liệu (autofill) cho khối A2:A26 bắt đầu từ 1, 2, cho đến 25, không điền định dạng (without formatting).",
+      "hint": "Xem trang “Yeu cau”, dòng 20 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 20 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng tự động điền dữ liệu (autofill) cho khối B2:B26 bắt đầu từ",
+      "text": "Trong trang tính Điền tự động thực hiện các yêu cầu sau (HÌNH 5):\nSử dụng tự động điền dữ liệu (autofill) cho khối B2:B26 bắt đầu từ ngày 25/2/2015 sao cho kết quả điền theo tháng.",
+      "hint": "Xem trang “Yeu cau”, dòng 22 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 22 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng tự động điền dữ liệu (autofill) cho khối C2:C26 bắt đầu từ January",
+      "text": "Trong trang tính Điền tự động thực hiện các yêu cầu sau (HÌNH 5):\nSử dụng tự động điền dữ liệu (autofill) cho khối C2:C26 bắt đầu từ January sao cho chỉ điền định dạng.",
+      "hint": "Xem trang “Yeu cau”, dòng 24 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 24 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng tự động điền dữ liệu (autofill) cho khối D2:D26 bắt đầu là chuỗi A1.",
+      "text": "Trong trang tính Điền tự động thực hiện các yêu cầu sau (HÌNH 5):\nSử dụng tự động điền dữ liệu (autofill) cho khối D2:D26 bắt đầu là chuỗi A1. sao cho tạo thành dãy chuỗi từ A1 đến A25.",
+      "hint": "Xem trang “Yeu cau”, dòng 26 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 26 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Trong trang tính Điền tự động thực hiện các yêu cầu sau (HÌNH 5):\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 28 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 28",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 28 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong cột THÀNH TIỀN, tìm và thay thế 75000 thành 70000.",
+      "text": "Trong trang tính Tìm và thay thế thực hiện các yêu cầu sau:\nTrong cột THÀNH TIỀN, tìm và thay thế 75000 thành 70000.",
+      "hint": "Xem trang “Yeu cau”, dòng 30 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 30",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 30 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong cột NƠI ĐẶT HÀNG, tìm và thay thế Trong TP thành Nội thành.",
+      "text": "Trong trang tính Tìm và thay thế thực hiện các yêu cầu sau:\nTrong cột NƠI ĐẶT HÀNG, tìm và thay thế Trong TP thành Nội thành.",
+      "hint": "Xem trang “Yeu cau”, dòng 31 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 31",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 31 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Trong trang tính Tìm và thay thế thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 32 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 32",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 32 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

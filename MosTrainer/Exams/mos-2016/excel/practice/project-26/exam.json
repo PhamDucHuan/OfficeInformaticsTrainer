@@ -1,0 +1,437 @@
+{
+  "id": "mos-2016-excel-practice-26",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 26,
+  "studyOnly": true,
+  "title": "Tuần 10 · Tại lớp",
+  "description": "Tuần 10 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BaiTap_Excel_Tuan10/Bai tap Tai lop Tuan 10.xlsx",
+  "template": "Resources/Bai tap Tai lop Tuan 10.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Dựa vào số liệu trên Bảng Thống kê, vẽ và định dạng các biểu đồ",
+      "text": "Biểu đồ: Trong trang tính bai 1, thực hiện các yêu cầu sau:\nDựa vào số liệu trên Bảng Thống kê, vẽ và định dạng các biểu đồ",
+      "hint": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi biểu đồ dạng cột sao cho THÀNH TIỀN hiển thị trên trục ngang thay cho…",
+      "text": "Biểu đồ: theo dạng cột (Column) như các hình bên phải (Hình 1, Hình 2 và Hình 3)\nThay đổi biểu đồ dạng cột sao cho THÀNH TIỀN hiển thị trên trục ngang thay cho Tên SP.",
+      "hint": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Dựa vào bảng Thống kê, vẽ và định dạng các biểu đồ",
+      "text": "Biểu đồ: theo dạng cột (Column) như các hình bên phải (Hình 1, Hình 2 và Hình 3)\nDựa vào bảng Thống kê, vẽ và định dạng các biểu đồ",
+      "hint": "Xem trang “Yêu cầu”, dòng 11 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 11 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Biểu đồ: theo dạng Pie như các hình bên phải (Hình 4, Hình 5).\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 13 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 13 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Vẽ biểu đồ dạng cột như Hình 6 chỉ cho cột thành tiền của các mặt hàng Xà bông…",
+      "text": "Biểu đồ: Trong trang tính bai 2, thực hiện các yêu cầu sau:\nVẽ biểu đồ dạng cột như Hình 6 chỉ cho cột thành tiền của các mặt hàng Xà bông LifeBoy và Súp Knor.",
+      "hint": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thêm số liệu về số lượng của mặt hàng Xà bông LifeBoy và Súp Knor vào biểu đồ…",
+      "text": "Biểu đồ: Trong trang tính bai 2, thực hiện các yêu cầu sau:\nThêm số liệu về số lượng của mặt hàng Xà bông LifeBoy và Súp Knor vào biểu đồ \"THÀNH TIỀN\".",
+      "hint": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi kích thước của biểu đồ \"THÀNH TIỀN\" sao cho bao phủ các ô từ K1 đến O10.",
+      "text": "Biểu đồ: Đặt tên cột mới sẽ hiển thị trong phần ghi chú là \"SL\".\nThay đổi kích thước của biểu đồ \"THÀNH TIỀN\" sao cho bao phủ các ô từ K1 đến O10.",
+      "hint": "Xem trang “Yêu cầu”, dòng 18 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 18 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Mở rộng biểu đồ dạng Line để dữ liệu bao gồm tất cả các dòng trong bảng",
+      "text": "Biểu đồ: Đặt tên cột mới sẽ hiển thị trong phần ghi chú là \"SL\".\nMở rộng biểu đồ dạng Line để dữ liệu bao gồm tất cả các dòng trong bảng",
+      "hint": "Xem trang “Yêu cầu”, dòng 19 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 19 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Di chuyển biểu đồ dạng Line sang trang tính mới với tên trang tính là \"Bieu do Line\"",
+      "text": "Biểu đồ: Đặt tên cột mới sẽ hiển thị trong phần ghi chú là \"SL\".\nDi chuyển biểu đồ dạng Line sang trang tính mới với tên trang tính là \"Bieu do Line\"",
+      "hint": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi biểu đồ \"THÀNH TIỀN\" để ghi chú hiển thị ở phía trên (top) của biểu đồ.",
+      "text": "Biểu đồ: Đặt tên cột mới sẽ hiển thị trong phần ghi chú là \"SL\".\nThay đổi biểu đồ \"THÀNH TIỀN\" để ghi chú hiển thị ở phía trên (top) của biểu đồ.",
+      "hint": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Áp dụng kiểu Style 3 cho biểu đồ pie.",
+      "text": "Biểu đồ: Đặt tên cột mới sẽ hiển thị trong phần ghi chú là \"SL\".\nÁp dụng kiểu Style 3 cho biểu đồ pie.",
+      "hint": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thêm tiêu đề \"BÁO CÁO THÁNG 10\" cho biểu đồ pie sao cho tiêu đề nằm phía trên…",
+      "text": "Biểu đồ: Đặt tên cột mới sẽ hiển thị trong phần ghi chú là \"SL\".\nThêm tiêu đề \"BÁO CÁO THÁNG 10\" cho biểu đồ pie sao cho tiêu đề nằm phía trên biểu đồ (above).",
+      "hint": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thêm Alt Text với tiêu đề là \"BÁO CÁO VỀ SỐ LƯỢNG\" cho biểu đồ pie.",
+      "text": "Biểu đồ: Đặt tên cột mới sẽ hiển thị trong phần ghi chú là \"SL\".\nThêm Alt Text với tiêu đề là \"BÁO CÁO VỀ SỐ LƯỢNG\" cho biểu đồ pie.",
+      "hint": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Di chuyển biểu đồ pie sang trang tính bai 5.",
+      "text": "Biểu đồ: Đặt tên cột mới sẽ hiển thị trong phần ghi chú là \"SL\".\nDi chuyển biểu đồ pie sang trang tính bai 5.",
+      "hint": "Xem trang “Yêu cầu”, dòng 25 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 25 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Biểu đồ: Đặt tên cột mới sẽ hiển thị trong phần ghi chú là \"SL\".\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tạo biểu đồ Sparkline dạng cột trên các ô giống như Hình 7.",
+      "text": "Sparklines: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nTạo biểu đồ Sparkline dạng cột trên các ô giống như Hình 7.",
+      "hint": "Xem trang “Yêu cầu”, dòng 29 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 29",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 29 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tạo biểu đồ Sparkline dạng dòng trên các ô giống như Hình 8.",
+      "text": "Sparklines: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nTạo biểu đồ Sparkline dạng dòng trên các ô giống như Hình 8.",
+      "hint": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 30",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thêm Sparkline dạng cột biểu diễn dữ liệu của khối ô C9:H9 và đặt Sparkline tại ô…",
+      "text": "Sparklines: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nThêm Sparkline dạng cột biểu diễn dữ liệu của khối ô C9:H9 và đặt Sparkline tại ô K4.",
+      "hint": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 31",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Sparklines: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 32 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 32",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 32 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tạo biểu đồ Sparkline trên các ô giống như Hình 9.",
+      "text": "Sparklines: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nTạo biểu đồ Sparkline trên các ô giống như Hình 9.",
+      "hint": "Xem trang “Yêu cầu”, dòng 34 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 34",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 34 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tạo biểu đồ Sparkline trên các ô giống như Hình 10.",
+      "text": "Sparklines: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nTạo biểu đồ Sparkline trên các ô giống như Hình 10.",
+      "hint": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 35",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Sparklines: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 36",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thực hiện chèn 1 hình tên ClipArt.png trong thư mục bai tap tuan 10 (vừa giải…",
+      "text": "Các đối tượng minh họa: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nThực hiện chèn 1 hình tên ClipArt.png trong thư mục bai tap tuan 10 (vừa giải nén) vào trang tính bai 2 và đặt tại vị trí như Hình 11.",
+      "hint": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 39",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tạo Alt Text cho hình vừa chèn với tiêu đề (title) là \"Hình ClipArt\" và mô tả…",
+      "text": "Các đối tượng minh họa: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nTạo Alt Text cho hình vừa chèn với tiêu đề (title) là \"Hình ClipArt\" và mô tả (Description) là \"Công việc\".",
+      "hint": "Xem trang “Yêu cầu”, dòng 40 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 40",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 40 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thực hiện chèn 1 SmartArt vào trang tính bai 5 và định dạng như Hình 12.",
+      "text": "Các đối tượng minh họa: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nThực hiện chèn 1 SmartArt vào trang tính bai 5 và định dạng như Hình 12.",
+      "hint": "Xem trang “Yêu cầu”, dòng 41 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 41",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 41 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép SmartArt trong câu c thành 1 SmartArt mới và thay đổi thành dạng như…",
+      "text": "Các đối tượng minh họa: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nSao chép SmartArt trong câu c thành 1 SmartArt mới và thay đổi thành dạng như Hình 13.",
+      "hint": "Xem trang “Yêu cầu”, dòng 42 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 42",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 42 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thực hiện chèn 1 hình (Shape) vào trang tính bai 2 và định dạng như Hình 14.",
+      "text": "Các đối tượng minh họa: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nThực hiện chèn 1 hình (Shape) vào trang tính bai 2 và định dạng như Hình 14.",
+      "hint": "Xem trang “Yêu cầu”, dòng 43 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 43",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 43 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chèn hình e.jpg trong thư mục bai tap tuan 10 (vừa giải nén) vào trang tính bai 5…",
+      "text": "Các đối tượng minh họa: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nChèn hình e.jpg trong thư mục bai tap tuan 10 (vừa giải nén) vào trang tính bai 5 tại ô A25.",
+      "hint": "Xem trang “Yêu cầu”, dòng 44 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 44",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 44 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi kích thước của hình vừa chèn sao cho có chiều cao là 3\" và chiều rộng là…",
+      "text": "Các đối tượng minh họa: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nThay đổi kích thước của hình vừa chèn sao cho có chiều cao là 3\" và chiều rộng là 2.7\".",
+      "hint": "Xem trang “Yêu cầu”, dòng 45 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 45",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 45 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Các đối tượng minh họa: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 46 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 46",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 46 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

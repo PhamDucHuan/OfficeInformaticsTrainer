@@ -1,0 +1,272 @@
+{
+  "id": "mos-2016-word-practice-37",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 37,
+  "studyOnly": true,
+  "title": "Tuần 8 · Về nhà",
+  "description": "Tuần 8 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan8/BTVenha_2016_Tuan8.pdf",
+  "template": "Resources/Data3_Tuan8.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "a. Áp dụng kiểu Grid Table 5 Dark – Accent 5 cho bảng.",
+      "text": "Mở file Data3_Tuan8.docx. Chuyển nội dung từ “Tên sản phẩm…” đến “…28.99” thành bảng sao cho độ rộng bảng vừa đủ để chứa nội dung. Định dạng bảng theo yêu cầu sau:\na. Áp dụng kiểu Grid Table 5 Dark – Accent 5 cho bảng.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "b. Canh phải cho nội dung của các cột Dung lượng và Giá bán.",
+      "text": "Mở file Data3_Tuan8.docx. Chuyển nội dung từ “Tên sản phẩm…” đến “…28.99” thành bảng sao cho độ rộng bảng vừa đủ để chứa nội dung. Định dạng bảng theo yêu cầu sau:\nb. Canh phải cho nội dung của các cột Dung lượng và Giá bán.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "c. Sắp xếp bảng giảm dần theo Tên sản phẩm và tăng dần theo Giá bán.",
+      "text": "Mở file Data3_Tuan8.docx. Chuyển nội dung từ “Tên sản phẩm…” đến “…28.99” thành bảng sao cho độ rộng bảng vừa đủ để chứa nội dung. Định dạng bảng theo yêu cầu sau:\nc. Sắp xếp bảng giảm dần theo Tên sản phẩm và tăng dần theo Giá bán.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "d. Chèn thêm cột Bảo hành vào cuối bảng.",
+      "text": "Mở file Data3_Tuan8.docx. Chuyển nội dung từ “Tên sản phẩm…” đến “…28.99” thành bảng sao cho độ rộng bảng vừa đủ để chứa nội dung. Định dạng bảng theo yêu cầu sau:\nd. Chèn thêm cột Bảo hành vào cuối bảng.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "e. Gộp các ô nội dung của cột Bảo hành thành một ô duy nhất và nhập nội dung “12…",
+      "text": "Mở file Data3_Tuan8.docx. Chuyển nội dung từ “Tên sản phẩm…” đến “…28.99” thành bảng sao cho độ rộng bảng vừa đủ để chứa nội dung. Định dạng bảng theo yêu cầu sau:\ne. Gộp các ô nội dung của cột Bảo hành thành một ô duy nhất và nhập nội dung “12 tháng”.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "f. Canh giữa nội dung ô “12 tháng”.",
+      "text": "Mở file Data3_Tuan8.docx. Chuyển nội dung từ “Tên sản phẩm…” đến “…28.99” thành bảng sao cho độ rộng bảng vừa đủ để chứa nội dung. Định dạng bảng theo yêu cầu sau:\nf. Canh giữa nội dung ô “12 tháng”.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "g. Thay đổi khoảng cách lề trên và dưới của các ô thành 0.04”, lề trái và phải…",
+      "text": "Mở file Data3_Tuan8.docx. Chuyển nội dung từ “Tên sản phẩm…” đến “…28.99” thành bảng sao cho độ rộng bảng vừa đủ để chứa nội dung. Định dạng bảng theo yêu cầu sau:\ng. Thay đổi khoảng cách lề trên và dưới của các ô thành 0.04”, lề trái và phải thành 0.08”.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "h. Thiết lập dòng tiêu đề của bảng hiển thị lặp lại ở mỗi trang.",
+      "text": "Mở file Data3_Tuan8.docx. Chuyển nội dung từ “Tên sản phẩm…” đến “…28.99” thành bảng sao cho độ rộng bảng vừa đủ để chứa nội dung. Định dạng bảng theo yêu cầu sau:\nh. Thiết lập dòng tiêu đề của bảng hiển thị lặp lại ở mỗi trang.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "i. Canh bảng ở giữa trang văn bản.",
+      "text": "Mở file Data3_Tuan8.docx. Chuyển nội dung từ “Tên sản phẩm…” đến “…28.99” thành bảng sao cho độ rộng bảng vừa đủ để chứa nội dung. Định dạng bảng theo yêu cầu sau:\ni. Canh bảng ở giữa trang văn bản.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "j. Thêm thông tin mô tả bảng với tiêu đề là“Bảng giá iPhone”, nội dung mô tả là…",
+      "text": "Mở file Data3_Tuan8.docx. Chuyển nội dung từ “Tên sản phẩm…” đến “…28.99” thành bảng sao cho độ rộng bảng vừa đủ để chứa nội dung. Định dạng bảng theo yêu cầu sau:\nj. Thêm thông tin mô tả bảng với tiêu đề là“Bảng giá iPhone”, nội dung mô tả là “Bảng giá iPhone chính hãng - Cập nhật 4/2018”",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo bookmark cho nội dung “iPhone X” đầu tiên trong bảng với tên “iphonex”.",
+      "text": "Tạo bookmark cho nội dung “iPhone X” đầu tiên trong bảng với tên “iphonex”.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan8.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo liên kết cho dòng “Giới thiệu iPhone” và “Bảng giá iPhone chính hãng” đến các…",
+      "text": "Tạo liên kết cho dòng “Giới thiệu iPhone” và “Bảng giá iPhone chính hãng” đến các tiêu đề tương ứng.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan8.pdf · trang 1, câu 3",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo liên kết cho dòng “iPhone thế hệ mới nhất – iPhone X” đến bookmark iphonex…",
+      "text": "Tạo liên kết cho dòng “iPhone thế hệ mới nhất – iPhone X” đến bookmark iphonex với gợi ý “Xem giá bán”.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan8.pdf · trang 1, câu 4",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo liên kết cho hình trong văn bản để liên kết đến địa chỉ…",
+      "text": "Tạo liên kết cho hình trong văn bản để liên kết đến địa chỉ “https://www.apple.com/iphone”.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan8.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên BTVN_Tuan8.docx.",
+      "text": "Lưu văn bản với tên BTVN_Tuan8.docx.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan8.pdf · trang 2, câu 6",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+        }
+      ]
+    }
+  ]
+}

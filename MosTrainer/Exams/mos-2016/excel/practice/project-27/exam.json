@@ -1,0 +1,255 @@
+{
+  "id": "mos-2016-excel-practice-27",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 27,
+  "studyOnly": true,
+  "title": "Tuần 10 · Về nhà",
+  "description": "Tuần 10 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BaiTap_Excel_Tuan10/Bai tap Ve nha Tuan 10.xlsx",
+  "template": "Resources/Bai tap Ve nha Tuan 10.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Vẽ biểu đồ theo dạng cột Clustered Column cho BẢNG THỐNG KÊ DOANH THU, chỉ vẽ cho…",
+      "text": "Trong trang tính bai 1, thực hiện các yêu cầu sau:\nVẽ biểu đồ theo dạng cột Clustered Column cho BẢNG THỐNG KÊ DOANH THU, chỉ vẽ cho các lầu L1, L2, L3 và L6. Vị trí biểu đồ nằm bên phải bảng.",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 8 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thêm tiêu đề \"BÁO CÁO DOANH THU\" cho biểu đồ.",
+      "text": "Trong trang tính bai 1, thực hiện các yêu cầu sau:\nThêm tiêu đề \"BÁO CÁO DOANH THU\" cho biểu đồ.",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép biểu đồ thành biểu đồ mới, di chuyển biểu đồ mới này sang trang tính mới…",
+      "text": "Trong trang tính bai 1, thực hiện các yêu cầu sau:\nSao chép biểu đồ thành biểu đồ mới, di chuyển biểu đồ mới này sang trang tính mới với tên là CAIT.",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 10 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Trong trang tính bai 1, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 11 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thêm khối dữ liệu T2 vào biểu đồ. Đặt tên cho tiêu đề cột mới thêm sẽ hiển thị…",
+      "text": "Trong trang tính bai 2, thực hiện các yêu cầu sau:\nThêm khối dữ liệu T2 vào biểu đồ. Đặt tên cho tiêu đề cột mới thêm sẽ hiển thị trong phần ghi chú là \"Tháng 2\".",
+      "hint": "Xem trang “Yeu cau”, dòng 13 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 13 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thêm Alt Text cho biểu đồ với tiêu đề là \"Báo cáo quý 1\".",
+      "text": "Trong trang tính bai 2, thực hiện các yêu cầu sau:\nThêm Alt Text cho biểu đồ với tiêu đề là \"Báo cáo quý 1\".",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 14 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi kích thước của biểu đồ sao cho biểu đồ bao phủ từ G3 đến N15.",
+      "text": "Trong trang tính bai 2, thực hiện các yêu cầu sau:\nThay đổi kích thước của biểu đồ sao cho biểu đồ bao phủ từ G3 đến N15.",
+      "hint": "Xem trang “Yeu cau”, dòng 15 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 15 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Trong trang tính bai 2, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 16 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 16 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Mở rộng biểu đồ để dữ liệu bao gồm tất cả các dòng trong bảng.",
+      "text": "Trong trang tính bai 3, thực hiện các yêu cầu sau:\nMở rộng biểu đồ để dữ liệu bao gồm tất cả các dòng trong bảng.",
+      "hint": "Xem trang “Yeu cau”, dòng 18 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 18 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thêm tiêu đề cho biểu đồ là \"Báo cáo Quý 1\" với vị trí hiển thị tiêu đề chọn tùy ý.",
+      "text": "Trong trang tính bai 3, thực hiện các yêu cầu sau:\nThêm tiêu đề cho biểu đồ là \"Báo cáo Quý 1\" với vị trí hiển thị tiêu đề chọn tùy ý.",
+      "hint": "Xem trang “Yeu cau”, dòng 19 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 19 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi biểu đồ \"Báo cáo Quý 1\" để hiển thị các tháng trên trục ngang và các lầu…",
+      "text": "Trong trang tính bai 3, thực hiện các yêu cầu sau:\nThay đổi biểu đồ \"Báo cáo Quý 1\" để hiển thị các tháng trên trục ngang và các lầu trong phần ghi chú (Legend).",
+      "hint": "Xem trang “Yeu cau”, dòng 20 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 20 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Áp dụng kiểu Style 3 cho biểu đồ.",
+      "text": "Trong trang tính bai 3, thực hiện các yêu cầu sau:\nÁp dụng kiểu Style 3 cho biểu đồ.",
+      "hint": "Xem trang “Yeu cau”, dòng 21 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 21 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tại ô A2, chèn hình e.jpg. Thay đổi kích thước hình với chiều cao là 0.53\", giữ…",
+      "text": "Trong trang tính bai 3, thực hiện các yêu cầu sau:\nTại ô A2, chèn hình e.jpg. Thay đổi kích thước hình với chiều cao là 0.53\", giữ nguyên tỉ lệ chiều cao và rộng.",
+      "hint": "Xem trang “Yeu cau”, dòng 22 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 22 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Trong trang tính bai 3, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 23 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 23 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tổng hợp dữ liệu cho từng tháng từ tháng 7 đến tháng 10 bằng cách sử dụng biểu đồ…",
+      "text": "Trong trang tính bai 4, thực hiện các yêu cầu sau:\nTổng hợp dữ liệu cho từng tháng từ tháng 7 đến tháng 10 bằng cách sử dụng biểu đồ Sparkline dạng Line hiển thị sparkline trong khối ô C33:F33. Áp dụng kiểu (Style) Sparkline Style Dark #6 cho biểu đồ, sau đó hiển thị tất cả các Marker mà không nhấn mạnh điểm nào.",
+      "hint": "Xem trang “Yeu cau”, dòng 25 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 25 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tổng hợp dữ liệu cho từng Mã hàng từ A1 đến A4 bằng cách sử dụng biểu đồ…",
+      "text": "Trong trang tính bai 4, thực hiện các yêu cầu sau:\nTổng hợp dữ liệu cho từng Mã hàng từ A1 đến A4 bằng cách sử dụng biểu đồ Sparkline dạng Column hiển thị trong khối ô I5:I8. Áp dụng kiểu (Style) Sparkline Style Accent 2 Lighter 40% cho biểu đồ, dữ liệu âm hiển thị màu đỏ (Red).",
+      "hint": "Xem trang “Yeu cau”, dòng 27 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 27",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 27 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Trong trang tính bai 4, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 29 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 29",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 29 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

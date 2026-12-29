@@ -1,0 +1,199 @@
+{
+  "id": "mos-2016-excel-practice-13",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 13,
+  "studyOnly": true,
+  "title": "Tuần 6 · CLC · Về nhà",
+  "description": "Tuần 6 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/CLC_Tuan6_Excel/CLC_BTVN_Excel_Tuan6.xlsx",
+  "template": "Resources/CLC_BTVN_Excel_Tuan6.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Nhập dữ liệu từ tập tin MexicanData.csv vào trang tính Mexican bắt đầu từ ô A3.…",
+      "text": "Nhập dữ liệu từ tập tin MexicanData.csv vào trang tính Mexican bắt đầu từ ô A3. Sử dụng dấu phẩy là dấu tách dữ liệu (chấp nhận tất cả các thiết lập khác).",
+      "hint": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 6",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép định dạng từ ô A1 của trang tính Canadian sang ô A1 của trang tính Mexican",
+      "text": "Sao chép định dạng từ ô A1 của trang tính Canadian sang ô A1 của trang tính Mexican",
+      "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 7",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Mexican, chèn thêm dòng 4, định dạng giống dòng bên dưới.",
+      "text": "Trong trang tính Mexican, chèn thêm dòng 4, định dạng giống dòng bên dưới.",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Mexican, chèn thêm các ô C5:C10, dịch chuyển các ô hiện hành…",
+      "text": "Trong trang tính Mexican, chèn thêm các ô C5:C10, dịch chuyển các ô hiện hành sang phải",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép độ rộng cột vùng ô A4:I4 của trang tính Canadian sang vùng ô A4:I4 của…",
+      "text": "Sao chép độ rộng cột vùng ô A4:I4 của trang tính Canadian sang vùng ô A4:I4 của trang tính Mexican",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép toàn bộ vùng ô A4:I4 của trang tính Canadian sang vùng ô A4:I4 của trang…",
+      "text": "Sao chép toàn bộ vùng ô A4:I4 của trang tính Canadian sang vùng ô A4:I4 của trang tính Mexican",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép công thức và định dạng số của ô I5 của trang tính Canadian sang vùng ô…",
+      "text": "Sao chép công thức và định dạng số của ô I5 của trang tính Canadian sang vùng ô I5:I10 của trang tính Mexican",
+      "hint": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép định dạng từ ô E5 của trang tính Canadian sang vùng ô E5:H10 của trang…",
+      "text": "Sao chép định dạng từ ô E5 của trang tính Canadian sang vùng ô E5:H10 của trang tính Mexican",
+      "hint": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Mexican, nhập giá trị \"M001\" vào ô C5, in nghiêng và gạch chân…",
+      "text": "Trong trang tính Mexican, nhập giá trị \"M001\" vào ô C5, in nghiêng và gạch chân nội dung ô C5",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Mexican, tự động điền từ ô C5 đến ô C10 không sao chép định dạng",
+      "text": "Trong trang tính Mexican, tự động điền từ ô C5 đến ô C10 không sao chép định dạng",
+      "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Canadian, tự động điền cột EmployID sao cho mã số tăng dần 2 đơn vị",
+      "text": "Trong trang tính Canadian, tự động điền cột EmployID sao cho mã số tăng dần 2 đơn vị",
+      "hint": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Doanh thu quý 4 của Canada bị giảm đi 1/2, trong trang tính Canadian, hãy cập…",
+      "text": "Doanh thu quý 4 của Canada bị giảm đi 1/2, trong trang tính Canadian, hãy cập nhật lại giá trị trong cột Qtr 4 dựa vào sao chép giá trị từ ô C14.",
+      "hint": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trên trang tính Multiple-choice, chọn các đáp án đúng nhất.",
+      "text": "Trên trang tính Multiple-choice, chọn các đáp án đúng nhất.",
+      "hint": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTVN_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

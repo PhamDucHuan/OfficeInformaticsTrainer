@@ -1,0 +1,34 @@
+{
+  "id": "mos-2016-word-practice-57",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 57,
+  "studyOnly": true,
+  "title": "Tuần 11 · Về nhà · Data1",
+  "description": "Tuần 11 · Về nhà · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan11/BTVenha_2016_Tuan11.pdf",
+  "template": "Resources/Data1_Tuan11.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Mở file Data1_Tuan11.docx. In tất cả các trang lẻ của văn bản thành tập tin…",
+      "text": "Mở file Data1_Tuan11.docx. In tất cả các trang lẻ của văn bản thành tập tin “Draft.xps” trên một tờ giấy duy nhất.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 2, câu 6",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf."
+        }
+      ]
+    }
+  ]
+}

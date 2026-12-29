@@ -1,0 +1,213 @@
+{
+  "id": "mos-2016-excel-practice-35",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 35,
+  "studyOnly": true,
+  "title": "Tuần 12 · Về nhà",
+  "description": "Tuần 12 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BaiTap_Excel_Tuan12/Bai tap Ve nha Tuan 12.xlsx",
+  "template": "Resources/Bai tap Ve nha Tuan 12.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Thiết lập trang in sao cho dòng tiêu đề của bảng tính được in lặp lại ở đầu mỗi…",
+      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nThiết lập trang in sao cho dòng tiêu đề của bảng tính được in lặp lại ở đầu mỗi trang in.",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 8 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tùy chỉnh in ấn sao cho chỉ in khối ô A2:G20 và có in ô lưới (không thiết lập…",
+      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nTùy chỉnh in ấn sao cho chỉ in khối ô A2:G20 và có in ô lưới (không thiết lập vùng in).",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chèn ngắt trang trước dòng 21. Sau đó xem trang ở chế độ Page Break và đảm bảo…",
+      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nChèn ngắt trang trước dòng 21. Sau đó xem trang ở chế độ Page Break và đảm bảo cột A đến G sẽ xuất hiện ở trang đầu tiên. Chụp ảnh màn hình và dán vào sheet KETQUA.",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 10 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Xóa tất cả các dấu ngắt trang.",
+      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nXóa tất cả các dấu ngắt trang.",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 11 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập các chế độ cho trang in bao gồm:",
+      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nThiết lập các chế độ cho trang in bao gồm: Kích thước lề trang in dạng Narrow. Hướng in: theo chiều dọc. Kích cỡ trang in (khổ giấy): Letter.",
+      "hint": "Xem trang “Yeu cau”, dòng 12 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 12 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 16 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 16 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tạo tiêu đề đầu trang (Header) cho tất cả các trang ngoại trừ trang đầu tiên.…",
+      "text": "Trong trang tính Bai 2 thực hiện các yêu cầu sau:\nTạo tiêu đề đầu trang (Header) cho tất cả các trang ngoại trừ trang đầu tiên. Vùng bên trái nhập ngày tháng hiện tại, vùng ở giữa nhập tên của sổ tính, và vùng bên phải nhập số trang. Thêm chân trang (Footer) hiển thị tên trang tính ở vùng bên trái.",
+      "hint": "Xem trang “Yeu cau”, dòng 18 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 18 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập vùng Header là 0.4\" và vùng Footer là 0.5\".",
+      "text": "Trong trang tính Bai 2 thực hiện các yêu cầu sau:\nThiết lập vùng Header là 0.4\" và vùng Footer là 0.5\".",
+      "hint": "Xem trang “Yeu cau”, dòng 20 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 20 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Trong trang tính Bai 2 thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 21 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 21 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Xóa tất cả các thông tin cá nhân và thuộc tính của sổ tính.",
+      "text": "Thực hiện các yêu cầu sau cho toàn sổ tính:\nXóa tất cả các thông tin cá nhân và thuộc tính của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 23 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 23 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thêm <Mã số SV> vào thuộc tính tiêu đề (Title) của sổ tính.",
+      "text": "Thực hiện các yêu cầu sau cho toàn sổ tính:\nThêm <Mã số SV> vào thuộc tính tiêu đề (Title) của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 24 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 24 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Đối với bảng: thêm Alt Text với tiêu đề là \"Bảng doanh thu\"",
+      "text": "Thực hiện các yêu cầu sau cho toàn sổ tính: Sử dụng lệnh Check Accessibility để kiểm tra sổ tính. Thêm Alt Text cho các đối tượng sau (nếu có thông báo lỗi):\nĐối với bảng: thêm Alt Text với tiêu đề là \"Bảng doanh thu\"",
+      "hint": "Xem trang “Yeu cau”, dòng 26 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 26 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Đối với biểu đồ: thêm Alt Text với tiêu đề là \"Biểu đồ doanh thu\"",
+      "text": "Thực hiện các yêu cầu sau cho toàn sổ tính: Sử dụng lệnh Check Accessibility để kiểm tra sổ tính. Thêm Alt Text cho các đối tượng sau (nếu có thông báo lỗi):\nĐối với biểu đồ: thêm Alt Text với tiêu đề là \"Biểu đồ doanh thu\"",
+      "hint": "Xem trang “Yeu cau”, dòng 27 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 27",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 27 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Thực hiện các yêu cầu sau cho toàn sổ tính:\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 28 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 28",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 28 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

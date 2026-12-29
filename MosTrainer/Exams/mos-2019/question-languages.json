@@ -273,8 +273,8 @@
   ],
   "mos-2019-powerpoint-practice-01": [
     {
-      "english": "On slide 6, add the alt text description \"Tin Hoc Sao Viet\" to the upper-right image.",
-      "vietnamese": "Trên slide 6, thêm văn bản mô tả thay thế là \"Tin Hoc Sao Viet\" vào hình ảnh phía trên bên phải."
+      "english": "On slide 6, add the alt text description \"Tin Học Cần Thơ\" to the upper-right image.",
+      "vietnamese": "Trên slide 6, thêm văn bản mô tả thay thế là \"Tin Học Cần Thơ\" vào hình ảnh phía trên bên phải."
     },
     {
       "english": "On slide 5, in the left-content placeholder, insert a Vertical Box List SmartArt graphic that contains the text \"Good Knowledge\", \"Strong Skills\", and \"Professional Attitude\" from top to bottom\".",
@@ -443,8 +443,8 @@
   ],
   "mos-2019-powerpoint-practice-06": [
     {
-      "english": "On the Handout Master, change the left header to display \"TINHOCSAOVIET channel\" and the left footer to display \"https://blogdaytinhoc.com/\".",
-      "vietnamese": "Trên Handout Master thay đổi tiêu đề bên trái hiển thị \"TINHOCSAOVIET Channel\" và chân trang bên trái hiển thị \"https://blogdaytinhoc.com/\"."
+      "english": "On the Handout Master, change the left header to display \"Tin Học Cần Thơ Channel\" and the left footer to display \"https://tinhoccantho.vn/\".",
+      "vietnamese": "Trên Handout Master thay đổi tiêu đề bên trái hiển thị \"Tin Học Cần Thơ Channel\" và chân trang bên trái hiển thị \"https://tinhoccantho.vn/\"."
     },
     {
       "english": "On the \"Good Learning Environment\" slide only, set the slide background to the Shaking Hands image from the Pictures folder. Set the background image transparency to 75%.",
@@ -459,8 +459,8 @@
       "vietnamese": "Trên slide 1, đặt cấu hình đoạn âm thanh mờ dần trong 2 giây khi người dùng nhấp vào biểu tượng âm thanh, sau đó tiếp tục phát khi người thuyết trình chuyển sang trang chiếu khác. Cấu hình cài đặt để clip âm thanh chỉ phát một lần nhưng tiếp tục phát trên nhiều trang chiếu."
     },
     {
-      "english": "On the \"TINHOCSAOVIET\" slide, for the text \"Facebook: @trungtamtinhocsaoviet.com, change the text fill color to Blue-Gray, Accent 1.",
-      "vietnamese": "Trên slide \"TINHOCSAOVIET\", đối với dòng chữ \"Facebook: @trungtamtinhocsaoviet.com, thay đổi màu tô văn bản thành Blue-Gray, Accent 1."
+      "english": "On the \"Tin Học Cần Thơ\" slide, for the text \"Facebook: Tin Học Cần Thơ\", change the text fill color to Blue-Gray, Accent 1.",
+      "vietnamese": "Trên slide \"Tin Học Cần Thơ\", đối với dòng chữ \"Facebook: Tin Học Cần Thơ\", thay đổi màu tô văn bản thành Blue-Gray, Accent 1."
     },
     {
       "english": "On the Slide Master, duplicate the layout of \"Blank\" slide. Name the new slide layout \"Pictures with Text\". Insert an Image placeholder on the left and Text placeholder on the right. The exact size and position of the placeholders does not matter. Do not create slide based on new slide layout.",
@@ -511,12 +511,12 @@
   ],
   "mos-2019-powerpoint-practice-08": [
     {
-      "english": "On the \"Candidated\" layout of the Slide Master, change the first-level bullter to use the CheckBox image from the Pictures folder.",
-      "vietnamese": "Trên bố cục \"Candidated\" của Slide Master, hãy thay đổi dấu đầu dòng first-level để sử dụng hình ảnh CheckBox từ thư mục Pictures."
+      "english": "On the \"Candidated\" layout of the Slide Master, change the first-level bullet to use CheckBox.png from the project resources.",
+      "vietnamese": "Trên bố cục \"Candidated\" của Slide Master, hãy thay đổi dấu đầu dòng cấp 1 để dùng hình CheckBox.png trong thư mục tài nguyên của bài."
     },
     {
-      "english": "At the end of the presentation, insert the slides of the Achievements presentation contained in the Documents folder. After inserting the slides, slide 12 should be the one title \"Achievements\" and slide 13 the one titled \"Final Report\".",
-      "vietnamese": "Ở cuối của bài trình chiếu, hãy chèn các slide của bài thuyết trình Achievements có trong thư mục Documents. Sau khi chèn các slide, slide 12 phải có tiêu đề \"Achievements\" và slide 13 có tiêu đề \"Final Report\"."
+      "english": "At the end of the presentation, insert the slides of the Achievements.pptx presentation in the project resources. After inserting the slides, slide 12 should be the one title \"Achievements\" and slide 13 the one titled \"Final Report\".",
+      "vietnamese": "Ở cuối của bài trình chiếu, hãy chèn các slide của bài thuyết trình Achievements.pptx trong thư mục tài nguyên của bài. Sau khi chèn các slide, slide 12 phải có tiêu đề \"Achievements\" và slide 13 có tiêu đề \"Final Report\"."
     },
     {
       "english": "On the slide 7, reverse the order of the shapes so that the orange shape is in front, the green shape in the middle and the blue shape is in back.",

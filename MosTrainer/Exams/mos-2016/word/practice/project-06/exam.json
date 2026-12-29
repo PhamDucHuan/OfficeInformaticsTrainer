@@ -1,0 +1,161 @@
+{
+  "id": "mos-2016-word-practice-06",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 6,
+  "studyOnly": true,
+  "title": "Tuần 3 · Tại lớp",
+  "description": "Tuần 3 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan3/BTTailop_2016_Tuan3.pdf",
+  "template": "Resources/Data1_Tuan3.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Tạo file word mới. Chèn nội dung tập tin Data1_Tuan3.docx vào tài liệu vừa tạo.…",
+      "text": "Tạo file word mới. Chèn nội dung tập tin Data1_Tuan3.docx vào tài liệu vừa tạo. Định dạng kiểu Heading 1 cho dòng “Du lịch Đà lạt” và định dạng kiểu Heading 2 cho các nội dung từ “Combo 3N2Đ…” đến “…đồng/khách”, từ “HOẶC nâng cấp…” đến “…bao gồm”, “Điều kiện sử dụng” và “Hướng dẫn cách đặt khuyến mãi này:”.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan3.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan3.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan3.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi hướng trang (Orientation) kiểu Landscape, lề trang (Margin) kiểu Wide và…",
+      "text": "Thay đổi hướng trang (Orientation) kiểu Landscape, lề trang (Margin) kiểu Wide và cỡ giấy (Size) A4.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan3.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng lại lề trang theo kiểu Narrow.",
+      "text": "Định dạng lại lề trang theo kiểu Narrow.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan3.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan3.pdf · trang 1, câu 3",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan3.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chia cột văn bản cho giống hình sau:",
+      "text": "Chia cột văn bản cho giống hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan3.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan3.pdf · trang 1, câu 4",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan3.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Đổi chủ đề (Themes) kiểu Celestial, màu chủ đề (Theme Colors) là Violet II và…",
+      "text": "Đổi chủ đề (Themes) kiểu Celestial, màu chủ đề (Theme Colors) là Violet II và kiểu chữ của chủ đề (Theme Fonts) là Calibri Light-Constantia.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan3.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan3.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan3.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Viền trang và định dạng màu nền văn bản kiểu Purple, Accent 2, Lighter 80% theo…",
+      "text": "Viền trang và định dạng màu nền văn bản kiểu Purple, Accent 2, Lighter 80% theo mẫu sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan3.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan3.pdf · trang 2, câu 6",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan3.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn Watermark với nội dung “Xách balo lên và đi”, cỡ chữ 54, kiểu chữ “Cambria”,…",
+      "text": "Chèn Watermark với nội dung “Xách balo lên và đi”, cỡ chữ 54, kiểu chữ “Cambria”, màu chữ “Dark Red” vào văn bản như mẫu sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan3.pdf, trang 3, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan3.pdf · trang 3, câu 7",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan3.pdf, trang 3, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên BTTL_Tuan3.docx.",
+      "text": "Lưu văn bản với tên BTTL_Tuan3.docx.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan3.pdf, trang 3, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan3.pdf · trang 3, câu 8",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan3.pdf, trang 3, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Result.pdf."
+        }
+      ]
+    }
+  ]
+}

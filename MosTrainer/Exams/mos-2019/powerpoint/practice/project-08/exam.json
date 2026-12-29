@@ -7,22 +7,22 @@
   "projectNumber": 8,
   "studyOnly": true,
   "title": "Project 8 – MOSWC 2020",
-  "description": "PowerPoint 2019. Ôn luyện. 8 câu theo Giao_trinh_MOS_2019.docx, mục P6. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
+  "description": "PowerPoint 2019. Bài mẫu 11 slide dựng lại theo 8 câu ôn luyện Project 8. Dữ liệu minh họa của Tin Học Cần Thơ.",
   "sourceReference": "P6, Ôn luyện, Project 8",
-  "template": "",
+  "template": "Resources/PowerPoint - Project 08 - MOSWC 2020.pptx",
   "resourcesFolder": "Resources",
   "timeMinutes": 0,
   "tasks": [
     {
       "title": "Bullet cấp 1 bằng ảnh CheckBox",
-      "text": "Trong Slide Master, thay Bullet Level 1 bằng hình CheckBox.",
-      "hint": "View > Slide Master, chọn master của các slide liên quan. Trong placeholder nội dung, chọn riêng dòng bullet cấp 1. Home > Bullets > Bullets and Numbering > Picture, chọn hình CheckBox được cung cấp. Close Master View, kiểm tra một slide nội dung thừa kế bullet mới. Không thay các cấp 2–5 nếu đề chỉ yêu cầu cấp 1; ảnh CheckBox chưa có trong giáo trình này.",
+      "text": "Trên bố cục Candidated trong Slide Master, thay Bullet Level 1 bằng hình CheckBox.png.",
+      "hint": "View > Slide Master, chọn bố cục Candidated. Trong placeholder nội dung, chọn riêng dòng bullet cấp 1. Home > Bullets > Bullets and Numbering > Picture, chọn hình CheckBox được cung cấp. Close Master View, kiểm tra một slide nội dung thừa kế bullet mới. Giữ nguyên các cấp 2–5. Tệp CheckBox.png nằm trong thư mục tài nguyên của bài.",
       "sourceReference": "P6, Ôn luyện, Project 8, Câu 1",
       "checks": [
         {
           "type": "manual.review",
           "mosRequirement": true,
-          "reason": "Cần file Slide Master và ảnh CheckBox nguồn để đối chiếu đúng Picture Bullet cho Level 1."
+          "reason": "Đối chiếu dấu đầu dòng cấp 1 trên bố cục Candidated trong Slide Master với ảnh CheckBox.png."
         }
       ],
       "gradingStatus": "review",
@@ -31,14 +31,18 @@
     {
       "title": "Nhập các slide Achievements",
       "text": "Chèn các Slide từ presentation Achievements vào cuối bài.",
-      "hint": "Chọn slide cuối của bài đích. Home > New Slide > Reuse Slides, Browse mở Achievements rồi nhập các slide được yêu cầu ở cuối. Kiểm tra thứ tự và Keep source formatting theo project. Không dùng Open để chuyển sang bài Achievements rồi lưu đè bài đích. Do thiếu presentation nguồn, chưa thể xác nhận số slide cần nhập.",
+      "hint": "Chọn slide cuối của bài đích. Home > New Slide > Reuse Slides, Browse mở Achievements rồi nhập các slide được yêu cầu ở cuối. Kiểm tra thứ tự và Keep source formatting theo project. Không dùng Open để chuyển sang bài Achievements rồi lưu đè bài đích. Chèn cả hai slide của Achievements.pptx. Slide 12 phải là Achievements và slide 13 là Final Report.",
       "sourceReference": "P6, Ôn luyện, Project 8, Câu 2",
       "checks": [
         {
           "type": "ppt.import_slides_rule",
           "mosRequirement": true,
           "filename": "Achievements",
-          "append": true
+          "append": true,
+          "expected_slides": [
+            "Achievements\nOrganization chart\nMirjam \nNilsson\nPresident\nAugust Bergqvist\nVP Finance\nAlexander Martensson\nAccounting Manager\nJens Martensson\nAccounting Manager\nAllan Mattsson\nVP Technology\nAngelica Astrom\nEngineering Director\nAngelica Hansson\nEngineering Director\nIan Hansson\nEngineering Director\nJens Martensson\nEngineering Director\nFlora Berggren\nVP Operations\nIan Hansson\nFacilities Manager\nMira Karlsson\nVP Marketing\nApril Hansson\nMarketing Manager\nKalle Persson\nVP Product\nJens Martensson\nProduct Manager \nAlexander Martensson\nProduct Manager \nIan Hansson\nProduct Manager \nAlexander Persson\nVP Human Resources\nAngelica Hansson\nHR Manager",
+            "Final Report \nOrganization chart\nDomestic\nNational\nInternational"
+          ]
         }
       ],
       "gradingStatus": "review",
@@ -59,14 +63,9 @@
             "Green",
             "Blue"
           ]
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Thiếu file Project 8 để nhận diện các shape Orange/Green/Blue khi tên đối tượng chưa đặt theo màu."
         }
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "gradingReference": "MOS 2019: yêu cầu và hướng dẫn trong giáo trình; dữ liệu đối chiếu từ file thực hành đi kèm nếu có."
     },
     {
@@ -81,7 +80,7 @@
           "target": {
             "kind": "ppt.shape",
             "slide": 3,
-            "text_body": true
+            "name": "Candidate checklist"
           },
           "direction": 4,
           "duration": 1.5,
@@ -94,7 +93,7 @@
     {
       "title": "Biểu đồ 3D chỉ chứa dữ liệu bảng",
       "text": "Slide Our Team: tạo 3-D Clustered Column Chart chỉ hiển thị dữ liệu bảng.",
-      "hint": "Trên slide Our Team, đọc bảng nguồn. Insert > Chart > Column > 3-D Clustered Column. Nhập đúng nhãn và số liệu vào datasheet, xóa hàng/cột mẫu hoặc thu vùng dữ liệu để chỉ chứa bảng nguồn. Kiểm tra không còn Series 1, Series 2 hay Category mẫu ngoài yêu cầu. Không chọn 3-D Column dạng khác nếu tooltip không phải 3-D Clustered Column.",
+      "hint": "Trên slide Our Team, đọc bảng nguồn rồi chọn khung nội dung bên phải. Insert > Chart > Column > 3-D Clustered Column. Nhập đúng nhãn và số liệu vào datasheet, xóa hàng/cột mẫu hoặc thu vùng dữ liệu để chỉ chứa bảng nguồn. Kiểm tra không còn Series 1, Series 2 hay Category mẫu ngoài yêu cầu. Không chọn 3-D Column dạng khác nếu tooltip không phải 3-D Clustered Column.",
       "sourceReference": "P6, Ôn luyện, Project 8, Câu 5",
       "checks": [
         {

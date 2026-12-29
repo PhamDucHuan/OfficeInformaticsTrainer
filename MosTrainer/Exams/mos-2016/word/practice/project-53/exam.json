@@ -1,0 +1,131 @@
+{
+  "id": "mos-2016-word-practice-53",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 53,
+  "studyOnly": true,
+  "title": "Tuần 11 · Tại lớp · Data2",
+  "description": "Tuần 11 · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan11/BTTailop_2016_Tuan11.pdf",
+  "template": "Resources/Data2_Tuan11.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "a. Thiết lập tùy chọn Word sao cho không còn thấy các lỗi như trong hình:",
+      "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\na. Thiết lập tùy chọn Word sao cho không còn thấy các lỗi như trong hình:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 8 để xem bố cục và minh họa.",
+      "sourceReference": "BTTailop_2016_Tuan11.pdf · trang 3, câu 8",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 8 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "b. Thiết lập tùy chọn sao cho Word không tự động viết hoa chữ cái đầu câu.",
+      "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nb. Thiết lập tùy chọn sao cho Word không tự động viết hoa chữ cái đầu câu.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 8 để xem bố cục và minh họa.",
+      "sourceReference": "BTTailop_2016_Tuan11.pdf · trang 3, câu 8",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 8 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "c. Thiết lập tùy chọn sao cho Word tự động thay từ “HCMC” thành “Ho Chi Minh City”.",
+      "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nc. Thiết lập tùy chọn sao cho Word tự động thay từ “HCMC” thành “Ho Chi Minh City”.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 8 để xem bố cục và minh họa.",
+      "sourceReference": "BTTailop_2016_Tuan11.pdf · trang 3, câu 8",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 8 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "d. Thêm từ “Contoso” vào tất cả các ngoại lệ tự động sửa lỗi.",
+      "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nd. Thêm từ “Contoso” vào tất cả các ngoại lệ tự động sửa lỗi.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 8 để xem bố cục và minh họa.",
+      "sourceReference": "BTTailop_2016_Tuan11.pdf · trang 3, câu 8",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 8 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "e. Thiết lập tùy chọn sao cho Word không tự động thay thế từ khi nhập.",
+      "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\ne. Thiết lập tùy chọn sao cho Word không tự động thay thế từ khi nhập.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 8 để xem bố cục và minh họa.",
+      "sourceReference": "BTTailop_2016_Tuan11.pdf · trang 3, câu 8",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 8 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "f. Lưu văn bản với tên BTTL2_Tuan11.docx",
+      "text": "Mở file Data2_Tuan11.docx. Thực hiện các yêu cầu sau:\nf. Lưu văn bản với tên BTTL2_Tuan11.docx",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 8 để xem bố cục và minh họa.",
+      "sourceReference": "BTTailop_2016_Tuan11.pdf · trang 3, câu 8",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 8 để xem bố cục và minh họa."
+        }
+      ]
+    }
+  ]
+}

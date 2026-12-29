@@ -1,0 +1,33 @@
+{
+  "id": "mos-2016-word-practice-63",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 63,
+  "studyOnly": true,
+  "title": "Tuần 12 · Bài ứng dụng",
+  "description": "Tuần 12 · Bài ứng dụng. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BaiTapUngDung_Tuan12/Bai Tap ung dung Tuan 12.pdf",
+  "template": "Resources/Input.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Định dạng văn bản trong Input.docx giống với KetQua.pdf. Dùng chức năng…",
+      "text": "Định dạng văn bản trong Input.docx giống với KetQua.pdf. Dùng chức năng Screenshot để lấy hình từ tệp mẫu.",
+      "hint": "Mở Tài nguyên → KetQua.pdf. Dùng Insert → Screenshot, sau đó đối chiếu từng trang với mẫu.",
+      "sourceReference": "Bai Tap ung dung Tuan 12.pdf",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → KetQua.pdf. Dùng Insert → Screenshot, sau đó đối chiếu từng trang với mẫu."
+        }
+      ]
+    }
+  ]
+}

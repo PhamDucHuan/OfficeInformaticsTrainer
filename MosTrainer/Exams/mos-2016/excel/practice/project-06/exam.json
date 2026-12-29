@@ -1,0 +1,633 @@
+{
+  "id": "mos-2016-excel-practice-06",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 6,
+  "studyOnly": true,
+  "title": "Tuần 5 · Tại lớp",
+  "description": "Tuần 5 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BaiTap_Excel_Tuan5/Bai tap Tai lop Tuan 5.xlsx",
+  "template": "Resources/Bai tap Tai lop Tuan 5.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Hiển thị nội dung các ô trong khối A5:J5 trên 2 dòng.",
+      "text": "Định dạng ô tính Trong trang tính bai 1, định dạng dữ liệu như hình bên phải với các yêu cầu chính như sau:\nHiển thị nội dung các ô trong khối A5:J5 trên 2 dòng.",
+      "hint": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 9 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Canh giữa nội dung các ô thuộc khối A5:J5.",
+      "text": "Định dạng ô tính Trong trang tính bai 1, định dạng dữ liệu như hình bên phải với các yêu cầu chính như sau:\nCanh giữa nội dung các ô thuộc khối A5:J5.",
+      "hint": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 10 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trộn và canh giữa cho vùng A3:J3 như hình trên trang tính bai 1.",
+      "text": "Định dạng ô tính Trong trang tính bai 1, định dạng dữ liệu như hình bên phải với các yêu cầu chính như sau:\nTrộn và canh giữa cho vùng A3:J3 như hình trên trang tính bai 1.",
+      "hint": "Xem trang “Yêu cầu”, dòng 11 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 11 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chỉnh độ rộng cột D vừa khớp với nội dung dữ liệu trong cột.",
+      "text": "Định dạng ô tính Trong trang tính bai 1, định dạng dữ liệu như hình bên phải với các yêu cầu chính như sau:\nChỉnh độ rộng cột D vừa khớp với nội dung dữ liệu trong cột.",
+      "hint": "Xem trang “Yêu cầu”, dòng 12 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 12 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng dữ liệu ngày trong khối C7:C11 theo dạng dd/mm/yy.",
+      "text": "Định dạng ô tính Trong trang tính bai 1, định dạng dữ liệu như hình bên phải với các yêu cầu chính như sau:\nĐịnh dạng dữ liệu ngày trong khối C7:C11 theo dạng dd/mm/yy.",
+      "hint": "Xem trang “Yêu cầu”, dòng 13 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 13 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Đổi hướng nội dung ô C5 theo dạng Rotate Text Up.",
+      "text": "Định dạng ô tính Trong trang tính bai 1, định dạng dữ liệu như hình bên phải với các yêu cầu chính như sau:\nĐổi hướng nội dung ô C5 theo dạng Rotate Text Up.",
+      "hint": "Xem trang “Yêu cầu”, dòng 14 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 14 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Đổi hướng nội dung ô H5 theo dạng Rotate Text Down.",
+      "text": "Định dạng ô tính Trong trang tính bai 1, định dạng dữ liệu như hình bên phải với các yêu cầu chính như sau:\nĐổi hướng nội dung ô H5 theo dạng Rotate Text Down.",
+      "hint": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng dữ liệu cho giống với hình bên phải trên trang tính bai 1.",
+      "text": "Định dạng ô tính Trong trang tính bai 1, định dạng dữ liệu như hình bên phải với các yêu cầu chính như sau:\nĐịnh dạng dữ liệu cho giống với hình bên phải trên trang tính bai 1.",
+      "hint": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Định dạng ô tính Trong trang tính bai 1, định dạng dữ liệu như hình bên phải với các yêu cầu chính như sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 17 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 17 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Độ cao dòng 3 là 40.",
+      "text": "Định dạng ô tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nĐộ cao dòng 3 là 40.",
+      "hint": "Xem trang “Yêu cầu”, dòng 19 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 19 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng dữ liệu như hình trên trang tính bai 2.",
+      "text": "Định dạng ô tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nĐịnh dạng dữ liệu như hình trên trang tính bai 2.",
+      "hint": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Áp dụng kiểu ô (Cell Styles) là Heading 3 cho khối tiêu đề cột A5:F5.",
+      "text": "Định dạng ô tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nÁp dụng kiểu ô (Cell Styles) là Heading 3 cho khối tiêu đề cột A5:F5.",
+      "hint": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 21 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi định dạng cho kiểu ô (Cell Styles) Heading 3 có cỡ chữ là 10, màu tím,…",
+      "text": "Định dạng ô tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nThay đổi định dạng cho kiểu ô (Cell Styles) Heading 3 có cỡ chữ là 10, màu tím, nền màu vàng.",
+      "hint": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chọn ô B15 (đã được định dạng), đặt tên kiểu ô mới theo vị trí này là KieuOmoi.",
+      "text": "Định dạng ô tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nChọn ô B15 (đã được định dạng), đặt tên kiểu ô mới theo vị trí này là KieuOmoi.",
+      "hint": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 23 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Áp dụng kiểu ô (Cell Styles) KieuOmoi cho khối ô F16:G18.",
+      "text": "Định dạng ô tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nÁp dụng kiểu ô (Cell Styles) KieuOmoi cho khối ô F16:G18.",
+      "hint": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 24 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng khối G16:G18 theo dạng Accounting có 1 số lẻ thập phân.",
+      "text": "Định dạng ô tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nĐịnh dạng khối G16:G18 theo dạng Accounting có 1 số lẻ thập phân.",
+      "hint": "Xem trang “Yêu cầu”, dòng 25 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 25 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Định dạng ô tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 26 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thực hiện sao chép định dạng của ô H1 cho vùng ô ThongKe.",
+      "text": "Tạo và thiết kế lại bảng tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nThực hiện sao chép định dạng của ô H1 cho vùng ô ThongKe.",
+      "hint": "Xem trang “Yêu cầu”, dòng 29 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 29",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 29 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tạo bảng cho vùng ô A5:F11 với dạng bảng (Format as Table) kiểu Table Style…",
+      "text": "Tạo và thiết kế lại bảng tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nTạo bảng cho vùng ô A5:F11 với dạng bảng (Format as Table) kiểu Table Style Medium 3, có thiết lập dòng tiêu đề bảng.",
+      "hint": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 30",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Bỏ chức năng tô màu cách dòng tự động trong bảng.",
+      "text": "Tạo và thiết kế lại bảng tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nBỏ chức năng tô màu cách dòng tự động trong bảng.",
+      "hint": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 31",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 31 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng công cụ của Excel để gỡ bỏ tất cả những bản ghi có giá trị MÃ SP trùng…",
+      "text": "Tạo và thiết kế lại bảng tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nSử dụng công cụ của Excel để gỡ bỏ tất cả những bản ghi có giá trị MÃ SP trùng nhau. Không gỡ bỏ các bản ghi khác.",
+      "hint": "Xem trang “Yêu cầu”, dòng 32 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 32",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 32 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Ẩn các ký hiệu lọc dữ liệu (ký hiệu tam giác) trên dòng tiêu đề bảng.",
+      "text": "Tạo và thiết kế lại bảng tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nẨn các ký hiệu lọc dữ liệu (ký hiệu tam giác) trên dòng tiêu đề bảng.",
+      "hint": "Xem trang “Yêu cầu”, dòng 33 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 33",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 33 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Ẩn dòng tiêu đề của bảng.",
+      "text": "Tạo và thiết kế lại bảng tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nẨn dòng tiêu đề của bảng.",
+      "hint": "Xem trang “Yêu cầu”, dòng 34 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 34",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 34 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng kỹ thuật chèn thêm một dòng mới vào bảng sao cho dòng này tự động tính…",
+      "text": "Tạo và thiết kế lại bảng tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nSử dụng kỹ thuật chèn thêm một dòng mới vào bảng sao cho dòng này tự động tính tổng THÀNH TIỀN.",
+      "hint": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 35",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thêm Alt Text cho bảng với Title là \"Phiếu\" và Description là \"Phiếu giao nhận\".",
+      "text": "Tạo và thiết kế lại bảng tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nThêm Alt Text cho bảng với Title là \"Phiếu\" và Description là \"Phiếu giao nhận\".",
+      "hint": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 36",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 36 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hiển thị lại dòng tiêu đề của bảng.",
+      "text": "Tạo và thiết kế lại bảng tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nHiển thị lại dòng tiêu đề của bảng.",
+      "hint": "Xem trang “Yêu cầu”, dòng 37 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 37",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 37 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Di chuyển đến vùng ô TongCong và xóa nội dung vùng ô này.",
+      "text": "Tạo và thiết kế lại bảng tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nDi chuyển đến vùng ô TongCong và xóa nội dung vùng ô này.",
+      "hint": "Xem trang “Yêu cầu”, dòng 38 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 38",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 38 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Tạo và thiết kế lại bảng tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 39",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng dòng 4 có độ cao là 30.",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nĐịnh dạng dòng 4 có độ cao là 30.",
+      "hint": "Xem trang “Yêu cầu”, dòng 42 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 42",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 42 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trộn và canh giữa cho vùng ô A4:J4, định dạng cỡ chữ 20, in đậm.",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nTrộn và canh giữa cho vùng ô A4:J4, định dạng cỡ chữ 20, in đậm.",
+      "hint": "Xem trang “Yêu cầu”, dòng 43 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 43",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 43 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hiển thị nội dung các ô trong khối ô A6:J6 trên 2 dòng, canh giữa dữ liệu cả…",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nHiển thị nội dung các ô trong khối ô A6:J6 trên 2 dòng, canh giữa dữ liệu cả chiều cao và chiều ngang, in đậm.",
+      "hint": "Xem trang “Yêu cầu”, dòng 44 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 44",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 44 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng khối ô A6:C6 xuống dòng giống như hình trên trang tính bai 3.",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nĐịnh dạng khối ô A6:C6 xuống dòng giống như hình trên trang tính bai 3.",
+      "hint": "Xem trang “Yêu cầu”, dòng 45 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 45",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 45 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng khối ô A6:J10 thành dạng bảng kiểu tùy ý. Sau đó, chèn thêm một dòng…",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nĐịnh dạng khối ô A6:J10 thành dạng bảng kiểu tùy ý. Sau đó, chèn thêm một dòng mới vào bảng sao cho dòng này tự động tính tổng số liệu trong bảng.",
+      "hint": "Xem trang “Yêu cầu”, dòng 46 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 46",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 46 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng khối ô A14:B15 và khối ô G14:H14 theo kiểu ô Good.",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nĐịnh dạng khối ô A14:B15 và khối ô G14:H14 theo kiểu ô Good.",
+      "hint": "Xem trang “Yêu cầu”, dòng 47 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 47",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 47 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chỉnh sửa kiểu ô Good sao cho nền ô sử dụng kiểu Vertical Gradient.",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nChỉnh sửa kiểu ô Good sao cho nền ô sử dụng kiểu Vertical Gradient.",
+      "hint": "Xem trang “Yêu cầu”, dòng 48 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 48",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 48 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 49 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 49",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 49 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng Bảng Đơn Giá Phòng sao cho các dòng được tô màu xen kẽ. Sử dụng kỹ…",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nĐịnh dạng Bảng Đơn Giá Phòng sao cho các dòng được tô màu xen kẽ. Sử dụng kỹ thuật tự động để các dòng thêm mới tự cập nhật định dạng.",
+      "hint": "Xem trang “Yêu cầu”, dòng 52 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 52",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 52 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Bỏ chế độ tô màu xen kẻ cho các dòng và định dạng tô màu xen kẻcho các cột của…",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nBỏ chế độ tô màu xen kẻ cho các dòng và định dạng tô màu xen kẻcho các cột của Bảng Đơn Giá Phòng.",
+      "hint": "Xem trang “Yêu cầu”, dòng 53 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 53",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 53 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chuyển đổi Bảng Đơn Giá Phòng về dạng khối ô, giữ nguyên các định dạng khác.",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nChuyển đổi Bảng Đơn Giá Phòng về dạng khối ô, giữ nguyên các định dạng khác.",
+      "hint": "Xem trang “Yêu cầu”, dòng 54 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 54",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 54 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng khối ô C4:F4 giống như hình bên phải với độ cao dòng là 30.",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nĐịnh dạng khối ô C4:F4 giống như hình bên phải với độ cao dòng là 30.",
+      "hint": "Xem trang “Yêu cầu”, dòng 55 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 55",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 55 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng khối ô C5:F8 kẻ khung giống như hình trên trang tính bai 4.",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nĐịnh dạng khối ô C5:F8 kẻ khung giống như hình trên trang tính bai 4.",
+      "hint": "Xem trang “Yêu cầu”, dòng 56 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 56",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 56 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 57 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 57",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 57 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Bỏ các dòng có chứa dữ liệu trùng nhau (xét trên tất cả các cột).",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nBỏ các dòng có chứa dữ liệu trùng nhau (xét trên tất cả các cột).",
+      "hint": "Xem trang “Yêu cầu”, dòng 59 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 59",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 59 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yêu cầu”, dòng 60 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yêu cầu · dòng 60",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yêu cầu”, dòng 60 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "id": "mos-2016-excel-practice-02",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 2,
+  "studyOnly": true,
+  "title": "Tuần 3 · Tại lớp",
+  "description": "Tuần 3 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BaiTap_Excel_Tuan3/Bai tap Tai lop Tuan 3.xlsx",
+  "template": "Resources/Bai tap Tai lop Tuan 3.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Tạo trang tính Trang 1 sau trang tính HINH 1.",
+      "text": "Khởi tạo và định dạng trang tính: Lưu lại bài.\nTạo trang tính Trang 1 sau trang tính HINH 1.",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 8 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Di chuyển trang tính Trang 1 ra trước trang tính Yeu cau.",
+      "text": "Khởi tạo và định dạng trang tính: Lưu lại bài.\nDi chuyển trang tính Trang 1 ra trước trang tính Yeu cau.",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chèn thêm trang tính Trang 2 trước trang tính HINH 1.",
+      "text": "Khởi tạo và định dạng trang tính: Lưu lại bài.\nChèn thêm trang tính Trang 2 trước trang tính HINH 1.",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 10 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép trang tính Bai 3 đến vị trí cuối cùng và đổi tên trang tính bản sao…",
+      "text": "Khởi tạo và định dạng trang tính: Lưu lại bài.\nSao chép trang tính Bai 3 đến vị trí cuối cùng và đổi tên trang tính bản sao thành Bai 5.",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 11 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sao chép trang tính Bai 5 trong sổ tính Bai tap Tai lop Tuan 3.xlsx sang sổ tính…",
+      "text": "Khởi tạo và định dạng trang tính: Lưu lại bài. Tạo sổ tính hoàn toàn mới đặt tên là BT2.xlsx và chèn thêm 2 trang tính (sheet) mới vào vị trí cuối:\nSao chép trang tính Bai 5 trong sổ tính Bai tap Tai lop Tuan 3.xlsx sang sổ tính BT2.xlsx và đặt trang tính bản sao sau trang tính Sheet1.",
+      "hint": "Xem trang “Yeu cau”, dòng 13 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 13 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Di chuyển trang tính Sheet3 trong sổ tính BT2.xlsx sang sổ tính Bai tap Tai lop…",
+      "text": "Khởi tạo và định dạng trang tính: Lưu lại bài. Tạo sổ tính hoàn toàn mới đặt tên là BT2.xlsx và chèn thêm 2 trang tính (sheet) mới vào vị trí cuối:\nDi chuyển trang tính Sheet3 trong sổ tính BT2.xlsx sang sổ tính Bai tap Tai lop Tuan 3.xlsx và đặt sau trang tính Bai 3.",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 14 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập các màu khác nhau cho các tên trang tính trong sổ tính BT2.xlsx.",
+      "text": "Khởi tạo và định dạng trang tính: Lưu lại bài. Tạo sổ tính hoàn toàn mới đặt tên là BT2.xlsx và chèn thêm 2 trang tính (sheet) mới vào vị trí cuối:\nThiết lập các màu khác nhau cho các tên trang tính trong sổ tính BT2.xlsx.",
+      "hint": "Xem trang “Yeu cau”, dòng 15 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 15 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập cùng một màu cho vùng tên các trang tính Trang 1, Bai 1, Sheet3, Bai 5…",
+      "text": "Khởi tạo và định dạng trang tính: Lưu lại bài. Tạo sổ tính hoàn toàn mới đặt tên là BT2.xlsx và chèn thêm 2 trang tính (sheet) mới vào vị trí cuối:\nThiết lập cùng một màu cho vùng tên các trang tính Trang 1, Bai 1, Sheet3, Bai 5 trong sổ tính Bai tap Tai lop Tuan 3.xlsx.",
+      "hint": "Xem trang “Yeu cau”, dòng 16 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 16 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong sổ tính Bai tap Tai lop Tuan 3.xlsx, thiết lập sao cho trang tinh Bai 1 vẫn…",
+      "text": "Khởi tạo và định dạng trang tính: Lưu lại bài. Tạo sổ tính hoàn toàn mới đặt tên là BT2.xlsx và chèn thêm 2 trang tính (sheet) mới vào vị trí cuối:\nTrong sổ tính Bai tap Tai lop Tuan 3.xlsx, thiết lập sao cho trang tinh Bai 1 vẫn còn tồn tại trên sổ tính này nhưng không nhìn thấy nó.",
+      "hint": "Xem trang “Yeu cau”, dòng 17 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 17 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Cho hiển thị lại trang tính BKNK trong sổ tính Bai tap Tai lop Tuan 3.xlsx.",
+      "text": "Khởi tạo và định dạng trang tính: Lưu lại bài. Tạo sổ tính hoàn toàn mới đặt tên là BT2.xlsx và chèn thêm 2 trang tính (sheet) mới vào vị trí cuối:\nCho hiển thị lại trang tính BKNK trong sổ tính Bai tap Tai lop Tuan 3.xlsx.",
+      "hint": "Xem trang “Yeu cau”, dòng 18 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 18 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong sổ tính Bai tap Tai lop Tuan 3.xlsx, xóa các trang tính BKNK và BTT.",
+      "text": "Khởi tạo và định dạng trang tính: Lưu lại bài. Tạo sổ tính hoàn toàn mới đặt tên là BT2.xlsx và chèn thêm 2 trang tính (sheet) mới vào vị trí cuối:\nTrong sổ tính Bai tap Tai lop Tuan 3.xlsx, xóa các trang tính BKNK và BTT.",
+      "hint": "Xem trang “Yeu cau”, dòng 19 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 19 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu cả 2 sổ tính.",
+      "text": "Khởi tạo và định dạng trang tính: Lưu lại bài. Tạo sổ tính hoàn toàn mới đặt tên là BT2.xlsx và chèn thêm 2 trang tính (sheet) mới vào vị trí cuối:\nLưu cả 2 sổ tính. Sử dụng sổ tính Bai tap Tai lop Tuan 3.xlsx và thực hiện các yêu cầu sau trên trang tính Bai2:",
+      "hint": "Xem trang “Yeu cau”, dòng 20 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 20 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Di chuyển đến ô J25.",
+      "text": "Điều hướng thông qua một trang tính.\nDi chuyển đến ô J25.",
+      "hint": "Xem trang “Yeu cau”, dòng 23 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 23 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Di chuyển đến ô SBC1000000.",
+      "text": "Điều hướng thông qua một trang tính.\nDi chuyển đến ô SBC1000000.",
+      "hint": "Xem trang “Yeu cau”, dòng 24 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 24 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Di chuyển về ô đầu tiên.",
+      "text": "Điều hướng thông qua một trang tính.\nDi chuyển về ô đầu tiên.",
+      "hint": "Xem trang “Yeu cau”, dòng 25 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 25 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Di chuyển đến ô cuối cùng có chứa dữ liệu.",
+      "text": "Điều hướng thông qua một trang tính.\nDi chuyển đến ô cuối cùng có chứa dữ liệu.",
+      "hint": "Xem trang “Yeu cau”, dòng 26 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 26 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Di chuyển đến khối ô N100:P105.",
+      "text": "Điều hướng thông qua một trang tính.\nDi chuyển đến khối ô N100:P105.",
+      "hint": "Xem trang “Yeu cau”, dòng 27 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 27",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 27 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Di chuyển đến khối ô có tên causo2.",
+      "text": "Điều hướng thông qua một trang tính.\nDi chuyển đến khối ô có tên causo2. Sử dụng sổ tính Bai tap Tai lop Tuan 3.xlsx và thực hiện các yêu cầu sau trên trang tính Yeu cau:",
+      "hint": "Xem trang “Yeu cau”, dòng 28 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 28",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 28 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập chế độ không gợi ý tên hàm.",
+      "text": "Tùy chỉnh môi trường làm việc: (không lưu tập tin)\nThiết lập chế độ không gợi ý tên hàm.",
+      "hint": "Xem trang “Yeu cau”, dòng 31 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 31",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 31 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập chế độ không gợi ý cấu trúc (dạng) hàm.",
+      "text": "Tùy chỉnh môi trường làm việc: (không lưu tập tin)\nThiết lập chế độ không gợi ý cấu trúc (dạng) hàm.",
+      "hint": "Xem trang “Yeu cau”, dòng 32 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 32",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 32 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập chế độ sau khi nhấn Enter, hộp định vị vẫn nằm ở tại ô cũ.",
+      "text": "Tùy chỉnh môi trường làm việc: (không lưu tập tin)\nThiết lập chế độ sau khi nhấn Enter, hộp định vị vẫn nằm ở tại ô cũ.",
+      "hint": "Xem trang “Yeu cau”, dòng 33 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 33",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 33 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Dùng chức năng tìm kiếm trang Excel để tìm kiếm chữ thiết trong trang tính Yeu cau.",
+      "text": "Tùy chỉnh môi trường làm việc: (không lưu tập tin)\nDùng chức năng tìm kiếm trang Excel để tìm kiếm chữ thiết trong trang tính Yeu cau. Sử dụng sổ tính Bai tap Tai lop Tuan 3.xlsx và thực hiện các yêu cầu sau:",
+      "hint": "Xem trang “Yeu cau”, dòng 34 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 34",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 34 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu sổ tính hiện tại theo định dạng Excel 2003.",
+      "text": "Lưu sổ tính với nhiều định dạng khác nhau\nLưu sổ tính hiện tại theo định dạng Excel 2003.",
+      "hint": "Xem trang “Yeu cau”, dòng 37 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 37",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 37 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chuyển định dạng của sổ tính hiện tại thành dạng Excel 2016 và lưu sổ tính.",
+      "text": "Lưu sổ tính với nhiều định dạng khác nhau\nChuyển định dạng của sổ tính hiện tại thành dạng Excel 2016 và lưu sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 38 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 38",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 38 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Chọn trang tính Yeu cau, lưu trang tính hiện tại theo dạng PDF với tên trang tinh…",
+      "text": "Lưu sổ tính với nhiều định dạng khác nhau\nChọn trang tính Yeu cau, lưu trang tính hiện tại theo dạng PDF với tên trang tinh hien hanh.pdf, không mở tập tin sau khi lưu.",
+      "hint": "Xem trang “Yeu cau”, dòng 39 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 39",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 39 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu toàn bộ sổ tính theo dạng pdf, không mở tập tin sau khi lưu.",
+      "text": "Lưu sổ tính với nhiều định dạng khác nhau\nLưu toàn bộ sổ tính theo dạng pdf, không mở tập tin sau khi lưu.",
+      "hint": "Xem trang “Yeu cau”, dòng 40 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 40",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 40 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu trang tính hiện hành theo dạng CSV (Comma delimited).",
+      "text": "Lưu sổ tính với nhiều định dạng khác nhau\nLưu trang tính hiện hành theo dạng CSV (Comma delimited).",
+      "hint": "Xem trang “Yeu cau”, dòng 41 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 41",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 41 trong Bai tap Tai lop Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

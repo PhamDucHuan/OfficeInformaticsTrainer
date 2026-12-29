@@ -1,0 +1,93 @@
+{
+  "id": "mos-2016-word-practice-47",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 47,
+  "studyOnly": true,
+  "title": "Tuần 10 · Tại lớp · Data2",
+  "description": "Tuần 10 · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan10/BTTailop_2016_Tuan10.pdf",
+  "template": "Resources/Data2_Tuan10.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "a. Chèn mục lục vào văn bản sau nội dung “Mục lục” cho giống file…",
+      "text": "Mở file Data2_Tuan10.docx. Định dạng văn bản cho giống file Data2_Tuan10_Result.pdf.\na. Chèn mục lục vào văn bản sau nội dung “Mục lục” cho giống file Data2_Tuan10_Result.pdf",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan10_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan10.pdf · trang 4, câu 12",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan10_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "b. Tạo ghi chú cuối trang (Footnote) và ghi chú cuối tài liệu (Endnote) cho văn…",
+      "text": "Mở file Data2_Tuan10.docx. Định dạng văn bản cho giống file Data2_Tuan10_Result.pdf.\nb. Tạo ghi chú cuối trang (Footnote) và ghi chú cuối tài liệu (Endnote) cho văn bản cho giống file Data2_Tuan10_Result.pdf",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan10_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan10.pdf · trang 4, câu 12",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan10_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "c. Chèn bảng tài liệu tham khảo (Bibliography) vào sau tiêu đề “Tham khảo” cho…",
+      "text": "Mở file Data2_Tuan10.docx. Định dạng văn bản cho giống file Data2_Tuan10_Result.pdf.\nc. Chèn bảng tài liệu tham khảo (Bibliography) vào sau tiêu đề “Tham khảo” cho giống file Data2_Tuan10_Result.pdf",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan10_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan10.pdf · trang 4, câu 12",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan10_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "d. Chèn trích dẫn vào văn bản cho giống file Data2_Tuan10_Result.pdf (chèn trích…",
+      "text": "Mở file Data2_Tuan10.docx. Định dạng văn bản cho giống file Data2_Tuan10_Result.pdf.\nd. Chèn trích dẫn vào văn bản cho giống file Data2_Tuan10_Result.pdf (chèn trích dẫn tại các vị trí màu đỏ giống trong file Data2_Tuan10_Result.pdf)",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan10_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan10.pdf · trang 4, câu 12",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan10.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan10_Result.pdf."
+        }
+      ]
+    }
+  ]
+}

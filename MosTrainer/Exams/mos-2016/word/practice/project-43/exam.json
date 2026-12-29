@@ -1,0 +1,125 @@
+{
+  "id": "mos-2016-word-practice-43",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 43,
+  "studyOnly": true,
+  "title": "Tuần 9 · CLC · Tại lớp · Data1",
+  "description": "Tuần 9 · CLC · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/CLC_BT_Word_Tuan9/CLC_BTTL_Word2016_Tuan9.pdf",
+  "template": "Resources/Data1_Tuan9_Input.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những…",
+      "text": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chèn trang bìa (cover page) kiểu Grid\no Trường tiêu đề (Title): nhập “BẢNG BÁO GIÁ”.\no Trường tiêu đề phụ (Subtitle): nhập “DTH”.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan9.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những…",
+      "text": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chèn tiêu đề đầu trang (header) kiểu Banded\no Không hiển thị tiêu đề đầu trang cho trang bìa.\no Nhập nội dung “BÁO GIÁ VĂN PHÒNG PHẨM” cho trường tiêu đề (Title) của tiêu đề đầu trang.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan9.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những…",
+      "text": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chèn tiêu đề chân trang (footer) kiểu Retrospect\no Xóa trường Author, thay bằng hình logo.\no Nhập thêm chữ “Trang” trước số thứ tự trang.\no Định dạng số trang bắt đầu từ 0.\no Tuỳ chỉnh kích thước tiêu đề chân trang đến mép giấy là 0.7”.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan9.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn ngắt vùng (section break) trước “Bảng 2”.",
+      "text": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chèn ngắt vùng (section break) trước “Bảng 2”.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan9.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những…",
+      "text": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chèn tiêu đề đầu trang (header) cho phân vùng 2 (section 2):\no Tiêu đề trang đầu tiên không khác tiêu đề các trang còn lại (Không có Different First Page).\no Tiêu đề phân vùng sau không giống tiêu đề phân vùng trước nó (Không Link to Previous).\no Tiêu đề đầu trang kiểu Integral.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan9.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những…",
+      "text": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chèn tiêu đề chân trang (footer) cho phân vùng 2 (section 2):\no Tiêu đề trang đầu tiên không khác tiêu đề các trang còn lại (Không có Different First Page).\no Tiêu đề phân vùng sau không giống tiêu đề phân vùng trước nó (Không Link to Previous).\no Tiêu đề chân trang (footer) kiểu Semaphore.\no Định dạng số trang tiếp tục từ trang trước.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan9.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Output.pdf."
+        }
+      ]
+    }
+  ]
+}

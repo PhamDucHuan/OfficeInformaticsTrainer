@@ -1,0 +1,227 @@
+{
+  "id": "mos-2016-excel-practice-16",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 16,
+  "studyOnly": true,
+  "title": "Tuần 7 · CLC · Tại lớp",
+  "description": "Tuần 7 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/CLC_BaiTap_Excel_Tuan7/CLC_BTTL_Excel_Tuan7.xlsx",
+  "template": "Resources/CLC_BTTL_Excel_Tuan7.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trong trang tính Basic, nhập các ô công thức cho Bảng 1 và Bảng 2",
+      "text": "Tạo công thức, độ ưu tiên công thức, tên vùng ô\nTrong trang tính Basic, nhập các ô công thức cho Bảng 1 và Bảng 2",
+      "hint": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 6",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Basic, đặt tên vùng ô A20:A23 là x, B20:B23 là y. Sử dụng tên…",
+      "text": "Tạo công thức, độ ưu tiên công thức, tên vùng ô\nTrong trang tính Basic, đặt tên vùng ô A20:A23 là x, B20:B23 là y. Sử dụng tên vùng ô x, y, nhập các ô công thức cho Bảng 3",
+      "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 7",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Quarter4, tính tổng doanh thu từng mặt hàng của quý 4 (Q4), sau…",
+      "text": "Tạo công thức, độ ưu tiên công thức, tên vùng ô\nTrong trang tính Quarter4, tính tổng doanh thu từng mặt hàng của quý 4 (Q4), sau đó tính tổng doanh thu của tất cả các mặt hàng trong quý 4.",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Quarter4, sửa địa chỉ vùng ô quarter4 để chỉ chứa doanh thu của…",
+      "text": "Tạo công thức, độ ưu tiên công thức, tên vùng ô\nTrong trang tính Quarter4, sửa địa chỉ vùng ô quarter4 để chỉ chứa doanh thu của tháng 10, 11 và 12.",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sửa công thức trong ô D7 để công thức tính đúng tỉ lệ.",
+      "text": "Các hàm cơ bản, các hàm chuỗi, ngày tháng Trong trang tính Summary, tổng hợp dữ liệu doanh số 4 quý từ 4 trang tính Quarter1, Quarter2, Quarter3 và Quarter4, sau đó thực hiện các yêu cầu sau:\nSửa công thức trong ô D7 để công thức tính đúng tỉ lệ.",
+      "hint": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong ô B10, dùng hàm lấy ra năm hiện tại.",
+      "text": "Các hàm cơ bản, các hàm chuỗi, ngày tháng Trong trang tính Summary, tổng hợp dữ liệu doanh số 4 quý từ 4 trang tính Quarter1, Quarter2, Quarter3 và Quarter4, sau đó thực hiện các yêu cầu sau:\nTrong ô B10, dùng hàm lấy ra năm hiện tại.",
+      "hint": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong ô B11, tính tổng doanh thu cả năm.",
+      "text": "Các hàm cơ bản, các hàm chuỗi, ngày tháng Trong trang tính Summary, tổng hợp dữ liệu doanh số 4 quý từ 4 trang tính Quarter1, Quarter2, Quarter3 và Quarter4, sau đó thực hiện các yêu cầu sau:\nTrong ô B11, tính tổng doanh thu cả năm.",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong ô B12, tìm doanh số bán hàng trung bình của tất cả các mặt hàng trong tất…",
+      "text": "Các hàm cơ bản, các hàm chuỗi, ngày tháng Trong trang tính Summary, tổng hợp dữ liệu doanh số 4 quý từ 4 trang tính Quarter1, Quarter2, Quarter3 và Quarter4, sau đó thực hiện các yêu cầu sau:\nTrong ô B12, tìm doanh số bán hàng trung bình của tất cả các mặt hàng trong tất cả các tháng của năm sử dụng tham chiếu tên vùng ô (quarter1, quarter2, quarter3 và quarter4)",
+      "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong ô B13, tìm doanh số bán hàng nhiều nhất của các mặt hàng trong tất cả các…",
+      "text": "Các hàm cơ bản, các hàm chuỗi, ngày tháng Trong trang tính Summary, tổng hợp dữ liệu doanh số 4 quý từ 4 trang tính Quarter1, Quarter2, Quarter3 và Quarter4, sau đó thực hiện các yêu cầu sau:\nTrong ô B13, tìm doanh số bán hàng nhiều nhất của các mặt hàng trong tất cả các tháng của năm sử dụng tham chiếu tên vùng ô như câu d/",
+      "hint": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong ô B14, tìm giá trị lỗ lớn nhất của các mặt hàng trong tất cả các tháng của…",
+      "text": "Các hàm cơ bản, các hàm chuỗi, ngày tháng Trong trang tính Summary, tổng hợp dữ liệu doanh số 4 quý từ 4 trang tính Quarter1, Quarter2, Quarter3 và Quarter4, sau đó thực hiện các yêu cầu sau:\nTrong ô B14, tìm giá trị lỗ lớn nhất của các mặt hàng trong tất cả các tháng của năm sử dụng tham chiếu tên vùng ô như câu d/",
+      "hint": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Order, sử dụng công thức phù hợp tính giá trị cho các cột từ…",
+      "text": "Các hàm cơ bản, các hàm chuỗi, ngày tháng\nTrong trang tính Order, sử dụng công thức phù hợp tính giá trị cho các cột từ Order Value đến Payment ($) theo các hướng dẫn bên dưới bảng, sau đó tính các giá trị của dòng Total.",
+      "hint": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Điền dữ liệu cho các cột Day, Month, Year",
+      "text": "Các hàm cơ bản, các hàm chuỗi, ngày tháng Trong trang tính Order, biết mã đặt hàng (OrderID) có 2 ký tự đầu là ngày, 2 ký tự tiếp theo là tháng và 4 ký tự cuối là năm. Thực hiện các yêu cầu sau:\nĐiền dữ liệu cho các cột Day, Month, Year",
+      "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Kết hợp Day, Month, Year thành chuỗi ngày tháng trong cột Date, định dạng cột…",
+      "text": "Các hàm cơ bản, các hàm chuỗi, ngày tháng Trong trang tính Order, biết mã đặt hàng (OrderID) có 2 ký tự đầu là ngày, 2 ký tự tiếp theo là tháng và 4 ký tự cuối là năm. Thực hiện các yêu cầu sau:\nKết hợp Day, Month, Year thành chuỗi ngày tháng trong cột Date, định dạng cột Date với kiểu dd/mm/yyyy.",
+      "hint": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Order, tại cột After 1/1/2000? và cột Before 31/12/2004? kiểm…",
+      "text": "Các hàm cơ bản, các hàm chuỗi, ngày tháng Trong trang tính Order, biết mã đặt hàng (OrderID) có 2 ký tự đầu là ngày, 2 ký tự tiếp theo là tháng và 4 ký tự cuối là năm. Thực hiện các yêu cầu sau:\nTrong trang tính Order, tại cột After 1/1/2000? và cột Before 31/12/2004? kiểm tra ngày đặt hàng có sau ngày 1/1/2000 và trước ngày 31/12/2004 không?",
+      "hint": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Practice, tính bảng nhân 20x20 bằng tham chiếu ô với số thao tác…",
+      "text": "Các hàm cơ bản, các hàm chuỗi, ngày tháng\nTrong trang tính Practice, tính bảng nhân 20x20 bằng tham chiếu ô với số thao tác ít nhất.",
+      "hint": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

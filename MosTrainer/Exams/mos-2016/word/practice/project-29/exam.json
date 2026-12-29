@@ -1,0 +1,237 @@
+{
+  "id": "mos-2016-word-practice-29",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 29,
+  "studyOnly": true,
+  "title": "Tuần 7 · Tại lớp · Data1",
+  "description": "Tuần 7 · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan7/BTTailop_2016_Tuan7.pdf",
+  "template": "Resources/Data1_Tuan7.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Mở file Data1_Tuan7.docx. Chèn ngắt trang trước đoạn văn bản bắt đầu bởi “Với mức…",
+      "text": "Mở file Data1_Tuan7.docx. Chèn ngắt trang trước đoạn văn bản bắt đầu bởi “Với mức giá hấp dẫn …” (đoạn thứ 2).",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng kiểu Heading 2 cho các nội dung từ “Combo 3N2Đ…” đến “…đồng/khách”, từ…",
+      "text": "Định dạng kiểu Heading 2 cho các nội dung từ “Combo 3N2Đ…” đến “…đồng/khách”, từ “HOẶC nâng cấp…” đến “…bao gồm”, “Điều kiện sử dụng” và “Hướng dẫn cách đặt khuyến mãi này:”.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi màu nền của kiểu Heading 2 là Green, Accent 1, Lighter 80% và đổi kiểu…",
+      "text": "Thay đổi màu nền của kiểu Heading 2 là Green, Accent 1, Lighter 80% và đổi kiểu chữ của kiểu Heading 2 là Tw Cen MT (Body).",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 1, câu 3",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng WordArt kiểu Fill – White, Outline – Accent 2, Hard Shadow – Accent 2…",
+      "text": "Định dạng WordArt kiểu Fill – White, Outline – Accent 2, Hard Shadow – Accent 2 và WrapText kiểu Square cho nội dung “Du lịch Đà Lạt” ở đầu văn bản như sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 1, câu 4",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng Wrap Text kiểu Top and Bottom và hiệu ứng chữ (Text Effect Transform)…",
+      "text": "Định dạng Wrap Text kiểu Top and Bottom và hiệu ứng chữ (Text Effect Transform) kiểu Inflate cho WordArt vừa tạo như mẫu sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng màu nền kiểu Green, Accent 1, chọn hiệu ứng (Shape Effects) làm mờ cạnh…",
+      "text": "Định dạng màu nền kiểu Green, Accent 1, chọn hiệu ứng (Shape Effects) làm mờ cạnh cho nền của WordArt kiểu Soft Edges 25 point và định dạng sao cho WordArt nằm giữa trang theo chiều ngang (Align Center) như hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 2, câu 6",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn WordArt kiểu Fill – White, Outline – Accent 2, Hard Shadow – Accent 2 với…",
+      "text": "Chèn WordArt kiểu Fill – White, Outline – Accent 2, Hard Shadow – Accent 2 với nội dung “Thông tin thêm” ở đầu trang 2 theo mẫu sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 2, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 2, câu 7",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 2, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Mở file Cac uu dai khac.pdf. Chụp lại màn hình các ưu đãi, chèn vào văn bản và…",
+      "text": "Mở file Cac uu dai khac.pdf. Chụp lại màn hình các ưu đãi, chèn vào văn bản và định dạng vị trí các hình (Send Forward, Send Backward) cho giống với mẫu sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 3, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 3, câu 8",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 3, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn 2 TextBox, nhập nội dung và đặt tại các vị trí như hình sau:",
+      "text": "Chèn 2 TextBox, nhập nội dung và đặt tại các vị trí như hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 4, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 4, câu 9",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 4, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng 2 TextBox vừa chèn theo mẫu sau:",
+      "text": "Định dạng 2 TextBox vừa chèn theo mẫu sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 4, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 4, câu 10",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 4, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên BTTL_Tuan7.docx.",
+      "text": "Lưu văn bản với tên BTTL_Tuan7.docx.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 5, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 5, câu 11",
+      "images": [
+        "Mau/Trang-5.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 5, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf."
+        }
+      ]
+    }
+  ]
+}

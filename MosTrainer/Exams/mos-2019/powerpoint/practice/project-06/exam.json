@@ -6,7 +6,7 @@
   "category": "practice",
   "projectNumber": 6,
   "studyOnly": true,
-  "title": "Project 6 – TINHOCSAOVIET",
+  "title": "Project 6 – Tin Học Cần Thơ",
   "description": "PowerPoint 2019. Ôn luyện. 8 câu theo Giao_trinh_MOS_2019.docx, mục P6. Đối chiếu bài làm với hướng dẫn; chưa chấm điểm tự động.",
   "sourceReference": "P6, Ôn luyện, Project 6",
   "template": "Resources/PowerPoint - Project 06.pptx",
@@ -15,14 +15,14 @@
   "tasks": [
     {
       "title": "Header và Footer trong Handout Master",
-      "text": "Trong Handout Master, đổi Header bên trái và Footer bên trái theo nội dung yêu cầu.",
-      "hint": "View > Handout Master. Bật Header/Footer nếu cần, chọn placeholder Header bên trái và Footer bên trái, sửa theo nguyên văn nội dung đề. Nếu nhiệm vụ yêu cầu đặt nội dung trường bản in, kiểm tra thêm Insert > Header & Footer > Notes and Handouts. Close Master View, File > Print > chọn một bố cục Handouts để kiểm tra. Nội dung phải nhập không có trong đề bài nên không tự điền.",
+      "text": "Trong Handout Master, đặt Header bên trái là “Tin Học Cần Thơ Channel” và Footer bên trái là “https://tinhoccantho.vn/”.",
+      "hint": "View > Handout Master. Bật Header/Footer nếu cần, chọn placeholder Header bên trái và Footer bên trái, sửa theo nguyên văn nội dung đề. Nếu nhiệm vụ yêu cầu đặt nội dung trường bản in, kiểm tra thêm Insert > Header & Footer > Notes and Handouts. Close Master View, File > Print > chọn một bố cục Handouts để kiểm tra.",
       "sourceReference": "P6, Ôn luyện, Project 6, Câu 1",
       "checks": [
         {
           "type": "manual.review",
           "mosRequirement": true,
-          "reason": "Đề chưa có nội dung Header/Footer bên trái Handout Master. Cần chuỗi chính xác để chấm nội dung và vị trí."
+          "reason": "Đối chiếu Header “Tin Học Cần Thơ Channel” và Footer “https://tinhoccantho.vn/” ở bên trái Handout Master."
         }
       ],
       "gradingStatus": "review",

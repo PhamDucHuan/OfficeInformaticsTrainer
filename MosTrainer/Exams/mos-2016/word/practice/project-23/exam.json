@@ -1,0 +1,80 @@
+{
+  "id": "mos-2016-word-practice-23",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 23,
+  "studyOnly": true,
+  "title": "Tuần 6 · Tại lớp · Data2",
+  "description": "Tuần 6 · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan6/BTTailop_2016_Tuan6.pdf",
+  "template": "Resources/Data2_Tuan6.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "a. Chèn hình “iPhone.jpg” vào văn bản tại vị trí giống như file…",
+      "text": "Mở file Data2_Tuan6.docx. Thực hiện các yêu cầu sau và định dạng sao cho văn bản giống như file Data2_Tuan6_Result.pdf.\na. Chèn hình “iPhone.jpg” vào văn bản tại vị trí giống như file Data2_Tuan6_Result.pdf. Định dạng kích cỡ (Chiều cao: 3.25”, chiều ngang: 6.5”), Wrap Text kiểu Top and Bottom, kiểu hình (Picture Styles) là Reflected Rounded Rectangle và đặt vị trí hình cho giống file Data2_Tuan6_Result.pdf",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan6_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 5, câu 12",
+      "images": [
+        "Mau/Trang-5.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-6.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan6_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "b. Chèn 3 Shape mới, nhập nội dung và định dạng kích cỡ, Wrap Text vị trí của 3…",
+      "text": "Mở file Data2_Tuan6.docx. Thực hiện các yêu cầu sau và định dạng sao cho văn bản giống như file Data2_Tuan6_Result.pdf.\nb. Chèn 3 Shape mới, nhập nội dung và định dạng kích cỡ, Wrap Text vị trí của 3 Shape này cho giống file Data2_Tuan6_Result.pdf",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan6_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 5, câu 12",
+      "images": [
+        "Mau/Trang-5.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-6.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan6_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "c. Nhóm 3 Shape vừa tạo thành 1 Shape",
+      "text": "Mở file Data2_Tuan6.docx. Thực hiện các yêu cầu sau và định dạng sao cho văn bản giống như file Data2_Tuan6_Result.pdf.\nc. Nhóm 3 Shape vừa tạo thành 1 Shape",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan6_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 5, câu 12",
+      "images": [
+        "Mau/Trang-5.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-6.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan6_Result.pdf."
+        }
+      ]
+    }
+  ]
+}

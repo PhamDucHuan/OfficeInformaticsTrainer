@@ -77,7 +77,16 @@ public sealed class MosSetupDialog : Form
         page.Controls.Add(Theme.Label(L("Học viên:", "Student:")), 0, 3); _student.Text = student; _student.ReadOnly = accountNameLocked; _student.Dock = DockStyle.Fill; _student.MinimumSize = new Size(180, 0); page.Controls.Add(_student, 1, 3);
         var note = Theme.Label("", 9, color: Theme.Muted); note.Dock = DockStyle.Fill; note.AutoSize = false; page.Controls.Add(note, 0, 4); page.SetColumnSpan(note, 2);
         void ModeNote() => note.Text = Training ? L("Đào tạo: có hướng dẫn, kiểm tra từng câu và đồng hồ đếm lên.", "Training: view guidance, check individual questions, and track elapsed time.") : L("Kiểm tra: giới hạn thời gian, xem kết quả sau khi chấm bài.", "Testing: work within the time limit and see results after grading.");
-        _mode.SelectedIndexChanged += (_, _) => ModeNote(); ModeNote();
+        bool selfReview = exam.OfficeVersionKey == OfficeVersions.Office2016 && exam.StudyOnly;
+        if (selfReview)
+            note.Text = exam.HasTemplate
+                ? L("Tự đối chiếu với đề và mẫu trong Tài nguyên. Bài này chưa chấm tự động.", "Compare your work with the original in Resources. Self-review only.")
+                : L("Chỉ đọc đề. Chưa có văn bản gốc đi kèm các câu hỏi này.", "Reading only. The original documents are missing.");
+        else
+        {
+            _mode.SelectedIndexChanged += (_, _) => ModeNote();
+            ModeNote();
+        }
         var stats = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 3, RowCount = 1 };
         for (int i = 0; i < 3; i++) stats.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F / 3));
         void Stat(int i, string number, string caption)
@@ -88,7 +97,10 @@ public sealed class MosSetupDialog : Form
             tile.Controls.Add(n); tile.Controls.Add(c); stats.Controls.Add(tile, i, 0);
         }
         bool practice = exam.Category == ExamCollections.Practice;
-        Stat(0, exam.QuestionCount.ToString(), L("Câu hỏi", "Questions")); Stat(1, (exam.TimeMinutes > 0 ? exam.TimeMinutes : 50).ToString(), L("Phút", "Minutes")); Stat(2, practice ? "70" : "700", practice ? L("Điểm đạt / 100", "Passing score / 100") : L("Điểm đạt / 1.000", "Passing score / 1,000"));
+        Stat(0, exam.QuestionCount.ToString(), L("Câu hỏi", "Questions"));
+        Stat(1, (exam.TimeMinutes > 0 ? exam.TimeMinutes : 50).ToString(), L("Phút", "Minutes"));
+        if (selfReview) Stat(2, "—", L("Tự đối chiếu", "Self-review"));
+        else Stat(2, practice ? "70" : "700", practice ? L("Điểm đạt / 100", "Passing score / 100") : L("Điểm đạt / 1.000", "Passing score / 1,000"));
         page.Controls.Add(stats, 0, 5); page.SetColumnSpan(stats, 2);
         var buttons = new FlowLayoutPanel { Dock = DockStyle.Fill, FlowDirection = FlowDirection.RightToLeft, WrapContents = false };
         var start = MosVisuals.Action(L("Bắt đầu kiểm tra", "Start exam"), Color.FromArgb(17, 110, 184), (_, _) => { DialogResult = DialogResult.OK; }); start.AccessibleName = L("Bắt đầu kiểm tra MOS", "Start MOS exam"); buttons.Controls.Add(start);
@@ -96,6 +108,12 @@ public sealed class MosSetupDialog : Form
         var cancel = MosVisuals.Action(L("Hủy bỏ", "Cancel"), Color.Gray, (_, _) => DialogResult = DialogResult.Cancel); buttons.Controls.Add(cancel);
         var preview = MosVisuals.Action(L("Xem đề", "Preview"), MosVisuals.Blue, (_, _) => DialogResult = DialogResult.Ignore); preview.Width = 85; buttons.Controls.Add(preview);
         page.Controls.Add(buttons, 0, 6); page.SetColumnSpan(buttons, 2); AcceptButton = start; CancelButton = cancel;
+        if (selfReview && !exam.HasTemplate)
+        {
+            start.Visible = false;
+            _mode.Enabled = false;
+            AcceptButton = preview;
+        }
         Controls.Add(page); Controls.Add(side); ResumeLayout(true);
     }
 }

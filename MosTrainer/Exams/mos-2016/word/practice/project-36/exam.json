@@ -1,0 +1,137 @@
+{
+  "id": "mos-2016-word-practice-36",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 36,
+  "studyOnly": true,
+  "title": "Tuần 8 · Tại lớp · Data2",
+  "description": "Tuần 8 · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan8/BTTailop_2016_Tuan8.pdf",
+  "template": "Resources/Data2_Tuan8.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "a. Chèn thêm một cột ở vị trí đầu tiên trong bảng, gộp các ô trong cột vừa chèn…",
+      "text": "Bài tập thêm: Mở file Data2_Tuan8.docx. Định dạng văn bản cho giống file Data2_Tuan8_Result.pdf.\na. Chèn thêm một cột ở vị trí đầu tiên trong bảng, gộp các ô trong cột vừa chèn thành một ô duy nhất. Nhập nội dung như trong file Data2_Tuan8_Result.pdf vào ô đã gộp và định dạng cho giống file Data2_Tuan8_Result.pdf",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 4, câu 13",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "b. Định dạng kiểu chữ, kích cỡ chữ, màu chữ cho các nội dung trong bảng cho giống…",
+      "text": "Bài tập thêm: Mở file Data2_Tuan8.docx. Định dạng văn bản cho giống file Data2_Tuan8_Result.pdf.\nb. Định dạng kiểu chữ, kích cỡ chữ, màu chữ cho các nội dung trong bảng cho giống file Data2_Tuan8_Result.pdf",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 4, câu 13",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "c. Tô màu và viền khung cho các ô trong bảng cho giống file Data2_Tuan8_Result.pdf",
+      "text": "Bài tập thêm: Mở file Data2_Tuan8.docx. Định dạng văn bản cho giống file Data2_Tuan8_Result.pdf.\nc. Tô màu và viền khung cho các ô trong bảng cho giống file Data2_Tuan8_Result.pdf",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 4, câu 13",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "d. Thay đổi khoảng cách lề của các ô tương ứng trong bảng cho giống file…",
+      "text": "Bài tập thêm: Mở file Data2_Tuan8.docx. Định dạng văn bản cho giống file Data2_Tuan8_Result.pdf.\nd. Thay đổi khoảng cách lề của các ô tương ứng trong bảng cho giống file Data2_Tuan8_Result.pdf",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 4, câu 13",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "e. Thay đổi độ rộng các cột của bảng cho giống file Data2_Tuan8_Result.pdf",
+      "text": "Bài tập thêm: Mở file Data2_Tuan8.docx. Định dạng văn bản cho giống file Data2_Tuan8_Result.pdf.\ne. Thay đổi độ rộng các cột của bảng cho giống file Data2_Tuan8_Result.pdf",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 4, câu 13",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "f. Chèn thêm các ký tự đặc biệt (Symbol) vào các vị trí tương ứng ở hai cột cuối…",
+      "text": "Bài tập thêm: Mở file Data2_Tuan8.docx. Định dạng văn bản cho giống file Data2_Tuan8_Result.pdf.\nf. Chèn thêm các ký tự đặc biệt (Symbol) vào các vị trí tương ứng ở hai cột cuối cùng của bảng, định dạng kích cỡ và màu sắc cho các ký tự đặc biệt cho giống file Data2_Tuan8_Result.pdf",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 4, câu 13",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf."
+        }
+      ]
+    }
+  ]
+}

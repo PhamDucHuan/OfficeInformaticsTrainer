@@ -1,0 +1,169 @@
+{
+  "id": "mos-2016-word-practice-52",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 52,
+  "studyOnly": true,
+  "title": "Tuần 11 · Tại lớp · Data1",
+  "description": "Tuần 11 · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan11/BTTailop_2016_Tuan11.pdf",
+  "template": "Resources/Data1_Tuan11.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Mở file Data1_Tuan11.docx. Tạo một nhãn tùy chỉnh cho chú thích hình với tên “Hình”.",
+      "text": "Mở file Data1_Tuan11.docx. Tạo một nhãn tùy chỉnh cho chú thích hình với tên “Hình”.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan11.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo chú thích hình (caption) cho các hình trong văn bản cho giống hình sau:",
+      "text": "Tạo chú thích hình (caption) cho các hình trong văn bản cho giống hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan11.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn danh mục hình ảnh (Table of Figures) vào văn bản và đặt sau nội dung “Danh…",
+      "text": "Chèn danh mục hình ảnh (Table of Figures) vào văn bản và đặt sau nội dung “Danh mục hình minh họa” cho giống hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan11.pdf · trang 2, câu 3",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn hình “2010.jpg” vào văn bản và canh giữa trang theo chiều ngang.",
+      "text": "Chèn hình “2010.jpg” vào văn bản và canh giữa trang theo chiều ngang.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan11.pdf · trang 3, câu 4",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo chú thích hình (caption) cho hình vừa chèn theo mẫu sau:",
+      "text": "Tạo chú thích hình (caption) cho hình vừa chèn theo mẫu sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan11.pdf · trang 3, câu 5",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Cập nhật danh mục hình ảnh (Update Table of Figures) trong văn bản cho giống hình…",
+      "text": "Cập nhật danh mục hình ảnh (Update Table of Figures) trong văn bản cho giống hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan11.pdf · trang 3, câu 6",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên BTTL1_Tuan11.docx.",
+      "text": "Lưu văn bản với tên BTTL1_Tuan11.docx.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan11.pdf · trang 3, câu 7",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 3, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Mở file Data1_Tuan11.docx. In các trang lẻ của văn bản thành tập tin “Sample.xps”…",
+      "text": "Mở file Data1_Tuan11.docx. In các trang lẻ của văn bản thành tập tin “Sample.xps” với hai trang trên một tờ giấy (2 Pages Per Sheet).",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 4, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan11.pdf · trang 4, câu 9",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 4, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf."
+        }
+      ]
+    }
+  ]
+}

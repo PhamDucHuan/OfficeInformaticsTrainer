@@ -1,0 +1,204 @@
+{
+  "id": "mos-2016-word-practice-04",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 4,
+  "studyOnly": true,
+  "title": "Tuần 2 · CLC · Tại lớp",
+  "description": "Tuần 2 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/CLC_BT_Word_Tuan2/CLC_BTTL_Word2016_Tuan2.pdf",
+  "template": "Resources/Data1_Tuan2_Input.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Mở Microsoft Word 2016, tạo thêm thẻ “Thường dùng” gồm các nhóm lệnh như hình sau:",
+      "text": "Mở Microsoft Word 2016, tạo thêm thẻ “Thường dùng” gồm các nhóm lệnh như hình sau:",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan2.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tùy chỉnh thanh Ribbon bằng cách hiển thị thêm hoặc tắt bớt nút lệnh cho giống…",
+      "text": "Tùy chỉnh thanh Ribbon bằng cách hiển thị thêm hoặc tắt bớt nút lệnh cho giống hình sau:",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan2.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng mẫu (template) Resume có sẵn trong Word để tự thiết kế một mẫu lý lịch.",
+      "text": "Sử dụng mẫu (template) Resume có sẵn trong Word để tự thiết kế một mẫu lý lịch.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan2.pdf · trang 1, câu 3",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Mở file Data1_Tuan2_Input.docx. Sử dụng tập tin GioiThieu.docx để thêm nội dung…",
+      "text": "Mở file Data1_Tuan2_Input.docx. Sử dụng tập tin GioiThieu.docx để thêm nội dung vào Data1_Tuan2_Input.docx và định dạng như file Data1_Tuan2_Output.pdf Gợi ý:\n• Chèn nội dung của tập tin GioiThieu.docx vào sau tiêu đề “Giới thiệu về trường”\n• Chèn ký tự đặc biệt Registered vào sau chữ “TDTU” ở đầu văn bản",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan2.pdf · trang 1, câu 4",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên TDTU.docx.",
+      "text": "Lưu văn bản với tên TDTU.docx.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan2.pdf · trang 2, câu 5",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên TDTU.pdf.",
+      "text": "Lưu văn bản với tên TDTU.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan2.pdf · trang 2, câu 6",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên TDT sao cho tương thích với các phiên bản cũ hơn.",
+      "text": "Lưu văn bản với tên TDT sao cho tương thích với các phiên bản cũ hơn.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan2.pdf · trang 2, câu 7",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tuỳ chỉnh chế độ lưu văn bản tự động sau 3 phút với thư mục lưu tự động là…",
+      "text": "Tuỳ chỉnh chế độ lưu văn bản tự động sau 3 phút với thư mục lưu tự động là CLC_T2_HoTen_MSSV nằm trên ổ đĩa E:.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan2.pdf · trang 2, câu 8",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Kiểm tra văn bản và xóa các thông tin thuộc tính và thông tin cá nhân trong văn bản.",
+      "text": "Kiểm tra văn bản và xóa các thông tin thuộc tính và thông tin cá nhân trong văn bản.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan2.pdf · trang 2, câu 9",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập tùy chọn Word để hiển thị ký tự đánh dấu đoạn trong văn bản.",
+      "text": "Thiết lập tùy chọn Word để hiển thị ký tự đánh dấu đoạn trong văn bản.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan2.pdf · trang 2, câu 10",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo mới văn bản, gõ và định dạng như sau.",
+      "text": "Tạo mới văn bản, gõ và định dạng như sau.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf.",
+      "sourceReference": "CLC_BTTL_Word2016_Tuan2.pdf · trang 2, câu 11",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+        }
+      ]
+    }
+  ]
+}

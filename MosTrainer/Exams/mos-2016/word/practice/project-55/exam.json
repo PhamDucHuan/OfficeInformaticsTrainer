@@ -1,0 +1,85 @@
+{
+  "id": "mos-2016-word-practice-55",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 55,
+  "studyOnly": true,
+  "title": "Tuần 11 · Về nhà · Data4",
+  "description": "Tuần 11 · Về nhà · Data4. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan11/BTVenha_2016_Tuan11.pdf",
+  "template": "Resources/Data4_Tuan11.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Mở file Data4_Tuan11.docx. Tạo một nhãn tùy chỉnh cho chú thích hình với tên…",
+      "text": "Mở file Data4_Tuan11.docx. Tạo một nhãn tùy chỉnh cho chú thích hình với tên “Hình minh họa”.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Tạo chú thích hình (caption) cho các hình trong văn bản với nhãn là “Hình minh…",
+      "text": "Tạo chú thích hình (caption) cho các hình trong văn bản với nhãn là “Hình minh họa”, kiểu đánh số La Mã (I, II, III,…) và nội dung chú thích hình như sau:\na. Hình đầu tiên là “-Biểu trưng của Giờ Trái Đất”.\nb. Hình thứ hai là “-Đấu trường La Mã – Giờ Trái Đất 2008”.\nc. Hình thứ ba là “-Thành phố Hồ Chí Minh – Giờ Trái Đất 2009”.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 2 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Chèn danh mục hình ảnh (Table of Figures) vào văn bản và đặt sau nội dung “Danh…",
+      "text": "Chèn danh mục hình ảnh (Table of Figures) vào văn bản và đặt sau nội dung “Danh mục hình minh họa” theo yêu cầu sau: Kiểu Formal, không dùng Tab Leader, nhãn là \"Hình minh họa\".",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 3 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 3",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 3 để xem bố cục và minh họa."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên BTVN1_Tuan11.docx.",
+      "text": "Lưu văn bản với tên BTVN1_Tuan11.docx.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 4 để xem bố cục và minh họa.",
+      "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 1, câu 4",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 1, câu 4 để xem bố cục và minh họa."
+        }
+      ]
+    }
+  ]
+}

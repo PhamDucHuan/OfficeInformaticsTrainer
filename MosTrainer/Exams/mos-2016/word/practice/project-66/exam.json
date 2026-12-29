@@ -1,0 +1,479 @@
+{
+  "id": "mos-2016-word-practice-66",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 66,
+  "studyOnly": true,
+  "title": "Tuần 14 · Ôn tập (đọc đề)",
+  "description": "Chỉ có bảng câu hỏi. Thiếu các văn bản đầu vào ghi trong đề, cần bổ sung để thực hành.",
+  "sourceReference": "word/BT_On_Word_Tuan14.xlsx",
+  "template": "",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Petrolimex.docx · Chuyển nội dung bắt đầu từ \"Sản phẩm...\" đến \"...16,560\" thành…",
+      "text": "Petrolimex.docx · Chuyển nội dung bắt đầu từ \"Sản phẩm...\" đến \"...16,560\" thành bảng với kí tự phân cách là kí tự tab.",
+      "hint": "Đề gốc yêu cầu Petrolimex.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 1 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 2",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Petrolimex.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 1 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Petrolimex.docx · Sắp xếp bảng tăng dần theo cột Vùng 1",
+      "text": "Petrolimex.docx · Sắp xếp bảng tăng dần theo cột Vùng 1",
+      "hint": "Đề gốc yêu cầu Petrolimex.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 2 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 3",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Petrolimex.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 2 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Petrolimex.docx · Áp dụng kiểu Grid Table 4 - Accent 1 cho bảng",
+      "text": "Petrolimex.docx · Áp dụng kiểu Grid Table 4 - Accent 1 cho bảng",
+      "hint": "Đề gốc yêu cầu Petrolimex.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 3 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 4",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Petrolimex.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 3 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Petrolimex.docx · Chèn sơ đồ (SmartArt) kiểu Equation vào văn bản ngay trước nội…",
+      "text": "Petrolimex.docx · Chèn sơ đồ (SmartArt) kiểu Equation vào văn bản ngay trước nội dung \"Ghi chú\". Nhập lần lượt các nội dung \"E5\", \"A95\", \"Xăng\" vào sơ đồ.",
+      "hint": "Đề gốc yêu cầu Petrolimex.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 4 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 5",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Petrolimex.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 4 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Petrolimex.docx · Áp dụng kiểu (Style) Intense Emphasis cho nội dung \"Giá bán lẻ…",
+      "text": "Petrolimex.docx · Áp dụng kiểu (Style) Intense Emphasis cho nội dung \"Giá bán lẻ xăng dầu Petrolimex\" ở đầu văn bản.",
+      "hint": "Đề gốc yêu cầu Petrolimex.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 5 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 6",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Petrolimex.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 5 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Petrolimex.docx · Đổi màu nền tất cả các trang văn bản thành Blue, Accent 1,…",
+      "text": "Petrolimex.docx · Đổi màu nền tất cả các trang văn bản thành Blue, Accent 1, Lighter 80%",
+      "hint": "Đề gốc yêu cầu Petrolimex.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 6 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 7",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Petrolimex.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 6 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Petrolimex.docx · Nhập chuỗi \"Petrolimex\" vào thuộc tính Company của văn bản",
+      "text": "Petrolimex.docx · Nhập chuỗi \"Petrolimex\" vào thuộc tính Company của văn bản",
+      "hint": "Đề gốc yêu cầu Petrolimex.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 7 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Petrolimex.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 7 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Time management.docx · Thay đổi khoảng cách dòng cho toàn bộ văn bản thành 1.5…",
+      "text": "Time management.docx · Thay đổi khoảng cách dòng cho toàn bộ văn bản thành 1.5 lines.",
+      "hint": "Đề gốc yêu cầu Time management.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 8 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Time management.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 8 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Time management.docx · Áp dụng kiểu Center Shadow Rectangle cho hình trong văn bản",
+      "text": "Time management.docx · Áp dụng kiểu Center Shadow Rectangle cho hình trong văn bản",
+      "hint": "Đề gốc yêu cầu Time management.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 9 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Time management.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 9 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Time management.docx · Di chuyển hình trong văn bản sao cho hình nằm ở trước tiêu…",
+      "text": "Time management.docx · Di chuyển hình trong văn bản sao cho hình nằm ở trước tiêu đề \"Lên danh sách những việc phải làm\"",
+      "hint": "Đề gốc yêu cầu Time management.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 10 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Time management.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 10 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Time management.docx · Chèn tiêu đề đầu trang (header) kiểu Motion (Even Page)…",
+      "text": "Time management.docx · Chèn tiêu đề đầu trang (header) kiểu Motion (Even Page) vào văn bản sao cho tiêu đề đầu trang không xuất hiện ở trang đầu tiên",
+      "hint": "Đề gốc yêu cầu Time management.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 11 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Time management.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 11 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Starbucks.docx · Chèn hình \"heritage.jpg\" trong thư mục Documents vào văn bản sao…",
+      "text": "Starbucks.docx · Chèn hình \"heritage.jpg\" trong thư mục Documents vào văn bản sao cho hình nằm sau nội dung \"...duy nhất tại một thời điểm.\". Thay đổi chiều ngang hình là 6.4\".",
+      "hint": "Đề gốc yêu cầu Starbucks.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 12 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Starbucks.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 12 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Starbucks.docx · Chèn ngắt phân vùng kiểu Next Page ngay trước tiêu đề \"Di sản\".",
+      "text": "Starbucks.docx · Chèn ngắt phân vùng kiểu Next Page ngay trước tiêu đề \"Di sản\".",
+      "hint": "Đề gốc yêu cầu Starbucks.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 13 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Starbucks.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 13 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Starbucks.docx · Vẽ hình 7-Point Star bên cạnh chữ “Starbucks” ở đầu văn bản và…",
+      "text": "Starbucks.docx · Vẽ hình 7-Point Star bên cạnh chữ “Starbucks” ở đầu văn bản và nhập nội dung \"Starbucks\" vào hình.",
+      "hint": "Đề gốc yêu cầu Starbucks.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 14 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Starbucks.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 14 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Starbucks.docx · Chèn trang bìa kiểu Banded vào văn bản, xóa trường thông tin…",
+      "text": "Starbucks.docx · Chèn trang bìa kiểu Banded vào văn bản, xóa trường thông tin Address.",
+      "hint": "Đề gốc yêu cầu Starbucks.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 15 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Starbucks.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 15 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Starbucks.docx · Loại bỏ các thông tin cá nhân khỏi văn bản.",
+      "text": "Starbucks.docx · Loại bỏ các thông tin cá nhân khỏi văn bản.",
+      "hint": "Đề gốc yêu cầu Starbucks.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 16 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Starbucks.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 16 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Starbucks.docx · Tô màu (highlight) cho nội dung \"Sứ mệnh của chúng tôi\" với màu…",
+      "text": "Starbucks.docx · Tô màu (highlight) cho nội dung \"Sứ mệnh của chúng tôi\" với màu Bright Green.",
+      "hint": "Đề gốc yêu cầu Starbucks.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 17 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Starbucks.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 17 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Caffe Verona.docx · Tạo đánh dấu (bookmark) với tên \"Postscript\" cho nội dung…",
+      "text": "Caffe Verona.docx · Tạo đánh dấu (bookmark) với tên \"Postscript\" cho nội dung \"Tái bút\".",
+      "hint": "Đề gốc yêu cầu Caffe Verona.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 18 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Caffe Verona.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 18 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Caffe Verona.docx · Chèn ghi chú cuối trang (footnote) ngay sau nội dung…",
+      "text": "Caffe Verona.docx · Chèn ghi chú cuối trang (footnote) ngay sau nội dung \"Shakespeare\" trong văn bản, di chuyển đoạn cuối cùng trong văn bản để nó trở thành nội dung giải thích cho ghi chú cuối trang (footnote) vừa tạo.",
+      "hint": "Đề gốc yêu cầu Caffe Verona.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 19 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Caffe Verona.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 19 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Caffe Verona.docx · Chèn văn bản thay thế (alternate text) cho ảnh với tiêu đề…",
+      "text": "Caffe Verona.docx · Chèn văn bản thay thế (alternate text) cho ảnh với tiêu đề \"Caffe Verona\" và nội dung mô tả \"Ca cao Sẫm màu & Ngọt đậm\".",
+      "hint": "Đề gốc yêu cầu Caffe Verona.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 20 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Caffe Verona.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 20 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Caffe Verona.docx · Dùng tính năng của Word để thay thế nội dung \"Cafe\" thành…",
+      "text": "Caffe Verona.docx · Dùng tính năng của Word để thay thế nội dung \"Cafe\" thành \"Caffe\"",
+      "hint": "Đề gốc yêu cầu Caffe Verona.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 21 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Caffe Verona.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 21 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Decaf Sumatra.docx · Chuyển nội dung \"Decaf Sumatra\" thành WordArt kiểu Fill -…",
+      "text": "Decaf Sumatra.docx · Chuyển nội dung \"Decaf Sumatra\" thành WordArt kiểu Fill - Red, Accent 2, Outline - Accent 2.",
+      "hint": "Đề gốc yêu cầu Decaf Sumatra.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 22 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Decaf Sumatra.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 22 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Decaf Sumatra.docx · Chèn biểu tượng Copyright Sign ngay sau nội dung \"Decaf\".",
+      "text": "Decaf Sumatra.docx · Chèn biểu tượng Copyright Sign ngay sau nội dung \"Decaf\".",
+      "hint": "Đề gốc yêu cầu Decaf Sumatra.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 23 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Decaf Sumatra.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 23 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Decaf Sumatra.docx · Di chuyển đoạn văn bản thứ hai sau tiêu đề “Lợi ích” sao cho…",
+      "text": "Decaf Sumatra.docx · Di chuyển đoạn văn bản thứ hai sau tiêu đề “Lợi ích” sao cho nó nằm giữa hai đoạn bắt đầu từ \"Tại sao chúng tôi...\" đến \"...khi đến với Starbucks\".",
+      "hint": "Đề gốc yêu cầu Decaf Sumatra.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 24 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Decaf Sumatra.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 24 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Decaf Sumatra.docx · Chèn ghi chú cuối toàn văn bản (Endnote) ngay sau nội dung…",
+      "text": "Decaf Sumatra.docx · Chèn ghi chú cuối toàn văn bản (Endnote) ngay sau nội dung \"Cafeine\" đầu tiên trong văn bản với nội dung ghi chú là \"Có thể tìm thấy trong các loại hạt cà phê, trong chè, hạt côla, quả guarana và (một lượng nhỏ) trong hạt ca cao\".",
+      "hint": "Đề gốc yêu cầu Decaf Sumatra.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 25 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 26",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Decaf Sumatra.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 25 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Menu.docx · Chèn nội dung tập tin \"Drinks.docx\" vào văn bản ngay sau nội dung \"Đồ…",
+      "text": "Menu.docx · Chèn nội dung tập tin \"Drinks.docx\" vào văn bản ngay sau nội dung \"Đồ uống tại Starbucks\".",
+      "hint": "Đề gốc yêu cầu Menu.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 26 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 27",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Menu.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 26 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Menu.docx · Chuyển nội dung bắt đầu từ \"Thức uống Espresso...\" đến \"...Trà pha\"…",
+      "text": "Menu.docx · Chuyển nội dung bắt đầu từ \"Thức uống Espresso...\" đến \"...Trà pha\" thành danh sách không thứ tự (bullet).",
+      "hint": "Đề gốc yêu cầu Menu.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 27 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 28",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Menu.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 27 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Menu.docx · Thay đổi kiểu định dạng bullet của danh sách không thứ tự trong văn…",
+      "text": "Menu.docx · Thay đổi kiểu định dạng bullet của danh sách không thứ tự trong văn bản thành hình \"Drink.png\" trong thư mục Documents.",
+      "hint": "Đề gốc yêu cầu Menu.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 28 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 29",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Menu.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 28 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "Menu.docx · Tùy chỉnh chỉ hiển thị các ký tự Tab mà không hiển thị các ký hiệu khác",
+      "text": "Menu.docx · Tùy chỉnh chỉ hiển thị các ký tự Tab mà không hiển thị các ký hiệu khác",
+      "hint": "Đề gốc yêu cầu Menu.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 29 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 30",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu Menu.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 29 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "iPhone.docx · Chèn văn bản thay thế (alternate text) cho bảng với tiêu đề \"Bảng…",
+      "text": "iPhone.docx · Chèn văn bản thay thế (alternate text) cho bảng với tiêu đề \"Bảng giá\" và nội dung mô tả \"Bảng giá iPhone chính hãng\".",
+      "hint": "Đề gốc yêu cầu iPhone.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 30 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 31",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu iPhone.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 30 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "iPhone.docx · Dùng chức năng của Word để tìm và thay thế nội dung \"iPhone X\"…",
+      "text": "iPhone.docx · Dùng chức năng của Word để tìm và thay thế nội dung \"iPhone X\" trong bảng thành \"iPhone 10\".",
+      "hint": "Đề gốc yêu cầu iPhone.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 31 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 32",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu iPhone.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 31 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "iPhone.docx · Chèn tiêu đề chân trang (footer) kiểu Motion (Odd Page) vào văn bản…",
+      "text": "iPhone.docx · Chèn tiêu đề chân trang (footer) kiểu Motion (Odd Page) vào văn bản sao cho tiêu đề chân trang không xuất hiện ở trang đầu tiên.",
+      "hint": "Đề gốc yêu cầu iPhone.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 32 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 33",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu iPhone.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 32 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    },
+    {
+      "title": "iPhone.docx · Định dạng đoạn văn bản bắt đầu bằng \"Nhiều người có thể...\" đến…",
+      "text": "iPhone.docx · Định dạng đoạn văn bản bắt đầu bằng \"Nhiều người có thể...\" đến \"...nhận định của mình.\" sao cho không bị ngắt trang ở giữa đoạn",
+      "hint": "Đề gốc yêu cầu iPhone.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 33 trong BT_On_Word_Tuan14.xlsx.",
+      "sourceReference": "BT_On_Word_Tuan14.xlsx · dòng 34",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Đề gốc yêu cầu iPhone.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 33 trong BT_On_Word_Tuan14.xlsx."
+        }
+      ]
+    }
+  ]
+}

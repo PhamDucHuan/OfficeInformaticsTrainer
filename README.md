@@ -201,7 +201,7 @@ Chi tiết nhập đề ở `artifacts/cntt-import`; kiểm thử tự mở ứn
 
 Trong **Thi MOS**, chọn phiên bản **Office 365**, **Office 2019** hoặc **Office 2016**,
 rồi chọn Word, Excel hoặc PowerPoint. Ba bài mẫu ban đầu nằm trong **Office 365**;
-Office 2019 có bộ câu hỏi giáo trình bên dưới; Office 2016 đang để trống. Khi đổi phiên bản,
+Office 2019 và Office 2016 có các bộ ôn luyện riêng bên dưới. Khi đổi phiên bản,
 bộ lọc ứng dụng và họ tên học viên được giữ lại. Lựa chọn này phân loại bộ đề;
 bài làm vẫn mở bằng Microsoft Office đã cài trên máy.
 
@@ -220,6 +220,25 @@ Ví dụ metadata cho đề Word 2019:
 Giữ các trường `title`, `template`, `timeMinutes` và `tasks` như cấu trúc đề hiện có.
 `officeVersion` nhận `365`, `2019` hoặc `2016`; đề cũ chưa khai báo mặc định là `365`.
 Thêm đề 2016/2019 không làm chúng xuất hiện trong Office 365 hoặc hai nhóm CNTT.
+
+### Bộ ôn luyện MOS 2016 tiếng Việt
+
+Vào **Thi MOS → Office 2016**, chọn môn và tìm theo tuần, “Tại lớp”, “Về nhà” hoặc “CLC”.
+Trong lúc làm bài, chọn **Tài nguyên** để mở thư mục bản sao. Các bài dùng chế độ tự đối chiếu.
+
+| Môn | Bài | Câu và yêu cầu | Cách làm |
+| --- | ---: | ---: | --- |
+| Word | 67 | 612 | Mở văn bản tương ứng và so với PDF hoặc tài liệu mẫu đi kèm. |
+| Excel | 40 | 830 | Làm trên bản sao của sổ tính, giữ nguyên dữ liệu, trang yêu cầu và hình minh họa. |
+| PowerPoint | 3 | 33 | Bắt đầu từ tệp trắng. Hai bài đầu có thẻ hình mẫu. Bài 3 dùng dàn bài Word. |
+
+Word tuần 1 tách riêng hai câu soạn thảo. Các thao tác Windows vẫn nằm trong PDF tham khảo.
+Bốn bảng ôn Word tuần 12–15 có 130 câu thuộc 22 tên văn bản chưa có trong nguồn. Các bài này ghi rõ
+“đọc đề”. Bài ứng dụng tuần 12 có đủ Input.docx và KetQua.pdf.
+
+Dữ liệu nằm trong `MosTrainer/Exams/mos-2016`. Công cụ `tools/Mos2016Import/import.py`
+dùng PyMuPDF khi nhập lại từ nguồn. Phần mềm học viên không cần Python.
+Kiểm thử bằng `dotnet run --project tools/StudyLaunchTests -- . --mos-2016`.
 
 ### Bộ câu hỏi giáo trình MOS 2019
 

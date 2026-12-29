@@ -1,0 +1,257 @@
+{
+  "id": "mos-2016-word-practice-35",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 35,
+  "studyOnly": true,
+  "title": "Tuần 8 · Tại lớp · Data1",
+  "description": "Tuần 8 · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan8/BTTailop_2016_Tuan8.pdf",
+  "template": "Resources/Data1_Tuan8.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Mở file Data1_Tuan8.docx. Định dạng màu khung và nền cho bảng ở trang 1 theo mẫu…",
+      "text": "Mở file Data1_Tuan8.docx. Định dạng màu khung và nền cho bảng ở trang 1 theo mẫu sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi khoảng cách lề trên và dưới của các ô thành 0.04”, lề trái và phải thành…",
+      "text": "Thay đổi khoảng cách lề trên và dưới của các ô thành 0.04”, lề trái và phải thành 0.07” (Gợi ý: Cell Margins).",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 2, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 2, câu 2",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 2, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Sắp xếp bảng tăng dần theo mẫu xe.",
+      "text": "Sắp xếp bảng tăng dần theo mẫu xe.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 2, câu 3",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Thiết lập dòng tiêu đề của bảng hiển thị lặp lại ở đầu mỗi trang.",
+      "text": "Thiết lập dòng tiêu đề của bảng hiển thị lặp lại ở đầu mỗi trang.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 2, câu 4",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn bảng và nhập nội dung như hình bên dưới vào sau tiêu đề “Bảng giá xe côn tay…",
+      "text": "Chèn bảng và nhập nội dung như hình bên dưới vào sau tiêu đề “Bảng giá xe côn tay Honda 2018”:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 2, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 2, câu 5",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 2, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng bảng vừa chèn theo mẫu sau:",
+      "text": "Định dạng bảng vừa chèn theo mẫu sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 2, câu 6",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tách bảng vừa chèn thành 2 bảng và định dạng lại các bảng theo mẫu sau:",
+      "text": "Tách bảng vừa chèn thành 2 bảng và định dạng lại các bảng theo mẫu sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 3, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 3, câu 7",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 3, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chuyển nội dung từ “Giá xe Rebel…” đến “…151.000.000” thành bảng và định dạng…",
+      "text": "Chuyển nội dung từ “Giá xe Rebel…” đến “…151.000.000” thành bảng và định dạng theo mẫu sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 3, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 3, câu 8",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 3, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo 9 bookmark cho 9 nội dung bên dưới với tên theo yêu cầu: Nội dung cần tạo…",
+      "text": "Tạo 9 bookmark cho 9 nội dung bên dưới với tên theo yêu cầu: Nội dung cần tạo bookmark Tên bookmark Vision 2018 bản thời trang (Màu Xanh, Vàng, Trắng, Đỏ, Hồng) Vision Air Blade 2018 bản Cao cấp có Smartkey (Màu Đen bạc, Bạc đen, Xanh bạc đen, Đỏ bạc đen) Airblade Lead 2018 bản tiêu chuẩn không có Smartkey (Màu Đỏ và màu Trắng-Đen) Lead SH Mode 2018 bản cá tính (Màu Trắng Xứ, Đỏ đậm và bạc mờ) Shmode PCX 2018 phiên bản 150cc (Màu Đen mờ, Bạc Pcx mờ) SH 125 phanh CBS Sh Winner 2018 bản thể thao (Màu Đỏ, Trắng, Xanh, Vàng) Winner MSX 125 2018 (Màu Đỏ) Msx Rebel 300 Màu Đen Rebel",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 3, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 3, câu 9",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 3, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo liên kết cho các nội dung ở đầu trang văn bản đến các tiêu đề và bookmark có…",
+      "text": "Tạo liên kết cho các nội dung ở đầu trang văn bản đến các tiêu đề và bookmark có tên tương ứng như hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 4, câu 10",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo liên kết cho nội dung “2 bánh” ở cuối văn bản liên kết đến địa chỉ…",
+      "text": "Tạo liên kết cho nội dung “2 bánh” ở cuối văn bản liên kết đến địa chỉ https://giaxe.2banh.vn với gợi ý là “Bảng giá xe 2 bánh”.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 4, câu 11",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên BTTL_Tuan8.docx.",
+      "text": "Lưu văn bản với tên BTTL_Tuan8.docx.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 4, câu 12",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Result.pdf."
+        }
+      ]
+    }
+  ]
+}

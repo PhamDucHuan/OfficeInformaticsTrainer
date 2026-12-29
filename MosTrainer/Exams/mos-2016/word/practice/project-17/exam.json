@@ -1,0 +1,117 @@
+{
+  "id": "mos-2016-word-practice-17",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 17,
+  "studyOnly": true,
+  "title": "Tuần 5 · Tại lớp · Data2",
+  "description": "Tuần 5 · Tại lớp · Data2. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan5/BTTailop_2016_Tuan5.pdf",
+  "template": "Resources/Data2_Tuan5.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "a. Định dạng khoảng cách giữa tất cả các đoạn trong văn bản cho giống với file…",
+      "text": "Mở file Data2_Tuan5.docx. Định dạng văn bản cho giống file Data2_Tuan5_Result.pdf.\na. Định dạng khoảng cách giữa tất cả các đoạn trong văn bản cho giống với file Data2_Tuan5_Result.pdf",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 15 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan5.pdf · trang 4, câu 15",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 15 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "b. Thiết lập điểm dừng (Tab) cho các đoạn từ “Tới:” đến “…TÀI CHÍNH LONG THÀNH”…",
+      "text": "Mở file Data2_Tuan5.docx. Định dạng văn bản cho giống file Data2_Tuan5_Result.pdf.\nb. Thiết lập điểm dừng (Tab) cho các đoạn từ “Tới:” đến “…TÀI CHÍNH LONG THÀNH” cho giống file Data2_Tuan5_Result.pdf",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 15 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan5.pdf · trang 4, câu 15",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 15 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "c. Thiết lập điểm dừng (Tab) cho phần nội dung để ký tên ở cuối trang 2 cho giống…",
+      "text": "Mở file Data2_Tuan5.docx. Định dạng văn bản cho giống file Data2_Tuan5_Result.pdf.\nc. Thiết lập điểm dừng (Tab) cho phần nội dung để ký tên ở cuối trang 2 cho giống file Data2_Tuan5_Result.pdf",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 15 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan5.pdf · trang 4, câu 15",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 15 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "d. Định dạng Numbering cho các nội dung tương ứng trong văn bản cho giống file…",
+      "text": "Mở file Data2_Tuan5.docx. Định dạng văn bản cho giống file Data2_Tuan5_Result.pdf.\nd. Định dạng Numbering cho các nội dung tương ứng trong văn bản cho giống file Data2_Tuan5_Result.pdf",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 15 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan5.pdf · trang 4, câu 15",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 15 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "e. Chèn nội dung trong tập tin San pham ben A.docx vào văn bản tại vị trí tương…",
+      "text": "Mở file Data2_Tuan5.docx. Định dạng văn bản cho giống file Data2_Tuan5_Result.pdf.\ne. Chèn nội dung trong tập tin San pham ben A.docx vào văn bản tại vị trí tương ứng cho giống file Data2_Tuan5_Result.pdf",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 15 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan5.pdf · trang 4, câu 15",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 15 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Result.pdf."
+        }
+      ]
+    }
+  ]
+}

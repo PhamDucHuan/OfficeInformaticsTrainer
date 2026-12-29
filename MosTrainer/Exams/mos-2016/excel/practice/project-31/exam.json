@@ -1,0 +1,213 @@
+{
+  "id": "mos-2016-excel-practice-31",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 31,
+  "studyOnly": true,
+  "title": "Tuần 11 · Về nhà",
+  "description": "Tuần 11 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/BaiTap_Excel_Tuan11/Bai tap Ve nha Tuan 11.xlsx",
+  "template": "Resources/Bai tap Ve nha Tuan 11.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Lọc những dòng thông tin của khách hàng ở tỉnh Bình Dương hoặc Đồng Nai và",
+      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nLọc những dòng thông tin của khách hàng ở tỉnh Bình Dương hoặc Đồng Nai và có Tiền ăn < 17. Sao chép kết quả lọc sang Sheet KET QUA. Bỏ lọc.",
+      "hint": "Xem trang “Yeu cau”, dòng 7 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 7",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 7 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lọc những dòng thông tin của khách hàng mà Tiền tuần lớn nhất là 20 và có Tiền…",
+      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nLọc những dòng thông tin của khách hàng mà Tiền tuần lớn nhất là 20 và có Tiền ngày lẻ nhỏ nhất là 20. Sao chép kết quả lọc sang Sheet KET QUA. Bỏ lọc.",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lọc 5% khách hàng mà Tiền phòng có giá trị cao nhất. Sao chép kết quả lọc sang…",
+      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nLọc 5% khách hàng mà Tiền phòng có giá trị cao nhất. Sao chép kết quả lọc sang Sheet KET QUA. Bỏ lọc.",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 11 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lọc những dòng có tô màu trong cột Đơn giá tuần. Sao chép kết quả lọc sang Sheet…",
+      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nLọc những dòng có tô màu trong cột Đơn giá tuần. Sao chép kết quả lọc sang Sheet KET QUA. Bỏ lọc.",
+      "hint": "Xem trang “Yeu cau”, dòng 12 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 12 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng có điều kiện theo kiểu tô nền với màu mặc định cho những ô có Đơn giá…",
+      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nĐịnh dạng có điều kiện theo kiểu tô nền với màu mặc định cho những ô có Đơn giá tuần >20.",
+      "hint": "Xem trang “Yeu cau”, dòng 13 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 13 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sắp xếp dữ liệu của BẢNG TÍNH TIỀN KHÁCH SẠN tăng dần theo cột Tỉnh nếu giá trị…",
+      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nSắp xếp dữ liệu của BẢNG TÍNH TIỀN KHÁCH SẠN tăng dần theo cột Tỉnh nếu giá trị trong cột Tỉnh trùng nhau thì sắp giảm dần theo cột Tiền phòng.",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 14 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng có điều kiện theo kiểu chữ màu đỏ (Red) cho những ô có Tiền ăn > 15, và…",
+      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nĐịnh dạng có điều kiện theo kiểu chữ màu đỏ (Red) cho những ô có Tiền ăn > 15, và tô nền màu vàng cho những ô có Tiền ăn < 15.",
+      "hint": "Xem trang “Yeu cau”, dòng 15 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 15 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng có điều kiện theo kiểu Green Data Bar Gradient Fill cho tất cả giá trị…",
+      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nĐịnh dạng có điều kiện theo kiểu Green Data Bar Gradient Fill cho tất cả giá trị của cột Tiền phòng.",
+      "hint": "Xem trang “Yeu cau”, dòng 16 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 16 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tại ô N69, tính Trung bình cột Tiền tuần đối với các giá trị lớn hơn 0.",
+      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nTại ô N69, tính Trung bình cột Tiền tuần đối với các giá trị lớn hơn 0.",
+      "hint": "Xem trang “Yeu cau”, dòng 17 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 17 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 18 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 18 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Áp dụng kiểu định dạng có điều kiện Below Average cho vùng ô (khối ô) C5:H32 với…",
+      "text": "Trong trang tính Bai 2 thực hiện các yêu cầu sau:\nÁp dụng kiểu định dạng có điều kiện Below Average cho vùng ô (khối ô) C5:H32 với màu mặc định.",
+      "hint": "Xem trang “Yeu cau”, dòng 20 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 20 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tại ô K5, tính Trung bình lợi nhuận của tất cả các mặt hàng trong tất cả các tháng.",
+      "text": "Trong trang tính Bai 2 thực hiện các yêu cầu sau:\nTại ô K5, tính Trung bình lợi nhuận của tất cả các mặt hàng trong tất cả các tháng.",
+      "hint": "Xem trang “Yeu cau”, dòng 21 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 21 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi định dạng có điều kiện tại ô K5 sao cho chỉ áp dụng tô màu đỏ khi có giá…",
+      "text": "Trong trang tính Bai 2 thực hiện các yêu cầu sau:\nThay đổi định dạng có điều kiện tại ô K5 sao cho chỉ áp dụng tô màu đỏ khi có giá trị > 50.",
+      "hint": "Xem trang “Yeu cau”, dòng 22 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 22",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 22 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Lưu tập tin.",
+      "text": "Trong trang tính Bai 2 thực hiện các yêu cầu sau:\nLưu tập tin.",
+      "hint": "Xem trang “Yeu cau”, dòng 23 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 23 trong Bai tap Ve nha Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

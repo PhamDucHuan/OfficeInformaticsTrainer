@@ -1,0 +1,199 @@
+{
+  "id": "mos-2016-excel-practice-33",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 33,
+  "studyOnly": true,
+  "title": "Tuần 11 · CLC · Về nhà",
+  "description": "Tuần 11 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/CLC_Tuan11_Excel/CLC_BTVN_Excel_Tuan11.xlsx",
+  "template": "Resources/CLC_BTVN_Excel_Tuan11.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trong trang tính IF1, hiển thị những dòng dữ liệu có người liên lạc (SUPPLIER…",
+      "text": "Trong trang tính IF1, hiển thị những dòng dữ liệu có người liên lạc (SUPPLIER CONTACT) bắt đầu là L",
+      "hint": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 6",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính IF2, hiển thị những dòng dữ liệu có Số lượng (QUANTITY IN STOCK)…",
+      "text": "Trong trang tính IF2, hiển thị những dòng dữ liệu có Số lượng (QUANTITY IN STOCK) nhỏ hơn 2000 và giá (PRICE) ít nhất là 14",
+      "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 7",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính IF3, chỉ hiển thị những dòng dữ liệu có phương thức giao hàng…",
+      "text": "Trong trang tính IF3, chỉ hiển thị những dòng dữ liệu có phương thức giao hàng (Shipping Method) là Road và Số lượng (Quantity in Stock) lớn hơn 2000.",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính IF4, hiển thị 5 dòng dữ liệu có Giá trị trong kho (Stock Value)…",
+      "text": "Trong trang tính IF4, hiển thị 5 dòng dữ liệu có Giá trị trong kho (Stock Value) cao nhất.",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính IS1, sắp xếp dữ liệu theo thứ tự sao cho tên nhà cung cấp…",
+      "text": "Trong trang tính IS1, sắp xếp dữ liệu theo thứ tự sao cho tên nhà cung cấp (SUPPLIER NAME) \"Educational Fun, Ltd\" đứng trước \"Lucky Atlantic Imports\".",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính IS2, sắp xếp dữ liệu theo tên nhà cung cấp (SUPPLIER NAME) tăng…",
+      "text": "Trong trang tính IS2, sắp xếp dữ liệu theo tên nhà cung cấp (SUPPLIER NAME) tăng dần, sau đó sắp xếp theo số lượng hàng (QUANTITY IN STOCK) giảm dần",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính IS3, sắp xếp dữ liệu theo thứ tự sao cho phân loại đồ chơi (TOY…",
+      "text": "Trong trang tính IS3, sắp xếp dữ liệu theo thứ tự sao cho phân loại đồ chơi (TOY CATEGORY) \"Wooden Toys\" ở vị trí thứ 1, \"Soft Toys\" ở vị trí thứ 2, sau đó sắp xếp giá (PRICE) theo thứ tự giảm dần.",
+      "hint": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính IS4, sắp xếp dữ liệu sao cho tên nhà cung cấp (SUPPLIER NAME)…",
+      "text": "Trong trang tính IS4, sắp xếp dữ liệu sao cho tên nhà cung cấp (SUPPLIER NAME) tăng dần, sau đó sắp xếp phương thức giao hàng (SHIPPING METHOD) theo thứ tự giảm dần (Z to A). Cuối cùng sắp xếp giá (PRICE) tăng dần.",
+      "hint": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính CellRange, tạo các dòng tính tổng doanh số bán hàng cho mỗi nhóm…",
+      "text": "Trong trang tính CellRange, tạo các dòng tính tổng doanh số bán hàng cho mỗi nhóm mặt hàng.",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Inventory, tại ô I3, thay đổi định dạng có điều kiện sao cho…",
+      "text": "Trong trang tính Inventory, tại ô I3, thay đổi định dạng có điều kiện sao cho định dạng được áp dụng khi giá trị ô ít nhất là 100000.",
+      "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Inventory, định dạng tự động vùng ô I10:I59 kiểu Green Fill with…",
+      "text": "Trong trang tính Inventory, định dạng tự động vùng ô I10:I59 kiểu Green Fill with Dark Green Text cho những ô có giá trị nằm trong khoảng 10000 và 20000",
+      "hint": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Inventory, hiển thị Data Bars màu Green Solid Fill cho vùng ô…",
+      "text": "Trong trang tính Inventory, hiển thị Data Bars màu Green Solid Fill cho vùng ô J10:J59",
+      "hint": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Inventory, định dạng tự động những ô trên trung bình (Above…",
+      "text": "Trong trang tính Inventory, định dạng tự động những ô trên trung bình (Above Average) với kiểu mặc định.",
+      "hint": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

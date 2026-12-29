@@ -1,0 +1,207 @@
+{
+  "id": "mos-2016-word-practice-40",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 40,
+  "studyOnly": true,
+  "title": "Tuần 9 · Tại lớp · Data1",
+  "description": "Tuần 9 · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan9/BTTailop_2016_Tuan9.pdf",
+  "template": "Resources/Data1_Tuan9.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Mở file Data1_Tuan9.docx. Chèn trang bìa giống hình sau vào văn bản:",
+      "text": "Mở file Data1_Tuan9.docx. Chèn trang bìa giống hình sau vào văn bản:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan9.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Nhập thông tin vào trang bìa như sau:",
+      "text": "Nhập thông tin vào trang bìa như sau:\na. Nhập “GIỜ TRÁI ĐẤT” vào trường Document Title (Tiêu đề tài liệu).\nb. Nhập “Wikipedia” vào trường Author (Tác giả).\nc. Nhập “Wikimedia Foundation, Inc.” vào trường Company (Công ty).\nd. Xóa trường Company Address (Địa chỉ công ty).",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan9.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi Wrap Text kiểu Square và đặt hình ảnh trong văn bản sao cho giống với…",
+      "text": "Thay đổi Wrap Text kiểu Square và đặt hình ảnh trong văn bản sao cho giống với hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan9.pdf · trang 2, câu 3",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn ngắt phân vùng dạng qua trang (Next Page) ngay trước tiêu đề “Giờ Trái Đất…",
+      "text": "Chèn ngắt phân vùng dạng qua trang (Next Page) ngay trước tiêu đề “Giờ Trái Đất qua các năm”.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan9.pdf · trang 2, câu 4",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn tiêu đề đầu trang (Header) cho phân vùng đầu tiên của văn bản (trừ trang đầu…",
+      "text": "Chèn tiêu đề đầu trang (Header) cho phân vùng đầu tiên của văn bản (trừ trang đầu tiên của phân vùng) cho giống hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 2, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan9.pdf · trang 2, câu 5",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 2, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn tiêu đề đầu trang (Header) cho tất cả các trang của phân vùng thứ hai của…",
+      "text": "Chèn tiêu đề đầu trang (Header) cho tất cả các trang của phân vùng thứ hai của văn bản cho giống hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 3, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan9.pdf · trang 3, câu 6",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 3, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn tiêu đề chân trang (Footer) cho văn bản (trừ trang đầu tiên của văn bản) cho…",
+      "text": "Chèn tiêu đề chân trang (Footer) cho văn bản (trừ trang đầu tiên của văn bản) cho giống hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 3, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan9.pdf · trang 3, câu 7",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 3, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi khoảng cách từ cạnh trên của trang giấy đến tiêu đề đầu trang (Header)…",
+      "text": "Thay đổi khoảng cách từ cạnh trên của trang giấy đến tiêu đề đầu trang (Header) thành 0.6”.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 3, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan9.pdf · trang 3, câu 8",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 3, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi khoảng cách từ cạnh dưới của trang giấy đến tiêu đề chân trang (Footer)…",
+      "text": "Thay đổi khoảng cách từ cạnh dưới của trang giấy đến tiêu đề chân trang (Footer) thành 0.2”.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 4, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan9.pdf · trang 4, câu 9",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 4, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên BTTL_Tuan9.docx.",
+      "text": "Lưu văn bản với tên BTTL_Tuan9.docx.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 4, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan9.pdf · trang 4, câu 10",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 4, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf."
+        }
+      ]
+    }
+  ]
+}

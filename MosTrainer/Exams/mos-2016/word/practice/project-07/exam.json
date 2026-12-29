@@ -1,0 +1,209 @@
+{
+  "id": "mos-2016-word-practice-07",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 7,
+  "studyOnly": true,
+  "title": "Tuần 3 · Về nhà",
+  "description": "Tuần 3 · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan3/BTVenha_2016_Tuan3.pdf",
+  "template": "Resources/Data2_Tuan3.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Mở file Data2_Tuan3.docx. Chèn ngắt phân vùng kiểu Next Page ngay trước tiêu đề…",
+      "text": "Mở file Data2_Tuan3.docx. Chèn ngắt phân vùng kiểu Next Page ngay trước tiêu đề “Thông tin thêm”.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan3.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi hướng trang của phân vùng đầu tiên thành Landscape.",
+      "text": "Thay đổi hướng trang của phân vùng đầu tiên thành Landscape.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan3.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi lề trang của phân vùng đầu tiên thành Narrow.",
+      "text": "Thay đổi lề trang của phân vùng đầu tiên thành Narrow.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan3.pdf · trang 1, câu 3",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi kích thước trang văn bản thành A4.",
+      "text": "Thay đổi kích thước trang văn bản thành A4.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan3.pdf · trang 1, câu 4",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chia các đoạn văn bản bắt đầu từ “Được mệnh danh là…” đến “…nước ấm quanh năm”…",
+      "text": "Chia các đoạn văn bản bắt đầu từ “Được mệnh danh là…” đến “…nước ấm quanh năm” thành hai cột với kích thước các cột lần lần lượt là 4” và 5.8”, thêm đường ngăn cách giữa các cột.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan3.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Áp dụng chủ đề Metropolitan cho văn bản.",
+      "text": "Áp dụng chủ đề Metropolitan cho văn bản.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 6 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan3.pdf · trang 1, câu 6",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 6 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Đổi màu của chủ đề thành Yellow.",
+      "text": "Đổi màu của chủ đề thành Yellow.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 7 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan3.pdf · trang 1, câu 7",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 7 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Đổi kiểu chữ của chủ đề thành Calibri Light-Constantia.",
+      "text": "Đổi kiểu chữ của chủ đề thành Calibri Light-Constantia.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 8 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan3.pdf · trang 1, câu 8",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 8 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Viền trang văn bản với kiểu khung viền là Shadow, màu khung Gold, Accent 1,…",
+      "text": "Viền trang văn bản với kiểu khung viền là Shadow, màu khung Gold, Accent 1, Lighter 40%, độ dầy viền là 3pt và đường viền được tính tới chữ (Measure from Text).",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 9 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan3.pdf · trang 1, câu 9",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 9 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng nền trang văn bản với hai màu Red, Accent 5, Lighter 80% và White,…",
+      "text": "Định dạng nền trang văn bản với hai màu Red, Accent 5, Lighter 80% và White, Background 1 theo kiểu Diagonal up.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 10 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan3.pdf · trang 1, câu 10",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 10 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Thêm watermark cho văn bản với nội dung “Xách balo lên và đi”, chữ nằm ngang,…",
+      "text": "Thêm watermark cho văn bản với nội dung “Xách balo lên và đi”, chữ nằm ngang, kích cỡ chữ 54, kiểu chữ Times New Roman.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 11 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan3.pdf · trang 1, câu 11",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 11 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên BTVN_Tuan3.docx.",
+      "text": "Lưu văn bản với tên BTVN_Tuan3.docx.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf.",
+      "sourceReference": "BTVenha_2016_Tuan3.pdf · trang 1, câu 12",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan3.pdf, trang 1, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Result.pdf."
+        }
+      ]
+    }
+  ]
+}

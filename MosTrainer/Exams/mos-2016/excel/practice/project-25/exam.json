@@ -1,0 +1,185 @@
+{
+  "id": "mos-2016-excel-practice-25",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 25,
+  "studyOnly": true,
+  "title": "Tuần 9 · CLC · Về nhà",
+  "description": "Tuần 9 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/CLC_Tuan9_Excel/CLC_BTVN_Excel_Tuan9.xlsx",
+  "template": "Resources/CLC_BTVN_Excel_Tuan9.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Dựa vào 2 ký tự đầu của MÃ PHÒNG, và Bảng 3 để tính được tiền phải trả theo tuần…",
+      "text": "Trong trang tính Hotel Payment, thực hiện các yêu cầu sau:\nDựa vào 2 ký tự đầu của MÃ PHÒNG, và Bảng 3 để tính được tiền phải trả theo tuần tại ô I3 , sau đó dùng AutoFill để tự động điền vào các ô còn lại của cột TIỀN TUẦN (Gợi ý : dùng hàm VLOOKUP để tìm đơn giá tuần, sau đó nhân với số tuần. )",
+      "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 7",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Dựa vào 2 ký tự đầu của MÃ PHÒNG, và Bảng 3 để tính được tiền phải trả theo ngày…",
+      "text": "Trong trang tính Hotel Payment, thực hiện các yêu cầu sau:\nDựa vào 2 ký tự đầu của MÃ PHÒNG, và Bảng 3 để tính được tiền phải trả theo ngày tại ô J3, sau đó dùng AutoFill để tự động điền vào các ô còn lại của cột TIỀN NGÀY (Gợi ý : dùng hàm VLOOKUP để tìm đơn giá ngày, rồi sau đó nhân với số ngày lẻ. )",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính cột THÀNH TIỀN bằng tổng của TIỀN TUẦN và TIỀN NGÀY, quy đổi sang Việt Nam…",
+      "text": "Trong trang tính Hotel Payment, thực hiện các yêu cầu sau:\nTính cột THÀNH TIỀN bằng tổng của TIỀN TUẦN và TIỀN NGÀY, quy đổi sang Việt Nam Đồng với tỉ giá được cho ở ô N2",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính tổng tiền của từng loại phòng và điền vào Bảng 1. Dùng SUMIF.",
+      "text": "Trong trang tính Hotel Payment, thực hiện các yêu cầu sau:\nTính tổng tiền của từng loại phòng và điền vào Bảng 1. Dùng SUMIF.",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Đếm số phòng được cho thuê của từng loại phòng và điền vào Bảng 2. Dùng COUNTIF.",
+      "text": "Trong trang tính Hotel Payment, thực hiện các yêu cầu sau:\nĐếm số phòng được cho thuê của từng loại phòng và điền vào Bảng 2. Dùng COUNTIF.",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tính tổng thành tiền ở ô K15. Dùng hàm SUM.",
+      "text": "Trong trang tính Hotel Payment, thực hiện các yêu cầu sau:\nTính tổng thành tiền ở ô K15. Dùng hàm SUM.",
+      "hint": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tên hàng: Dựa vào 4 ký tự đầu của Mã hàng, tra trong BẢNG 4",
+      "text": "Trong trang tính Sale, thực hiện các yêu cầu sau:\nTên hàng: Dựa vào 4 ký tự đầu của Mã hàng, tra trong BẢNG 4",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Đơn vị tính: Dựa vào 4 kí tự đầu của Mã hàng, tra trong BẢNG 4",
+      "text": "Trong trang tính Sale, thực hiện các yêu cầu sau:\nĐơn vị tính: Dựa vào 4 kí tự đầu của Mã hàng, tra trong BẢNG 4",
+      "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Xuất xứ: Dựa vào Mã QG, tra trong BẢNG 5",
+      "text": "Trong trang tính Sale, thực hiện các yêu cầu sau:\nXuất xứ: Dựa vào Mã QG, tra trong BẢNG 5",
+      "hint": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Đơn giá: Dựa vào 4 ký tự đầu của Mã hàng, tra trong BẢNG 4",
+      "text": "Trong trang tính Sale, thực hiện các yêu cầu sau:\nĐơn giá: Dựa vào 4 ký tự đầu của Mã hàng, tra trong BẢNG 4",
+      "hint": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Giá vận chuyển: dựa vào Mã QG, tra trong BẢNG 5.",
+      "text": "Trong trang tính Sale, thực hiện các yêu cầu sau:\nGiá vận chuyển: dựa vào Mã QG, tra trong BẢNG 5.",
+      "hint": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thành tiền = Số lượng*(Đơn giá + giá vận chuyển)* Tỉ Giá USD, nhưng giảm 10% cho…",
+      "text": "Trong trang tính Sale, thực hiện các yêu cầu sau:\nThành tiền = Số lượng*(Đơn giá + giá vận chuyển)* Tỉ Giá USD, nhưng giảm 10% cho những mặt hàng có xuất xứ là Korea",
+      "hint": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTVN_Excel_Tuan9.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

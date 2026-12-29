@@ -1,0 +1,325 @@
+{
+  "id": "mos-2016-excel-practice-32",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "excel",
+  "category": "practice",
+  "projectNumber": 32,
+  "studyOnly": true,
+  "title": "Tuần 11 · CLC · Tại lớp",
+  "description": "Tuần 11 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "excel/CLC_Tuan11_Excel/CLC_BTTL_Excel_Tuan11.xlsx",
+  "template": "Resources/CLC_BTTL_Excel_Tuan11.xlsx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Sắp xếp bảng dữ liệu theo tên (FirstName) sao cho sinh viên có tên Chi xuất hiện…",
+      "text": "Sắp xếp dữ liệu Trong trang tính Grades, thực hiện các yêu cầu sau:\nSắp xếp bảng dữ liệu theo tên (FirstName) sao cho sinh viên có tên Chi xuất hiện trước tên Hạnh, sao chép toàn bộ bảng sang trang tính Sort bắt đầu từ ô A1, giữ nguyên độ rộng cột",
+      "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 7",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sắp xếp bảng dữ liệu theo điểm (Score) với thứ tự giảm dần , sao chép toàn bộ…",
+      "text": "Sắp xếp dữ liệu Trong trang tính Grades, thực hiện các yêu cầu sau:\nSắp xếp bảng dữ liệu theo điểm (Score) với thứ tự giảm dần , sao chép toàn bộ bảng sang trang tính Sort bắt đầu từ ô F1, giữ nguyên độ rộng cột",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sắp xếp bảng dữ liệu theo tên (FirstName) tăng dần, sau đó sắp xếp theo điểm…",
+      "text": "Sắp xếp dữ liệu Trong trang tính Grades, thực hiện các yêu cầu sau:\nSắp xếp bảng dữ liệu theo tên (FirstName) tăng dần, sau đó sắp xếp theo điểm (Score) giảm dần, sao chép toàn bộ bảng sang trang tính Sort bắt đầu từ ô K1, giữ nguyên độ rộng cột",
+      "hint": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Orders1, sắp xếp bảng theo cột Delivered To theo thứ tự sao cho…",
+      "text": "Sắp xếp dữ liệu\nTrong trang tính Orders1, sắp xếp bảng theo cột Delivered To theo thứ tự sao cho Toronto xuất hiện đầu tiên, tiếp theo là Ottawa. Sau đó sắp xếp theo cột Customer Type theo thứ tự bảng chữ cái (A to Z). Cuối cùng, sắp xếp theo cột Order Date theo thứ tự tăng dần.",
+      "hint": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Orders2, sắp xếp bảng theo cột Delivered To theo thứ tự sao cho…",
+      "text": "Sắp xếp dữ liệu\nTrong trang tính Orders2, sắp xếp bảng theo cột Delivered To theo thứ tự sao cho Toronto xuất hiện đầu tiên, tiếp theo là Gilbert. Sau đó sắp xếp theo cột Customer Type theo thứ tự bảng chữ cái (A to Z). Cuối cùng, sắp xếp theo cột Order Date theo thứ tự giảm dần.",
+      "hint": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hiển thị danh sách sinh viên có điểm (Score) nhỏ hơn 750. Sao chép toàn bộ danh…",
+      "text": "Lọc dữ liệu Trong trang tính MOS Result, thực hiện các yêu cầu sau:\nHiển thị danh sách sinh viên có điểm (Score) nhỏ hơn 750. Sao chép toàn bộ danh sách sang trang tính Filter bắt đầu từ ô A2. Hiển thị lại toàn bộ dữ liệu",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hiển thị danh sách sinh viên có điểm lớn hơn hoặc bằng 700 và dưới 750 . Sao chép…",
+      "text": "Lọc dữ liệu Trong trang tính MOS Result, thực hiện các yêu cầu sau:\nHiển thị danh sách sinh viên có điểm lớn hơn hoặc bằng 700 và dưới 750 . Sao chép toàn bộ danh sách sang trang tính Filter bắt đầu từ ô A20. Hiển thị lại toàn bộ dữ liệu.",
+      "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hiển thị danh sách 3 sinh viên có điểm thi cao nhất. Sao chép toàn bộ danh sách…",
+      "text": "Lọc dữ liệu Trong trang tính MOS Result, thực hiện các yêu cầu sau:\nHiển thị danh sách 3 sinh viên có điểm thi cao nhất. Sao chép toàn bộ danh sách sang trang tính Filter, bắt đầu từ ô A29. Hiển thị lại toàn bộ dữ liệu",
+      "hint": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hiển thị danh sách sinh viên có mã số sinh viên không chứa kí tự H. Sao chép toàn…",
+      "text": "Lọc dữ liệu Trong trang tính MOS Result, thực hiện các yêu cầu sau:\nHiển thị danh sách sinh viên có mã số sinh viên không chứa kí tự H. Sao chép toàn bộ danh sách sang trang tính Filter, bắt đầu từ ô A35. Hiển thị lại toàn bộ dữ liệu",
+      "hint": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hiển thị danh sách sinh viên khoa Điện (Student ID bắt đầu là 4) có điểm từ 750…",
+      "text": "Lọc dữ liệu Trong trang tính MOS Result, thực hiện các yêu cầu sau:\nHiển thị danh sách sinh viên khoa Điện (Student ID bắt đầu là 4) có điểm từ 750 trở lên. Sao chép toàn bộ danh sách sang trang tính Filter, bắt đầu từ ô A42. Hiển thị lại toàn bộ dữ liệu",
+      "hint": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hiển thị danh sách sinh viên khóa 20 (kí tự thứ 2 và 3 của MSSV là 16) có điểm ít…",
+      "text": "Lọc dữ liệu Trong trang tính MOS Result, thực hiện các yêu cầu sau:\nHiển thị danh sách sinh viên khóa 20 (kí tự thứ 2 và 3 của MSSV là 16) có điểm ít nhất là 750. Sao chép toàn bộ danh sách sang trang tính Filter, bắt đầu từ ô A47. Hiển thị lại toàn bộ dữ liệu",
+      "hint": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hiển thị danh sách sinh viên có ngày sinh trước tháng 10/1998. Sao chép toàn bộ…",
+      "text": "Lọc dữ liệu Trong trang tính MOS Result, thực hiện các yêu cầu sau:\nHiển thị danh sách sinh viên có ngày sinh trước tháng 10/1998. Sao chép toàn bộ danh sách sang trang tính Filter, bắt đầu từ ô A51. Hiển thị lại toàn bộ dữ liệu",
+      "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Hiển thị chỉ những dòng dữ liệu có tô màu trong cột điểm (Score). Sao chép toàn…",
+      "text": "Lọc dữ liệu Trong trang tính MOS Result, thực hiện các yêu cầu sau:\nHiển thị chỉ những dòng dữ liệu có tô màu trong cột điểm (Score). Sao chép toàn bộ danh sách sang trang tính Filter bắt đầu từ ô A58. Hiển thị lại toàn bộ dữ liệu.",
+      "hint": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Order1, sử dụng tính năng Subtotal để hiển thị các dòng tính…",
+      "text": "Tổng hợp dữ liệu theo nhóm\nTrong trang tính Order1, sử dụng tính năng Subtotal để hiển thị các dòng tính trung bình số lượng đơn hàng (Order Amount) theo mỗi điểm giao hàng (Delivered To)",
+      "hint": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 23",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Order2, sử dụng tính năng Subtotal để hiển thị các dòng tính…",
+      "text": "Tổng hợp dữ liệu theo nhóm\nTrong trang tính Order2, sử dụng tính năng Subtotal để hiển thị các dòng tính tổng số lượng đơn hàng (Order Amount) theo mỗi điểm giao hàng (Delivered To)",
+      "hint": "Xem trang “Yeu cau”, dòng 24 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 24",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 24 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính SalesbyRegion, gỡ bỏ hiển thị các dòng tính tổng doanh thu theo…",
+      "text": "Tổng hợp dữ liệu theo nhóm\nTrong trang tính SalesbyRegion, gỡ bỏ hiển thị các dòng tính tổng doanh thu theo mùa (Period), hiển thị các dòng tính tổng doanh thu theo vùng (Region).",
+      "hint": "Xem trang “Yeu cau”, dòng 25 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 25",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 25 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng phương pháp định dạng tự động để định dạng chữ màu Red cho các ô dữ liệu…",
+      "text": "Định dạng có điều kiện Trong trang tính MOS Result, thực hiện các yêu cầu sau\nSử dụng phương pháp định dạng tự động để định dạng chữ màu Red cho các ô dữ liệu trong cột STUDENT ID có kí tự bắt đầu là 3.",
+      "hint": "Xem trang “Yeu cau”, dòng 28 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 28",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 28 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Sử dụng phương pháp định dạng tự động để áp dụng định dạng Green Fill with Dark…",
+      "text": "Định dạng có điều kiện Trong trang tính MOS Result, thực hiện các yêu cầu sau\nSử dụng phương pháp định dạng tự động để áp dụng định dạng Green Fill with Dark Green Text cho các ô dữ liệu trong cột Score có giá trị trên trung bình.",
+      "hint": "Xem trang “Yeu cau”, dòng 29 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 29",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 29 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Tự động tô màu vàng cho các ô trùng tên trên cột FirstName",
+      "text": "Định dạng có điều kiện Trong trang tính MOS Result, thực hiện các yêu cầu sau\nTự động tô màu vàng cho các ô trùng tên trên cột FirstName",
+      "hint": "Xem trang “Yeu cau”, dòng 30 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 30",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 30 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi định dạng trong cột điểm (Score) để định dạng tự động áp dụng cho những…",
+      "text": "Định dạng có điều kiện Trong trang tính MOS Result, thực hiện các yêu cầu sau\nThay đổi định dạng trong cột điểm (Score) để định dạng tự động áp dụng cho những ô có giá trị từ 750 trở lên",
+      "hint": "Xem trang “Yeu cau”, dòng 31 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 31",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 31 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính Grades, hiển thị Icon Three Traffic Lights (Rimmed) cho tất cả…",
+      "text": "Định dạng có điều kiện\nTrong trang tính Grades, hiển thị Icon Three Traffic Lights (Rimmed) cho tất cả các ô dữ liệu của cột điểm. 3*/ Trong trang tính Grades, tự động tô màu Yellow cho tất cả các cột của những dòng dữ liệu có điểm nhỏ hơn 6.",
+      "hint": "Xem trang “Yeu cau”, dòng 32 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 32",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 32 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    },
+    {
+      "title": "Trong trang tính MOS Result, thống kê dữ liệu trong các ô B2, B3, B4 sử dụng công…",
+      "text": "Định dạng có điều kiện\nTrong trang tính MOS Result, thống kê dữ liệu trong các ô B2, B3, B4 sử dụng công thức",
+      "hint": "Xem trang “Yeu cau”, dòng 34 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "sourceReference": "Yeu cau · dòng 34",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Xem trang “Yeu cau”, dòng 34 trong CLC_BTTL_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+        }
+      ]
+    }
+  ]
+}

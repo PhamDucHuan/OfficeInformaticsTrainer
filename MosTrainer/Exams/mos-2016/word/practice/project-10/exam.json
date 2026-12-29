@@ -1,0 +1,161 @@
+{
+  "id": "mos-2016-word-practice-10",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 10,
+  "studyOnly": true,
+  "title": "Tuần 3 · CLC · Về nhà",
+  "description": "Tuần 3 · CLC · Về nhà. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/CLC_BT_Word_Tuan3/CLC_BTVN_Word2016_Tuan3.pdf",
+  "template": "Resources/Data2_Tuan3_Input.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Chèn ngắt phân vùng dạng qua trang ( Next Page) ngay trước tiêu đề “Thông tin thêm”.",
+      "text": "Chèn ngắt phân vùng dạng qua trang ( Next Page) ngay trước tiêu đề “Thông tin thêm”.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan3.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Hướng trang in của phân vùng thứ 2: Landscape.",
+      "text": "Hướng trang in của phân vùng thứ 2: Landscape.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan3.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Lề trang của phân vùng đầu tiên: Narrow.",
+      "text": "Lề trang của phân vùng đầu tiên: Narrow.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan3.pdf · trang 1, câu 3",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Kích thước trang văn bản cho vùng đầu tiên: A4.",
+      "text": "Kích thước trang văn bản cho vùng đầu tiên: A4.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan3.pdf · trang 1, câu 4",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chia các đoạn văn bản sau đoạn “Thông tin thêm” như sau:",
+      "text": "Chia các đoạn văn bản sau đoạn “Thông tin thêm” như sau:\no Hai cột với kích thước các cột lần lượt là 5” và 4”\no Có đường ngăn cách giữa các cột\no Chèn ngắt cột ngay trước chữ “Điều kiện sử dụng”.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan3.pdf · trang 1, câu 5",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 5 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chủ đề (themes): Facet",
+      "text": "Chủ đề (themes): Facet\no Màu của chủ đề: Yellow.\no Kiểu chữ của chủ đề: Calibri Light-Constania.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 6 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan3.pdf · trang 1, câu 6",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 6 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Viền trang cho vùng đầu tiên",
+      "text": "Viền trang cho vùng đầu tiên\no Kiểu khung viền: 3-D\no Màu khung: Red\no Độ dầy viền: 3pt\no Đường viền được tính từ lề trang giấy (Edge of page).",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 7 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan3.pdf · trang 1, câu 7",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 7 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Nền trang: Gold, Accent 1, Lighter 80%.",
+      "text": "Nền trang: Gold, Accent 1, Lighter 80%.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 8 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan3.pdf · trang 1, câu 8",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 8 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Watermark",
+      "text": "Watermark\no Nội dung “Du Lịch”\no Chữ nằm nghiêng (diagonal), cỡ chữ 54",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 9 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan3.pdf · trang 1, câu 9",
+      "images": [
+        "Mau/Trang-1.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan3.pdf, trang 1, câu 9 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan3_Output.pdf."
+        }
+      ]
+    }
+  ]
+}

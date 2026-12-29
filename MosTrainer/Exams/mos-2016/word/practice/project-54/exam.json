@@ -1,0 +1,36 @@
+{
+  "id": "mos-2016-word-practice-54",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 54,
+  "studyOnly": true,
+  "title": "Tuần 11 · Tại lớp · Data3",
+  "description": "Tuần 11 · Tại lớp · Data3. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan11/BTTailop_2016_Tuan11.pdf",
+  "template": "Resources/Data3_Tuan11.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Mở file Data3_Tuan11.docx. Định dạng văn bản cho giống file Data3_Tuan11_Result.pdf.",
+      "text": "Mở file Data3_Tuan11.docx. Định dạng văn bản cho giống file Data3_Tuan11_Result.pdf.\na. Tạo chú thích bảng (caption) cho các bảng trong văn bản cho giống file Data3_Tuan11_Result.pdf\nb. Chèn danh mục bảng (Table of Figures) vào trang đầu của văn bản cho giống file Data3_Tuan11_Result.pdf",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 4, câu 10 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan11_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan11.pdf · trang 4, câu 10",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan11.pdf, trang 4, câu 10 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan11_Result.pdf."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "id": "mos-2016-powerpoint-practice-03",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "powerpoint",
+  "category": "practice",
+  "projectNumber": 3,
+  "studyOnly": true,
+  "title": "Tổng hợp 3 · Trình chiếu từ dàn bài Word",
+  "description": "Tổng hợp 3 · Trình chiếu từ dàn bài Word. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "pp/BT_Powerpoint2/BT_PowerPoint_2.docx",
+  "template": "Resources/Bai-03.pptx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Trên ổ đĩa sinh viên, tạo thư mục T2_HOTEN_MSSV để lưu bài tập.",
+      "text": "Trên ổ đĩa sinh viên, tạo thư mục T2_HOTEN_MSSV để lưu bài tập.",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 1",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Tạo một bài thuyết trình với dàn bài lấy từ file wordOutline.docx",
+      "text": "Tạo một bài thuyết trình với dàn bài lấy từ file wordOutline.docx",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3. Chọn Home → New Slide → Slides from Outline và chọn wordOutline.docx.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 2",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3. Chọn Home → New Slide → Slides from Outline và chọn wordOutline.docx."
+        }
+      ]
+    },
+    {
+      "title": "Vào Slide Master chỉnh cho tiêu đề của tất cả các layout với định dạng chữ Fill -…",
+      "text": "Vào Slide Master chỉnh cho tiêu đề của tất cả các layout với định dạng chữ Fill - Gold, Accent 4, Soft Bevel",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 3",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Tùy chỉnh cho layout Title and Content với Background Style là Water droplets",
+      "text": "Tùy chỉnh cho layout Title and Content với Background Style là Water droplets",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 4",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Trên layout Title and Text chèn ngày tháng năm, số trang và vùng footer điền nội…",
+      "text": "Trên layout Title and Text chèn ngày tháng năm, số trang và vùng footer điền nội dung là \"Trung Tâm Tin Học\"",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 5",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Thoát khỏi chế độ Slide Master",
+      "text": "Thoát khỏi chế độ Slide Master",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 6",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Áp dụng layout \"Title and Content\" cho các slide 1, 3, 7, 13, 18, 22",
+      "text": "Áp dụng layout \"Title and Content\" cho các slide 1, 3, 7, 13, 18, 22",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 7",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Trên slide 1 chèn file âm thanh Audio.mp3 trong thư mục bài tập.",
+      "text": "Trên slide 1 chèn file âm thanh Audio.mp3 trong thư mục bài tập.",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 8",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Tùy chỉnh cho file âm thanh vừa chèn vào slide 1 tự động hát, và cho nó ẩn trong…",
+      "text": "Tùy chỉnh cho file âm thanh vừa chèn vào slide 1 tự động hát, và cho nó ẩn trong suốt quá trình trình diễn",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 9",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Chèn thêm một slide mới sau slide 24 với layout Comparison",
+      "text": "Chèn thêm một slide mới sau slide 24 với layout Comparison",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 10",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Trên slide 25 bên trái chèn file video 20thTDT.wmv trong thư mục bài tập",
+      "text": "Trên slide 25 bên trái chèn file video 20thTDT.wmv trong thư mục bài tập",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 11",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Chỉnh cho video vừa chèn ở slide 25 tự động chạy",
+      "text": "Chỉnh cho video vừa chèn ở slide 25 tự động chạy",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 12",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Áp dụng hiệu ứng Entrance bất kỳ cho phần nội dung của layout Title and Text",
+      "text": "Áp dụng hiệu ứng Entrance bất kỳ cho phần nội dung của layout Title and Text",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 13",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Trên slide 1 chèn các hyperlink các nội dung đến các slide  tương ứng.",
+      "text": "Trên slide 1 chèn các hyperlink các nội dung đến các slide  tương ứng.\nVí dụ: Tạo bài trình diễn từ tập tin dàn bài hay bài mẫu có sẵn slide 2\nChỉnh sửa toàn bộ bài thuyết trình với chức năng Slides Master slide3",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 14",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Tạo hyperlink cho các tiêu đề của các slide 2; 3 để link đến slide 1",
+      "text": "Tạo hyperlink cho các tiêu đề của các slide 2; 3 để link đến slide 1",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 15",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Trên layout Title and Text chèn nút Next ở góc dưới bên phải và nút Back ở góc…",
+      "text": "Trên layout Title and Text chèn nút Next ở góc dưới bên phải và nút Back ở góc dưới bên trái",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 16",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Chèn một slide với layout Title ở trước slide số 1, nhập liệu vào khung tiêu đề…",
+      "text": "Chèn một slide với layout Title ở trước slide số 1, nhập liệu vào khung tiêu đề với nội dung \"Bài giảng Powerpoint\", trong khung subtitle nhập 2 đoạn với nội dung như sau: \"Trường ĐH Tôn Đức Thắng\" và \"Trung Tâm Tin Học\".",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 17",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Trên slide 1 tạo hyperlink cho đoạn \" Trường ĐH Tôn Đức Thắng\" để link tới trang…",
+      "text": "Trên slide 1 tạo hyperlink cho đoạn \" Trường ĐH Tôn Đức Thắng\" để link tới trang web: cait.tdtu.edu.vn",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 18",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Khi trình diễn dùng bút khoanh tròn hai đoạn \"Trường ĐH Tôn Đức Thắng\" và \"Trung…",
+      "text": "Khi trình diễn dùng bút khoanh tròn hai đoạn \"Trường ĐH Tôn Đức Thắng\" và \"Trung Tâm Tin Học\" trên slide 1, khi kết thúc trình diển lưu lại các đường khoanh tròn đó.",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 19",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Tạo Handouts cho bài thuyết trình chọn layout Blank lines below slides lưu với…",
+      "text": "Tạo Handouts cho bài thuyết trình chọn layout Blank lines below slides lưu với tên MyHandout trên ổ đĩa sinh viên. (File Export)",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 20",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    },
+    {
+      "title": "Xuất bài thuyết trình dạng PDF lưu với tên MyPDF trong thư mục đã tạo ở câu 1.",
+      "text": "Xuất bài thuyết trình dạng PDF lưu với tên MyPDF trong thư mục đã tạo ở câu 1.",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 21",
+      "images": [],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+        }
+      ]
+    }
+  ]
+}

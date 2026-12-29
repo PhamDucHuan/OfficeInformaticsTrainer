@@ -1,0 +1,248 @@
+{
+  "id": "mos-2016-word-practice-22",
+  "program": "mos",
+  "officeVersion": "2016",
+  "app": "word",
+  "category": "practice",
+  "projectNumber": 22,
+  "studyOnly": true,
+  "title": "Tuần 6 · Tại lớp · Data1",
+  "description": "Tuần 6 · Tại lớp · Data1. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Tự đối chiếu từng câu.",
+  "sourceReference": "word/BT_Word_Tuan6/BTTailop_2016_Tuan6.pdf",
+  "template": "Resources/Data1_Tuan6.docx",
+  "resourcesFolder": "Resources",
+  "timeMinutes": 0,
+  "tasks": [
+    {
+      "title": "Mở file Data1_Tuan6.docx. Chèn hình ảnh và định dạng cho giống hình sau (Gợi ý:…",
+      "text": "Mở file Data1_Tuan6.docx. Chèn hình ảnh và định dạng cho giống hình sau (Gợi ý: Wrap Text: Square):",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg",
+        "Mau/Trang-6.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng phong cách hình (Picture Styles) cho các hình đã chèn vào cho giống…",
+      "text": "Định dạng phong cách hình (Picture Styles) cho các hình đã chèn vào cho giống hình sau (Gợi ý: Picture Styles: Rotated, White; Relaxed Perspective, White):",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 1, câu 2",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg",
+        "Mau/Trang-6.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng màu cho hình đã chèn giống với mẫu sau (Gợi ý: Color Saturation: 400%):",
+      "text": "Định dạng màu cho hình đã chèn giống với mẫu sau (Gợi ý: Color Saturation: 400%):",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 2, câu 3",
+      "images": [
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg",
+        "Mau/Trang-6.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng hiệu ứng Artistic Effects cho hình thứ nhất kiểu Light Screen như mẫu sau:",
+      "text": "Định dạng hiệu ứng Artistic Effects cho hình thứ nhất kiểu Light Screen như mẫu sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 3, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 3, câu 4",
+      "images": [
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-5.jpg",
+        "Mau/Trang-6.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 3, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi hình thứ nhất là hình LamVienSquare.jpg và chỉnh kích thước hình vừa…",
+      "text": "Thay đổi hình thứ nhất là hình LamVienSquare.jpg và chỉnh kích thước hình vừa thay đổi sao cho chiều cao hình là 2” và chiều ngang hình là 2.7”.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 4, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 4, câu 5",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg",
+        "Mau/Trang-6.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 4, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi vị trí hình phòng ngủ xuống dưới cùng của trang (Align Bottom).",
+      "text": "Thay đổi vị trí hình phòng ngủ xuống dưới cùng của trang (Align Bottom).",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 4, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 4, câu 6",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg",
+        "Mau/Trang-6.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 4, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Chèn shape hình mũi tên và đặt shape tại vị trí giống như hình sau:",
+      "text": "Chèn shape hình mũi tên và đặt shape tại vị trí giống như hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 4, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 4, câu 7",
+      "images": [
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-5.jpg",
+        "Mau/Trang-6.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 4, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Thay đổi dạng (Edit Shape → Change Shape) của shape hình mũi tên vừa chèn và nhập…",
+      "text": "Thay đổi dạng (Edit Shape → Change Shape) của shape hình mũi tên vừa chèn và nhập văn bản cho shape vừa đổi theo mẫu sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 5, câu 8",
+      "images": [
+        "Mau/Trang-5.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-6.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Tạo thêm một bản sao của shape và thay đổi nội dung bản sao của shape như hình sau:",
+      "text": "Tạo thêm một bản sao của shape và thay đổi nội dung bản sao của shape như hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 5, câu 9",
+      "images": [
+        "Mau/Trang-5.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-6.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Thực hiện nhóm (group) 2 shape trong hình sau:",
+      "text": "Thực hiện nhóm (group) 2 shape trong hình sau:",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 5, câu 10",
+      "images": [
+        "Mau/Trang-5.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-6.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+        }
+      ]
+    },
+    {
+      "title": "Lưu văn bản với tên BTTL_Tuan6.docx.",
+      "text": "Lưu văn bản với tên BTTL_Tuan6.docx.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 5, câu 11",
+      "images": [
+        "Mau/Trang-5.jpg",
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg",
+        "Mau/Trang-3.jpg",
+        "Mau/Trang-4.jpg",
+        "Mau/Trang-6.jpg"
+      ],
+      "gradingStatus": "review",
+      "checks": [
+        {
+          "type": "manual.review",
+          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+        }
+      ]
+    }
+  ]
+}
