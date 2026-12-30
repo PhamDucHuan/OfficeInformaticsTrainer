@@ -13,7 +13,10 @@ internal static class Program
     {
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         Application.SetHighDpiMode(HighDpiMode.PerMonitorV2); Application.EnableVisualStyles();
-        Root = Path.GetFullPath(args[0]); Output = Path.Combine(Root, "artifacts", "mock-groups", Guid.NewGuid().ToString("N")); Directory.CreateDirectory(Output);
+        Root = Path.GetFullPath(args[0]);
+        string reports = Environment.GetEnvironmentVariable("MOS_BUILD_ROOT") ?? Path.Combine(Root, "artifacts");
+        Output = Path.Combine(reports, "mock-groups", Guid.NewGuid().ToString("N"));
+        Directory.CreateDirectory(Output);
         var errors = new List<string>(); Bank = ExamLoader.LoadAll(Path.Combine(Root, "MosTrainer", "Exams"), errors); Check("Source bank loads", errors.Count == 0);
         Groups = MosMockExams.ForCatalog(Bank).Where(e => e.IsMosMock).ToList();
         try { if (args.Contains("--office")) Native(); else { Model(); Sessions(); Ui(); Catalog(); } }

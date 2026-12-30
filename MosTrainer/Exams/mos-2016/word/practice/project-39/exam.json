@@ -16,23 +16,177 @@
     {
       "title": "a. Chuyển dữ liệu phía dưới “KẾT QUẢ THI ĐẦU VÀO ĐẠI HỌC” thành bảng với dấu phân…",
       "text": "Định dạng Data2_Tuan8_Input.docx giống với Data2_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\na. Chuyển dữ liệu phía dưới “KẾT QUẢ THI ĐẦU VÀO ĐẠI HỌC” thành bảng với dấu phân cách là Tab.",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan8.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
           "mosRequirement": true,
           "query": "boolean(//w:tbl[contains(.,\"Mã HS\") and contains(.,\"0003\")])",
-          "message": "Kiểm tra lại a. Chuyển dữ liệu phía dưới “KẾT QUẢ THI ĐẦU VÀO ĐẠI HỌC” thành bảng với dấu phân…."
+          "message": "Kiểm tra lại a. Chuyển dữ liệu phía dưới “KẾT QUẢ THI ĐẦU VÀO ĐẠI HỌC” thành bảng với dấu phân….",
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm đủ hàng và cột."
+          "mode": "tableData",
+          "rows": [
+            [
+              "Mã HS",
+              "Họ",
+              "Tên",
+              "Giới tính",
+              "Ngày sinh",
+              "Toán",
+              "Lý",
+              "Hoá"
+            ],
+            [
+              "0003",
+              "Tang My",
+              "Anh",
+              "Nữ",
+              "10/30/2000",
+              "4.5",
+              "7.5",
+              "5"
+            ],
+            [
+              "0010",
+              "Bui Thi",
+              "Hue",
+              "Nữ",
+              "12/21/2000",
+              "8.5",
+              "8",
+              "6"
+            ],
+            [
+              "0014",
+              "Nguyen Thi",
+              "Hue",
+              "Nữ",
+              "12/2/2000",
+              "6",
+              "9",
+              "8.5"
+            ],
+            [
+              "0008",
+              "Nguyen Thi",
+              "Hue",
+              "Nữ",
+              "11/27/2000",
+              "6.5",
+              "4.5",
+              "4"
+            ],
+            [
+              "0001",
+              "Tran Thuy Y",
+              "Mai",
+              "Nữ",
+              "10/21/2000",
+              "8",
+              "4",
+              "9.5"
+            ],
+            [
+              "0011",
+              "Pham Thi",
+              "Mai",
+              "Nữ",
+              "8/24/2000",
+              "6",
+              "9.5",
+              "5.5"
+            ],
+            [
+              "0009",
+              "Nguyen Duc",
+              "Nam",
+              "Nam",
+              "5/26/2000",
+              "5",
+              "6",
+              "5.5"
+            ],
+            [
+              "0012",
+              "Le Thai",
+              "Nam",
+              "Nam",
+              "4/17/2000",
+              "8.5",
+              "9",
+              "6.5"
+            ],
+            [
+              "0007",
+              "Vu Thi",
+              "No",
+              "Nữ",
+              "4/4/1999",
+              "9.5",
+              "4",
+              "10"
+            ],
+            [
+              "0004",
+              "Tran Thi",
+              "Tam",
+              "Nữ",
+              "2/24/1999",
+              "4.5",
+              "4.5",
+              "5"
+            ],
+            [
+              "0002",
+              "Ha Son",
+              "Tri",
+              "Nam",
+              "8/29/2000",
+              "10",
+              "7",
+              "9"
+            ],
+            [
+              "0013",
+              "Bui Thi",
+              "Trinh",
+              "Nữ",
+              "9/9/2000",
+              "8.5",
+              "9.5",
+              "9.5"
+            ],
+            [
+              "0005",
+              "Pham Thi",
+              "Trinh",
+              "Nữ",
+              "7/26/2000",
+              "7",
+              "8.5",
+              "5"
+            ],
+            [
+              "0006",
+              "Nguyen Thi",
+              "Tuyet",
+              "Nữ",
+              "12/22/2000",
+              "8.5",
+              "4",
+              "4"
+            ]
+          ],
+          "live": true
         }
       ]
     },
@@ -57,55 +211,231 @@
     {
       "title": "c. Màu chữ cho tiêu đề bảng: trắng.",
       "text": "Định dạng Data2_Tuan8_Input.docx giống với Data2_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nc. Màu chữ cho tiêu đề bảng: trắng.",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan8.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
           "mosRequirement": true,
           "query": "boolean(//w:tr[contains(.,\"Mã HS\")]//w:color[@w:val=\"FFFFFF\"])",
-          "message": "Kiểm tra lại c. Màu chữ cho tiêu đề bảng: trắng."
+          "message": "Kiểm tra lại c. Màu chữ cho tiêu đề bảng: trắng.",
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm tất cả các ô của dòng."
+          "query": "boolean(//w:tr[contains(.,\"Mã HS\") and count(w:tc)=8 and not(w:tc[not(.//w:color[@w:val=\"FFFFFF\"])])])",
+          "message": "Kiểm tra lại c. Màu chữ cho tiêu đề bảng: trắng."
         }
       ]
     },
     {
       "title": "d. Tuỳ chỉnh kích thước và canh chỉnh lề cho nội dung của các cột tương tự tập…",
       "text": "Định dạng Data2_Tuan8_Input.docx giống với Data2_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nd. Tuỳ chỉnh kích thước và canh chỉnh lề cho nội dung của các cột tương tự tập tin Data2_Tuan8_Output.pdf.",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan8.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:tblGrid[w:gridCol[1][@w:w>695 and @w:w<825] and w:gridCol[2][@w:w>1675 and @w:w<1805] and w:gridCol[3][@w:w>935 and @w:w<1065] and w:gridCol[4][@w:w>915 and @w:w<1045]])",
+          "message": "Kiểm tra lại d. Tuỳ chỉnh kích thước và canh chỉnh lề cho nội dung của các cột tương tự tập…."
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Mã HS"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.Alignment",
+              "equals": 1
+            }
+          ]
         }
       ]
     },
     {
       "title": "e. Sắp xếp bảng tăng dần theo “Mã HS”.",
       "text": "Định dạng Data2_Tuan8_Input.docx giống với Data2_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\ne. Sắp xếp bảng tăng dần theo “Mã HS”.",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan8.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "sortedTable",
+          "label": "e. Sắp xếp bảng tăng dần theo “Mã HS”",
+          "rows": [
+            [
+              "Mã HS",
+              "Họ",
+              "Tên",
+              "Giới tính",
+              "Ngày sinh",
+              "Toán",
+              "Lý",
+              "Hoá"
+            ],
+            [
+              "0003",
+              "Tang My",
+              "Anh",
+              "Nữ",
+              "10/30/2000",
+              "4.5",
+              "7.5",
+              "5"
+            ],
+            [
+              "0010",
+              "Bui Thi",
+              "Hue",
+              "Nữ",
+              "12/21/2000",
+              "8.5",
+              "8",
+              "6"
+            ],
+            [
+              "0014",
+              "Nguyen Thi",
+              "Hue",
+              "Nữ",
+              "12/2/2000",
+              "6",
+              "9",
+              "8.5"
+            ],
+            [
+              "0008",
+              "Nguyen Thi",
+              "Hue",
+              "Nữ",
+              "11/27/2000",
+              "6.5",
+              "4.5",
+              "4"
+            ],
+            [
+              "0001",
+              "Tran Thuy Y",
+              "Mai",
+              "Nữ",
+              "10/21/2000",
+              "8",
+              "4",
+              "9.5"
+            ],
+            [
+              "0011",
+              "Pham Thi",
+              "Mai",
+              "Nữ",
+              "8/24/2000",
+              "6",
+              "9.5",
+              "5.5"
+            ],
+            [
+              "0009",
+              "Nguyen Duc",
+              "Nam",
+              "Nam",
+              "5/26/2000",
+              "5",
+              "6",
+              "5.5"
+            ],
+            [
+              "0012",
+              "Le Thai",
+              "Nam",
+              "Nam",
+              "4/17/2000",
+              "8.5",
+              "9",
+              "6.5"
+            ],
+            [
+              "0007",
+              "Vu Thi",
+              "No",
+              "Nữ",
+              "4/4/1999",
+              "9.5",
+              "4",
+              "10"
+            ],
+            [
+              "0004",
+              "Tran Thi",
+              "Tam",
+              "Nữ",
+              "2/24/1999",
+              "4.5",
+              "4.5",
+              "5"
+            ],
+            [
+              "0002",
+              "Ha Son",
+              "Tri",
+              "Nam",
+              "8/29/2000",
+              "10",
+              "7",
+              "9"
+            ],
+            [
+              "0013",
+              "Bui Thi",
+              "Trinh",
+              "Nữ",
+              "9/9/2000",
+              "8.5",
+              "9.5",
+              "9.5"
+            ],
+            [
+              "0005",
+              "Pham Thi",
+              "Trinh",
+              "Nữ",
+              "7/26/2000",
+              "7",
+              "8.5",
+              "5"
+            ],
+            [
+              "0006",
+              "Nguyen Thi",
+              "Tuyet",
+              "Nữ",
+              "12/22/2000",
+              "8.5",
+              "4",
+              "4"
+            ]
+          ],
+          "keys": [
+            1
+          ],
+          "live": true
         }
       ]
     },
@@ -117,34 +447,30 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
           "mosRequirement": true,
-          "query": "boolean(//w:tbl/w:tr[1][count(w:tc)=1])",
+          "query": "boolean(//w:tbl[w:tr[1]/w:tc[last()][w:tcPr/w:gridSpan[@w:val=\"3\"] and contains(.,\"ĐIỂM\")] and w:tr[2][contains(.,\"Toán\") and contains(.,\"Hoá\")] and contains(.,\"Mã HS\")])",
           "message": "Kiểm tra lại f. Chèn 1 dòng trên dòng tiêu đề cột của bảng, gộp các ô thành 1 ô và nhập nội…."
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
     {
       "title": "g. Tô màu nền và chỉnh hướng văn bản (Text direction) cho các nội dung “Toán”,…",
       "text": "Định dạng Data2_Tuan8_Input.docx giống với Data2_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\ng. Tô màu nền và chỉnh hướng văn bản (Text direction) cho các nội dung “Toán”, “Lý”, “Hoá”.",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan8.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Output.pdf."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "vertical"
         }
       ]
     },
@@ -177,7 +503,7 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -193,9 +519,10 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(//w:tbl[w:tr[contains(.,\"2000\") and w:tc[translate(.,\", \",\".\")=\">6.0\"]] and w:tr[contains(.,\"1999\") and w:tc[translate(.,\", \",\".\")=\">7.0\"]] and not(contains(.,\"Mã HS\"))])",
+          "message": "Kiểm tra lại i. Tạo bảng “Bảng điểm chuẩn” như trong file Data2_Tuan8_Output.pdf."
         }
       ]
     },
@@ -207,19 +534,17 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
           "mosRequirement": true,
           "mode": "mark",
           "label": "j. Tạo bookmark cho bảng “Bảng điểm chuẩn” với tên bookmark là “BDC”",
-          "name": "BDC"
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí bảng điểm chuẩn."
+          "name": "BDC",
+          "text": "2000",
+          "also": "1999",
+          "table": true
         }
       ]
     },

@@ -16,25 +16,22 @@
     {
       "title": "a. Đổi chiều ngang ảnh thành 4”, giữnguyên tỉ lệ ảnh (Lock aspect ratio).",
       "text": "Mở file Data3_Tuan6.docx. Chèn hình Maze.jpg vào văn bản và định dạng theo yêu cầu sau:\na. Đổi chiều ngang ảnh thành 4”, giữnguyên tỉ lệ ảnh (Lock aspect ratio).",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan6.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
           "mosRequirement": true,
           "mode": "picture",
           "label": "a. Đổi chiều ngang ảnh thành 4”, giữnguyên tỉ lệ ảnh (Lock aspect ratio)",
-          "width": 4
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm tỉ lệ ảnh."
+          "width": 4,
+          "live": true,
+          "locked": true
         }
       ]
     },
@@ -101,24 +98,26 @@
     {
       "title": "e. Kiểu định dạng hình (Picture Styles) là Rounded Diagonal Corner, White.",
       "text": "Mở file Data3_Tuan6.docx. Chèn hình Maze.jpg vào văn bản và định dạng theo yêu cầu sau:\ne. Kiểu định dạng hình (Picture Styles) là Rounded Diagonal Corner, White.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan6.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
           "mosRequirement": true,
           "query": "boolean(//a:prstGeom[@prst=\"round2DiagRect\"])",
-          "message": "Kiểm tra lại e. Kiểu định dạng hình (Picture Styles) là Rounded Diagonal Corner, White."
+          "message": "Kiểm tra lại e. Kiểu định dạng hình (Picture Styles) là Rounded Diagonal Corner, White.",
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm viền trắng."
+          "query": "boolean(//w:drawing[.//a:prstGeom[@prst=\"round2DiagRect\"] and .//a:ln/a:solidFill/*[@val=\"FFFFFF\" or @val=\"lt1\" or @val=\"bg1\"]])",
+          "message": "Kiểm tra lại e. Kiểu định dạng hình (Picture Styles) là Rounded Diagonal Corner, White."
         }
       ]
     },
@@ -202,17 +201,19 @@
     {
       "title": "j. Không sử dụng viền khung.",
       "text": "Mở file Data3_Tuan6.docx. Chèn hình Maze.jpg vào văn bản và định dạng theo yêu cầu sau:\nj. Không sử dụng viền khung.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BTVenha_2016_Tuan6.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:drawing[.//a:blip and .//a:ln/a:noFill])",
+          "message": "Kiểm tra lại j. Không sử dụng viền khung."
         }
       ]
     },
@@ -244,7 +245,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -253,9 +254,10 @@
           "message": "Kiểm tra lại Chèn shape 32-Point Star ở cuối văn bản và định dạng theo yêu cầu sau:."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm Preset 5."
+          "query": "boolean(//w:drawing[.//a:prstGeom[@prst=\"irregularSeal2\"] and .//w:jc[@w:val=\"center\"] and .//a:scene3d and .//a:sp3d])",
+          "message": "Kiểm tra lại Chèn shape 32-Point Star ở cuối văn bản và định dạng theo yêu cầu sau:."
         }
       ]
     },

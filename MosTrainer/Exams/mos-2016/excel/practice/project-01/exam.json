@@ -172,11 +172,11 @@
     },
     {
       "title": "Định dạng bảng tính giống như hình.",
-      "text": "Trang tính Bai 1\nĐịnh dạng bảng tính giống như hình.",
+      "text": "Trang tính Bai 1\nĐịnh dạng bảng tính giống như hình.\nPhần chấm bổ sung · Căn giữa, in đậm tiêu đề các cột và kẻ viền tất cả ô của bảng.",
       "hint": "Xem trang “Bai 1”, dòng 29 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Bai 1 · dòng 29",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -194,9 +194,26 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "office.properties",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Bai 1",
+            "range": "A3:H3"
+          },
+          "assert": [
+            {
+              "path": "HorizontalAlignment",
+              "equals": -4108
+            }
+          ]
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "borders",
+          "sheet": "Bai 1",
+          "range": "A3:H8"
         }
       ]
     },
@@ -374,11 +391,11 @@
     },
     {
       "title": "Định dạng bảng tính giống như hình.",
-      "text": "Trang tính Bai 2\nĐịnh dạng bảng tính giống như hình.",
+      "text": "Trang tính Bai 2\nĐịnh dạng bảng tính giống như hình.\nPhần chấm bổ sung · Căn giữa, in đậm tiêu đề các cột và kẻ viền tất cả ô của bảng.",
       "hint": "Xem trang “Bai 2”, dòng 40 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Bai 2 · dòng 40",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -396,9 +413,26 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "office.properties",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Bai 2",
+            "range": "A5:K5"
+          },
+          "assert": [
+            {
+              "path": "HorizontalAlignment",
+              "equals": -4108
+            }
+          ]
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "borders",
+          "sheet": "Bai 2",
+          "range": "A5:K10"
         }
       ]
     },
@@ -578,11 +612,11 @@
     },
     {
       "title": "Định dạng bảng tính giống như hình.",
-      "text": "Trang tính Bai 3\nĐịnh dạng bảng tính giống như hình.",
+      "text": "Trang tính Bai 3\nĐịnh dạng bảng tính giống như hình.\nPhần chấm bổ sung · Căn giữa, in đậm tiêu đề các cột và kẻ viền tất cả ô của bảng.",
       "hint": "Xem trang “Bai 3”, dòng 37 trong BT_LamQuenExcel.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Bai 3 · dòng 37",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -600,9 +634,26 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "office.properties",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Bai 3",
+            "range": "A3:J3"
+          },
+          "assert": [
+            {
+              "path": "HorizontalAlignment",
+              "equals": -4108
+            }
+          ]
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "borders",
+          "sheet": "Bai 3",
+          "range": "A3:J8"
         }
       ]
     }

@@ -9,47 +9,103 @@
   "title": "Tuần 12 · CLC · Tại lớp",
   "description": "Tuần 12 · CLC · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "excel/CLC_Tuan12_Excel/CLC_BTTL_Excel_Tuan12.xlsx",
-  "template": "Resources/CLC_BTTL_Excel_Tuan12.xlsx",
+  "template": "Resources/Thuc-hanh-36.xlsx",
   "resourcesFolder": "Resources",
   "timeMinutes": 0,
   "tasks": [
     {
       "title": "Trong trang tính JanFeb, thay đổi lề trang thành Narrow, thiết lập để in toàn bộ…",
-      "text": "Thiết lập trang in Trong phần thiết lập trang in, chọn máy in Foxit Reader PDF Printer (hoặc Adobe Reader PDF Printer) để thực hiện in ra file lưu trong thư mục bài tập\nTrong trang tính JanFeb, thay đổi lề trang thành Narrow, thiết lập để in toàn bộ trang tính trong 2 trang hướng ngang khổ giấy Letter. Thực hiện in thành tập tin JanFeb1. Chỉnh bố cục in về mặc định* (xem phần bên dưới câu hỏi).",
-      "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Thiết lập trang in Trong phần thiết lập trang in, chọn máy in Foxit Reader PDF Printer (hoặc Adobe Reader PDF Printer) để thực hiện in ra file lưu trong thư mục bài tập\nTrong trang tính JanFeb, thay đổi lề trang thành Narrow, thiết lập để in toàn bộ trang tính trong 2 trang hướng ngang khổ giấy Letter. Thực hiện in thành tập tin JanFeb1. Chỉnh bố cục in về mặc định* (xem phần bên dưới câu hỏi).\nPhần chấm bổ sung · Lưu JanFeb1.pdf trong Tài nguyên và chấm ngay trước khi thay đổi bố cục.",
+      "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 7",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "2016.file",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "name": "JanFeb1.pdf"
+          "mode": "pdf",
+          "name": "JanFeb1.pdf",
+          "pages": 2,
+          "sheet": "JanFeb",
+          "scope": "sheet",
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "office.properties",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm thiết lập trang in và định dạng tệp."
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "JanFeb"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.Orientation",
+              "equals": 2
+            },
+            {
+              "path": "PageSetup.PaperSize",
+              "equals": 1
+            }
+          ]
         }
       ]
     },
     {
       "title": "Trong trang tính JanFeb, thay đổi lề trang thành Wide, khổ giấy in A4, thiết lập…",
-      "text": "Thiết lập trang in Trong phần thiết lập trang in, chọn máy in Foxit Reader PDF Printer (hoặc Adobe Reader PDF Printer) để thực hiện in ra file lưu trong thư mục bài tập\nTrong trang tính JanFeb, thay đổi lề trang thành Wide, khổ giấy in A4, thiết lập để in trang tính theo tỉ lệ 88%. In thành tập tin JanFeb2. Chỉnh lại bố cục in về mặc định.",
-      "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Thiết lập trang in Trong phần thiết lập trang in, chọn máy in Foxit Reader PDF Printer (hoặc Adobe Reader PDF Printer) để thực hiện in ra file lưu trong thư mục bài tập\nTrong trang tính JanFeb, thay đổi lề trang thành Wide, khổ giấy in A4, thiết lập để in trang tính theo tỉ lệ 88%. In thành tập tin JanFeb2. Chỉnh lại bố cục in về mặc định.\nPhần chấm bổ sung · Lưu JanFeb2.pdf trong Tài nguyên và chấm ngay trước khi thay đổi bố cục.",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 8",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "2016.file",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "name": "JanFeb2.pdf"
+          "mode": "pdf",
+          "name": "JanFeb2.pdf",
+          "pages": 0,
+          "sheet": "JanFeb",
+          "scope": "sheet",
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "office.properties",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm thiết lập trang in và định dạng tệp."
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "JanFeb"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.Zoom",
+              "equals": 88
+            },
+            {
+              "path": "PageSetup.PaperSize",
+              "equals": 9
+            },
+            {
+              "path": "PageSetup.TopMargin",
+              "equals": 72,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.BottomMargin",
+              "equals": 72,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.LeftMargin",
+              "equals": 72,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.RightMargin",
+              "equals": 72,
+              "tolerance": 1
+            }
+          ]
         }
       ]
     },
@@ -162,10 +218,10 @@
     {
       "title": "Thiết lập để in toàn bộ trang tính trong 4 trang, có in khung lưới",
       "text": "Thiết lập trang in Trong phần thiết lập trang in, chọn máy in Foxit Reader PDF Printer (hoặc Adobe Reader PDF Printer) để thực hiện in ra file lưu trong thư mục bài tập Trong trang tính JanFeb, bố cục trang in như sau:\nThiết lập để in toàn bộ trang tính trong 4 trang, có in khung lưới",
-      "hint": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTTL_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTTL_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 13",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -186,44 +242,70 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm số trang."
+          "mode": "pages",
+          "sheet": "JanFeb",
+          "pages": 4,
+          "live": true
         }
       ]
     },
     {
       "title": "Thực hiện in trang hiện hành thành tập tin JanFeb3",
-      "text": "Thiết lập trang in Trong phần thiết lập trang in, chọn máy in Foxit Reader PDF Printer (hoặc Adobe Reader PDF Printer) để thực hiện in ra file lưu trong thư mục bài tập Trong trang tính JanFeb, bố cục trang in như sau:\nThực hiện in trang hiện hành thành tập tin JanFeb3",
-      "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Thiết lập trang in Trong phần thiết lập trang in, chọn máy in Foxit Reader PDF Printer (hoặc Adobe Reader PDF Printer) để thực hiện in ra file lưu trong thư mục bài tập Trong trang tính JanFeb, bố cục trang in như sau:\nThực hiện in trang hiện hành thành tập tin JanFeb3\nPhần chấm bổ sung · Lưu JanFeb3.pdf trong Tài nguyên và chấm ngay trước khi thay đổi bố cục.",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 14",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "2016.file",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "name": "JanFeb3.pdf"
+          "mode": "pdf",
+          "name": "JanFeb3.pdf",
+          "pages": 4,
+          "sheet": "JanFeb",
+          "scope": "sheet",
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "office.properties",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm thiết lập trang in và định dạng tệp."
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "JanFeb"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.PrintGridlines",
+              "equals": true
+            }
+          ]
         }
       ]
     },
     {
       "title": "In lặp lại các dòng từ 1 đến 4 trên đầu mỗi trang.",
       "text": "Thiết lập trang in Trong phần thiết lập trang in, chọn máy in Foxit Reader PDF Printer (hoặc Adobe Reader PDF Printer) để thực hiện in ra file lưu trong thư mục bài tập Trong trang tính Score Report, bố cục trang in như sau:\nIn lặp lại các dòng từ 1 đến 4 trên đầu mỗi trang.",
-      "hint": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTTL_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yeu cau · dòng 16",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
+          "type": "office.properties",
           "mosRequirement": true,
-          "reason": "Tệp gốc đã có thiết lập này. Đối chiếu với yêu cầu trước khi ghi điểm."
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Score Report"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.PrintTitleRows",
+              "equals": "$1:$4"
+            }
+          ]
         }
       ]
     },
@@ -321,21 +403,35 @@
     },
     {
       "title": "In trang tính hiện hành thành tập tin Score Report 1 bao gồm cả tiêu đề dòng và…",
-      "text": "Thiết lập trang in Trong phần thiết lập trang in, chọn máy in Foxit Reader PDF Printer (hoặc Adobe Reader PDF Printer) để thực hiện in ra file lưu trong thư mục bài tập Trong trang tính Score Report, bố cục trang in như sau:\nIn trang tính hiện hành thành tập tin Score Report 1 bao gồm cả tiêu đề dòng và cột trang tính",
-      "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Thiết lập trang in Trong phần thiết lập trang in, chọn máy in Foxit Reader PDF Printer (hoặc Adobe Reader PDF Printer) để thực hiện in ra file lưu trong thư mục bài tập Trong trang tính Score Report, bố cục trang in như sau:\nIn trang tính hiện hành thành tập tin Score Report 1 bao gồm cả tiêu đề dòng và cột trang tính\nPhần chấm bổ sung · Lưu Score Report 1.pdf trong Tài nguyên và chấm ngay trước khi thay đổi bố cục.",
+      "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 20",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "2016.file",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "name": "Score Report 1.pdf"
+          "mode": "pdf",
+          "name": "Score Report 1.pdf",
+          "pages": 0,
+          "sheet": "Score Report",
+          "scope": "sheet",
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "office.properties",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm thiết lập trang in và định dạng tệp."
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Score Report"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.PrintHeadings",
+              "equals": true
+            }
+          ]
         }
       ]
     },
@@ -365,12 +461,22 @@
     },
     {
       "title": "Trong trang tính Menu Items, thiết lập để in trang tính vừa đủ 1 trang. Xóa toàn…",
-      "text": "Thiết lập trang in Trong phần thiết lập trang in, chọn máy in Foxit Reader PDF Printer (hoặc Adobe Reader PDF Printer) để thực hiện in ra file lưu trong thư mục bài tập\nTrong trang tính Menu Items, thiết lập để in trang tính vừa đủ 1 trang. Xóa toàn bộ tiêu đề đầu trang (Header) và tiêu đề chân trang (Footer). In trang tính thành tập tin Menu Items1",
-      "hint": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTTL_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Thiết lập trang in Trong phần thiết lập trang in, chọn máy in Foxit Reader PDF Printer (hoặc Adobe Reader PDF Printer) để thực hiện in ra file lưu trong thư mục bài tập\nTrong trang tính Menu Items, thiết lập để in trang tính vừa đủ 1 trang. Xóa toàn bộ tiêu đề đầu trang (Header) và tiêu đề chân trang (Footer). In trang tính thành tập tin Menu Items1\nPhần chấm bổ sung · Lưu Menu Items1.pdf trong Tài nguyên và chấm ngay trước khi thay đổi bố cục.",
+      "hint": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTTL_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 22",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
+        {
+          "type": "2016.detail",
+          "mosRequirement": true,
+          "mode": "pdf",
+          "name": "Menu Items1.pdf",
+          "pages": 1,
+          "sheet": "Menu Items ",
+          "scope": "sheet",
+          "live": true
+        },
         {
           "type": "office.properties",
           "mosRequirement": true,
@@ -379,6 +485,30 @@
             "sheet": "Menu Items "
           },
           "assert": [
+            {
+              "path": "PageSetup.LeftHeader",
+              "equals": ""
+            },
+            {
+              "path": "PageSetup.CenterHeader",
+              "equals": ""
+            },
+            {
+              "path": "PageSetup.RightHeader",
+              "equals": ""
+            },
+            {
+              "path": "PageSetup.LeftFooter",
+              "equals": ""
+            },
+            {
+              "path": "PageSetup.CenterFooter",
+              "equals": ""
+            },
+            {
+              "path": "PageSetup.RightFooter",
+              "equals": ""
+            },
             {
               "path": "PageSetup.Zoom",
               "equals": false
@@ -392,25 +522,21 @@
               "equals": 1
             }
           ]
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm xóa vùng theo yêu cầu."
         }
       ]
     },
     {
       "title": "Trong trang tính Menu Items, di chuyển đến vùng ô A22:O34, thực hiện in vùng…",
       "text": "Thiết lập trang in Trong phần thiết lập trang in, chọn máy in Foxit Reader PDF Printer (hoặc Adobe Reader PDF Printer) để thực hiện in ra file lưu trong thư mục bài tập\nTrong trang tính Menu Items, di chuyển đến vùng ô A22:O34, thực hiện in vùng vừađã chọn thành tập tin Menu Items2",
-      "hint": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yeu cau · dòng 23",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "Menu Items2.pdf"
         }
       ]
     },
@@ -443,11 +569,34 @@
       "hint": "Xem trang “Yeu cau”, dòng 26 trong CLC_BTTL_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 26",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 26 trong CLC_BTTL_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "Score Report",
+          "kind": 13,
+          "title": "TDT",
+          "index": 1
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "Score Report",
+          "kind": 13,
+          "title": "CAIT",
+          "index": 2
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "Menu Items ",
+          "kind": 3,
+          "title": "Pie Chart1",
+          "pie": true
         }
       ]
     },

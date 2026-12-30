@@ -14,36 +14,54 @@
   "timeMinutes": 0,
   "tasks": [
     {
-      "title": "Mở Microsoft Word 2016, tạo thêm thẻ “Thường dùng” gồm các nhóm lệnh như hình sau:",
-      "text": "Mở Microsoft Word 2016, tạo thêm thẻ “Thường dùng” gồm các nhóm lệnh như hình sau:",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "title": "Thực hành tương đương · Tạo thẻ Ribbon “Thường dùng” với ba nhóm Các lệnh, Các đoạ",
+      "text": "Thực hành tương đương · Tạo thẻ Ribbon “Thường dùng” với ba nhóm Các lệnh, Các đoạn, Đối tượng, mỗi nhóm có ít nhất một lệnh. Xuất toàn bộ tùy chỉnh thành Word.exportedUI trong Tài nguyên.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan2.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "customTab",
+          "title": "Thường dùng",
+          "groups": [
+            "Các lệnh",
+            "Các đoạn",
+            "Đối tượng"
+          ],
+          "live": true
         }
-      ]
+      ],
+      "originalText": "Mở Microsoft Word 2016, tạo thêm thẻ “Thường dùng” gồm các nhóm lệnh như hình sau:"
     },
     {
       "title": "Tùy chỉnh thanh Ribbon bằng cách hiển thị thêm hoặc tắt bớt nút lệnh cho giống…",
-      "text": "Tùy chỉnh thanh Ribbon bằng cách hiển thị thêm hoặc tắt bớt nút lệnh cho giống hình sau: Chụp giao diện màn hình Word hiện tại và lưu thành tập tin Cau2.docx trong thư mục T2_HoTen_MSSV.",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 1, câu 2 để xem bố cục và minh họa.",
+      "text": "Tùy chỉnh thanh Ribbon bằng cách hiển thị thêm hoặc tắt bớt nút lệnh cho giống hình sau: Chụp giao diện màn hình Word hiện tại và lưu thành tập tin Cau2.docx trong thư mục T2_HoTen_MSSV.\nPhần chấm bổ sung · Ngoài ảnh trong Cau2.docx, xuất tùy chỉnh vào Word.exportedUI. Chấm các nút Save, Undo và Redo trên Quick Access.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 1, câu 2 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan2.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 1, câu 2 để xem bố cục và minh họa."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "Cau2.docx",
+          "image": true
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "qat",
+          "basic": true,
+          "live": true
         }
       ]
     },
@@ -56,7 +74,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -75,9 +93,13 @@
           "exclude": []
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí chèn và ký tự đặc biệt theo đề."
+          "mode": "insertion",
+          "after": "Giới thiệu iPhone",
+          "first": "Ngày này 10 năm trước đây, Steve Jo",
+          "last": "nh họ mới biết được câu trả lời.",
+          "before": null
         }
       ]
     },
@@ -215,14 +237,14 @@
     },
     {
       "title": "Thiết lập Word để tự động lưu văn bản sau mỗi 10 phút (tần suất lưu tự động là 10…",
-      "text": "Thiết lập Word để tự động lưu văn bản sau mỗi 10 phút (tần suất lưu tự động là 10 phút).",
+      "text": "Thiết lập Word để tự động lưu văn bản sau mỗi 10 phút (tần suất lưu tự động là 10 phút).\nPhần chấm bổ sung · Sau khi đặt 10 phút, chọn “iPhone” để ghi nhận.",
       "hint": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 2, câu 10 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan2.pdf · trang 2, câu 10",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -239,9 +261,18 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "office.properties",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm tần suất 10 phút có thể đã được đặt sẵn."
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Application.Selection.Text",
+              "equals": "iPhone"
+            }
+          ],
+          "live": true
         }
       ]
     },

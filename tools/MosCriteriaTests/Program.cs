@@ -42,7 +42,9 @@ internal static class Program
             Run("Excel",Excel);
             if(!args.Contains("--excel-only"))Run("PowerPoint",PowerPoint);
         }
-        string output=Path.Combine(Root,"artifacts","mos-criteria",args.Contains("--excel-only")?"excel-tests.json":"tests.json");
+        string reports = Environment.GetEnvironmentVariable("MOS_BUILD_ROOT") ?? Path.Combine(Root, "artifacts");
+        string directory = Directory.CreateDirectory(Path.Combine(reports, "mos-criteria")).FullName;
+        string output=Path.Combine(directory,args.Contains("--excel-only")?"excel-tests.json":"tests.json");
         File.WriteAllText(output,JsonSerializer.Serialize(new{failures=Failures,observations=Rows.Count,results=Rows},new JsonSerializerOptions{WriteIndented=true}));
         Console.WriteLine($"DONE {Rows.Count} observations; {Failures} failures. {output}");
         return Failures==0?0:1;

@@ -131,7 +131,7 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -141,9 +141,15 @@
           "n": 2
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí ngắt và kích thước cột."
+          "mode": "columnBlock",
+          "start": "Được mệnh danh",
+          "end": "nước ấm quanh năm",
+          "widths": [
+            288,
+            417.6
+          ]
         }
       ]
     },
@@ -209,7 +215,7 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -218,9 +224,10 @@
           "message": "Kiểm tra lại Viền trang văn bản với kiểu khung viền là Shadow, màu khung Gold, Accent 1,…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm sắc độ vàng và các cạnh."
+          "query": "boolean(//w:pgBorders[count(*[@w:themeColor=\"accent1\" and (@w:themeTint=\"99\" or @w:themeTint=\"98\") and @w:sz=\"24\"])=4 and *[@w:shadow=\"1\" or @w:shadow=\"true\"]])",
+          "message": "Kiểm tra lại Viền trang văn bản với kiểu khung viền là Shadow, màu khung Gold, Accent 1,…."
         }
       ]
     },
@@ -232,7 +239,7 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -241,9 +248,10 @@
           "message": "Kiểm tra lại Định dạng nền trang văn bản với hai màu Red, Accent 5, Lighter 80% và White,…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm màu nền."
+          "query": "boolean(//w:background[.//v:fill[(@angle=\"45\" or @angle=\"-135\") and (contains(@color2,\"white\") or contains(@color2,\"#fff\") or contains(@color2,\"#FFF\"))]])",
+          "message": "Kiểm tra lại Định dạng nền trang văn bản với hai màu Red, Accent 5, Lighter 80% và White,…."
         }
       ]
     },
@@ -255,7 +263,7 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -266,9 +274,11 @@
           "size": 54
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm góc xoay và định dạng chữ."
+          "mode": "watermarkDetail",
+          "font": "Times New Roman",
+          "diagonal": false
         }
       ]
     },

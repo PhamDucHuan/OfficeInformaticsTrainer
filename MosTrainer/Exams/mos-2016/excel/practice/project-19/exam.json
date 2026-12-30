@@ -16,14 +16,17 @@
     {
       "title": "Định dạng bảng như HÌNH 1.",
       "text": "Trong trang tính bai1 thực hiện các yêu cầu sau:\nĐịnh dạng bảng như HÌNH 1.",
-      "hint": "Xem trang “Yeu cau”, dòng 8 trong Bai tap Ve nha Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yeu cau · dòng 8",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 8 trong Bai tap Ve nha Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "examTable",
+          "sheet": "bai 1",
+          "row": 3
         }
       ]
     },
@@ -285,11 +288,31 @@
       "hint": "Xem trang “Yeu cau”, dòng 20 trong Bai tap Ve nha Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 20",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 20 trong Bai tap Ve nha Tuan 8.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 2",
+          "range": "G17:G18",
+          "values": [
+            56834000.0,
+            40506000.0
+          ],
+          "formula": true,
+          "pattern": "[A-Z]{1,3}\\d+|\\["
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "bai 2",
+          "range": "C22:C23",
+          "values": [
+            11366800.0,
+            20253000.0
+          ],
+          "formula": true,
+          "pattern": "[A-Z]{1,3}\\d+|\\["
         }
       ]
     },

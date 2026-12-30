@@ -57,7 +57,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -66,9 +66,9 @@
           "message": "Kiểm tra lại Những dòng văn bản tô màu vàng."
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm danh sách nhiều cấp."
+          "mode": "headingNumbers"
         }
       ]
     },
@@ -263,7 +263,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -280,26 +280,38 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm mức thụt lề và các đoạn còn lại."
+          "mode": "paragraphList",
+          "kind": "letters",
+          "texts": [
+            "Trả lời câu hỏi “Tôi là ai?”.",
+            "Cần giải tỏa những điều chưa hài ",
+            "Cần cải thiện sự tập trung.",
+            "Cần cải thiện sức khỏe.",
+            "Cần sống một cuộc đời có ý nghĩa ",
+            "Cần chữa lành cảm xúc.",
+            "Cần làm mới chính mình để gia tăn"
+          ],
+          "start": 13
         }
       ]
     },
     {
       "title": "4 đoạn văn bản bên dưới dòng chữ “lịch hoạt động”",
       "text": "4 đoạn văn bản bên dưới dòng chữ “lịch hoạt động”\no Left indentation: 1”\no Left tab\n▪ Vị trí điểm dừng tab (Tab stop position): 2.5”\n▪ Kí tự trước điểm dừng tab (Leader): Dotted áp dụng cho các dòng 2,3,4\no Center tab\n▪ Vị trí điểm dừng tab (Tab stop position): 5.5”\n▪ Kí tự trước điểm dừng tab (Leader): hyphen áp dụng cho các dòng 2,3,4",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan5.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Output.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan5.pdf · trang 2, câu 6",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan5.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Output.pdf."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "tabs"
         }
       ]
     }

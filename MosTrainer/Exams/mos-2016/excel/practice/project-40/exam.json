@@ -15,11 +15,11 @@
   "tasks": [
     {
       "title": "Định dạng sao cho nội dung trong mỗi ô của vùng A2:A6 trong trang tính \"Book…",
-      "text": "Trang tính Book List\nĐịnh dạng sao cho nội dung trong mỗi ô của vùng A2:A6 trong trang tính \"Book List\" hiển thị trên 2 dòng (2 lines).",
+      "text": "Trang tính Book List\nĐịnh dạng sao cho nội dung trong mỗi ô của vùng A2:A6 trong trang tính \"Book List\" hiển thị trên 2 dòng (2 lines).\nPhần chấm bổ sung · Dùng Alt+Enter để xuống dòng một lần trong mỗi ô, giữ nguyên nội dung.",
       "hint": "Xem trang “Book List”, dòng 12 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Book List · dòng 12",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -38,9 +38,18 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm hiển thị đúng hai dòng."
+          "mode": "twoLines",
+          "sheet": "Book List",
+          "texts": [
+            "ms word 2016 step by step",
+            "windows 10 step by step",
+            "ms excel 2016 step by step",
+            "MOS 2016 study guide for ms excel expert",
+            "MOS 2016 study guide for ms word expert"
+          ],
+          "live": true
         }
       ]
     },
@@ -293,18 +302,47 @@
       ]
     },
     {
-      "title": "Thiết lập trang in sao cho mỗi trang tính được in vừa đủ trên 1 trang, có thể in…",
-      "text": "Trang tính Employees\nThiết lập trang in sao cho mỗi trang tính được in vừa đủ trên 1 trang, có thể in sổ tính thành 3 bản ( 3 copies) và tất cả các bản in của trang 1 được in trước sau đó mới in đến các bản in của những trang sau.",
-      "hint": "Xem trang “Employees”, dòng 24 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "title": "Thực hành tương đương · Đặt trang Employees vừa một trang in. Trong RESULT, ô A1 n",
+      "text": "Thực hành tương đương · Đặt trang Employees vừa một trang in. Trong RESULT, ô A1 nhập số bản in là 3, ô B1 nhập thứ tự sáu trang in đầu nếu in ba bản không sắp bộ của tài liệu nhiều trang, ngăn cách bằng dấu phẩy.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Employees · dòng 24",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Employees”, dòng 24 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Employees"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.Zoom",
+              "equals": false
+            },
+            {
+              "path": "PageSetup.FitToPagesTall",
+              "equals": 1
+            },
+            {
+              "path": "PageSetup.FitToPagesWide",
+              "equals": 1
+            }
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "RESULT",
+          "range": "A1:B1",
+          "values": [
+            3,
+            "1,1,1,2,2,2"
+          ]
         }
-      ]
+      ],
+      "originalText": "Trang tính Employees\nThiết lập trang in sao cho mỗi trang tính được in vừa đủ trên 1 trang, có thể in sổ tính thành 3 bản ( 3 copies) và tất cả các bản in của trang 1 được in trước sau đó mới in đến các bản in của những trang sau."
     },
     {
       "title": "Trên trang tính \"Employees\", xóa liên kết (hyperlink) tại ô A15 nhưng vẫn giữ…",
@@ -722,7 +760,7 @@
       "hint": "Xem trang “MOS Result”, dòng 85 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "MOS Result · dòng 85",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -731,7 +769,10 @@
           "sheet": "MOS Result",
           "range": "K7:K150",
           "function": 4,
-          "live": true
+          "live": true,
+          "groupBy": 1,
+          "first": 7,
+          "records": 72
         },
         {
           "type": "2016.sheet",
@@ -740,11 +781,6 @@
           "sheet": "RESULT",
           "kind": 13,
           "min": 1
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm nhóm và hình chụp kết quả."
         }
       ]
     },
@@ -754,7 +790,7 @@
       "hint": "Xem trang “MOS Result”, dòng 86 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "MOS Result · dòng 86",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -763,7 +799,10 @@
           "sheet": "MOS Result",
           "range": "K7:K150",
           "function": 5,
-          "live": true
+          "live": true,
+          "groupBy": 1,
+          "first": 7,
+          "records": 72
         },
         {
           "type": "2016.sheet",
@@ -772,11 +811,6 @@
           "sheet": "RESULT",
           "kind": 13,
           "min": 2
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm nhóm và hình chụp kết quả."
         }
       ]
     },
@@ -786,7 +820,7 @@
       "hint": "Xem trang “MOS Result”, dòng 87 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "MOS Result · dòng 87",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -795,7 +829,10 @@
           "sheet": "MOS Result",
           "range": "K7:K150",
           "function": 1,
-          "live": true
+          "live": true,
+          "groupBy": 9,
+          "first": 7,
+          "records": 72
         },
         {
           "type": "2016.sheet",
@@ -804,25 +841,24 @@
           "sheet": "RESULT",
           "kind": 13,
           "min": 3
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm nhóm và hình chụp kết quả."
         }
       ]
     },
     {
       "title": "Lưu tập tin",
       "text": "Trang tính MOS Result\nLưu tập tin Hướng dẫn: Tính năng Subtoal Xem bài giảng Tuan 11- Chuong7_Phan tich va to chuc du lieu",
-      "hint": "Xem trang “MOS Result”, dòng 88 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “MOS Result”, dòng 88 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "MOS Result · dòng 88",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “MOS Result”, dòng 88 trong BaiTap_On_Tuan15.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yeu cau chung",
+          "original": "4e73f4c11cb4fd57a753c302fc0f24a1b589e38d028e1ace839ef54a72e3113c",
+          "live": true
         }
       ]
     }

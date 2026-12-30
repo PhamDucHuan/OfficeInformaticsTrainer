@@ -15,7 +15,7 @@
   "tasks": [
     {
       "title": "Thiết kế một bài trình diễn gồm 8 slide với chủ đề về phần mềm Microsoft…",
-      "text": "Thiết kế một bài trình diễn gồm 8 slide với chủ đề về phần mềm Microsoft Powerpoint 2016, cần nhập thông tin Họ tên và Tổ",
+      "text": "Thiết kế một bài trình diễn gồm 8 slide với chủ đề về phần mềm Microsoft Powerpoint 2016, cần nhập thông tin Họ tên và Tổ\nPhần chấm bổ sung · Ghi “Họ tên” và “Tổ” trên hai dòng, mỗi nhãn theo sau bằng dấu hai chấm và thông tin của bạn.",
       "hint": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 1. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu.",
       "sourceReference": "BT_PowerPoint_1.docx · bài 1, mục 1",
       "images": [
@@ -25,7 +25,7 @@
         "Mau/Slide-4.png",
         "Mau/Slide-5.png"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.ppt",
@@ -41,9 +41,9 @@
           "length": 23
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm họ tên và tổ."
+          "mode": "student"
         }
       ]
     },

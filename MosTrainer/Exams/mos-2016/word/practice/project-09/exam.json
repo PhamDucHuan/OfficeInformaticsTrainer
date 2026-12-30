@@ -211,7 +211,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -220,9 +220,10 @@
           "message": "Kiểm tra lại Màu nền trang: Red, Accent 5, Lighter 80%."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm sắc độ."
+          "query": "boolean(//w:background[@w:themeTint=\"33\" or @w:themeTint=\"32\"])",
+          "message": "Kiểm tra lại Màu nền trang: Red, Accent 5, Lighter 80%."
         }
       ]
     },
@@ -280,7 +281,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -289,22 +290,28 @@
           "message": "Kiểm tra lại Mở BT2.docx (nếu tập tin chưa mở). Đổi màu chủ đề thành Violet II. Đổi font chủ…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm phông chữ."
+          "query": "boolean(//a:fontScheme[a:majorFont/a:latin[@typeface=\"Georgia\"] and a:minorFont/a:latin[@typeface=\"Georgia\"]])",
+          "message": "Kiểm tra lại Mở BT2.docx (nếu tập tin chưa mở). Đổi màu chủ đề thành Violet II. Đổi font chủ…."
+        },
+        {
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "MyTheme.thmx"
         }
       ]
     },
     {
       "title": "Chèn trang bìa Motion vào tập tin BT3.docx.",
-      "text": "Chèn trang bìa Motion vào tập tin BT3.docx.",
+      "text": "Chèn trang bìa Motion vào tập tin BT3.docx.\nPhần chấm bổ sung · Chấm cấu trúc bìa có hình và trường văn bản.",
       "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 2, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan3.pdf · trang 2, câu 4",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -313,9 +320,10 @@
           "message": "Kiểm tra lại Chèn trang bìa Motion vào tập tin BT3.docx."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm mẫu Motion."
+          "query": "boolean(//w:sdt[.//w:docPartGallery[@w:val=\"Cover Pages\"] and .//w:drawing and .//w:sdtContent//w:t])",
+          "message": "Kiểm tra lại Chèn trang bìa Motion vào tập tin BT3.docx."
         }
       ]
     }

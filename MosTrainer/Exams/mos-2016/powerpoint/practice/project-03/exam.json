@@ -15,15 +15,16 @@
   "tasks": [
     {
       "title": "Trên ổ đĩa sinh viên, tạo thư mục T2_HOTEN_MSSV để lưu bài tập.",
-      "text": "Trên ổ đĩa sinh viên, tạo thư mục T2_HOTEN_MSSV để lưu bài tập.",
-      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "text": "Trên ổ đĩa sinh viên, tạo thư mục T2_HOTEN_MSSV để lưu bài tập.\nTạo thư mục con trong thư mục Tài nguyên của bài làm. Thay HOTEN và MSSV bằng họ tên và mã số của bạn.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 1",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "folder"
         }
       ]
     },
@@ -77,7 +78,7 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 3",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -93,9 +94,9 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm hiệu ứng Soft Bevel và các bố cục."
+          "mode": "bevel"
         }
       ]
     },
@@ -146,14 +147,16 @@
     {
       "title": "Thoát khỏi chế độ Slide Master",
       "text": "Thoát khỏi chế độ Slide Master",
-      "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 6",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "normalView",
+          "live": true
         }
       ]
     },
@@ -201,7 +204,8 @@
           "slide": 1,
           "media": 2,
           "auto": false,
-          "hide": false
+          "hide": false,
+          "left": false
         }
       ]
     },
@@ -222,7 +226,8 @@
           "slide": 1,
           "media": 2,
           "auto": true,
-          "hide": true
+          "hide": true,
+          "left": false
         }
       ]
     },
@@ -265,7 +270,8 @@
           "slide": 25,
           "media": 3,
           "auto": false,
-          "hide": false
+          "hide": false,
+          "left": true
         }
       ]
     },
@@ -286,7 +292,8 @@
           "slide": 25,
           "media": 3,
           "auto": true,
-          "hide": false
+          "hide": false,
+          "left": false
         }
       ]
     },
@@ -296,7 +303,7 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 13",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.ppt",
@@ -311,9 +318,9 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm hiệu ứng Entrance trên nội dung."
+          "mode": "entrance"
         }
       ]
     },
@@ -323,7 +330,7 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 14",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.ppt",
@@ -333,14 +340,21 @@
           "outline": true,
           "count": 24,
           "labels": [
-            "",
-            ""
+            "Tạo bài thuyết trình từ tập tin dàn bài hay bài mẫu có sẵn",
+            "Chỉnh sửa toàn bộ bài thuyết trình với chức năng Slide Master",
+            "Tạo các hiệu ứng trong slide",
+            "Tạo các liên kết trong bài thuyết trình",
+            "Các hiệu chỉnh nâng cao",
+            "Trình chiếu bài thuyết trình"
+          ],
+          "destinations": [
+            2,
+            3,
+            7,
+            13,
+            18,
+            22
           ]
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm các liên kết còn lại của mục lục."
         }
       ]
     },
@@ -395,7 +409,7 @@
         {
           "type": "2016.ppt",
           "mosRequirement": true,
-          "mode": "topic",
+          "mode": "cover",
           "label": "Chèn một slide với layout Title ở trước slide số 1, nhập liệu vào khung tiêu đề…",
           "count": 26,
           "layout": 1,
@@ -431,7 +445,7 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 19",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.ppt",
@@ -440,9 +454,9 @@
           "label": "Khi trình diễn dùng bút khoanh tròn hai đoạn \"Trường ĐH Tôn Đức Thắng\" và \"Trung…"
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí các vòng tròn."
+          "mode": "circles"
         }
       ]
     },
@@ -452,7 +466,7 @@
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 20",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.file",
@@ -460,9 +474,9 @@
           "name": "MyHandout.docx"
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm bố cục Blank lines below slides."
+          "mode": "handout"
         }
       ]
     },

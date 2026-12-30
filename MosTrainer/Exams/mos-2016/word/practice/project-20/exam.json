@@ -178,7 +178,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -187,9 +187,22 @@
           "message": "Kiểm tra lại Định dạng trang 1 của tập tin Data1_Tuan5_Input.docx giống với…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí và các tab còn lại."
+          "query": "boolean(//w:body//w:p[contains(.,\"Hoàng Phi\")]/w:pPr/w:tabs[w:tab[@w:val=\"center\" and @w:pos>=3588 and @w:pos<=3612 and @w:leader=\"dot\"] and w:tab[@w:val=\"right\" and @w:pos>=6468 and @w:pos<=6492 and @w:leader=\"hyphen\"]])",
+          "message": "Kiểm tra lại Định dạng trang 1 của tập tin Data1_Tuan5_Input.docx giống với…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(.,\"Lê Đăng Khoa\")]/w:pPr/w:tabs[w:tab[@w:val=\"center\" and @w:pos>=3588 and @w:pos<=3612 and @w:leader=\"dot\"] and w:tab[@w:val=\"right\" and @w:pos>=6468 and @w:pos<=6492 and @w:leader=\"hyphen\"]])",
+          "message": "Kiểm tra lại Định dạng trang 1 của tập tin Data1_Tuan5_Input.docx giống với…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(.,\"Huỳnh Văn Kha\")]/w:pPr/w:tabs[w:tab[@w:val=\"center\" and @w:pos>=3588 and @w:pos<=3612 and @w:leader=\"dot\"] and w:tab[@w:val=\"right\" and @w:pos>=6468 and @w:pos<=6492 and @w:leader=\"hyphen\"]])",
+          "message": "Kiểm tra lại Định dạng trang 1 của tập tin Data1_Tuan5_Input.docx giống với…."
         }
       ]
     },
@@ -202,7 +215,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -233,9 +246,15 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu đánh số."
+          "mode": "paragraphList",
+          "kind": "numbers",
+          "texts": [
+            "Đăng ký.",
+            "Tham gia."
+          ],
+          "start": 4
         }
       ]
     }

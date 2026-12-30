@@ -43,7 +43,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -54,9 +54,16 @@
           "n": 3
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm nội dung từng chú thích."
+          "mode": "captions",
+          "texts": [
+            "Biểu trưng của Giờ Trái Đất",
+            "Đấu trường La Mã – Giờ Trái Đất 2008",
+            "Thành phố Hồ Chí Minh – Giờ Trái Đất 2009"
+          ],
+          "label": "Hình minh họa",
+          "roman": true
         }
       ]
     },
@@ -69,7 +76,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -85,9 +92,18 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm bố cục và vị trí danh mục."
+          "mode": "figures",
+          "label": "Hình minh họa",
+          "texts": [
+            "Biểu trưng của Giờ Trái Đất",
+            "Đấu trường La Mã – Giờ Trái Đất 2008",
+            "Thành phố Hồ Chí Minh – Giờ Trái Đất 2009"
+          ],
+          "title": "Danh mục hình minh họa",
+          "page": null,
+          "leader": 0
         }
       ]
     },

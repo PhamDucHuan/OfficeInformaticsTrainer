@@ -218,7 +218,7 @@
       "hint": "Xem trang “Targets”, dòng 17 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Targets · dòng 17",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -229,9 +229,10 @@
           "title": "Targets by Region"
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm dữ liệu loại Region3."
+          "mode": "regions",
+          "sheet": "Targets"
         }
       ]
     },
@@ -437,7 +438,7 @@
       "hint": "Xem trang “Tracker”, dòng 22 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Tracker · dòng 22",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -448,9 +449,10 @@
           "range": "C2:C13"
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí biểu đồ."
+          "mode": "rightPie",
+          "sheet": "Tracker"
         }
       ]
     },
@@ -460,7 +462,7 @@
       "hint": "Xem trang “Tracker”, dòng 23 trong BaiTap on Tuan 14.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Tracker · dòng 23",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -468,12 +470,8 @@
           "mode": "chart",
           "sheet": "Tracker",
           "style": 4,
-          "design": 3
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm màu Monochromatic 2."
+          "design": 3,
+          "palette": 15
         }
       ]
     },

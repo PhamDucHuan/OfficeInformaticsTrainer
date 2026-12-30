@@ -107,28 +107,34 @@
     {
       "title": "Đổi màu biểu đồ thành dải màu số 3 trong bảng màu Monochromatic",
       "text": "Trong trang tính Seattle, thực hiện các yêu cầu sau:\nĐổi màu biểu đồ thành dải màu số 3 trong bảng màu Monochromatic",
-      "hint": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yeu cau · dòng 13",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "Seattle",
+          "index": 1,
+          "palette": 16
         }
       ]
     },
     {
       "title": "Thêm nhãn dữ liệu biểu đồ hiển thị tỉ lệ % kiểu Inside End",
       "text": "Trong trang tính Seattle, thực hiện các yêu cầu sau:\nThêm nhãn dữ liệu biểu đồ hiển thị tỉ lệ % kiểu Inside End",
-      "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yeu cau · dòng 14",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "pieLabels",
+          "sheet": "Seattle"
         }
       ]
     },
@@ -212,7 +218,7 @@
       "hint": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 19",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -224,9 +230,15 @@
           "height": 0.6
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "mode": "shapeText",
+          "sheet": "January",
+          "text": "Rainfall",
+          "shape": 179,
+          "size": 20,
+          "within": "H1:K2",
+          "theme": 5
         }
       ]
     },
@@ -236,19 +248,21 @@
       "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTVN_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 20",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "2016.sheet",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "mode": "object",
-          "sheet": "January",
-          "kind": 24
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "mode": "smart",
+          "sheet": "Seattle",
+          "layout": "Pyramid List",
+          "labels": [
+            "Unhealthy",
+            "Unhealthy for Sensitive Groups",
+            "Moderate",
+            "Good"
+          ],
+          "accent": 3
         }
       ]
     }

@@ -25,7 +25,7 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -34,16 +34,17 @@
           "message": "Kiểm tra lại a. Chèn thêm một cột ở vị trí đầu tiên trong bảng, gộp các ô trong cột vừa chèn…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(//w:tbl[not(w:tr[not(w:tc[1]/w:tcPr/w:vMerge)])]/w:tr[1]/w:tc[1][contains(.,\"So sánh các phiên bản Windows 10\") and w:tcPr/w:textDirection and w:tcPr/w:shd[@w:fill=\"0070C0\"] and .//w:rPr[w:b and w:sz[@w:val=\"68\"] and w:color[@w:val=\"FFFFFF\"]]])",
+          "message": "Kiểm tra lại a. Chèn thêm một cột ở vị trí đầu tiên trong bảng, gộp các ô trong cột vừa chèn…."
         }
       ]
     },
     {
       "title": "b. Định dạng kiểu chữ, kích cỡ chữ, màu chữ cho các nội dung trong bảng cho giống…",
       "text": "Bài tập thêm: Mở file Data2_Tuan8.docx. Định dạng văn bản cho giống file Data2_Tuan8_Result.pdf.\nb. Định dạng kiểu chữ, kích cỡ chữ, màu chữ cho các nội dung trong bảng cho giống file Data2_Tuan8_Result.pdf",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 4, câu 13",
       "images": [
         "Mau/Trang-4.jpg",
@@ -52,18 +53,76 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Home"
+          },
+          "assert": [
+            {
+              "path": "Font.Name",
+              "equals": "Calibri"
+            },
+            {
+              "path": "Font.Bold",
+              "equals": true
+            },
+            {
+              "path": "Font.Color",
+              "equals": 16777215
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Pro"
+          },
+          "assert": [
+            {
+              "path": "Font.Name",
+              "equals": "Calibri"
+            },
+            {
+              "path": "Font.Bold",
+              "equals": true
+            },
+            {
+              "path": "Font.Color",
+              "equals": 16777215
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Continuum cho Điện thoại"
+          },
+          "assert": [
+            {
+              "path": "Font.Name",
+              "equals": "Calibri"
+            },
+            {
+              "path": "Font.Size",
+              "equals": 10
+            }
+          ]
         }
       ]
     },
     {
       "title": "c. Tô màu và viền khung cho các ô trong bảng cho giống file Data2_Tuan8_Result.pdf",
       "text": "Bài tập thêm: Mở file Data2_Tuan8.docx. Định dạng văn bản cho giống file Data2_Tuan8_Result.pdf.\nc. Tô màu và viền khung cho các ô trong bảng cho giống file Data2_Tuan8_Result.pdf",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 4, câu 13",
       "images": [
         "Mau/Trang-4.jpg",
@@ -72,18 +131,20 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:tbl[.//w:tc[contains(.,\"Home\") and w:tcPr/w:shd[@w:fill=\"0070C0\"]] and .//w:tc[contains(.,\"Pro\") and w:tcPr/w:shd[@w:fill=\"0070C0\"]] and (.//w:tblBorders or .//w:tcBorders)])",
+          "message": "Kiểm tra lại c. Tô màu và viền khung cho các ô trong bảng cho giống file Data2_Tuan8_Result.pdf."
         }
       ]
     },
     {
       "title": "d. Thay đổi khoảng cách lề của các ô tương ứng trong bảng cho giống file…",
       "text": "Bài tập thêm: Mở file Data2_Tuan8.docx. Định dạng văn bản cho giống file Data2_Tuan8_Result.pdf.\nd. Thay đổi khoảng cách lề của các ô tương ứng trong bảng cho giống file Data2_Tuan8_Result.pdf",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 4, câu 13",
       "images": [
         "Mau/Trang-4.jpg",
@@ -92,18 +153,43 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.table"
+          },
+          "assert": [
+            {
+              "path": "TopPadding",
+              "equals": 5.67,
+              "tolerance": 0.5
+            },
+            {
+              "path": "LeftPadding",
+              "equals": 5.67,
+              "tolerance": 0.5
+            },
+            {
+              "path": "BottomPadding",
+              "equals": 5.67,
+              "tolerance": 0.5
+            },
+            {
+              "path": "RightPadding",
+              "equals": 5.67,
+              "tolerance": 0.5
+            }
+          ]
         }
       ]
     },
     {
       "title": "e. Thay đổi độ rộng các cột của bảng cho giống file Data2_Tuan8_Result.pdf",
       "text": "Bài tập thêm: Mở file Data2_Tuan8.docx. Định dạng văn bản cho giống file Data2_Tuan8_Result.pdf.\ne. Thay đổi độ rộng các cột của bảng cho giống file Data2_Tuan8_Result.pdf",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BTTailop_2016_Tuan8.pdf · trang 4, câu 13",
       "images": [
         "Mau/Trang-4.jpg",
@@ -112,11 +198,13 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan8.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan8_Result.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:tblGrid[w:gridCol[1][@w:w>1815 and @w:w<1945] and w:gridCol[2][@w:w>8975 and @w:w<9105] and w:gridCol[3][@w:w>935 and @w:w<1065] and w:gridCol[4][@w:w>955 and @w:w<1085]])",
+          "message": "Kiểm tra lại e. Thay đổi độ rộng các cột của bảng cho giống file Data2_Tuan8_Result.pdf."
         }
       ]
     },
@@ -132,18 +220,13 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
           "mosRequirement": true,
-          "query": "boolean(//w:body//w:tbl//w:sym)",
+          "query": "boolean(count(//w:tbl/w:tr[position()>2 and position()!=10 and position()!=18 and position()!=24 and position()!=34]/w:tc[last()][.//w:r[w:rPr/w:color[@w:val=\"0070C0\"] and w:rPr/w:sz[@w:val=\"20\"] and (w:sym[@w:font=\"Wingdings\" and @w:char=\"F06C\"] or w:t[contains(.,\"\")])]])=33 and count(//w:tbl/w:tr[position()>2 and position()!=10 and position()!=18 and position()!=24 and position()!=34 and ((position()<24 and position()!=15) or position()=26)]/w:tc[last()-1][.//w:r[w:rPr/w:color[@w:val=\"0070C0\"] and w:rPr/w:sz[@w:val=\"20\"] and (w:sym[@w:font=\"Wingdings\" and @w:char=\"F06C\"] or w:t[contains(.,\"\")])]])=19 and count(//w:tbl//w:tc[.//w:r[w:rPr/w:color[@w:val=\"0070C0\"] and w:rPr/w:sz[@w:val=\"20\"] and (w:sym[@w:font=\"Wingdings\" and @w:char=\"F06C\"] or w:t[contains(.,\"\")])]])=52)",
           "message": "Kiểm tra lại f. Chèn thêm các ký tự đặc biệt (Symbol) vào các vị trí tương ứng ở hai cột cuối…."
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     }

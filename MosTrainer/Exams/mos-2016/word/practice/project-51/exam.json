@@ -41,18 +41,13 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
           "mosRequirement": true,
-          "query": "boolean(//w:body//w:p[contains(.,\"XÂY DỰNG BỘ\")]//w14:textFill)",
+          "query": "boolean(//w:p[contains(.,\"XÂY DỰNG BỘ\") and (.//w14:textFill or .//w14:shadow or .//w14:glow or .//w14:textOutline or .//w14:reflection)] and //w:p[contains(.,\"MÔN KỸ THUẬT\") and (.//w14:textFill or .//w14:shadow or .//w14:glow or .//w14:textOutline or .//w14:reflection)])",
           "message": "Kiểm tra lại Chọn hiệu ứng văn bản (text effects) phù hợp cho dòng văn bản “XÂY DỰNG BỘ ĐỀ…."
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm hiệu ứng chữ."
         }
       ]
     },
@@ -135,17 +130,18 @@
     {
       "title": "Áp dụng danh sách nhiều cấp (multilevel list) cho các dòng tiêu đề (heading) như sau",
       "text": "Áp dụng danh sách nhiều cấp (multilevel list) cho các dòng tiêu đề (heading) như sau\no Heading 1 định dạng là 1, 2, 3 ...\no Heading 2 định dạng 1.1, 1.2 ...\no Heading 3 định dạng 1.1.1, 1.1.2 ...",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 7 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 1, câu 7",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 7 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "outlineNumbers"
         }
       ]
     },
@@ -158,7 +154,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -175,9 +171,11 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.practice",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí và nội dung chú thích."
+          "mode": "footnote",
+          "anchor": "Đánh giá",
+          "text": "Là một khái niệm trong lĩnh vực giáo dục"
         }
       ]
     },
@@ -190,7 +188,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -199,9 +197,11 @@
           "message": "Kiểm tra lại Sửa ghi chú cuối trang (Footnote) “1.1.1 Kiểm tra” với nội dung mới là “Là một…."
         },
         {
-          "type": "manual.review",
+          "type": "2016.practice",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí chú thích."
+          "mode": "footnote",
+          "anchor": "Kiểm tra",
+          "text": "Là một khái niệm trong lĩnh vực giáo dục"
         }
       ]
     },
@@ -214,7 +214,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -230,40 +230,33 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "2016.practice",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí và nội dung chú thích."
+          "mode": "endnote",
+          "anchor": "Objective test)",
+          "text": "Cần xây dựng ngân hàng câu hỏi"
         }
       ]
     },
     {
       "title": "Tạo mục lục tùy chỉnh tại trang 2",
       "text": "Tạo mục lục tùy chỉnh tại trang 2\no Hiển thị 3 mức tiêu đề\no Định dạng kiểu: Classic\no Tab leader: gạch nối (-----)",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 11 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 1, câu 11 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 1, câu 11",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "office.properties",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "target": {
-            "kind": "root"
-          },
-          "assert": [
-            {
-              "path": "TablesOfContents.Count",
-              "min": 1
-            }
-          ]
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu và vị trí mục lục."
+          "mode": "contents",
+          "page": 2,
+          "levels": 3,
+          "leader": 2,
+          "live": true
         }
       ]
     },
@@ -295,13 +288,13 @@
     {
       "title": "Tạo 2 tài liệu tham khảo (citation) như sau: Type of Source Author Title Year…",
       "text": "Tạo 2 tài liệu tham khảo (citation) như sau: Type of Source Author Title Year Journal Name/Publisher 1 Book Đặng Quốc Bảo – Nguyễn Đắc Hưng Giáo dục Việt Nam hướng tới tương lai vấn đề và giải pháp 2004 NXB Chính trị Quốc gia Hà Nội 2 Book Dương Thiệu Tống Trắc nghiệm và đo lường thành quả học tập 2015 Khoa học xã hội",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 2, câu 13 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 2, câu 13 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 2, câu 13",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -314,12 +307,28 @@
               "path": "Bibliography.Sources.Count",
               "min": 2
             }
-          ]
+          ],
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm tác giả và năm."
+          "mode": "sources",
+          "rows": [
+            [
+              "Đặng Quốc Bảo Nguyễn Đắc Hưng",
+              "Giáo dục Việt Nam hướng tới tương lai",
+              "2004",
+              "Chính trị Quốc gia"
+            ],
+            [
+              "Dương Thiệu Tống",
+              "Trắc nghiệm và đo lường thành quả học tập",
+              "2015",
+              "Khoa học xã hội"
+            ]
+          ],
+          "live": true
         }
       ]
     },
@@ -332,7 +341,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -343,26 +352,35 @@
           "n": 1
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm nguồn và vị trí trích dẫn."
+          "mode": "citations",
+          "texts": [
+            "Dương Thiệu Tống"
+          ],
+          "anchor": "hệ thống câu hỏi trắc nghiệm",
+          "ieee": false,
+          "anchors": []
         }
       ]
     },
     {
       "title": "Tùy chỉnh năm cho tài liệu tham khảo (citation) của tác giả “Đặng Quốc Bảo –…",
       "text": "Tùy chỉnh năm cho tài liệu tham khảo (citation) của tác giả “Đặng Quốc Bảo – Nguyễn Đắ Hưng” thành 2014",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 2, câu 15 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan10.pdf · trang 2, câu 15",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan10.pdf, trang 2, câu 15 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Output.pdf."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "citation",
+          "author": "Đặng Quốc Bảo",
+          "year": 2014
         }
       ]
     },
@@ -375,7 +393,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -386,9 +404,17 @@
           "n": 1
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu và vị trí danh mục."
+          "mode": "references",
+          "title": null,
+          "size": null
+        },
+        {
+          "type": "2016.detail",
+          "mosRequirement": true,
+          "mode": "contents",
+          "updated": true
         }
       ]
     }

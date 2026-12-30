@@ -1,4 +1,6 @@
 using System.Text.Json;
+using System.Collections.Concurrent;
+using System.Diagnostics;
 using MosTrainer.Models;
 using MosTrainer.Office;
 
@@ -28,6 +30,7 @@ public class TaskResult
 }
 
 public record QuestionCheckResult(bool? Passed, string Message, TaskResult Result);
+public sealed record CriterionTimingSnapshot(string Type, long Count, TimeSpan Total, TimeSpan Maximum, long SlowCount);
 
 /// <summary>Đọc tham số của một tiêu chí trong exam.json.</summary>
 public class CheckArgs
@@ -91,8 +94,10 @@ public static class Grader
 
     public const int MaxScore = 1000;
     public const int PassScore = 700;
+    public static TimeSpan SlowCriterionThreshold { get; } = TimeSpan.FromMilliseconds(250);
 
     private static readonly Dictionary<string, CheckFn> Checks = new(StringComparer.OrdinalIgnoreCase);
+    private static readonly ConcurrentDictionary<string, CriterionTiming> Timings = new(StringComparer.OrdinalIgnoreCase);
 
     static Grader()
     {
@@ -104,6 +109,8 @@ public static class Grader
     }
 
     public static IEnumerable<string> KnownChecks => Checks.Keys.OrderBy(k => k);
+    public static IReadOnlyList<CriterionTimingSnapshot> TimingSnapshot() =>
+        Timings.Select(pair => pair.Value.Snapshot(pair.Key)).OrderByDescending(item => item.Maximum).ToArray();
 
     public static bool NeedsDocument(ExamTask task) => task.Checks.Any(e => new CheckArgs(e).Type != "manual.review");
 
@@ -133,15 +140,22 @@ public static class Grader
             }
             else
             {
+                var stopwatch = Stopwatch.StartNew();
                 try
                 {
-                    r = fn(doc, args);
+                    r = Com.RetryBusy(() => fn(doc, args));
                 }
                 catch (Exception ex) when (!Com.IsBusy(ex))
                 {
                     r = args.Bool("mosRequirement") == true
                         ? CheckResult.Review("Không kiểm tra được bằng Office: " + Root(ex).Message)
                         : CheckResult.Fail("Không kiểm tra được: " + Root(ex).Message);
+                }
+                finally
+                {
+                    stopwatch.Stop();
+                    var timing = Timings.GetOrAdd(args.Type, _ => new CriterionTiming());
+                    timing.Record(args.Type, stopwatch.Elapsed, SlowCriterionThreshold);
                 }
             }
 
@@ -175,5 +189,31 @@ public static class Grader
     {
         while (ex.InnerException != null) ex = ex.InnerException;
         return ex;
+    }
+
+    private sealed class CriterionTiming
+    {
+        private readonly object _gate = new();
+        private long _count, _totalTicks, _maximumTicks, _slowCount;
+
+        public void Record(string type, TimeSpan elapsed, TimeSpan threshold)
+        {
+            lock (_gate)
+            {
+                _count++;
+                _totalTicks += elapsed.Ticks;
+                _maximumTicks = Math.Max(_maximumTicks, elapsed.Ticks);
+                if (elapsed >= threshold)
+                {
+                    _slowCount++;
+                    Trace.TraceWarning($"Slow grading criterion '{type}': {elapsed.TotalMilliseconds:0} ms ({threshold.TotalMilliseconds:0} ms threshold).");
+                }
+            }
+        }
+
+        public CriterionTimingSnapshot Snapshot(string type)
+        {
+            lock (_gate) return new(type, _count, TimeSpan.FromTicks(_totalTicks), TimeSpan.FromTicks(_maximumTicks), _slowCount);
+        }
     }
 }

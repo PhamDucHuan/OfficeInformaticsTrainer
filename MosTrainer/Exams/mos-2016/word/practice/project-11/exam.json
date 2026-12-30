@@ -105,7 +105,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -120,9 +120,16 @@
           "message": "Kiểm tra lại Thay đổi màu nền của kiểu Heading 1 là Green, Accent 6, màu nền của kiểu Heading…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm phông chữ Tahoma và sắc độ."
+          "query": "boolean(//w:style[@w:styleId=\"Heading1\"][w:rPr/w:rFonts[@w:ascii=\"Tahoma\" or @w:hAnsi=\"Tahoma\"] and w:pPr/w:shd[@w:themeFill=\"accent6\"]])",
+          "message": "Kiểm tra lại Thay đổi màu nền của kiểu Heading 1 là Green, Accent 6, màu nền của kiểu Heading…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:style[@w:styleId=\"Heading2\"][w:rPr/w:rFonts[@w:ascii=\"Tahoma\" or @w:hAnsi=\"Tahoma\"] and w:pPr/w:shd[@w:themeFill=\"accent6\" and (@w:themeFillTint=\"33\" or @w:themeFillTint=\"32\")]])",
+          "message": "Kiểm tra lại Thay đổi màu nền của kiểu Heading 1 là Green, Accent 6, màu nền của kiểu Heading…."
         }
       ]
     },
@@ -135,18 +142,27 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
           "mosRequirement": true,
-          "query": "boolean(//w:p[contains(.,\"Du lịch Đà Lạt\")]//w14:textFill | //w:p[contains(.,\"Du lịch Đà Lạt\")]//w14:scene3d)",
+          "query": "boolean(//w:p[contains(.,\"Du lịch Đà Lạt\")]//w:rPr[w14:shadow//w14:schemeClr[@w14:val=\"accent1\"] and w14:textOutline//w14:schemeClr[@w14:val=\"bg1\" or @w14:val=\"lt1\"] and (w14:textFill//w14:schemeClr[@w14:val=\"accent1\"] or w:color[@w:themeColor=\"accent1\"])])",
           "message": "Kiểm tra lại Định dạng lại dòng tiêu đề “Du lịch Đà Lạt” sao cho hiệu ứng chữ (Text Effects…."
         },
         {
-          "type": "manual.review",
+          "type": "office.properties",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm hiệu ứng chữ."
+          "target": {
+            "kind": "word.range",
+            "text": "Du lịch Đà Lạt"
+          },
+          "assert": [
+            {
+              "path": "Font.Size",
+              "equals": 36
+            }
+          ]
         }
       ]
     },
@@ -159,7 +175,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -168,9 +184,10 @@
           "message": "Kiểm tra lại Tạo Drop Cap cho đoạn văn bản sau dòng chữ “Du lịch Đà Lạt” như sau:."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(//w:p[w:pPr/w:framePr[@w:dropCap=\"drop\"] and following-sibling::w:p[1][contains(.,\"mức giá hấp dẫn\")]])",
+          "message": "Kiểm tra lại Tạo Drop Cap cho đoạn văn bản sau dòng chữ “Du lịch Đà Lạt” như sau:."
         }
       ]
     },
@@ -285,7 +302,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -300,9 +317,12 @@
           "exclude": []
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí và định dạng nội dung đã chèn."
+          "mode": "insertion",
+          "after": "Đặt online",
+          "first": "CÁC TOUR KHÁC",
+          "last": "Da Lat 3N4Đ"
         }
       ]
     },

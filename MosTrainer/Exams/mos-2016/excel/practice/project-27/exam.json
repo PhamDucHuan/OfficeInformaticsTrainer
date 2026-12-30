@@ -272,7 +272,7 @@
       "hint": "Xem trang “Yeu cau”, dòng 25 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 25",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -284,9 +284,12 @@
           "from": "C5:F32"
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu và điểm đánh dấu."
+          "mode": "sparkDetails",
+          "sheet": "bai 4",
+          "range": "C33:F33",
+          "markers": true
         }
       ]
     },
@@ -296,7 +299,7 @@
       "hint": "Xem trang “Yeu cau”, dòng 27 trong Bai tap Ve nha Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 27",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -308,9 +311,12 @@
           "from": "C5:F8"
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu và điểm âm."
+          "mode": "sparkDetails",
+          "sheet": "bai 4",
+          "range": "I5:I8",
+          "markers": false
         }
       ]
     },

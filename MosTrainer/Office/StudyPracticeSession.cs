@@ -47,6 +47,7 @@ public sealed class StudyPracticeSession : IDisposable
     private readonly Dictionary<string, (string Folder, string Document)> _files = new();
     private string _folder;
     private string _currentProjectId = "";
+    public OfficeSessionState State { get; private set; } = OfficeSessionState.Created;
 
     public StudyPracticeSession(Exam exam, StudyLaunchOptions options, bool startFresh = false)
     {
@@ -169,28 +170,55 @@ public sealed class StudyPracticeSession : IDisposable
 
     public void Open(Exam part)
     {
-        var files = FilesFor(part);
-        _launcher.Open(part, files.Folder, files.Document);
-        _currentProjectId = part.Id;
+        ThrowIfDisposed();
+        State = OfficeSessionState.Starting;
+        try
+        {
+            var files = FilesFor(part);
+            Com.RetryBusy(() => { _launcher.Open(part, files.Folder, files.Document); return true; });
+            _currentProjectId = part.Id;
+            State = OfficeSessionState.Ready;
+        }
+        catch (Exception error) { SetFailureState(error); throw; }
     }
 
     /// <summary>Starts a fresh MOS copy; previous files and open documents remain available.</summary>
     public void ResetProject(Exam part)
     {
-        if (_exam.IsCombined || part.ProgramKey != ExamPrograms.Mos)
-            throw new InvalidOperationException("Reset project chỉ áp dụng cho bài MOS.");
-        var fresh = CreateProjectFiles(part);
-        // Commit only after Office opens successfully, so a failed reset keeps
-        // grading and navigation connected to the student's previous work.
-        _launcher.Open(part, fresh.Folder, fresh.Document);
-        _files[part.Id] = fresh;
-        foreach (var task in part.Tasks) _milestones.Remove(task);
-        _recordedSaves.Remove(part.Id);
-        UpdateResume(new Dictionary<string, string> { [part.Id] = fresh.Document });
+        ThrowIfDisposed();
+        State = OfficeSessionState.Starting;
+        try
+        {
+            if (_exam.IsCombined || part.ProgramKey != ExamPrograms.Mos)
+                throw new InvalidOperationException("Reset project chỉ áp dụng cho bài MOS.");
+            var fresh = CreateProjectFiles(part);
+            // Commit only after Office opens successfully, so a failed reset keeps
+            // grading and navigation connected to the student's previous work.
+            Com.RetryBusy(() => { _launcher.Open(part, fresh.Folder, fresh.Document); return true; });
+            _files[part.Id] = fresh;
+            foreach (var task in part.Tasks) _milestones.Remove(task);
+            _recordedSaves.Remove(part.Id);
+            UpdateResume(new Dictionary<string, string> { [part.Id] = fresh.Document });
+            State = OfficeSessionState.Ready;
+        }
+        catch (Exception error) { SetFailureState(error); throw; }
     }
 
     /// <summary>Saves live Office edits before committing resume paths and closing this session's documents.</summary>
     public string SaveProject()
+    {
+        ThrowIfDisposed();
+        State = OfficeSessionState.Starting;
+        try
+        {
+            string folder = SaveProjectCore();
+            State = OfficeSessionState.Ready;
+            return folder;
+        }
+        catch (Exception error) { SetFailureState(error); throw; }
+    }
+
+    private string SaveProjectCore()
     {
         if (_files.Count == 0) throw new InvalidOperationException("Chưa có file làm bài để lưu.");
         string root = _checkpoints.CreateFolder(_exam.Id);
@@ -215,11 +243,11 @@ public sealed class StudyPracticeSession : IDisposable
             StudyCheckpointStore.CopyFolder(Path.GetDirectoryName(document), folder);
             destinations[document] = Path.Combine(folder, _launcher.DocumentFileName(document));
         }
-        _launcher.SaveDocuments(destinations);
+        Com.RetryBusy(() => { _launcher.SaveDocuments(destinations); return true; });
         if (destinations.Values.Any(path => !File.Exists(path))) throw new IOException("Chưa lưu đủ file project; các cửa sổ làm bài vẫn được giữ mở.");
         _checkpoints.Commit(records);
         UpdateResume(resume);
-        _launcher.CloseDocuments();
+        Com.RetryBusy(() => { _launcher.CloseDocuments(); return true; });
         foreach (var pair in _files.ToArray())
         {
             var record = records[_exam.IsCombined || _exam.IsMosMock ? _exam.Id : pair.Key];
@@ -299,10 +327,28 @@ public sealed class StudyPracticeSession : IDisposable
 
     public void Arrange(Exam part, Rectangle bounds, int dpi, bool activate)
     {
-        if (_files.TryGetValue(part.Id, out var files)) _launcher.Arrange(part, files.Document, bounds, dpi, activate);
+        ThrowIfDisposed();
+        try
+        {
+            if (_files.TryGetValue(part.Id, out var files))
+                Com.RetryBusy(() => { _launcher.Arrange(part, files.Document, bounds, dpi, activate); return true; });
+        }
+        catch (Exception error) { SetFailureState(error); throw; }
     }
 
     public QuestionCheckResult CheckQuestion(Exam part, int index)
+    {
+        ThrowIfDisposed();
+        try
+        {
+            var result = CheckQuestionCore(part, index);
+            if (_files.ContainsKey(part.Id)) State = OfficeSessionState.Ready;
+            return result;
+        }
+        catch (Exception error) { SetFailureState(error); throw; }
+    }
+
+    private QuestionCheckResult CheckQuestionCore(Exam part, int index)
     {
         var task = part.Tasks[index];
         if (!Grader.NeedsDocument(task)) return Grader.CheckQuestion(index, task, null);
@@ -336,5 +382,18 @@ public sealed class StudyPracticeSession : IDisposable
     }
 
     // Visible Office documents stay open so closing the question window cannot discard work.
-    public void Dispose() => _launcher.Dispose();
+    public void Dispose()
+    {
+        if (State == OfficeSessionState.Disposed) return;
+        try { _launcher.Dispose(); }
+        finally { State = OfficeSessionState.Disposed; }
+    }
+
+    private void ThrowIfDisposed()
+    {
+        if (State == OfficeSessionState.Disposed) throw new ObjectDisposedException(nameof(StudyPracticeSession));
+    }
+
+    private void SetFailureState(Exception error) =>
+        State = Com.IsBusy(error) ? OfficeSessionState.Busy : OfficeSessionState.Faulted;
 }

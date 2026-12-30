@@ -16,14 +16,150 @@
     {
       "title": "Trong trang tính Expense Statement, nhập dữ liệu và định dạng như hình, bắt đầu…",
       "text": "Định dạng vùng ô\nTrong trang tính Expense Statement, nhập dữ liệu và định dạng như hình, bắt đầu từ ô A1.",
-      "hint": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTTL_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yeu cau · dòng 6",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTTL_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "merged",
+          "sheet": "Expense Statement",
+          "range": "A1:F1"
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Expense Statement",
+            "range": "A1"
+          },
+          "assert": [
+            {
+              "path": "Value2",
+              "equals": "Travel Expenses"
+            },
+            {
+              "path": "Font.Bold",
+              "equals": true
+            },
+            {
+              "path": "Font.Underline",
+              "equals": 2
+            }
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Expense Statement",
+          "range": "A3:B4",
+          "values": [
+            "From",
+            40544,
+            "To",
+            40574
+          ]
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "merged",
+          "sheet": "Expense Statement",
+          "range": "A7:A8"
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "merged",
+          "sheet": "Expense Statement",
+          "range": "B7:F7"
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Expense Statement",
+            "range": "A7"
+          },
+          "assert": [
+            {
+              "path": "Value2",
+              "equals": "Date"
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Expense Statement",
+            "range": "B7"
+          },
+          "assert": [
+            {
+              "path": "Value2",
+              "equals": "Expenses"
+            }
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Expense Statement",
+          "range": "B8:F8",
+          "values": [
+            "Account",
+            "Hotel",
+            "Transport",
+            "Meals",
+            "Entertain."
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Expense Statement",
+          "range": "A9:F11",
+          "values": [
+            40547,
+            "The Herb House",
+            247,
+            1537,
+            194,
+            85,
+            40558,
+            "The Shark Club",
+            105,
+            2614,
+            123,
+            67,
+            40562,
+            "The Tree Farm",
+            98,
+            4316,
+            107,
+            32
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Expense Statement",
+            "range": "A7:F8"
+          },
+          "assert": [
+            {
+              "path": "Font.Bold",
+              "equals": true
+            }
+          ]
         }
       ]
     },
@@ -45,7 +181,7 @@
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "Title"
             }
           ]
@@ -70,7 +206,7 @@
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "Accent5"
             }
           ]
@@ -104,15 +240,30 @@
     },
     {
       "title": "Vùng ô A12:E14, định dạng nền ô với Pattern là Thin Diagonal Stripe màu Red,…",
-      "text": "Định dạng vùng ô Trong trang tính Population, định dạng vùng ô dữ liệu như hình, thực hiện thêm các yêu cầu sau:\nVùng ô A12:E14, định dạng nền ô với Pattern là Thin Diagonal Stripe màu Red, Accent 2",
+      "text": "Định dạng vùng ô Trong trang tính Population, định dạng vùng ô dữ liệu như hình, thực hiện thêm các yêu cầu sau:\nVùng ô A12:E14, định dạng nền ô với Pattern là Thin Diagonal Stripe màu Red, Accent 2\nPhần chấm bổ sung · Dùng đường chéo mảnh đi xuống (Thin Down).",
       "hint": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTTL_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 11",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTTL_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Population",
+            "range": "A12:E14"
+          },
+          "assert": [
+            {
+              "path": "Interior.Pattern",
+              "equals": 13
+            },
+            {
+              "path": "Interior.PatternThemeColor",
+              "equals": 6
+            }
+          ]
         }
       ]
     },
@@ -122,33 +273,93 @@
       "hint": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTTL_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 12",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "2016.sheet",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "mode": "style",
-          "sheet": "Expense Statement",
-          "style": "MyStyle"
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng trùng với ô E14."
+          "mode": "styleLike",
+          "sheet": "Population",
+          "style": "MyStyle",
+          "source": "E14",
+          "range": "I8:I11"
         }
       ]
     },
     {
       "title": "Chỉnh độ rộng cột A đến C khớp với nội dung trong cột, độ rộng cột từ D đến I là 12",
       "text": "Định dạng vùng ô Trong trang tính Population, định dạng vùng ô dữ liệu như hình, thực hiện thêm các yêu cầu sau:\nChỉnh độ rộng cột A đến C khớp với nội dung trong cột, độ rộng cột từ D đến I là 12",
-      "hint": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTTL_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 13",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 13 trong CLC_BTTL_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Population",
+            "range": "A:A"
+          },
+          "assert": [
+            {
+              "path": "ColumnWidth",
+              "equals": 58,
+              "tolerance": 4.930000000000001
+            }
+          ],
+          "live": true
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Population",
+            "range": "B:B"
+          },
+          "assert": [
+            {
+              "path": "ColumnWidth",
+              "equals": 17.67,
+              "tolerance": 1.5019500000000003
+            }
+          ],
+          "live": true
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Population",
+            "range": "C:C"
+          },
+          "assert": [
+            {
+              "path": "ColumnWidth",
+              "equals": 9.67,
+              "tolerance": 0.8219500000000001
+            }
+          ],
+          "live": true
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Population",
+            "range": "D:I"
+          },
+          "assert": [
+            {
+              "path": "ColumnWidth",
+              "equals": 12,
+              "tolerance": 0.15
+            }
+          ]
         }
       ]
     },
@@ -278,7 +489,7 @@
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "Heading 1"
             }
           ]
@@ -1003,11 +1214,11 @@
     },
     {
       "title": "Thêm một dòng vào bảng để tự động tính tổng của cột Freight",
-      "text": "Chèn và định dạng bảng Trong trang tính Orders, chuyển vùng ô A1: I63 thành bảng kiểu Table Style Medium 4 có thiết lập tiêu đề, thực hiện thêm các yêu cầu sau:\nThêm một dòng vào bảng để tự động tính tổng của cột Freight",
-      "hint": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTTL_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Chèn và định dạng bảng Trong trang tính Orders, chuyển vùng ô A1: I63 thành bảng kiểu Table Style Medium 4 có thiết lập tiêu đề, thực hiện thêm các yêu cầu sau:\nThêm một dòng vào bảng để tự động tính tổng của cột Freight\nPhần chấm bổ sung · Chọn Sum trên dòng tổng cho cột I.",
+      "hint": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTTL_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 22",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -1021,12 +1232,16 @@
               "path": "ShowTotals",
               "equals": true
             }
-          ]
+          ],
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm các phép tính của dòng tổng."
+          "mode": "totals",
+          "sheet": "Orders",
+          "cols": "I",
+          "live": true
         }
       ]
     },
@@ -1606,11 +1821,11 @@
     },
     {
       "title": "Chuyển bảng thành vùng ô, giữ nguyên định dạng",
-      "text": "Chèn và định dạng bảng Trong trang tính AirReport, thay đổi kiểu bảng thành Table Style Light 21, thực hiện thêm các yêu cầu sau:\nChuyển bảng thành vùng ô, giữ nguyên định dạng",
-      "hint": "Xem trang “Yeu cau”, dòng 28 trong CLC_BTTL_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Chèn và định dạng bảng Trong trang tính AirReport, thay đổi kiểu bảng thành Table Style Light 21, thực hiện thêm các yêu cầu sau:\nChuyển bảng thành vùng ô, giữ nguyên định dạng\nPhần chấm bổ sung · Kiểm tra vùng còn dữ liệu, kiểu tiêu đề và định dạng của bảng sau khi chuyển thành ô thường.",
+      "hint": "Xem trang “Yeu cau”, dòng 28 trong CLC_BTTL_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 28",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -1624,12 +1839,15 @@
               "path": "ListObjects.Count",
               "equals": 0
             }
-          ]
+          ],
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng sau khi chuyển bảng thành vùng."
+          "mode": "unlisted",
+          "sheet": "AirReport",
+          "range": "A4:K42"
         }
       ]
     },
@@ -1686,14 +1904,74 @@
     {
       "title": "Trong trang tính Data, định dạng dữ liệu bắt đầu từ ô A1 như hình trên trang tính.",
       "text": "Thực hành\nTrong trang tính Data, định dạng dữ liệu bắt đầu từ ô A1 như hình trên trang tính.",
-      "hint": "Xem trang “Yeu cau”, dòng 32 trong CLC_BTTL_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yeu cau · dòng 32",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 32 trong CLC_BTTL_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Data",
+            "range": "A1"
+          },
+          "assert": [
+            {
+              "path": "Font.Bold",
+              "equals": true
+            },
+            {
+              "path": "HorizontalAlignment",
+              "equals": -4108
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Data",
+            "range": "A3:J4"
+          },
+          "assert": [
+            {
+              "path": "Font.Bold",
+              "equals": true
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Data",
+            "range": "D3"
+          },
+          "assert": [
+            {
+              "path": "Orientation",
+              "equals": -4171
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Data",
+            "range": "F5:F13"
+          },
+          "assert": [
+            {
+              "path": "NumberFormat",
+              "regex": "(?i)VNĐ"
+            }
+          ]
         }
       ]
     }

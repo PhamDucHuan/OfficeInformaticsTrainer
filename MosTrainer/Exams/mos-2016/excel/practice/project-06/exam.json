@@ -98,14 +98,27 @@
     {
       "title": "Chỉnh độ rộng cột D vừa khớp với nội dung dữ liệu trong cột.",
       "text": "Định dạng ô tính Trong trang tính bai 1, định dạng dữ liệu như hình bên phải với các yêu cầu chính như sau:\nChỉnh độ rộng cột D vừa khớp với nội dung dữ liệu trong cột.",
-      "hint": "Xem trang “Yêu cầu”, dòng 12 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 12",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 12 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "bai 1",
+            "range": "D:D"
+          },
+          "assert": [
+            {
+              "path": "ColumnWidth",
+              "equals": 12.44,
+              "tolerance": 1.0574000000000001
+            }
+          ],
+          "live": true
         }
       ]
     },
@@ -153,7 +166,7 @@
           "assert": [
             {
               "path": "Orientation",
-              "equals": 90
+              "equals": -4171
             }
           ]
         }
@@ -178,7 +191,7 @@
           "assert": [
             {
               "path": "Orientation",
-              "equals": -90
+              "equals": -4170
             }
           ]
         }
@@ -187,14 +200,17 @@
     {
       "title": "Định dạng dữ liệu cho giống với hình bên phải trên trang tính bai 1.",
       "text": "Định dạng ô tính Trong trang tính bai 1, định dạng dữ liệu như hình bên phải với các yêu cầu chính như sau:\nĐịnh dạng dữ liệu cho giống với hình bên phải trên trang tính bai 1.",
-      "hint": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yêu cầu · dòng 16",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 16 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "examTable",
+          "sheet": "bai 1",
+          "row": 5
         }
       ]
     },
@@ -245,14 +261,16 @@
     {
       "title": "Định dạng dữ liệu như hình trên trang tính bai 2.",
       "text": "Định dạng ô tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nĐịnh dạng dữ liệu như hình trên trang tính bai 2.",
-      "hint": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yêu cầu · dòng 20",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 20 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "delivery",
+          "sheet": "bai 2"
         }
       ]
     },
@@ -274,7 +292,7 @@
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "Heading 3"
             }
           ]
@@ -349,7 +367,7 @@
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "KieuOmoi"
             }
           ]
@@ -405,11 +423,15 @@
       "hint": "Xem trang “Yêu cầu”, dòng 29 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 29",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 29 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "format",
+          "sheet": "bai 2",
+          "range": "F16:G18",
+          "source": "H1"
         }
       ]
     },
@@ -560,11 +582,11 @@
     },
     {
       "title": "Sử dụng kỹ thuật chèn thêm một dòng mới vào bảng sao cho dòng này tự động tính…",
-      "text": "Tạo và thiết kế lại bảng tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nSử dụng kỹ thuật chèn thêm một dòng mới vào bảng sao cho dòng này tự động tính tổng THÀNH TIỀN.",
-      "hint": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Tạo và thiết kế lại bảng tính Trong trang tính bai 2, thực hiện các yêu cầu sau:\nSử dụng kỹ thuật chèn thêm một dòng mới vào bảng sao cho dòng này tự động tính tổng THÀNH TIỀN.\nPhần chấm bổ sung · Chọn Sum trên dòng tổng cho cột F.",
+      "hint": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 35",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -578,12 +600,16 @@
               "path": "ShowTotals",
               "equals": true
             }
-          ]
+          ],
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm hàm tổng cột Thành tiền."
+          "mode": "totals",
+          "sheet": "bai 2",
+          "cols": "F",
+          "live": true
         }
       ]
     },
@@ -790,11 +816,11 @@
     },
     {
       "title": "Định dạng khối ô A6:C6 xuống dòng giống như hình trên trang tính bai 3.",
-      "text": "Bài tập rèn luyện: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nĐịnh dạng khối ô A6:C6 xuống dòng giống như hình trên trang tính bai 3.",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nĐịnh dạng khối ô A6:C6 xuống dòng giống như hình trên trang tính bai 3.\nPhần chấm bổ sung · Căn giữa, in đậm và xuống dòng trong cả ba ô A6:C6.",
       "hint": "Xem trang “Yêu cầu”, dòng 45 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 45",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -812,19 +838,33 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "office.properties",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "target": {
+            "kind": "excel.range",
+            "sheet": "bai 3",
+            "range": "A6:C6"
+          },
+          "assert": [
+            {
+              "path": "HorizontalAlignment",
+              "equals": -4108
+            },
+            {
+              "path": "Font.Bold",
+              "equals": true
+            }
+          ]
         }
       ]
     },
     {
       "title": "Định dạng khối ô A6:J10 thành dạng bảng kiểu tùy ý. Sau đó, chèn thêm một dòng…",
-      "text": "Bài tập rèn luyện: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nĐịnh dạng khối ô A6:J10 thành dạng bảng kiểu tùy ý. Sau đó, chèn thêm một dòng mới vào bảng sao cho dòng này tự động tính tổng số liệu trong bảng.",
-      "hint": "Xem trang “Yêu cầu”, dòng 46 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nĐịnh dạng khối ô A6:J10 thành dạng bảng kiểu tùy ý. Sau đó, chèn thêm một dòng mới vào bảng sao cho dòng này tự động tính tổng số liệu trong bảng.\nPhần chấm bổ sung · Chọn Sum trên dòng tổng cho cột E, F, G, H, I.",
+      "hint": "Xem trang “Yêu cầu”, dòng 46 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 46",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -838,12 +878,16 @@
               "path": "ShowTotals",
               "equals": true
             }
-          ]
+          ],
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm các cột cần tính tổng."
+          "mode": "totals",
+          "sheet": "bai 3",
+          "cols": "EFGHI",
+          "live": true
         }
       ]
     },
@@ -865,7 +909,7 @@
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "Good"
             }
           ]
@@ -880,7 +924,7 @@
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "Good"
             }
           ]
@@ -893,7 +937,7 @@
       "hint": "Xem trang “Yêu cầu”, dòng 48 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 48",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -911,9 +955,13 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm hướng chuyển màu."
+          "mode": "gradient",
+          "sheet": "bai 3",
+          "style": "Good",
+          "range": "A14:B15",
+          "vertical": true
         }
       ]
     },
@@ -941,11 +989,21 @@
       "hint": "Xem trang “Yêu cầu”, dòng 52 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 52",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 52 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.table",
+            "sheet": "bai 4"
+          },
+          "assert": [
+            {
+              "path": "ShowTableStyleRowStripes",
+              "equals": true
+            }
+          ]
         }
       ]
     },
@@ -980,11 +1038,11 @@
     },
     {
       "title": "Chuyển đổi Bảng Đơn Giá Phòng về dạng khối ô, giữ nguyên các định dạng khác.",
-      "text": "Bài tập rèn luyện: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nChuyển đổi Bảng Đơn Giá Phòng về dạng khối ô, giữ nguyên các định dạng khác.",
-      "hint": "Xem trang “Yêu cầu”, dòng 54 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nChuyển đổi Bảng Đơn Giá Phòng về dạng khối ô, giữ nguyên các định dạng khác.\nPhần chấm bổ sung · Kiểm tra vùng còn dữ liệu, kiểu tiêu đề và định dạng của bảng sau khi chuyển thành ô thường.",
+      "hint": "Xem trang “Yêu cầu”, dòng 54 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 54",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -998,22 +1056,25 @@
               "path": "ListObjects.Count",
               "equals": 0
             }
-          ]
+          ],
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng còn lại sau khi chuyển bảng."
+          "mode": "unlisted",
+          "sheet": "bai 4",
+          "range": "C5:F8"
         }
       ]
     },
     {
       "title": "Định dạng khối ô C4:F4 giống như hình bên phải với độ cao dòng là 30.",
-      "text": "Bài tập rèn luyện: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nĐịnh dạng khối ô C4:F4 giống như hình bên phải với độ cao dòng là 30.",
+      "text": "Bài tập rèn luyện: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nĐịnh dạng khối ô C4:F4 giống như hình bên phải với độ cao dòng là 30.\nPhần chấm bổ sung · Gộp và căn giữa C4:F4, in đậm tiêu đề BẢNG ĐƠN GIÁ PHÒNG.",
       "hint": "Xem trang “Yêu cầu”, dòng 55 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 55",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -1032,23 +1093,52 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "2016.sheet",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "mode": "merged",
+          "sheet": "bai 4",
+          "range": "C4:F4"
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "bai 4",
+            "range": "C4"
+          },
+          "assert": [
+            {
+              "path": "Font.Bold",
+              "equals": true
+            },
+            {
+              "path": "HorizontalAlignment",
+              "equals": -4108
+            },
+            {
+              "path": "Value2",
+              "equals": "BẢNG ĐƠN GIÁ PHÒNG"
+            }
+          ]
         }
       ]
     },
     {
       "title": "Định dạng khối ô C5:F8 kẻ khung giống như hình trên trang tính bai 4.",
       "text": "Bài tập rèn luyện: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nĐịnh dạng khối ô C5:F8 kẻ khung giống như hình trên trang tính bai 4.",
-      "hint": "Xem trang “Yêu cầu”, dòng 56 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yêu cầu · dòng 56",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 56 trong Bai tap Tai lop Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "borders",
+          "sheet": "bai 4",
+          "range": "C5:F8",
+          "diagonal": "C5"
         }
       ]
     },

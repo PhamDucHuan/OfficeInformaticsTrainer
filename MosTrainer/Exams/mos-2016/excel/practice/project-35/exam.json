@@ -67,11 +67,11 @@
     },
     {
       "title": "Chèn ngắt trang trước dòng 21. Sau đó xem trang ở chế độ Page Break và đảm bảo…",
-      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nChèn ngắt trang trước dòng 21. Sau đó xem trang ở chế độ Page Break và đảm bảo cột A đến G sẽ xuất hiện ở trang đầu tiên. Chụp ảnh màn hình và dán vào sheet KETQUA.",
+      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nChèn ngắt trang trước dòng 21. Sau đó xem trang ở chế độ Page Break và đảm bảo cột A đến G sẽ xuất hiện ở trang đầu tiên. Chụp ảnh màn hình và dán vào sheet KETQUA.\nPhần chấm bổ sung · Chấm ngay ở Page Break Preview trước khi đặt lại ngắt trang. Giữ ảnh chụp trong KETQUA.",
       "hint": "Xem trang “Yeu cau”, dòng 10 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 10",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -82,23 +82,56 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm chế độ xem."
+          "mode": "pageBreakView",
+          "sheet": "Bai 1",
+          "cols": 7,
+          "live": true
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "KETQUA",
+          "kind": 13
         }
       ]
     },
     {
       "title": "Xóa tất cả các dấu ngắt trang.",
-      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nXóa tất cả các dấu ngắt trang.",
-      "hint": "Xem trang “Yeu cau”, dòng 11 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Trong trang tính Bai 1 thực hiện các yêu cầu sau:\nXóa tất cả các dấu ngắt trang.\nGiữ ảnh chụp ở KETQUA của câu 3 và vùng in đã đặt tại câu 2.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yeu cau · dòng 11",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 11 trong Bai tap Ve nha Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Bai 1"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.PrintArea",
+              "equals": "$A$2:$G$20"
+            }
+          ]
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "KETQUA",
+          "kind": 13
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "noBreaks",
+          "sheet": "Bai 1"
         }
       ]
     },

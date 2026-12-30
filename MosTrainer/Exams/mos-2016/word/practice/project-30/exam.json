@@ -25,7 +25,7 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -37,9 +37,10 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean((//w:body/w:p)[position()<=3]//wp:anchor[.//a:blip and (wp:wrapSquare or wp:wrapTopAndBottom or wp:wrapNone)])",
+          "message": "Kiểm tra lại a. Chèn hình “swiss-belresort-tuyen-lam-da-lat.jpg” vào đầu văn bản. Định dạng…."
         }
       ]
     },
@@ -55,7 +56,7 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -67,9 +68,10 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(//w:drawing[contains(.,\"2.999 triệu/khách\") and contains(.,\"3N2Đ\") and .//w:txbxContent])",
+          "message": "Kiểm tra lại b. Chèn một Text Box đặt phía trước hình vừa chèn. Nhập văn bản “3N2Đ+Vé máy bay…."
         }
       ]
     },
@@ -85,7 +87,7 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -97,16 +99,17 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(count(//w:drawing[.//w:txbxContent[.//w:t]])>=2 and //w:txbxContent[contains(.,\"Combo bao gồm\")] and //w:txbxContent[contains(.,\"Vé máy bay khứ hồi\")])",
+          "message": "Kiểm tra lại c. Chèn thêm các Text Box vào văn bản, di chuyển các nội dung đang có trong văn…."
         }
       ]
     },
     {
-      "title": "d. Định dạng kích cỡ, màu sắc, vị trí, viền khung cho các Text Box vừa chèn cho…",
-      "text": "Bài tập thêm: Mở file Data2_Tuan7.docx. Thực hiện các yêu cầu sau và định dạng sao cho văn bản giống như file Data2_Tuan7_Result.pdf.\nd. Định dạng kích cỡ, màu sắc, vị trí, viền khung cho các Text Box vừa chèn cho giống với file Data2_Tuan7_Result.pdf",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Result.pdf.",
+      "title": "Thực hành tương đương · Tạo hai Text Box có nền lần lượt là đỏ đậm #C00000 và cam ",
+      "text": "Thực hành tương đương · Tạo hai Text Box có nền lần lượt là đỏ đậm #C00000 và cam #ED7D31, bỏ viền cả hai.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 5, câu 12",
       "images": [
         "Mau/Trang-5.jpg",
@@ -115,18 +118,27 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Result.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:drawing[.//w:txbxContent and .//a:solidFill/a:srgbClr[@val=\"C00000\"] and .//a:ln/a:noFill])",
+          "message": "Kiểm tra lại Thực hành tương đương · Tạo hai Text Box có nền lần lượt là đỏ đậm #C00000 và cam ."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:drawing[.//w:txbxContent and .//a:solidFill/a:srgbClr[@val=\"ED7D31\"] and .//a:ln/a:noFill])",
+          "message": "Kiểm tra lại Thực hành tương đương · Tạo hai Text Box có nền lần lượt là đỏ đậm #C00000 và cam ."
         }
-      ]
+      ],
+      "originalText": "Bài tập thêm: Mở file Data2_Tuan7.docx. Thực hiện các yêu cầu sau và định dạng sao cho văn bản giống như file Data2_Tuan7_Result.pdf.\nd. Định dạng kích cỡ, màu sắc, vị trí, viền khung cho các Text Box vừa chèn cho giống với file Data2_Tuan7_Result.pdf"
     },
     {
-      "title": "e. Định dạng danh sách cho các nội dung trong văn bản cho giống với file…",
-      "text": "Bài tập thêm: Mở file Data2_Tuan7.docx. Thực hiện các yêu cầu sau và định dạng sao cho văn bản giống như file Data2_Tuan7_Result.pdf.\ne. Định dạng danh sách cho các nội dung trong văn bản cho giống với file Data2_Tuan7_Result.pdf",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Result.pdf.",
+      "title": "Thực hành tương đương · Đặt bullet cho ba dòng bắt đầu bằng Vé máy bay khứ hồi, Xe",
+      "text": "Thực hành tương đương · Đặt bullet cho ba dòng bắt đầu bằng Vé máy bay khứ hồi, Xe đưa đón sân bay và 2 đêm nghỉ.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 5, câu 12",
       "images": [
         "Mau/Trang-5.jpg",
@@ -135,18 +147,27 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Result.pdf."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "list",
+          "texts": [
+            "Vé máy bay khứ hồi",
+            "Xe đưa đón sân bay",
+            "2 đêm nghỉ"
+          ],
+          "kind": 2,
+          "labels": []
         }
-      ]
+      ],
+      "originalText": "Bài tập thêm: Mở file Data2_Tuan7.docx. Thực hiện các yêu cầu sau và định dạng sao cho văn bản giống như file Data2_Tuan7_Result.pdf.\ne. Định dạng danh sách cho các nội dung trong văn bản cho giống với file Data2_Tuan7_Result.pdf"
     },
     {
-      "title": "f. Định dạng màu sắc, kích cỡ chữ cho các nội dung trong văn bản cho giống với…",
-      "text": "Bài tập thêm: Mở file Data2_Tuan7.docx. Thực hiện các yêu cầu sau và định dạng sao cho văn bản giống như file Data2_Tuan7_Result.pdf.\nf. Định dạng màu sắc, kích cỡ chữ cho các nội dung trong văn bản cho giống với file Data2_Tuan7_Result.pdf",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Result.pdf.",
+      "title": "Thực hành tương đương · Đặt tiêu đề Combo 3N2Đ là Calibri 18 pt in đậm và dòng Vé ",
+      "text": "Thực hành tương đương · Đặt tiêu đề Combo 3N2Đ là Calibri 18 pt in đậm và dòng Vé máy bay khứ hồi là Calibri 12 pt.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 5, câu 12",
       "images": [
         "Mau/Trang-5.jpg",
@@ -155,13 +176,50 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 5, câu 12 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Combo 3N2Đ"
+          },
+          "assert": [
+            {
+              "path": "Font.Name",
+              "equals": "Calibri"
+            },
+            {
+              "path": "Font.Bold",
+              "equals": true
+            },
+            {
+              "path": "Font.Size",
+              "equals": 18
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Vé máy bay khứ hồi, bao gồm"
+          },
+          "assert": [
+            {
+              "path": "Font.Name",
+              "equals": "Calibri"
+            },
+            {
+              "path": "Font.Size",
+              "equals": 12
+            }
+          ]
         }
-      ]
+      ],
+      "originalText": "Bài tập thêm: Mở file Data2_Tuan7.docx. Thực hiện các yêu cầu sau và định dạng sao cho văn bản giống như file Data2_Tuan7_Result.pdf.\nf. Định dạng màu sắc, kích cỡ chữ cho các nội dung trong văn bản cho giống với file Data2_Tuan7_Result.pdf"
     }
   ]
 }

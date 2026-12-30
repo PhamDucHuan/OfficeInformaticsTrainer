@@ -26,12 +26,12 @@ exam.json (tiêu chí) ──▶ Grader đọc Document/Workbook/Presentation �
 
 `MosTrainer.Legacy/MosTrainer.Legacy.csproj` dùng chung mã nguồn và build thành
 ứng dụng .NET Framework 4.6.1 AnyCPU. Windows 8 cần Framework 4.6.1; Windows 8.1
-có thể dùng 4.6.1 hoặc 4.8. Bộ chạy nằm trong `dist/MosTrainer_Windows8_8.1.zip`;
-giải nén cả bộ và mở `MosTrainer.exe`, giữ các DLL/config và thư mục Exams đi kèm.
+có thể dùng 4.6.1 hoặc 4.8. Bộ chạy nằm trong `dist/releases/<version>/MosTrainer_HocVien.zip`.
+Giải nén cả bộ và mở `MosTrainer.exe`, giữ các DLL/config và thư mục Exams đi kèm.
 Máy học viên chạy bản này không cần .NET 8.
 
-Build bằng `dotnet build MosTrainer.Legacy/MosTrainer.Legacy.csproj -c Release`,
-đóng gói bằng `python tools/package_legacy.py`. Kiểm thử CLR Framework và .NET hiện
+Build riêng bằng `dotnet build MosTrainer.Legacy/MosTrainer.Legacy.csproj -c Release`.
+Xem quy trình phát hành bên dưới. Kiểm thử CLR Framework và .NET hiện
 tại dùng `tools/LegacyCompatibilityTests`; chưa có lượt chạy trực tiếp trên OS 8/8.1.
 
 Đây là tương thích của app. Microsoft Office 2019 vẫn cần Windows 10/11; trên máy cũ
@@ -48,7 +48,7 @@ dotnet publish -c Release -r win-x64 --self-contained true -o ..\publish
 Copy thư mục `publish` sang máy phòng lab rồi chạy `MosTrainer.exe`. Thư mục `Exams` đi kèm.
 Lịch sử điểm được lưu ở `Documents\MOS Trainer\ket-qua.csv`.
 
-### Quy trình giai đoạn 1
+### Build và kiểm thử
 
 Chạy điểm nhập thống nhất từ thư mục gốc:
 
@@ -57,13 +57,81 @@ Chạy điểm nhập thống nhất từ thư mục gốc:
 .\test.ps1
 .\test.ps1 -Office
 python tools/validate_exams.py
-python tools/package_legacy.py --student-only --account-api https://dangnhap.example.edu/api.php
 ```
 
 `build.ps1` kiểm tra toàn bộ `exam.json`, sau đó build cả bản .NET 8 và bản
 .NET Framework legacy. `test.ps1` chạy bộ test nền không mở Office; `test.ps1 -Office`
-bổ sung test Office cho bộ tiêu chí MOS. Gói phát hành tự kiểm tra không chứa
-`accounts.sqlite` hoặc `first-admin.json`.
+bổ sung test Office cho MOS 2016 và MOS 2019. Gói phát hành tự kiểm tra không chứa
+`accounts.sqlite` hoặc `first-admin.json`. Test phát hành dùng Python 3.11 trở lên.
+
+### Phát hành Windows và quay lại phiên bản cũ
+
+Chạy ở thư mục gốc của bản Git trên Windows với Python 3.11+, .NET 8 SDK và
+Windows PowerShell 5.1. Thay phiên bản và địa chỉ dịch vụ trong ví dụ trước khi dùng.
+
+```powershell
+python -B tools/release.py check
+python -B tools/release.py build --version 1.2.0 --account-api https://dangnhap.example.edu/api.php
+python -B tools/release.py verify --version 1.2.0
+python -B tools/release.py rollback --version 1.1.0
+```
+
+- `check` kiểm tra tệp Git, xác thực toàn bộ đề, build sạch .NET 8 và Legacy,
+  chạy test desktop, thi thử, tiêu chí và phát hành. Log in thời gian build hai bản.
+  `build` tự chạy lại các bước này trước khi đóng gói. Chỉ cần một lệnh `build`.
+- Mỗi lượt dùng thư mục riêng trong `dist/.build-*`. Khi kết thúc hoặc có lỗi,
+  script dọn đầu ra biên dịch, báo cáo và tệp tạm của lượt đó. Các phiên bản
+  đã phát hành và báo cáo phát triển trước đây được giữ lại. Mỗi phiên bản chỉ ghi một lần.
+- `dist/releases/<version>/MosTrainer_HocVien.zip` chứa ứng dụng Legacy AnyCPU,
+  thư viện và đề thi. Đưa tài nguyên mới vào Git trước khi phát hành.
+  Bỏ `--account-api` để dùng thiết lập của ứng dụng. Script chỉ tạo `account-api.txt`
+  từ tham số rõ ràng, chấp nhận HTTPS hoặc HTTP nội bộ trên localhost.
+- `Webadmin.zip` chỉ dành cho quản trị viên. Giải nén và làm theo
+  [hướng dẫn Webadmin](Webadmin/README.md). Gói chỉ chứa mã và tài nguyên theo danh sách cho phép.
+  Tệp Access trong đề CNTT nâng cao số 13 là dữ liệu thực hành được phép.
+- `manifest.json` ghi phiên bản, thời gian UTC, người ký nếu có, tên, số byte
+  và SHA-256 của mỗi ZIP cùng từng tệp bên trong. `verify` đọc lại toàn bộ hai ZIP
+  và đối chiếu manifest. Với bản chưa ký, cần lấy manifest từ nguồn tin cậy.
+- `dist/current.json` chỉ tới thư mục đang được phát hành. Khi phân phối, đọc
+  trường `directory` theo đường dẫn tương đối từ `dist`. `rollback` kiểm tra
+  phiên bản đích rồi thay tệp chỉ dẫn trong một thao tác. Nếu kiểm tra lỗi,
+  phiên bản hiện tại được giữ nguyên. Các máy đã cài, bài làm và cơ sở dữ liệu
+  không bị thay đổi. Phát lại ZIP đã chọn cho máy cần hạ phiên bản.
+- Lệnh cũ `python tools/package_legacy.py` cũng chạy luồng phát hành mới.
+  Thêm `--student-only` để tạo riêng bản thử tại `dist/previews/<version>`,
+  giữ nguyên `current.json`. Có thể dùng `--destination` với thư mục mới trong `dist`.
+
+**CI và chữ ký.** [Workflow Windows](.github/workflows/windows.yml) chạy kiểm tra
+trên mỗi push nhánh và pull request. Tag dạng `v1.2.0` hoặc chạy thủ công trên
+nhánh mặc định sẽ tạo hai artifact riêng, lưu 30 ngày. Chỉ chuyển ZIP học viên
+cho lớp. Muốn khôi phục từ CI, tải cả hai artifact và ghép nội dung cùng phiên bản
+vào `dist/releases/<version>` trước khi chạy `rollback`. Lưu bản cần giữ lâu hơn ở kho riêng.
+
+- Cấu hình GitHub Actions variable `MOS_ACCOUNT_API` nếu dùng dịch vụ từ xa.
+  Giới hạn quyền tạo tag phát hành. Đặt PFX dạng Base64 và mật khẩu trong
+  Actions secrets `MOS_SIGN_PFX_BASE64`, `MOS_SIGN_PASSWORD`. Có thể ghim chứng thư
+  bằng variable `MOS_SIGN_THUMBPRINT` và đặt `MOS_SIGN_TIMESTAMP_URL` cho EXE.
+- Trên máy cá nhân, đặt `$env:MOS_SIGN_THUMBPRINT` bằng thumbprint 40 ký tự
+  của chứng thư ký mã có khóa riêng trong `Cert:\CurrentUser\My`, hoặc dùng cặp
+  biến môi trường PFX và mật khẩu. EXE dùng Authenticode SHA-256. Mỗi ZIP và
+  manifest có chữ ký CMS tách rời `.p7s`. Giữ chữ ký cạnh tệp gốc.
+- Thiếu cấu hình ký sẽ tạo bản chưa ký. Đặt thumbprint để bắt buộc ký và
+  kiểm tra đúng người ký. Ký hoặc kiểm tra thất bại sẽ dừng phát hành.
+  CI dùng chứng thư tạm để kiểm thử việc từ chối chữ ký chưa được tin cậy.
+
+### Độ ổn định desktop
+
+Luồng mở bài, preview và xử lý bài nộp được tách khỏi phần dựng form trong các
+partial `MainForm.Exams.cs` và `MainForm.Submissions.cs`. `OfficeSession.State`
+cho biết session đang `Created`, `Starting`, `Ready`, `Busy`, `Faulted` hay
+`Disposed`. Các lời gọi COM bị Office từ chối vì đang bận được retry tối đa 3
+giây; thao tác COM đã bắt đầu nhưng bị treo bên trong Office không thể bị hủy an
+toàn từ cùng tiến trình.
+
+Bộ chấm đo thời gian theo từng loại tiêu chí. Dùng `Grader.TimingSnapshot()` để
+đọc số lần chạy, tổng thời gian, thời gian lớn nhất và số lần vượt ngưỡng 250 ms;
+tiêu chí chậm cũng phát `Trace` warning. `test.ps1` chạy các test ranh giới COM
+giả lập và kiểm tra worker chấm bài trên STA.
 
 ### Dung lượng khi phát triển
 
@@ -74,7 +142,7 @@ thư mục gốc, truyền `.` theo các ví dụ bên dưới. Khi thêm công 
 đã tắt sao chép nội dung của dự án tham chiếu vào từng thư mục kiểm thử.
 
 Các thư mục `bin` và `obj` là đầu ra có thể tạo lại bằng `dotnet build`.
-Sau khi dọn chúng, build lại bản Release trước khi chạy `tools/package_legacy.py`.
+Quy trình phát hành luôn tự build lại từ mã nguồn.
 
 ### Thi CNTT cơ bản, CNTT nâng cao và MOS
 
@@ -241,7 +309,39 @@ Thêm đề 2016/2019 không làm chúng xuất hiện trong Office 365 hoặc h
 ### Bộ ôn luyện MOS 2016 tiếng Việt
 
 Vào **Thi MOS → Office 2016**, chọn môn và tìm theo tuần, “Tại lớp”, “Về nhà” hoặc “CLC”.
-Trong lúc làm bài, chọn **Tài nguyên** để mở thư mục bản sao. Các bài dùng chế độ tự đối chiếu.
+Chọn **Tài nguyên** để mở thư mục bản sao. Hãy lưu tệp xuất vào đây để phần mềm tìm được.
+Trong chế độ đào tạo, dùng **Chấm câu này** để kiểm tra từng bước và **Chấm project** để xem điểm tạm.
+Với bước chỉ tồn tại khi Office đang mở hoặc sẽ bị thay đổi ở câu kế tiếp, hãy chấm ngay sau khi làm.
+Riêng Excel Project 2 câu 5, 7 và Project 3 câu 6, lưu sổ tính thứ hai cùng thư mục
+với bài làm. Trong Project 4, mở Calendar.xltx rồi lưu thành CalendarVer2016.xlsx
+trong thư mục bài làm. Giữ cả hai sổ mở trong cùng phiên Excel và chấm ngay trước khi đóng.
+Một số bài về Ribbon cần xuất tùy chỉnh sang Word.exportedUI hoặc Excel.exportedUI
+trong **Tài nguyên**. Phần mềm chỉ đọc tệp xuất. Hãy lưu riêng cấu hình cá nhân trước
+khi thực hành để có thể khôi phục sau bài.
+Nếu đề yêu cầu lưu, nhấn Ctrl+S trước khi chấm. Mỗi lần lưu chỉ ghi nhận cho một câu trong phiên.
+Làm lại project sẽ xóa những kết quả trung gian đã ghi nhận.
+
+Chọn **Tổng hợp → Kết thúc bài** để lưu và xem điểm. Như MOS 2019, điểm luyện tập bằng số câu
+đạt trọn vẹn chia tổng số câu rồi nhân 100. Tỉ lệ thực tế từ 70% là đạt. Câu sai tiêu chí bắt buộc
+được tính sai. Câu còn cần đối chiếu chưa được cộng điểm. Khi số câu chờ có thể thay đổi kết luận,
+phần mềm hiện **Cần đối chiếu**. Với bài có nhiều câu như vậy, điểm hiển thị chỉ là phần được xác nhận.
+
+| Môn | Có tiêu chí tự động cho cả câu | Kiểm tra một phần | Cần đối chiếu toàn bộ |
+| --- | ---: | ---: | ---: |
+| Word | 612 | 0 | 0 |
+| Excel | 830 | 0 | 0 |
+| PowerPoint | 33 | 0 | 0 |
+
+Trong Word Project 12 câu 1 và Project 14 câu 8, 10, bấm **Chấm câu này** hai lần
+trong cùng phiên, lần lượt sau mỗi trạng thái yêu cầu. Lần đầu ghi nhận bước đầu tiên.
+Lần sau mới tính điểm. Với những câu có **Phần chấm bổ sung**, làm theo hướng dẫn
+đó để bộ chấm nhận diện đúng kết quả. Ví dụ, thao tác tùy chỉnh thanh công cụ được
+kiểm tra qua tệp cấu hình xuất từ Office. Các mẫu trang trí được kiểm tra qua nội dung,
+vị trí, trường và thành phần đồ họa mà Office lưu lại. Hai mẫu khác nhau có thể cùng
+thỏa mãn các tiêu chí này.
+
+Các bài Word đối chiếu cả trang với PDF dùng số trang, tỉ lệ khổ giấy và so sánh bố cục theo
+vùng. Kết quả gần ngưỡng cần kiểm tra bằng mắt vì phông chữ hoặc phiên bản Word có thể làm lệch dòng.
 
 | Môn | Bài | Câu và yêu cầu | Cách làm |
 | --- | ---: | ---: | --- |
@@ -250,12 +350,28 @@ Trong lúc làm bài, chọn **Tài nguyên** để mở thư mục bản sao. C
 | PowerPoint | 3 | 33 | Bắt đầu từ tệp trắng. Hai bài đầu có thẻ hình mẫu. Bài 3 dùng dàn bài Word. |
 
 Word tuần 1 tách riêng hai câu soạn thảo. Các thao tác Windows vẫn nằm trong PDF tham khảo.
-Bốn bảng ôn Word tuần 12–15 có 130 câu thuộc 22 tên văn bản chưa có trong nguồn. Các bài này ghi rõ
-“đọc đề”. Bài ứng dụng tuần 12 có đủ Input.docx và KetQua.pdf.
+Word Project 64–67 có 130 câu dựa trên 22 văn bản bị thiếu. Mỗi tuần có một tài liệu
+**Mô phỏng** dùng chung cho các câu và có thể dùng ảnh khác với đề đầu tiên.
+Các bảng Excel chứa đề gốc vẫn nằm trong Tài nguyên. Những câu có nhãn
+**Thực hành tương đương** chấm theo yêu cầu thay thế đang hiển thị. Ví dụ, thay cho
+việc quan sát hộp thoại in, học viên đặt trang in và nhập thứ tự trang theo cách in yêu cầu.
+Các bài theo hình mẫu kiểm tra những thuộc tính cụ thể của đối tượng, không so từng điểm ảnh.
+Excel Project 34 và 36 mở bản luyện riêng đã bỏ ba thiết lập có sẵn đáp án trong sổ gốc.
 
 Dữ liệu nằm trong `MosTrainer/Exams/mos-2016`. Công cụ `tools/Mos2016Import/import.py`
 dùng PyMuPDF khi nhập lại từ nguồn. Phần mềm học viên không cần Python.
-Kiểm thử bằng `dotnet run --project tools/StudyLaunchTests -- . --mos-2016`.
+Sau khi nhập vào thư mục mới, chạy `python tools/Mos2016Import/starters.py --bank THU_MUC_MOS_2016`
+(cần python-docx) rồi chạy `python tools/Mos2016Import/criteria.py --bank THU_MUC_MOS_2016` để gắn tiêu chí.
+Chạy `python tools/Mos2016Import/criteria.py --check` để kiểm tra dữ liệu trong dự án mà không ghi tệp.
+Để kiểm thử trực tiếp, đóng Word, Excel và PowerPoint rồi chạy
+`dotnet run --project tools/Mos2016GradingTests -c Release -- . --office`.
+Công cụ chấm bản sao chưa làm, thử công thức tham chiếu, kết quả dán tĩnh, công thức sai
+và một số bài làm đúng/sai theo từng môn. Báo cáo bài chưa làm ở
+`artifacts/mos2016-audit/baseline.jsonl`. Thêm `excel`, `word` hoặc `powerpoint`
+ở cuối lệnh để chạy riêng một môn. Lượt chạy riêng ghi vào `subset.jsonl`.
+Nếu đổi đề gốc, cần đối chiếu lại giá trị Excel trong `values.json` và chạy lại `layout.py` cho các PDF mẫu.
+Kiểm thử bằng `dotnet run --project tools/StudyLaunchTests -- . --mos-2016` và
+`dotnet run --project tools/CompletionTests -- .`.
 
 ### Bộ câu hỏi giáo trình MOS 2019
 

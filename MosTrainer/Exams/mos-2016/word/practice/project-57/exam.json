@@ -16,24 +16,30 @@
     {
       "title": "Mở file Data1_Tuan11.docx. In tất cả các trang lẻ của văn bản thành tập tin…",
       "text": "Mở file Data1_Tuan11.docx. In tất cả các trang lẻ của văn bản thành tập tin “Draft.xps” trên một tờ giấy duy nhất.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan11.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan11_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan11.pdf · trang 2, câu 6",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.file",
           "mosRequirement": true,
           "name": "Draft.xps",
-          "original": "05583fda57fc7159315870e5b7531eb798b1afdc9f5fb131e7098eb274e2c540"
+          "original": "05583fda57fc7159315870e5b7531eb798b1afdc9f5fb131e7098eb274e2c540",
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm các trang được in và số trang trên mỗi tờ."
+          "mode": "xps",
+          "name": "Draft.xps",
+          "even": false,
+          "single": true,
+          "scope": "odd",
+          "live": true
         }
       ]
     }

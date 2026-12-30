@@ -1,0 +1,89 @@
+name: Windows desktop
+
+on:
+  pull_request:
+  push:
+    branches: ['**']
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Release version (X.Y.Z or X.Y.Z-rc.1)'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    env:
+      PYTHONUTF8: '1'
+      DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Validate release ref
+        id: release
+        if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/v')
+        env:
+          INPUT_VERSION: ${{ inputs.version }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          if ($env:GITHUB_EVENT_NAME -eq 'workflow_dispatch') {
+            if ($env:GITHUB_REF -ne "refs/heads/$env:DEFAULT_BRANCH") { throw 'Use the default branch' }
+            $version = $env:INPUT_VERSION
+          } else {
+            $version = $env:GITHUB_REF_NAME.Substring(1)
+          }
+          if ($version -cnotmatch '^[0-9]+\.[0-9]+\.[0-9]+(-[a-zA-Z0-9.-]+)?\z') { throw 'Invalid version' }
+          "version=$version" >> $env:GITHUB_OUTPUT
+
+      - name: Validate exams, build both targets and run core tests
+        if: steps.release.outputs.version == ''
+        run: python -B tools/release.py check
+
+      - name: Clean build, core tests, package and verify
+        if: steps.release.outputs.version != ''
+        env:
+          VERSION: ${{ steps.release.outputs.version }}
+          MOS_SIGN_PFX_BASE64: ${{ secrets.MOS_SIGN_PFX_BASE64 }}
+          MOS_SIGN_PASSWORD: ${{ secrets.MOS_SIGN_PASSWORD }}
+          MOS_SIGN_THUMBPRINT: ${{ vars.MOS_SIGN_THUMBPRINT }}
+          MOS_SIGN_TIMESTAMP_URL: ${{ vars.MOS_SIGN_TIMESTAMP_URL }}
+          ACCOUNT_API: ${{ vars.MOS_ACCOUNT_API }}
+        run: |
+          $options = @()
+          if ($env:ACCOUNT_API) { $options += @('--account-api', $env:ACCOUNT_API) }
+          python -B tools/release.py build --version $env:VERSION @options
+
+      - uses: actions/upload-artifact@v4
+        if: steps.release.outputs.version != ''
+        with:
+          name: student-${{ steps.release.outputs.version }}
+          path: |
+            dist/releases/*/MosTrainer_HocVien.zip*
+            dist/releases/*/manifest.json*
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: steps.release.outputs.version != ''
+        with:
+          name: admin-${{ steps.release.outputs.version }}
+          path: |
+            dist/releases/*/Webadmin.zip*
+            dist/releases/*/manifest.json*
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 30

@@ -42,17 +42,37 @@
     {
       "title": "Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những…",
       "text": "Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Kẻ đường viền khung xung quanh cho bảng\no Kiểu nét viền (Border Styles): Double solid lines, 1/2 pt, Accent 3\no Màu nét viền (Pen Color): Olive Green, Accent 3, Darker 50%\no Vị trí viền khung (Borders): Outside Borders",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan8.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean((//w:body//w:tbl)[1]//w:tblBorders/w:top[@w:val=\"double\" and @w:sz=\"4\" and (@w:themeColor=\"accent3\" or @w:color=\"4F6228\")])",
+          "message": "Kiểm tra lại Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean((//w:body//w:tbl)[1]//w:tblBorders/w:bottom[@w:val=\"double\" and @w:sz=\"4\" and (@w:themeColor=\"accent3\" or @w:color=\"4F6228\")])",
+          "message": "Kiểm tra lại Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean((//w:body//w:tbl)[1]//w:tblBorders/w:left[@w:val=\"double\" and @w:sz=\"4\" and (@w:themeColor=\"accent3\" or @w:color=\"4F6228\")])",
+          "message": "Kiểm tra lại Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean((//w:body//w:tbl)[1]//w:tblBorders/w:right[@w:val=\"double\" and @w:sz=\"4\" and (@w:themeColor=\"accent3\" or @w:color=\"4F6228\")])",
+          "message": "Kiểm tra lại Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những…."
         }
       ]
     },
@@ -65,7 +85,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -74,26 +94,28 @@
           "message": "Kiểm tra lại Canh giữa cho dòng tiêu đề bảng."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm tất cả các ô trên dòng."
+          "query": "boolean((//w:tbl)[1]/w:tr[1][count(w:tc)=5 and not(w:tc[not(.//w:jc[@w:val=\"center\"])])])",
+          "message": "Kiểm tra lại Canh giữa cho dòng tiêu đề bảng."
         }
       ]
     },
     {
       "title": "Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những…",
       "text": "Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Tuỳ chỉnh các cột\no Cột “STT”\n▪ Độ rộng: 0.5”\n▪ Canh giữa nội dung\no Cột “Tên hàng hoá”\n▪ Độ rộng: 2.2”\n▪ Canh giữa nội dung cột theo chiều dọc\no Cột “Quy cách/Xuất xứ” và “DVT”: Canh giữa nội dung\no Cột “Đơn giá”\n▪ Canh phải theo chiều ngang và canh giữa theo chiều dọc nội dung cột",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan8.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "columns"
         }
       ]
     },
@@ -106,7 +128,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -115,9 +137,10 @@
           "message": "Kiểm tra lại Chèn 1 dòng dưới dòng tiêu đề và 1 dòng trên dòng 24, gộp các ô của mỗi dòng…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean((//w:tbl)[1][w:tr[2][count(w:tc)=1 and contains(.,\"Giấy\") and contains(.,\"Nhãn các loại\")] and w:tr[count(w:tc)=1 and contains(.,\"II. Note\") and contains(.,\"Giấy than\") and following-sibling::w:tr[1]/w:tc[1][normalize-space(.)=\"24\"]]])",
+          "message": "Kiểm tra lại Chèn 1 dòng dưới dòng tiêu đề và 1 dòng trên dòng 24, gộp các ô của mỗi dòng…."
         }
       ]
     },
@@ -130,67 +153,58 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "office.properties",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "target": {
-            "kind": "root"
-          },
-          "assert": [
-            {
-              "path": "Tables.Count",
-              "min": 3
-            }
-          ],
+          "mode": "copyTable",
           "live": true
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm nội dung bảng."
         }
       ]
     },
     {
       "title": "Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những…",
       "text": "Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Bảng 2:\no Xoá dòng I và II\no Chọn chức năng lặp lại dòng tiêu đề trên các trang sau (Repeat Header Row) cho bảng\no Sắp xếp bảng tăng dần theo đơn giá\no Tách bảng thành 2 phần, 1 phần có đơn giá nhỏ hơn hoặc bằng 60,000. Phần thứ 2 có giá lớn hơn 60,000. Nhập nội dung phía trên cho bảng phần 2 là “Bảng 3”\no Nhập văn bản thay thế (Alternative Text) cho bảng\n▪ Tiêu đề (Title): “Bảng có đơn giá nhỏ”\n▪ Mô tả (Description): “Là bảng có đơn giá nhỏ hơn hoặc bằng 60,000”",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan8.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
           "mosRequirement": true,
           "query": "boolean(//w:tblPr[w:tblCaption/@w:val=\"Bảng có đơn giá nhỏ\" and w:tblDescription/@w:val=\"Là bảng có đơn giá nhỏ hơn hoặc bằng 60,000\"])",
-          "message": "Kiểm tra lại Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những…."
+          "message": "Kiểm tra lại Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những….",
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm các phần bảng sau khi tách."
+          "mode": "splitTable",
+          "live": true
         }
       ]
     },
     {
       "title": "Chuyển Bảng 3 thành văn bản sử dụng kí tự phân cách là Tab",
       "text": "Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chuyển Bảng 3 thành văn bản sử dụng kí tự phân cách là Tab",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan8.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body/w:p[contains(.,\"Bảng 3\")]/following-sibling::w:p[count(.//w:r/w:tab)>=4 and contains(.,\",000\")])",
+          "message": "Kiểm tra lại Chuyển Bảng 3 thành văn bản sử dụng kí tự phân cách là Tab."
         }
       ]
     },
@@ -246,42 +260,52 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "office.properties",
+          "type": "2016.word",
           "mosRequirement": true,
-          "target": {
-            "kind": "root"
-          },
-          "assert": [
-            {
-              "path": "Bookmarks.Count",
-              "min": 3
-            }
-          ]
+          "mode": "mark",
+          "label": "Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những…",
+          "name": "BangDGN",
+          "text": "Bảng 2"
         },
         {
-          "type": "manual.review",
+          "type": "2016.word",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm tên dấu trang."
+          "mode": "mark",
+          "label": "Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những…",
+          "name": "BangDGL",
+          "text": "Bảng 3"
         }
       ]
     },
     {
       "title": "Nhập 2 đoạn phía dưới tiêu đề “BẢNG BÁO GIÁ VĂN PHÒNG PHẨM” với nội dung tương…",
       "text": "Định dạng Data1_Tuan8_Input.docx giống với Data1_Tuan8_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Nhập 2 đoạn phía dưới tiêu đề “BẢNG BÁO GIÁ VĂN PHÒNG PHẨM” với nội dung tương ứng như trong file Data1_Tuan8_Output.pdf và lần lượt liên kết đến 2 bookmark vừa tạo.",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan8.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan8_Output.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "link",
+          "label": "Nhập 2 đoạn phía dưới tiêu đề “BẢNG BÁO GIÁ VĂN PHÒNG PHẨM” với nội dung tương…",
+          "text": "Bảng giá có đơn giá nhỏ",
+          "bookmark": "BangDGN"
+        },
+        {
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "link",
+          "label": "Nhập 2 đoạn phía dưới tiêu đề “BẢNG BÁO GIÁ VĂN PHÒNG PHẨM” với nội dung tương…",
+          "text": "Bảng giá có đơn giá lớn",
+          "bookmark": "BangDGL"
         }
       ]
     }

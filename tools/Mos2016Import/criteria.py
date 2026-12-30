@@ -15,6 +15,7 @@ def project(a,n):
     global app,i,tasks,d,names
     app,i=a,n
     d=read(app,i)
+    if app=='x' and i in (34,36):d['template']=f'Resources/Thuc-hanh-{i}.xlsx'
     tasks=d['tasks']
     if app=='x':
         with zipfile.ZipFile(path(app,i).parent/d['template']) as z:
@@ -37,7 +38,11 @@ def live(c):
     c['live']=True
     return c
 def out(q,name):return add(q,'2016.file',name=name)
-def r(q,s,rg,**kw):return prop(q,dict(kind='excel.range',sheet=sheet(s),range=rg),**kw)
+def r(q,s,rg,**kw):
+    # Range.Style is a COM object. Excel returns xlUpward/xlDownward at ±90°.
+    if 'Style' in kw:kw['Style__Name']=kw.pop('Style')
+    if kw.get('Orientation') in (90,-90):kw['Orientation']=-4171 if kw['Orientation']==90 else -4170
+    return prop(q,dict(kind='excel.range',sheet=sheet(s),range=rg),**kw)
 def sh(q,s,**kw):return prop(q,dict(kind='excel.sheet',sheet=sheet(s)),**kw)
 def tab(q,s,**kw):return prop(q,dict(kind='excel.table',sheet=sheet(s)),**kw)
 def op(q,s,mode,**kw):return add(q,'2016.sheet',mode=mode,sheet=sheet(s),**kw)
@@ -74,7 +79,7 @@ compare(1,3,3,6,['>','<','>=','<=','=','<>'])
 quadratic(1,3,10,17)
 f(3,4,'B3:K12','$A3*B$2')
 named(4,4,'DONG_1','B16:K16');named(4,4,'COT_1','A17:A26')
-f(5,4,'B17:K26','$A17*B$16',r'(?=.*DONG_1)(?=.*COT_1)')
+f(5,4,'B17:K26','COT_1*DONG_1',r'(?=.*\bDONG_1\b)(?=.*\bCOT_1\b)')
 named(6,4,'BangCuuChuong1','A2:K12')
 seq(8,5,'A4:A10')
 formulas(10,5,'E',4,10,['D4*$H$2','C4*(D4+E4)','C4*1500','F4+G4'])
@@ -227,7 +232,7 @@ project('x',15)
 for q,col,fn in [(10,'M','MIN'),(11,'O','MAX'),(12,'Q','AVERAGE')]:
     f(q,3,col+'12',f'{fn}({col}4:{col}10)')
 for q,fn in enumerate(['SUM','MAX','AVERAGE'],15):
-    f(q,4,'J'+str((q-15)*2+13),fn+'(C3:H9)',rf'{fn}\(DATA\)')
+    f(q,4,'J'+str((q-15)*2+13),fn+'(DATA)',rf'{fn}\(DATA\)')
 project('x',18)
 f(18,4,'G18','SUMIF(D5:D11,">100",F5:F11)')
 for col,expr in zip('CD',['SUMIF(C$4:C$10,B14&"*",F$4:F$10)','SUMIF(C$4:C$10,B14&"*",I$4:I$10)']):
@@ -258,7 +263,7 @@ f(22,5,'G6:G9','MAX(C6:F6)','MAX\\(')
 
 project('x',16)
 for col,expr in zip('CDEF',['(A20+B20)^2','A20^2+2*A20*B20+B20^2','A20/B20','3*A20*B20']):
-    f(2,3,col+'20:'+col+'23',expr,r'(?=.*X)(?=.*Y)')
+    f(2,3,col+'20:'+col+'23',expr.replace('A20','x').replace('B20','y'),r'(?=.*\bX\b)(?=.*\bY\b)')
 spec['x',16,2]=[c for c in spec['x',16,2] if c['type']!='manual.review' and c.get('range')!='C20:F23']
 project('x',23)
 f(6,3,'E5','COUNTIF(K13:K20,"Đậu")')
@@ -333,8 +338,11 @@ for s,rows,first,cols in [
 project('x',2)
 live(op(1,'Trang 1','after',other='HINH 1'))
 op(2,'Trang 1','before',other='Yeu cau');op(3,'Trang 2','before',other='HINH 1')
-op(4,'Bai 5','last');manual(4,'nội dung bản sao với Bai 3')
+op(4,'Bai 5','last');op(4,'Bai 5','same',sourceSheet='Bai 3',range='A1:F17',**{'from':'A1:F17'})
+live(op(5,'Bai 5','after',workbook='BT2.xlsx',other='Sheet1'))
+live(op(5,'Bai 5','same',workbook='BT2.xlsx',sourceSheet='Bai 5',range='A1:F17',**{'from':'A1:F17'}))
 op(6,'Sheet3','after',other='Bai 3')
+live(op(7,'Sheet1','tabs',workbook='BT2.xlsx',min=3))
 sh(9,3,Visible=0);live(sh(10,5,Visible=-1))
 for s in (5,6):op(11,s,'absent')
 out(12,'BT2.xlsx');manual(12,'vị trí các trang tính trong sổ BT2')
@@ -345,12 +353,12 @@ for q,name in [(23,'*.xls'),(25,'*.pdf'),(26,'*.pdf'),(27,'*.csv')]:
 project('x',3)
 out(1,'BAITAP1.xlsx');live(op(2,'bai 5','after',other='Yeu cau'))
 op(3,'bai 5','after',other='bai 4');op(4,'bai 1','before',other='Yeu cau')
+live(op(6,'bai 3','after',workbook='BAITAP2.xlsx',other='Sheet2'))
+live(op(6,'bai 3','same',workbook='BAITAP2.xlsx',sourceSheet='bai 3',range='A1:G17',**{'from':'A1:G17'}))
 sh(7,3,Visible=0)
 for q,ext in enumerate(['pdf','xps','csv','xls'],11):out(q,'BAITAP1.'+ext)
 project('x',4)
 op(2,'Test','absent')
-r(12,4,'C150',Value2="Teacher's Day")
-r(13,4,'J1:K3',Font__Underline=2)
 live(doc(21,Application__AutoRecover__Time=6))
 out(24,'*.xls');out(27,'AllCalendar.pdf');out(28,'January.csv')
 project('x',5)
@@ -434,9 +442,22 @@ csvdata(1,3,'D21','Q3Data.csv');csvdata(2,3,'D25','Q4Data.txt')
 for q in [1,2]:live(spec['x',12,q][0])
 live(op(5,3,'same',range='B5:D9',**{'from':'C13:E17'}));manual(5,'định dạng và công thức')
 live(op(6,3,'same',range='G5:I9',**{'from':'F13:H17'}));live(r(6,3,'G5:I9',HasFormula=False))
-fx(8,3,'G10:I10',r'SUM\(');manual(8,'phạm vi tính')
-op(17,3,'same',range='I14:K18',transpose=True,**{'from':'D22:H24'})
+live(op(7,3,'copyFormat',range='F5:I10',source='A5:D10'))
+op(8,3,'copyFormula',range='G10:I10',source='B10')
+live(op(13,3,'empty',range='A11:I11'))
+live(op(13,3,'copyFormat',source='A12:I12',range='A11:I11'))
+live(literal(13,3,'A13',['Units Sold per Month']))
+for q,col,dest in [(14,'J','I13:I19'),(15,'L','J13:K19')]:
+    live(literal(q,3,col+'13:'+col+'19',['Top Sellers','TOTAL',52700,40300,12500,21800,127300]))
+    live(op(q,3,'empty',range=dest))
+    live(op(q,3,'copyFormat',source='H13:H19' if q==14 else 'I13:I19',range=dest))
+live(op(17,3,'same',range='I14:K18',transpose=True,**{'from':'D22:H24'}))
+live(r(17,3,'I14:K18',HasFormula=False))
+live(op(19,3,'copyFormat',range='I13:N19',source='H13:H19'))
+literal(20,3,'I14:N14',['Jul','Aug','Sep','Oct','Nov','Dec'])
+op(21,3,'copyFormula',range='I19:N19',source='H19')
 csvdata(18,3,'L13','Q4Data.txt');op(18,3,'empty',range='D25:F31')
+for criterion in spec[app,i,18]: live(criterion) # Later autofill overwrites the inserted cells.
 literal(23,4,'D5:O5',[serial(2007,m,calendar.monthrange(2007,m)[1]) for m in range(1,13)])
 days=[];today=Date(2011,1,7)
 while len(days)<57:
@@ -445,6 +466,12 @@ while len(days)<57:
 literal(24,5,'D2:D58',days)
 project('x',13)
 csvdata(1,4,'A3','MexicanData.csv');live(spec['x',13,1][0])
+imported=spec['x',13,1][0]['values'][7:]
+live(literal(3,4,'A5:G10',imported))
+live(op(3,4,'empty',range='A4:G4'))
+live(op(3,4,'copyFormat',range='A4:G4',source='A5:G5'))
+literal(4,4,'D5:H10',[value for j,value in enumerate(imported) if j%7>=2])
+live(op(4,4,'empty',range='C5:C10'))
 r(9,4,'C5',Value2='M001',Font__Italic=True,Font__Underline=2)
 literal(10,4,'C5:C10',[f'M{n:03}' for n in range(1,7)])
 literal(11,3,'C5:C11',[f'C{2200+2*n}' for n in range(7)])
@@ -468,11 +495,13 @@ assert len(headings)==24
 pp(2,'outline',outline=True,count=24,texts=headings)
 doc(3,SlideMaster__Shapes__Title__TextFrame2__TextRange__Font__Fill__ForeColor__ObjectThemeColor=8);manual(3,'hiệu ứng Soft Bevel và các bố cục')
 pp(7,'layout',outline=True,slides=[1,3,7,13,18,22],layout=2,name='Title and Content')
-for q in [8,9,11,12]:pp(q,'media',outline=True,slide=1 if q<11 else 25,media=2 if q<11 else 3,auto=q in [9,12],hide=q==9)
+for q in [8,9,11,12]:pp(q,'media',outline=True,slide=1 if q<11 else 25,media=2 if q<11 else 3,auto=q in [9,12],hide=q==9,left=q==11)
 pp(10,'layout',outline=True,slides=[25],layout=34,name='Comparison')
-pp(14,'links',outline=True,count=24,labels=['','']);manual(14,'các liên kết còn lại của mục lục')
+with zipfile.ZipFile(path('p',3).parent/'Resources/wordOutline.docx') as z:
+    topics=[' '.join(''.join(p.itertext()).split()) for p in ET.fromstring(z.read('word/document.xml')).findall('.//{*}p')[1:7]]
+pp(14,'links',outline=True,count=24,labels=topics,destinations=[2,3,7,13,18,22])
 pp(15,'return',outline=True,count=3)
-pp(17,'topic',count=26,layout=1,texts=['Bài giảng Powerpoint','Trường ĐH Tôn Đức Thắng','Trung Tâm Tin Học'])
+pp(17,'cover',count=26,layout=1,texts=['Bài giảng Powerpoint','Trường ĐH Tôn Đức Thắng','Trung Tâm Tin Học'])
 pp(18,'web',host='cait.tdtu.edu.vn',text='Trường ĐH Tôn Đức Thắng')
 pp(19,'ink');manual(19,'vị trí các vòng tròn')
 out(20,'MyHandout.docx');manual(20,'bố cục Blank lines below slides')
@@ -624,11 +653,6 @@ sh(25,6,ListObjects__Count=0)
 for q,fn in [(26,4),(27,5),(28,1)]:
     live(total(q,6,'K7:K150',fn));shape(q,7,min=q-25);manual(q,'nhóm và hình chụp kết quả')
 
-# A preconfigured property in the original workbook cannot prove an action.
-for n,q in [(34,8),(34,27),(36,8)]:
-    spec.pop(('x',n,q),None)
-    project('x',n)
-    partial(q,'Tệp gốc đã có thiết lập này. Đối chiếu với yêu cầu trước khi ghi điểm.')
 # Full names may be produced with Flash Fill; unlike formulas, case is material.
 for q in [4,9]:
     c=spec['x',24,q][0];del c['formula'],c['pattern']
@@ -1217,7 +1241,7 @@ unique=[r for r in rs if r['A'] not in (7,9)]
 points=[r['E']+int(r['C'].endswith('1')) for r in unique]
 stats=[[v for r,v in zip(unique,points) if r['C'].startswith(key)] for key in 'AB']
 calc(29,5,'C16:D17',[[len(v),sum(v)/len(v)] for v in stats])
-calc(29,5,'G16:G17',[[sum(r['C'].endswith(key) for r in unique)] for key in '10'])
+calc(29,5,'G16:G17',[[sum(int(r['C'].endswith('1'))==int(key) for r in unique)] for key in '10'])
 calc(29,5,'J16:J17',[[sum(p>5 for p in points)],[sum(p<=5 for p in points)]])
 project('x',19)
 for row in [21,22,23]:merge(12,4,f'C{row}:D{row}')
@@ -1287,13 +1311,119 @@ for n,q in [(52,6),(58,7),(61,7)]:
     project('w',n)
     doc(q,TablesOfFigures__Count=atleast());xml(q,'//w:body//w:instrText[contains(.,"PAGEREF")]');manual(q,'đối chiếu số trang với vị trí chú thích')
 
+project('x',2)
+live(op(8,'Bai 1','sameTabs',tabs=['Trang 1','Bai 1','Sheet3','Bai 5']))
+live(op(16,'Bai 1','lastCell'));live(op(18,'Yeu cau','goto',range='A7:I7'))
+project('x',3)
+live(op(9,'bai 4','goto',range='A6:F10'));shape(9,'HINH');manual(9,'ảnh chụp vùng phieu')
+live(op(10,'bai 4','lastCell'));shape(10,'HINH',min=2);manual(10,'ảnh chụp ô cuối')
+project('x',4)
+live(op(1,1,'allVisible'));live(op(3,1,'tabs'))
+out(25,'CalendarVer2016.xlsx');out(26,'*.pdf');manual(26,'trang Calendar và việc mở tệp')
+project('x',5)
+live(spec[app,i,1][0])
+with zipfile.ZipFile(path('x',i).parent/d['template']) as z:
+    cells=[c.get('ref') for key in z.namelist() if key.startswith('xl/comments') for c in ET.fromstring(z.read(key)).findall('.//{*}comment')]
+    op(6,'Bao Cao Quy','commentFormat',cells=cells)
+for q,yes in enumerate([False,False,False,False,True,False],8):
+    op(q,'Yeu cau','choice',row=q+7,yes=yes)
+out(14,'*.pdf');manual(14,'phạm vi toàn bộ sổ tính')
+project('x',6)
+op(18,4,'format',range='F16:G18',source='H1')
+tab(37,6,ShowTableStyleRowStripes=True)
+project('x',8)
+r(5,4,'A12:E14',Interior__Pattern=14,Interior__PatternThemeColor=6);manual(5,'hướng đường chéo')
+project('x',9)
+for addr in ['J7:J28','M7:M28']:live(op(1,4,'format',range=addr,source='E7'))
+r(2,4,'A1:M3',Interior__Color=5296274)
+for col in 'NOPQ':r(8,4,col+'1',EntireColumn__Hidden=False)
+project('x',12)
+op(3,3,'caseText',range='A1:N35',before='Total',after='TOTAL')
+seq(22,4,'B6:B29');manual(22,'giữ định dạng từng ô')
+project('x',13)
+op(2,4,'format',range='A1',sourceSheet=sheet(3),source='A1')
+op(5,4,'columnWidths',range='A4:I4',sourceSheet=sheet(3))
+literal(6,4,'A4:I4',[source(13,3)[4][c] for c in 'ABCDEFGHI']);manual(6,'định dạng và thuộc tính ô đã sao chép')
+op(7,4,'copyFormula',range='I5:I10',sourceSheet=sheet(3),source='I5',numberFormat=True)
+op(8,4,'format',range='E5:H10',sourceSheet=sheet(3),source='E5')
+project('x',18)
+calc(30,5,'D19',[[sum(r['E']>=5 for r in unique)]])
+project('x',19)
+by_product=[[r['G'] for r in rows(4,7,13) if r['B'][1]==key] for key in 'AB']
+calc(11,4,'G17:G18',[[sum(v)] for v in by_product])
+calc(11,4,'C22:C23',[[sum(v)/len(v)] for v in by_product])
+project('x',38)
+live(op(7,3,'empty',range='K13:L15'))
+
+project('x',10)
+op(6,4,'copyFormula',range='J11:O15',source='C5:H9')
+items=rows(5,11,21)
+for q,addr in [(11,'J11:O21'),(14,'K11:P21'),(16,'L11:Q21')]:
+    live(literal(q,5,addr,[row[col] for row in items for col in 'LMNOPQ']))
+live(op(14,5,'empty',range='J12:J21'))
+op(16,5,'empty',range='J11:J21')
+literal(16,5,'K11:K21',['STT',*range(1,11)])
+op(16,5,'copyFormat',range='J11:J21',source='K11:K21')
+literal(12,5,'D5:F9',[row[col] for row in rows(5,5,9) for col in 'EFD'])
+for n,q in [(5,15),(40,29)]:
+    project('x',n)
+    live(op(q,1,'saved',original=hashlib.sha256((path(app,i).parent/d['template']).read_bytes()).hexdigest()))
+project('x',36)
+shape(17,6,title='TDT',index=1);shape(17,6,title='CAIT',index=2)
+shape(17,7,3,title='Pie Chart1',pie=True)
+project('x',37)
+shape(5,4,24,title='Sales');shape(5,4,title='Toys')
+
+for n in (2,3):
+    project('w',n)
+    add(2,'2016.file',name='Cau2.docx',image=True)
+    manual(2,'giao diện Ribbon trong ảnh chụp màn hình')
+project('w',18)
+wd(10,'plainList',texts=['Áp dụng cho đặt phòng tối thiểu','Thời gian đặt phòng & lưu trú'])
+project('w',22)
+pic(5,width=2.7,height=2);manual(5,'hình LamVienSquare.jpg thay đúng hình thứ nhất')
+project('w',31)
+spec.pop(('w',31,7))
+pic(7,kind=17,width=2.4,height=3.1)
+pic(8,kind=17,content=tasks[7]['text'].split('10 pt: ')[1],size=10)
+project('w',35)
+vehicle_rows=[[''.join(cell.itertext()) for cell in row.findall('{*}tc')]
+              for row in rawdoc(35).find('.//{*}tbl').findall('{*}tr')]
+wd(3,'sortedTable',rows=vehicle_rows,keys=[1])
+for n,q,keys in [(37,3,[-1,3]),(39,5,[1])]:
+    project('w',n)
+    data=[]
+    for p in rawdoc(n).findall('.//{*}p'):
+        line=''.join((x.text or '') if x.tag.endswith('}t') else '\t' if x.tag.endswith('}tab') and not x.attrib else '' for x in p.iter())
+        if '\t' in line:data.append(line.split('\t'))
+    assert len(data)==(18 if n==37 else 15) and all(len(row)==len(data[0]) for row in data)
+    live(wd(q,'sortedTable',rows=data,keys=keys))
+project('w',37)
+live(wd(2,'alignColumns',titles=['Dung lượng','Giá bán (triệu đồng)'],align=2))
+project('w',40)
+doc(2,**{'BuiltInDocumentProperties[Title]__Value':'GIỜ TRÁI ĐẤT',
+         'BuiltInDocumentProperties[Author]__Value':'Wikipedia',
+         'BuiltInDocumentProperties[Company]__Value':'Wikimedia Foundation, Inc.'})
+manual(2,'các trường trên trang bìa và việc xóa Company Address')
+project('w',48)
+for q,mode in [(7,'headings'),(8,'tocEntries')]:
+    wd(q,mode,texts=['Giờ Trái Đất 2017','Giờ Trái Đất 2018'],level=2)
+
+import practice
+practice.install(sys.modules[__name__])
+import complete
+complete.install(sys.modules[__name__],practice)
+
 def generate():
     counts=collections.Counter()
     pending=[]
     for a,limit in [('x',40),('p',3),('w',67)]:
         for n in range(1,limit+1):
             project(a,n)
+            practice.prepare(a,n,d)
             for q,t in enumerate(tasks,1):
+                if a=='x' and i==5 and 8<=q<=13:
+                    t['text']=f'Trang Yeu cau, dòng {q+7}. Đánh dấu X vào cột L nếu đúng (1) hoặc cột M nếu sai (0).\n'+t['text'].split('\n')[-1]
                 if a=='x' and (i,q) in corrected:
                     t['text']=corrected[i,q]
                     t['title']=t['text'][:82]
@@ -1315,5 +1445,7 @@ def generate():
     print(counts)
     if '--check' in sys.argv and pending:raise SystemExit('Cần cập nhật '+str(pending[0]))
 
-if __name__=='__main__' and '--jobs' not in sys.argv:generate()
+if __name__=='__main__':
+    if '--jobs' in sys.argv: print(json.dumps(jobs))
+    else: generate()
 

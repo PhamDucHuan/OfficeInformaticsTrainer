@@ -26,7 +26,7 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-6.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -38,9 +38,19 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.word",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "mode": "picture",
+          "label": "a. Chèn hình “iPhone.jpg” vào văn bản tại vị trí giống như file…",
+          "width": 6.5,
+          "height": 3.25,
+          "wrap": 4
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:drawing[.//a:blip and .//a:reflection and .//a:prstGeom[@prst=\"roundRect\"]])",
+          "message": "Kiểm tra lại a. Chèn hình “iPhone.jpg” vào văn bản tại vị trí giống như file…."
         }
       ]
     },
@@ -57,7 +67,7 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-6.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -69,9 +79,10 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(count(//wp:anchor[.//a:prstGeom and not(.//a:blip) and wp:extent[@cx>0 and @cy>0]])>=3 and //w:txbxContent[contains(.,\"iPhone\")])",
+          "message": "Kiểm tra lại b. Chèn 3 Shape mới, nhập nội dung và định dạng kích cỡ, Wrap Text vị trí của 3…."
         }
       ]
     },

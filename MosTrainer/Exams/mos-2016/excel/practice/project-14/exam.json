@@ -357,7 +357,7 @@
           "sheet": "bai 2",
           "range": "B17:K26",
           "formula": true,
-          "pattern": "(?=.*DONG_1)(?=.*COT_1)",
+          "pattern": "(?=.*\\bDONG_1\\b)(?=.*\\bCOT_1\\b)",
           "values": [
             1,
             2,

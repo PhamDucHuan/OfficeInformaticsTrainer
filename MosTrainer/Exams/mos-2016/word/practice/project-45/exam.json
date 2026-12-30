@@ -21,7 +21,7 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -40,21 +40,22 @@
           "message": "Kiểm tra lại Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu Grid."
+          "query": "boolean(//w:sdt[w:sdtPr//w:docPartGallery[@w:val=\"Cover Pages\"] and contains(.,\"Tôn Đức Thắng\") and (.//w:tbl or .//w:drawing)])",
+          "message": "Kiểm tra lại Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những…."
         }
       ]
     },
     {
       "title": "Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những…",
-      "text": "Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nb. Chèn tiêu đề đầu trang (header)\no Không hiển thị tiêu đề đầu trang (header) ở trang bìa\no Có sự khác nhau giữa tiêu đề đầu trang (header) ở trang chẵn và trang lẻ\no Chèn tiêu đề đầu trang (header) kiểu Facet cho trang chẵn và trang lẻ tương ứng\no Định dạng số trang kiểu la mã nhỏ (i, ii, iii ...)",
+      "text": "Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nb. Chèn tiêu đề đầu trang (header)\no Không hiển thị tiêu đề đầu trang (header) ở trang bìa\no Có sự khác nhau giữa tiêu đề đầu trang (header) ở trang chẵn và trang lẻ\no Chèn tiêu đề đầu trang (header) kiểu Facet cho trang chẵn và trang lẻ tương ứng\no Định dạng số trang kiểu la mã nhỏ (i, ii, iii ...)\nPhần chấm bổ sung · Chấm phần đầu hoặc chân trang theo vị trí, thành phần đồ họa và trường nội dung của mẫu.",
       "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Output.pdf.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan9.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -63,21 +64,38 @@
           "message": "Kiểm tra lại Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những…."
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu Facet."
+          "mode": "margin",
+          "section": 1,
+          "footer": false,
+          "even": true,
+          "decor": true,
+          "page": true,
+          "skipFirst": true
+        },
+        {
+          "type": "2016.detail",
+          "mosRequirement": true,
+          "mode": "margin",
+          "section": 1,
+          "footer": false,
+          "even": false,
+          "decor": true,
+          "page": true,
+          "skipFirst": true
         }
       ]
     },
     {
       "title": "Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những…",
-      "text": "Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nc. Chèn tiêu đề chân trang (Footer) kiểu Crop\no Chỉ xuất hiện ở trang chẵn\no Trường tiêu đề (Title): nhập “Điểm trúng tuyển”",
+      "text": "Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nc. Chèn tiêu đề chân trang (Footer) kiểu Crop\no Chỉ xuất hiện ở trang chẵn\no Trường tiêu đề (Title): nhập “Điểm trúng tuyển”\nPhần chấm bổ sung · Chấm phần đầu hoặc chân trang theo vị trí, thành phần đồ họa và trường nội dung của mẫu.",
       "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Output.pdf.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan9.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -86,9 +104,15 @@
           "message": "Kiểm tra lại Định dạng Data3_Tuan9_Input.docx giống với Data3_Tuan9_Output.pdf dựa vào những…."
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu Crop và trang chẵn."
+          "mode": "margin",
+          "section": 1,
+          "footer": true,
+          "even": true,
+          "title": "Điểm trúng tuyển",
+          "decor": true,
+          "onlyEven": true
         }
       ]
     },
@@ -100,7 +124,7 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -109,9 +133,10 @@
           "message": "Kiểm tra lại Sử dụng các hình TDT0, TDT1, TDT2, TDT3 để định dạng như phần cuối văn bản…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(count(//w:body//w:drawing[.//a:blip and not(following::w:tbl)])>=4)",
+          "message": "Kiểm tra lại Sử dụng các hình TDT0, TDT1, TDT2, TDT3 để định dạng như phần cuối văn bản…."
         }
       ]
     }

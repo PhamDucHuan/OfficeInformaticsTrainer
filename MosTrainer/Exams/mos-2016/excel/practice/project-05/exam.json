@@ -16,7 +16,7 @@
     {
       "title": "Hiện tất cả các trang tính ẩn.",
       "text": "Hiện tất cả các trang tính ẩn.",
-      "hint": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 6",
       "images": [],
       "gradingStatus": "automatic",
@@ -25,7 +25,8 @@
           "type": "2016.sheet",
           "mosRequirement": true,
           "mode": "allVisible",
-          "sheet": "Yeu cau"
+          "sheet": "Yeu cau",
+          "live": true
         }
       ]
     },
@@ -135,11 +136,40 @@
       "hint": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 11",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "commentFormat",
+          "sheet": "Bao Cao Quy",
+          "cells": [
+            "C4",
+            "E4",
+            "D5",
+            "E5",
+            "F5",
+            "C6",
+            "D6",
+            "C7",
+            "D7",
+            "B8",
+            "D8",
+            "E8",
+            "F8",
+            "C9",
+            "E9",
+            "F9",
+            "B10",
+            "C10",
+            "E10",
+            "F10",
+            "D11",
+            "B12",
+            "C12",
+            "C13",
+            "D13"
+          ]
         }
       ]
     },
@@ -199,113 +229,146 @@
     },
     {
       "title": "Sử dụng tổ hợp phím Ctrl + N để tạo một trang tính mới",
-      "text": "Chọn đúng (1) hoặc sai (0) cho nhận định sau.\nSử dụng tổ hợp phím Ctrl + N để tạo một trang tính mới",
+      "text": "Trang Yeu cau, dòng 15. Đánh dấu X vào cột L nếu đúng (1) hoặc cột M nếu sai (0).\nSử dụng tổ hợp phím Ctrl + N để tạo một trang tính mới",
       "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 15",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "choice",
+          "sheet": "Yeu cau",
+          "row": 15,
+          "yes": false
         }
       ]
     },
     {
       "title": "Mặc định Excel 2016 tạo sổ tính mới với 3 trang tính.",
-      "text": "Chọn đúng (1) hoặc sai (0) cho nhận định sau.\nMặc định Excel 2016 tạo sổ tính mới với 3 trang tính.",
+      "text": "Trang Yeu cau, dòng 16. Đánh dấu X vào cột L nếu đúng (1) hoặc cột M nếu sai (0).\nMặc định Excel 2016 tạo sổ tính mới với 3 trang tính.",
       "hint": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 16",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 16 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "choice",
+          "sheet": "Yeu cau",
+          "row": 16,
+          "yes": false
         }
       ]
     },
     {
       "title": "Sổ tính lưu mặc định trong Excel 2016 có thể mở bằng Excel 2003.",
-      "text": "Chọn đúng (1) hoặc sai (0) cho nhận định sau.\nSổ tính lưu mặc định trong Excel 2016 có thể mở bằng Excel 2003.",
+      "text": "Trang Yeu cau, dòng 17. Đánh dấu X vào cột L nếu đúng (1) hoặc cột M nếu sai (0).\nSổ tính lưu mặc định trong Excel 2016 có thể mở bằng Excel 2003.",
       "hint": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 17",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "choice",
+          "sheet": "Yeu cau",
+          "row": 17,
+          "yes": false
         }
       ]
     },
     {
       "title": "Thanh QAT mặc định nằm dưới thanh Ribbon",
-      "text": "Chọn đúng (1) hoặc sai (0) cho nhận định sau.\nThanh QAT mặc định nằm dưới thanh Ribbon",
+      "text": "Trang Yeu cau, dòng 18. Đánh dấu X vào cột L nếu đúng (1) hoặc cột M nếu sai (0).\nThanh QAT mặc định nằm dưới thanh Ribbon",
       "hint": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 18",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "choice",
+          "sheet": "Yeu cau",
+          "row": 18,
+          "yes": false
         }
       ]
     },
     {
       "title": "Tab Developer mặc định ẩn trong Excel 2016",
-      "text": "Chọn đúng (1) hoặc sai (0) cho nhận định sau.\nTab Developer mặc định ẩn trong Excel 2016",
+      "text": "Trang Yeu cau, dòng 19. Đánh dấu X vào cột L nếu đúng (1) hoặc cột M nếu sai (0).\nTab Developer mặc định ẩn trong Excel 2016",
       "hint": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 19",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "choice",
+          "sheet": "Yeu cau",
+          "row": 19,
+          "yes": true
         }
       ]
     },
     {
       "title": "Không thể tùy chỉnh thanh Ribbon",
-      "text": "Chọn đúng (1) hoặc sai (0) cho nhận định sau.\nKhông thể tùy chỉnh thanh Ribbon",
+      "text": "Trang Yeu cau, dòng 20. Đánh dấu X vào cột L nếu đúng (1) hoặc cột M nếu sai (0).\nKhông thể tùy chỉnh thanh Ribbon",
       "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 20",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "choice",
+          "sheet": "Yeu cau",
+          "row": 20,
+          "yes": false
         }
       ]
     },
     {
       "title": "Lưu toàn bộ sổ tính dạng PDF với tên mặc định",
-      "text": "Chọn đúng (1) hoặc sai (0) cho nhận định sau.\nLưu toàn bộ sổ tính dạng PDF với tên mặc định",
-      "hint": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Chọn đúng (1) hoặc sai (0) cho nhận định sau.\nLưu toàn bộ sổ tính dạng PDF với tên mặc định\nPhần chấm bổ sung · Lưu CLC_BTVN_Excel_Tuan3.pdf trong Tài nguyên và chấm ngay trước khi thay đổi bố cục.",
+      "hint": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 21",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.detail",
+          "mosRequirement": true,
+          "mode": "pdf",
+          "name": "CLC_BTVN_Excel_Tuan3.pdf",
+          "pages": 0,
+          "scope": "workbook",
+          "live": true
         }
       ]
     },
     {
       "title": "Lưu tập tin và nộp bài trên hệ thống.",
       "text": "Chọn đúng (1) hoặc sai (0) cho nhận định sau.\nLưu tập tin và nộp bài trên hệ thống.",
-      "hint": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 22",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTVN_Excel_Tuan3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "saved",
+          "sheet": "Yeu cau",
+          "original": "44a6f4c2d5a9e00123de8877cb6ad6e2e4e5ea0c12bfc379dcef26fbd0a78516",
+          "live": true
         }
       ]
     }

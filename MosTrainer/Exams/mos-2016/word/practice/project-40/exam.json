@@ -24,7 +24,7 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -33,9 +33,10 @@
           "message": "Kiểm tra lại Mở file Data1_Tuan9.docx. Chèn trang bìa giống hình sau vào văn bản:."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(//w:sdt[w:sdtPr//w:docPartGallery[@w:val=\"Cover Pages\"] and .//w:sdtContent//w:sdt and (.//w:drawing or .//w:tbl or .//w:pict)])",
+          "message": "Kiểm tra lại Mở file Data1_Tuan9.docx. Chèn trang bìa giống hình sau vào văn bản:."
         }
       ]
     },
@@ -50,11 +51,34 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan9.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "BuiltInDocumentProperties[Title].Value",
+              "equals": "GIỜ TRÁI ĐẤT"
+            },
+            {
+              "path": "BuiltInDocumentProperties[Author].Value",
+              "equals": "Wikipedia"
+            },
+            {
+              "path": "BuiltInDocumentProperties[Company].Value",
+              "equals": "Wikimedia Foundation, Inc."
+            }
+          ]
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:sdt[w:sdtPr//w:docPartGallery[@w:val=\"Cover Pages\"] and contains(.,\"GIỜ TRÁI ĐẤT\") and contains(.,\"Wikipedia\") and contains(.,\"Wikimedia Foundation, Inc.\") and not(.//w:alias[contains(@w:val,\"Company Address\")])])",
+          "message": "Kiểm tra lại Nhập thông tin vào trang bìa như sau:."
         }
       ]
     },
@@ -69,7 +93,7 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -79,9 +103,10 @@
           "wrap": 0
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm đối tượng."
+          "query": "boolean(//wp:anchor[.//a:blip and wp:wrapSquare and wp:positionH[wp:align=\"left\" or wp:posOffset<914400]])",
+          "message": "Kiểm tra lại Thay đổi Wrap Text kiểu Square và đặt hình ảnh trong văn bản sao cho giống với…."
         }
       ]
     },
@@ -118,7 +143,7 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -140,9 +165,14 @@
           "message": "Kiểm tra lại Chèn tiêu đề đầu trang (Header) cho phân vùng đầu tiên của văn bản (trừ trang đầu…."
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "mode": "margin",
+          "section": 1,
+          "footer": false,
+          "title": "Giờ Trái Đất là gì",
+          "date": true,
+          "skipFirst": true
         }
       ]
     },
@@ -157,7 +187,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -166,9 +196,14 @@
           "message": "Kiểm tra lại Chèn tiêu đề đầu trang (Header) cho tất cả các trang của phân vùng thứ hai của…."
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "mode": "margin",
+          "section": 2,
+          "footer": false,
+          "title": "Giờ Trái Đất qua các năm",
+          "date": true,
+          "skipFirst": false
         }
       ]
     },
@@ -183,7 +218,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -192,9 +227,14 @@
           "message": "Kiểm tra lại Chèn tiêu đề chân trang (Footer) cho văn bản (trừ trang đầu tiên của văn bản) cho…."
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "mode": "margin",
+          "section": 1,
+          "footer": true,
+          "title": "Trang",
+          "pages": true,
+          "skipFirst": true
         }
       ]
     },

@@ -1,93 +1,106 @@
-"""Package the complete Framework build; no installer or user data is included."""
-from pathlib import Path
-from datetime import datetime
-import argparse
-import hashlib
+﻿"""Allowlisted package inputs shared by the release builder and verifier."""
+from pathlib import Path, PurePosixPath
 import json
-import shutil
-import zipfile
+import subprocess
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument('--destination', type=Path, help='Output folder inside this workspace.')
-parser.add_argument('--student-only', action='store_true', help='Create the learner package without Webadmin.')
-parser.add_argument('--account-api', help='Full learner login API URL to write alongside the app.')
-options = parser.parse_args()
-if options.account_api:
-    endpoint = urlsplit(options.account_api)
-    local = endpoint.hostname in ('localhost', '127.0.0.1', '::1')
-    if (not endpoint.hostname or not (endpoint.scheme == 'https' or endpoint.scheme == 'http' and local)
-            or endpoint.username or endpoint.password or endpoint.query or endpoint.fragment or endpoint.path in ('', '/')):
-        parser.error('--account-api must be a full HTTPS learner API URL, or a local HTTP API URL.')
-SOURCE = ROOT / 'MosTrainer.Legacy/bin/Release/net461'
-package_name = 'MosTrainer_HocVien' if options.student_only else 'MosTrainer_Windows8_8.1'
-DEST = (ROOT / (options.destination or ROOT/'dist'/package_name)).resolve()
-ARCHIVE = ROOT / 'dist' / (package_name + '.zip')
-assert SOURCE.is_dir() and (SOURCE/'MosTrainer.exe').is_file()
-assert DEST.resolve().is_relative_to(ROOT) and ARCHIVE.resolve().is_relative_to(ROOT)
-DEST.mkdir(parents=True, exist_ok=True)
+PACKAGES = {"student": "MosTrainer_HocVien", "admin": "Webadmin"}
+ADMIN = set("""
+README.md Start-Webadmin.cmd setup.php .htaccess
+app/accounts.php app/.htaccess storage/.htaccess student-api/api.php student-api/.htaccess
+public/index.php public/api.php public/admin.css public/logo.png public/.htaccess
+""".split())
+RUNTIME = set("""
+MosTrainer.exe MosTrainer.exe.config Microsoft.Bcl.AsyncInterfaces.dll System.Buffers.dll
+System.Memory.dll System.Numerics.Vectors.dll System.Runtime.CompilerServices.Unsafe.dll
+System.Text.Encodings.Web.dll System.Text.Json.dll System.Threading.Tasks.Extensions.dll
+System.ValueTuple.dll
+""".split())
+STUDENT = RUNTIME | {"HUONG-DAN.txt", "THIRD-PARTY-NOTICES.txt"}
+EXTENSIONS = set("""
+.png .xlsx .docx .pdf .jpg .pptx .gif .wmf .rar .lnk .xltx .csv .wmv .mp3
+.ttf .thmx .jpeg .xps .obj .doc
+""".split())
+# Access exercise data, unrelated to the live account database.
+ACCESS_FIXTURE = "Exams/cntt-advanced/de-13/Resources/06.12.2018 (De 6) DuLieuImport.accdb"
 
-sources = [p for p in SOURCE.rglob('*') if p.is_file() and p.suffix.lower() != '.pdb' and not p.name.startswith('~$')]
-for path in sources:
-    target = DEST / path.relative_to(SOURCE)
-    target.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(path, target)
-if options.account_api:
-    (DEST/'account-api.txt').write_text(options.account_api + '\n', encoding='utf-8')
 
-if options.student_only:
-    (DEST/'HUONG-DAN.txt').write_text(
-        'Giải nén toàn bộ thư mục, mở MosTrainer.exe và nhập tên đăng nhập cùng mật khẩu được cấp.\n'
-        'Nếu chưa có tài khoản hoặc không kết nối được, liên hệ quản trị viên.\n', encoding='utf-8')
-else:
-    shutil.copy2(ROOT/'MosTrainer.Legacy/README-Windows8.txt', DEST/'HUONG-DAN.txt')
-    # Never bundle the database or setup secrets.
-    webadmin = ROOT/'Webadmin'
-    for name in ['README.md', 'Start-Webadmin.cmd', 'setup.php', '.htaccess', '.gitignore',
-                 'app/accounts.php', 'app/.htaccess', 'storage/.htaccess', 'student-api/api.php', 'student-api/.htaccess',
-                 'public/index.php', 'public/api.php', 'public/admin.css', 'public/logo.png', 'public/.htaccess']:
-        target = DEST/'Webadmin'/name
-        target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(webadmin/name, target)
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
 
-assets = json.loads((ROOT/'MosTrainer.Legacy/obj/project.assets.json').read_text('utf-8-sig'))
-notices = []
-runtime = next(iter(assets['targets'].values()))
-for package, data in sorted(runtime.items()):
-    if not any(Path(p).name in {f.name for f in sources} for p in data.get('runtime',{})):
-        continue
-    library = assets['libraries'].get(package,{})
-    notices.append('\n\n===== '+package+' =====\n')
-    for cache in assets.get('packageFolders',{}):
-        directory = Path(cache)/library.get('path','')
-        for name in ['LICENSE.TXT','LICENSE.txt','LICENSE.md','LICENSE','THIRD-PARTY-NOTICES.TXT','ThirdPartyNotices.txt']:
-            candidate = directory/name
-            if candidate.is_file():
-                notices.append(candidate.read_text('utf-8-sig',errors='replace'))
-        if directory.is_dir():
-            break
-(DEST/'THIRD-PARTY-NOTICES.txt').write_text('Runtime library licenses\n'+''.join(notices),encoding='utf-8')
 
-files = sorted(p for p in DEST.rglob('*') if p.is_file() and not (
-    p.relative_to(DEST).parts[:2] == ('Webadmin', 'storage') and p.name != '.htaccess'
-    or options.student_only and p.relative_to(DEST).parts[0] == 'Webadmin'))
-required = {'MosTrainer.exe','MosTrainer.exe.config','System.Text.Json.dll','HUONG-DAN.txt'}
-assert required.issubset({p.name for p in files})
-forbidden_names = {'accounts.sqlite', 'accounts.sqlite-shm', 'accounts.sqlite-wal', 'first-admin.json'}
-assert forbidden_names.isdisjoint({p.name for p in files}), 'Secret or local database file would be packaged'
-assert len(list((DEST/'Exams/mos-2019').rglob('exam.json'))) == 66
-assert not any(p.name.endswith('.runtimeconfig.json') or p.name == 'hostfxr.dll' for p in files)
-assert max(len(str(Path('C:/MosTrainer')/p.relative_to(DEST))) for p in files) < 260
-with zipfile.ZipFile(ARCHIVE,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as archive:
-    for path in files:
-        archive.write(path,Path(DEST.name)/path.relative_to(DEST))
-with zipfile.ZipFile(ARCHIVE) as archive:
-    assert archive.testzip() is None
-with ARCHIVE.open('rb') as stream:
-    checksum = hashlib.sha256()
-    for block in iter(lambda: stream.read(1024 * 1024), b''):
-        checksum.update(block)
-summary = {'created':datetime.now().isoformat(timespec='seconds'),'folder':str(DEST),'zip':str(ARCHIVE),'files':len(files),'bytes':ARCHIVE.stat().st_size,'sha256':checksum.hexdigest(),'target':'.NET Framework 4.6.1 / AnyCPU','os_tested':'development host only; Windows 8 / 8.1 not directly tested'}
-(ROOT/'artifacts'/('student-package.json' if options.student_only else 'legacy-package.json')).write_text(json.dumps(summary,ensure_ascii=False,indent=2),encoding='utf-8')
-print(json.dumps(summary,ensure_ascii=False,indent=2))
+def check_endpoint(url):
+    endpoint = urlsplit(url)
+    local = endpoint.hostname in ("localhost", "127.0.0.1", "::1")
+    require(endpoint.hostname and (endpoint.scheme == "https" or endpoint.scheme == "http" and local)
+            and endpoint.username is None and endpoint.password is None and not endpoint.query
+            and not endpoint.fragment and endpoint.path not in ("", "/")
+            and "\\" not in url and not any(c.isspace() or ord(c) < 32 for c in url),
+            "Expected an HTTPS learner API URL or local HTTP URL without credentials or query")
+    return (url + "\n").encode()
+
+
+def allowed(role, path):
+    if role == "admin":
+        return path in ADMIN
+    if path in STUDENT or path == "account-api.txt":
+        return True
+    parts = path.split("/")
+    if (parts[0] != "Exams" or "\\" in path or ":" in path or len("C:/MosTrainer/" + path) >= 260
+            or any(not p or p.startswith((".", "~$")) or p.endswith((" ", "."))
+                   or p.lower() in {"storage", "webadmin", "account-api.txt", "first-admin.json"}
+                   for p in parts)):
+        return False
+    return (path == ACCESS_FIXTURE or parts[-1] in {"exam.json", "Thi_Windows.txt", "Notepad.txt", "MOAC.txt", "Q4Data.txt"}
+            or path in {"Exams/mos-2016/word/practice/project-65/Resources/Research.txt",
+                        "Exams/mos-2016/word/practice/project-65/Resources/5CamKet.rtf"}
+            or path == "Exams/mos-2019/question-languages.json"
+            or PurePosixPath(path).suffix.lower() in EXTENSIONS)
+
+
+def notices(assets_path):
+    assets = json.loads(assets_path.read_text("utf-8-sig"))
+    result = ["Runtime library licenses\n"]
+    for package, data in sorted(next(iter(assets["targets"].values())).items()):
+        if not any(Path(p).name in RUNTIME for p in data.get("runtime", {})):
+            continue
+        result.append("\n\n===== " + package + " =====\n")
+        for cache in assets["packageFolders"]:
+            directory = Path(cache) / assets["libraries"][package]["path"]
+            if directory.is_dir():
+                for name in ["LICENSE.TXT", "LICENSE.md", "LICENSE", "THIRD-PARTY-NOTICES.TXT", "ThirdPartyNotices.txt"]:
+                    if (directory / name).is_file():
+                        result.append((directory / name).read_text("utf-8-sig", errors="replace"))
+                break
+    return "".join(result).encode()
+
+
+def inputs(work, endpoint):
+    output = work / "bin/MosTrainer.Legacy/release"
+    student = {name: output / name for name in RUNTIME}
+    student["HUONG-DAN.txt"] = ROOT / "MosTrainer.Legacy/README-Windows8.txt"
+    student["THIRD-PARTY-NOTICES.txt"] = notices(work / "obj/MosTrainer.Legacy/project.assets.json")
+    if endpoint is not None:
+        student["account-api.txt"] = check_endpoint(endpoint)
+
+    tracked = subprocess.check_output(
+        ["git", "ls-files", "-z", "--", "MosTrainer/Exams/"], cwd=ROOT).decode("utf-8")
+    for entry in filter(None, tracked.split("\0")):
+        path = entry.removeprefix("MosTrainer/")
+        if path.endswith("/.DS_Store"):
+            continue
+        require(allowed("student", path), f"Unexpected exam resource: {path}")
+        student[path] = output / path
+    actual = {f.relative_to(output).as_posix() for f in (output / "Exams").rglob("*")
+              if f.is_file() and f.name != ".DS_Store" and not f.name.startswith("~$")}
+    require(actual == {p for p in student if p.startswith("Exams/")}, "Untracked or missing exam resources")
+    return {"student": student, "admin": {name: ROOT / "Webadmin" / name for name in ADMIN}}
+
+
+if __name__ == "__main__":
+    # Backwards-compatible entry point for existing student package commands.
+    import sys
+    from release import main
+    main(["build", *sys.argv[1:]])

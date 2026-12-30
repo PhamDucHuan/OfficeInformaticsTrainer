@@ -24,7 +24,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -40,9 +40,12 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu và vị trí mục lục."
+          "mode": "contents",
+          "title": "Mục lục",
+          "levels": null,
+          "leader": null
         }
       ]
     },
@@ -57,7 +60,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -74,9 +77,63 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.practice",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí và nội dung chú thích."
+          "mode": "footnote",
+          "anchor": "Hiệu ứng nhà kính",
+          "text": "Hiện tượng nghẽn nhiệt trong bầu khí quyển của Trái Đất",
+          "after": "Ngày Môi trường Thế giới"
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "footnote",
+          "anchor": "El Niño",
+          "text": "Hiện tượng nước biển nóng lên"
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "footnote",
+          "anchor": "CO2",
+          "text": "Khí Carbon dioxide",
+          "first": true
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "footnote",
+          "anchor": "MW",
+          "text": "Megawatt",
+          "first": true
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "endnote",
+          "anchor": "UNESCO",
+          "text": "Tổ chức Giáo dục, Khoa học và Văn hóa Liên Hiệp Quốc"
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "endnote",
+          "anchor": "HSBC",
+          "text": "Tập đoàn tài chính HSBC"
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "endnote",
+          "anchor": "FIFA",
+          "text": "Liên đoàn bóng đá thế giới"
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "endnote",
+          "anchor": "UEFA",
+          "text": "Liên đoàn bóng đá châu Âu"
         }
       ]
     },
@@ -91,7 +148,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -102,9 +159,11 @@
           "n": 1
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu và vị trí danh mục."
+          "mode": "references",
+          "title": "Tham khảo",
+          "size": null
         }
       ]
     },
@@ -119,7 +178,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -130,9 +189,23 @@
           "n": 1
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm nguồn và vị trí trích dẫn."
+          "mode": "citations",
+          "texts": [
+            "Aveling",
+            "Anh Khoa",
+            "Thùy Tiên",
+            "Timeline"
+          ],
+          "anchor": null,
+          "ieee": true,
+          "anchors": [
+            "35 quốc gia năm 2008",
+            "gần 1 tỷ",
+            "đạp xe tuyên truyền",
+            "National Hockey League"
+          ]
         }
       ]
     }

@@ -472,11 +472,10 @@ internal static class Program
             e.Tasks.All(t => t.Text.Length > 0 && t.SourceReference.Length > 0 && t.Images.All(i => File.Exists(Path.Combine(e.Folder, i))) &&
                 t.Checks.Count > 0 && t.Checks.All(c => Grader.KnownChecks.Contains(new CheckArgs(c).Type)) &&
                 t.GradingStatus == (!Grader.NeedsDocument(t) ? "review" : t.Checks.Any(c => new CheckArgs(c).Type == "manual.review") ? "partial" : "automatic"))));
-        Check("2016: 1475 prompts, 106 original files and three graded subjects",
-            bank.Sum(e => e.Tasks.Count) == 1475 && bank.Count(e => e.HasTemplate) == 106 &&
+        Check("2016: 1475 prompts with practice files and three graded subjects",
+            bank.Sum(e => e.Tasks.Count) == 1475 && bank.All(e => e.HasTemplate) &&
             bank.GroupBy(e => e.App).Count(g => g.Any(e => e.Tasks.Any(t => t.GradingStatus == "automatic"))) == 3);
-        Check("2016: missing files never receive invented scores", bank.Where(e => !e.HasTemplate)
-            .SelectMany(e => e.Tasks).All(t => !Grader.NeedsDocument(t) && Grader.CheckQuestion(0, t, null).Passed == null));
+        Check("2016: every question has a graded requirement", bank.SelectMany(e => e.Tasks).All(Grader.NeedsDocument));
         foreach (var app in new[] { "word", "excel", "powerpoint" })
         {
             var exam = bank.First(e => e.App == app);
@@ -490,8 +489,10 @@ internal static class Program
             foreach (var row in scores) row.HasAutomaticFailure = true;
             Check("2016: failure outweighs review " + app, ExamScoring.Evaluate(exam, scores).Passed == false);
         }
-        Check("2016: four Word question lists lack original documents", bank.Count(e => !e.HasTemplate) == 4 &&
-            bank.Where(e => !e.HasTemplate).All(e => e.App == "word" && Directory.GetFiles(e.ResourcesPath, "*.xlsx").Length == 1));
+        var simulated = bank.Where(e => e.App == "word" && e.ProjectNumber >= 64).ToList();
+        Check("2016: labelled Word simulations retain the source lists", simulated.Sum(e=>e.Tasks.Count)==130 &&
+            simulated.All(e=>Directory.GetFiles(e.ResourcesPath,"*.xlsx").Length==1 && File.Exists(e.TemplatePath) &&
+                e.Tasks.All(t=>t.GradingStatus=="automatic" && t.Text.StartsWith("Mô phỏng · "))));
         using var main = new MainForm(Path.Combine(root, "MosTrainer", "Exams"), initialOfficeVersion: OfficeVersions.Office2016);
         main.Show(); Application.DoEvents();
         Check("2016: all exercises appear in the catalog", All(main).Count(c => c.GetType().Name == "ExamTile") == bank.Count);

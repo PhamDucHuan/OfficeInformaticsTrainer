@@ -111,7 +111,7 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -126,9 +126,16 @@
           "message": "Kiểm tra lại Thay đổi màu nền của kiểu Heading 1 là Green, Accent 1, màu nền của kiểu Heading…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm phông chữ Tw Cen MT và sắc độ."
+          "query": "boolean(//w:style[@w:styleId=\"Heading1\"][w:rPr/w:rFonts[@w:ascii=\"Tw Cen MT\" or @w:hAnsi=\"Tw Cen MT\"] and w:pPr/w:shd[@w:themeFill=\"accent1\"]])",
+          "message": "Kiểm tra lại Thay đổi màu nền của kiểu Heading 1 là Green, Accent 1, màu nền của kiểu Heading…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:style[@w:styleId=\"Heading2\"][w:rPr/w:rFonts[@w:ascii=\"Tw Cen MT\" or @w:hAnsi=\"Tw Cen MT\"] and w:pPr/w:shd[@w:themeFill=\"accent1\" and (@w:themeFillTint=\"33\" or @w:themeFillTint=\"32\")]])",
+          "message": "Kiểm tra lại Thay đổi màu nền của kiểu Heading 1 là Green, Accent 1, màu nền của kiểu Heading…."
         }
       ]
     },
@@ -144,25 +151,34 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
           "mosRequirement": true,
-          "query": "boolean(//w:p[contains(.,\"Du lịch Đà Lạt\")]//w14:textFill | //w:p[contains(.,\"Du lịch Đà Lạt\")]//w14:scene3d)",
+          "query": "boolean(//w:p[contains(.,\"Du lịch Đà Lạt\")]//w:rPr[w14:shadow//w14:schemeClr[@w14:val=\"accent1\"] and w14:textOutline//w14:schemeClr[@w14:val=\"bg1\" or @w14:val=\"lt1\"] and (w14:textFill//w14:schemeClr[@w14:val=\"accent1\"] or w:color[@w:themeColor=\"accent1\"])])",
           "message": "Kiểm tra lại Định dạng lại dòng tiêu đề “Du lịch Đà Lạt” sao cho hiệu ứng chữ (Text Effects…."
         },
         {
-          "type": "manual.review",
+          "type": "office.properties",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm hiệu ứng chữ."
+          "target": {
+            "kind": "word.range",
+            "text": "Du lịch Đà Lạt"
+          },
+          "assert": [
+            {
+              "path": "Font.Size",
+              "equals": 48
+            }
+          ]
         }
       ]
     },
     {
       "title": "Định dạng khoảng cách sau của 3 đoạn như hình sau là After:12pt.",
       "text": "Định dạng khoảng cách sau của 3 đoạn như hình sau là After:12pt.",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BTTailop_2016_Tuan5.pdf · trang 1, câu 4",
       "images": [
         "Mau/Trang-1.jpg",
@@ -171,11 +187,49 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Với mức giá hấp dẫn"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.SpaceAfter",
+              "equals": 12
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Được mệnh danh"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.SpaceAfter",
+              "equals": 12
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Nằm trên con đường"
+          },
+          "assert": [
+            {
+              "path": "ParagraphFormat.SpaceAfter",
+              "equals": 12
+            }
+          ]
         }
       ]
     },
@@ -309,7 +363,7 @@
     },
     {
       "title": "Thiết lập điểm dừng (Tab) cho các đoạn từ “Gọi 1900…” đến “…Miền Tây” và định…",
-      "text": "Thiết lập điểm dừng (Tab) cho các đoạn từ “Gọi 1900…” đến “…Miền Tây” và định dạng khoảng cách dòng sao cho giống hình sau:",
+      "text": "Thiết lập điểm dừng (Tab) cho các đoạn từ “Gọi 1900…” đến “…Miền Tây” và định dạng khoảng cách dòng sao cho giống hình sau:\nPhần chấm bổ sung · Đặt tab trái tại 0,5″, 1,5″ và 3,5″ cho cả ba dòng điện thoại.",
       "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 3, câu 9 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan5.pdf · trang 3, câu 9",
       "images": [
@@ -319,7 +373,7 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -337,15 +391,28 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(//w:body//w:p[contains(.,\"1900 1870\")]/w:pPr/w:tabs[w:tab[@w:val=\"left\" and @w:pos>=708 and @w:pos<=732] and w:tab[@w:val=\"left\" and @w:pos>=2148 and @w:pos<=2172] and w:tab[@w:val=\"left\" and @w:pos>=5028 and @w:pos<=5052]])",
+          "message": "Kiểm tra lại Thiết lập điểm dừng (Tab) cho các đoạn từ “Gọi 1900…” đến “…Miền Tây” và định…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(.,\"1900 2045\")]/w:pPr/w:tabs[w:tab[@w:val=\"left\" and @w:pos>=708 and @w:pos<=732] and w:tab[@w:val=\"left\" and @w:pos>=2148 and @w:pos<=2172] and w:tab[@w:val=\"left\" and @w:pos>=5028 and @w:pos<=5052]])",
+          "message": "Kiểm tra lại Thiết lập điểm dừng (Tab) cho các đoạn từ “Gọi 1900…” đến “…Miền Tây” và định…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(.,\"27308668\")]/w:pPr/w:tabs[w:tab[@w:val=\"left\" and @w:pos>=708 and @w:pos<=732] and w:tab[@w:val=\"left\" and @w:pos>=2148 and @w:pos<=2172] and w:tab[@w:val=\"left\" and @w:pos>=5028 and @w:pos<=5052]])",
+          "message": "Kiểm tra lại Thiết lập điểm dừng (Tab) cho các đoạn từ “Gọi 1900…” đến “…Miền Tây” và định…."
         }
       ]
     },
     {
       "title": "Thiết lập lại điểm dừng (Tab) cho các đoạn từ “Gọi 1900…” đến “…Miền Tây” cho…",
-      "text": "Thiết lập lại điểm dừng (Tab) cho các đoạn từ “Gọi 1900…” đến “…Miền Tây” cho giống hình sau:",
+      "text": "Thiết lập lại điểm dừng (Tab) cho các đoạn từ “Gọi 1900…” đến “…Miền Tây” cho giống hình sau:\nPhần chấm bổ sung · Đặt tab trái tại 0,5″, 1,5″ và 3,5″ cho cả ba dòng điện thoại.",
       "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 3, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan5.pdf · trang 3, câu 10",
       "images": [
@@ -355,7 +422,7 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -373,9 +440,22 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(//w:body//w:p[contains(.,\"1900 1870\")]/w:pPr/w:tabs[w:tab[@w:val=\"left\" and @w:pos>=708 and @w:pos<=732] and w:tab[@w:val=\"left\" and @w:pos>=2148 and @w:pos<=2172 and @w:leader=\"dot\"] and w:tab[@w:val=\"left\" and @w:pos>=5028 and @w:pos<=5052 and @w:leader=\"dot\"]])",
+          "message": "Kiểm tra lại Thiết lập lại điểm dừng (Tab) cho các đoạn từ “Gọi 1900…” đến “…Miền Tây” cho…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(.,\"1900 2045\")]/w:pPr/w:tabs[w:tab[@w:val=\"left\" and @w:pos>=708 and @w:pos<=732] and w:tab[@w:val=\"left\" and @w:pos>=2148 and @w:pos<=2172 and @w:leader=\"dot\"] and w:tab[@w:val=\"left\" and @w:pos>=5028 and @w:pos<=5052 and @w:leader=\"dot\"]])",
+          "message": "Kiểm tra lại Thiết lập lại điểm dừng (Tab) cho các đoạn từ “Gọi 1900…” đến “…Miền Tây” cho…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(.,\"27308668\")]/w:pPr/w:tabs[w:tab[@w:val=\"left\" and @w:pos>=708 and @w:pos<=732] and w:tab[@w:val=\"left\" and @w:pos>=2148 and @w:pos<=2172 and @w:leader=\"dot\"] and w:tab[@w:val=\"left\" and @w:pos>=5028 and @w:pos<=5052 and @w:leader=\"dot\"]])",
+          "message": "Kiểm tra lại Thiết lập lại điểm dừng (Tab) cho các đoạn từ “Gọi 1900…” đến “…Miền Tây” cho…."
         }
       ]
     },
@@ -391,7 +471,7 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -409,16 +489,26 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm toàn bộ phạm vi."
+          "mode": "paragraphList",
+          "texts": [
+            "Combo bao gồm:",
+            "Xe ghế nằm cao cấp khứ hồi Sài",
+            "02 đêm nghỉ ở phòng Superior",
+            "Ăn sáng hàng ngày cho 2 khách",
+            "Miễn phí sử dụng các tiện ích "
+          ],
+          "kind": "bullet",
+          "picture": false,
+          "after": 12
         }
       ]
     },
     {
       "title": "Định dạng số đầu dòng (numbering) cho các đoạn từ “Vé máy bay khứ hồi…” đến “…bay…",
       "text": "Định dạng số đầu dòng (numbering) cho các đoạn từ “Vé máy bay khứ hồi…” đến “…bay cuối tuần” và khoảng cách giữa các đoạn (After: 12pt) sao cho giống với mẫu sau:",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 12 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan5.pdf · trang 4, câu 12",
       "images": [
         "Mau/Trang-4.jpg",
@@ -427,7 +517,7 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -441,19 +531,31 @@
               "path": "ListFormat.ListType",
               "equals": 3
             }
-          ]
+          ],
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu đánh số và phạm vi."
+          "mode": "paragraphList",
+          "texts": [
+            "Vé máy bay khứ hồi chiều Sài G",
+            "Xe đưa đón sân bay 2 chiều",
+            "2 đêm nghỉ tại phòng Superior",
+            "Ăn sáng buffet",
+            "Miễn phí sử dụng các tiện ích:",
+            "Phụ thu vé máy bay cuối tuần"
+          ],
+          "kind": "numbers",
+          "start": 1,
+          "after": 12
         }
       ]
     },
     {
       "title": "Thay đổi kí tự bullet cho các đoạn từ “Combo bao gồm:…” đến “… hồ bơi nước ấm,…",
       "text": "Thay đổi kí tự bullet cho các đoạn từ “Combo bao gồm:…” đến “… hồ bơi nước ấm, phòng gym” theo mẫu sau:",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BTTailop_2016_Tuan5.pdf · trang 4, câu 13",
       "images": [
         "Mau/Trang-4.jpg",
@@ -462,11 +564,30 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 13 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan5_Result.pdf."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "list",
+          "texts": [
+            "Combo bao gồm"
+          ],
+          "kind": 2,
+          "labels": []
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "list",
+          "texts": [
+            "Xe ghế nằm cao cấp",
+            "02 đêm nghỉ",
+            "Ăn sáng hàng ngày",
+            "Miễn phí sử dụng các tiện ích tại khách sạn"
+          ],
+          "kind": 6,
+          "labels": []
         }
       ]
     },

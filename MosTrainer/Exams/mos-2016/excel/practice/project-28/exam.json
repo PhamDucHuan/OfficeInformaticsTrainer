@@ -15,45 +15,41 @@
   "tasks": [
     {
       "title": "Trong trang tính Qtr1, sử dụng biểu đồ 3D-Pie phân tích tổng doanh số (Total) của…",
-      "text": "Tạo và định dạng biểu đồ\nTrong trang tính Qtr1, sử dụng biểu đồ 3D-Pie phân tích tổng doanh số (Total) của các mặt hàng (Items) trong nhóm Speciality. Định dạng biểu đồ như Hình 1 trong trang tính Results",
+      "text": "Tạo và định dạng biểu đồ\nTrong trang tính Qtr1, sử dụng biểu đồ 3D-Pie phân tích tổng doanh số (Total) của các mặt hàng (Items) trong nhóm Speciality. Định dạng biểu đồ như Hình 1 trong trang tính Results\nPhần chấm bổ sung · Dùng tên hàng cột B và tổng doanh số cột F trên Qtr1. Hiện nhãn dữ liệu phần trăm.",
       "hint": "Xem trang “Yeu cau”, dòng 6 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 6",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
           "mosRequirement": true,
           "mode": "chart",
           "sheet": "Qtr1",
-          "style": -4102
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "style": -4102,
+          "range": "B6:B9,F6:F9",
+          "count": 1,
+          "percent": true
         }
       ]
     },
     {
       "title": "Trong trang tính Qtr1, sử dụng biểu đồ 2D - Pie phân tích tổng doanh số (Total)…",
-      "text": "Tạo và định dạng biểu đồ\nTrong trang tính Qtr1, sử dụng biểu đồ 2D - Pie phân tích tổng doanh số (Total) của các mặt hàng (Items) trong nhóm Smoothies. Định dạng biểu đồ như Hình 2 trong trang tính Results",
+      "text": "Tạo và định dạng biểu đồ\nTrong trang tính Qtr1, sử dụng biểu đồ 2D - Pie phân tích tổng doanh số (Total) của các mặt hàng (Items) trong nhóm Smoothies. Định dạng biểu đồ như Hình 2 trong trang tính Results\nPhần chấm bổ sung · Dùng tên hàng cột B và tổng doanh số cột F trên Qtr1. Hiện nhãn dữ liệu phần trăm.",
       "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 7",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
           "mosRequirement": true,
           "mode": "chart",
-          "sheet": "Qtr2",
-          "style": 5
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "sheet": "Qtr1",
+          "style": 5,
+          "range": "B10:B15,F10:F15",
+          "count": 1,
+          "percent": true
         }
       ]
     },
@@ -63,7 +59,7 @@
       "hint": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 9",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -72,12 +68,8 @@
           "sheet": "Qtr2",
           "index": 1,
           "x": "Items",
-          "y": "Sales"
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm cỡ chữ."
+          "y": "Sales",
+          "axisFont": 13
         }
       ]
     },
@@ -160,7 +152,7 @@
       "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 14",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -169,26 +161,24 @@
           "sheet": "Qtr2",
           "index": 1,
           "range": "F6:F9",
-          "series": "TOTAL"
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm màu cột TOTAL."
+          "series": "TOTAL",
+          "orange": true
         }
       ]
     },
     {
       "title": "Thay đổi kiểu chữ của toàn bộ biểu đồ thành Fill - Black, Text 1, Shadow.",
       "text": "Tạo và định dạng biểu đồ Trong trang tính Qtr2, thực hiện các yêu cầu sau cho Biểu đồ 1 (tham khảo Hình 3 trên trang tính Results)\nThay đổi kiểu chữ của toàn bộ biểu đồ thành Fill - Black, Text 1, Shadow.",
-      "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yeu cau · dòng 15",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "shadow",
+          "sheet": "Qtr2"
         }
       ]
     },
@@ -232,14 +222,18 @@
     {
       "title": "Thay đổi màu biểu đồ là dải màu thứ 4 trong bảng màu Colorful",
       "text": "Tạo và định dạng biểu đồ Trong trang tính Qtr2, thực hiện các yêu cầu sau cho Biểu đồ 2 (tham khảo Hình 4 trên trang tính Results)\nThay đổi màu biểu đồ là dải màu thứ 4 trong bảng màu Colorful",
-      "hint": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yeu cau · dòng 19",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "Qtr2",
+          "index": 2,
+          "palette": 13
         }
       ]
     },
@@ -265,28 +259,60 @@
     {
       "title": "Trong trang tính Whole Year, phân tích dữ liệu cho mỗi mặt hàng qua các tháng sử…",
       "text": "Biểu đồ Sparkline\nTrong trang tính Whole Year, phân tích dữ liệu cho mỗi mặt hàng qua các tháng sử dụng Sparklines dạng Line, đánh dấu điểm cao màu đỏ (Red), điểm thấp màu vàng (Yellow).",
-      "hint": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yeu cau · dòng 22",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "sparks",
+          "sheet": "Whole Year",
+          "style": 1,
+          "range": "P8:P17",
+          "from": "C8:N17"
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "points",
+          "sheet": "Whole Year",
+          "range": "P8:P17",
+          "marks": [
+            "Highpoint",
+            "Lowpoint"
+          ]
         }
       ]
     },
     {
       "title": "Trong trang tính Whole Year, phân tích dữ liệu cho mỗi tháng của tất cả các mặt…",
       "text": "Biểu đồ Sparkline\nTrong trang tính Whole Year, phân tích dữ liệu cho mỗi tháng của tất cả các mặt hàng sử dụng Sparklines dạng Column, đánh dấu đầu, điểm cuối.",
-      "hint": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yeu cau · dòng 23",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "sparks",
+          "sheet": "Whole Year",
+          "style": 2,
+          "range": "C19:N19",
+          "from": "C8:N17"
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "points",
+          "sheet": "Whole Year",
+          "range": "C19:N19",
+          "marks": [
+            "Firstpoint",
+            "Lastpoint"
+          ]
         }
       ]
     },
@@ -296,7 +322,7 @@
       "hint": "Xem trang “Yeu cau”, dòng 25 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 25",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -308,23 +334,26 @@
           "height": 3
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm căn chỉnh hình."
+          "mode": "alignedPictures",
+          "sheet": "Results"
         }
       ]
     },
     {
       "title": "Trong trang tính Results, chuyển Hình 1 ra phía sau hình khác (sau 1 Shape nằm…",
       "text": "Các đối tượng minh họa\nTrong trang tính Results, chuyển Hình 1 ra phía sau hình khác (sau 1 Shape nằm phía sau nó), bỏ tô màu cho Shape, sau đó cắt chữ Hình 1 trong ô D17 và dán vào trong Shape.",
-      "hint": "Xem trang “Yeu cau”, dòng 26 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yeu cau · dòng 26",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 26 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "behind",
+          "sheet": "Results"
         }
       ]
     },
@@ -353,19 +382,27 @@
       "hint": "Xem trang “Yeu cau”, dòng 28 trong CLC_BTTL_Excel_Tuan10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 28",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "2016.sheet",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "mode": "object",
-          "sheet": "Results",
-          "kind": 24
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "mode": "smart",
+          "sheet": "Whole Year",
+          "title": "Coffee Items",
+          "layout": "Horizontal Multi-Level Hierarchy",
+          "labels": [
+            "Vanilla Latte",
+            "Chocolate Mocha",
+            "Caramel Macchiato",
+            "Hazelnut Mocha",
+            "Classic Latte",
+            "Classic Mocha",
+            "Tea Latte",
+            "Cappuccino",
+            "Vanilla Blender",
+            "Caramel Blender"
+          ]
         }
       ]
     }

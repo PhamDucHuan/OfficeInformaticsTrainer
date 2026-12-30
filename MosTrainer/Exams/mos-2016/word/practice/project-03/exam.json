@@ -15,52 +15,69 @@
   "tasks": [
     {
       "title": "Mở Microsoft Word 2016 và mở rộng thanh Ribbon.",
-      "text": "Mở Microsoft Word 2016 và mở rộng thanh Ribbon.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "text": "Mở Microsoft Word 2016 và mở rộng thanh Ribbon.\nChọn đúng cụm “iPhone” trong tài liệu và chấm ngay ở trạng thái cuối.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan2.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "ribbon",
+          "folded": false,
+          "anchor": "iPhone",
+          "live": true
         }
       ]
     },
     {
       "title": "Tùy chỉnh thanh Ribbon cho giống hình sau: Chụp giao diện màn hình Word hiện tại…",
-      "text": "Tùy chỉnh thanh Ribbon cho giống hình sau: Chụp giao diện màn hình Word hiện tại và lưu thành tập tin Cau2.docx trong thư mục T2_HoTen_MSSV",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 2 để xem bố cục và minh họa.",
+      "text": "Tùy chỉnh thanh Ribbon cho giống hình sau: Chụp giao diện màn hình Word hiện tại và lưu thành tập tin Cau2.docx trong thư mục T2_HoTen_MSSV\nPhần chấm bổ sung · Ngoài ảnh trong Cau2.docx, xuất tùy chỉnh vào Word.exportedUI. Chấm các nút Save, Undo và Redo trên Quick Access.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 2 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan2.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 2 để xem bố cục và minh họa."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "Cau2.docx",
+          "image": true
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "qat",
+          "basic": true,
+          "live": true
         }
       ]
     },
     {
       "title": "Thu gọn thanh Ribbon.",
-      "text": "Thu gọn thanh Ribbon.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 3 để xem bố cục và minh họa.",
+      "text": "Thu gọn thanh Ribbon.\nChọn đúng cụm “Nội dung” trong tài liệu và chấm ngay ở trạng thái cuối.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan2.pdf · trang 1, câu 3",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 3 để xem bố cục và minh họa."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "ribbon",
+          "folded": true,
+          "anchor": "Nội dung",
+          "live": true
         }
       ]
     },
@@ -73,7 +90,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -92,9 +109,13 @@
           "exclude": []
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí chèn và ký tự đặc biệt theo đề."
+          "mode": "insertion",
+          "after": "Lịch sử ra đời iPhone",
+          "first": "Ngày này 10 năm trước đây, Steve Jo",
+          "last": "nh họ mới biết được câu trả lời.",
+          "before": "Bảng giá iPhone chính hãng"
         }
       ]
     },
@@ -231,21 +252,30 @@
       ]
     },
     {
-      "title": "Kiểm tra sự tương thích của văn bản với phiên bản Microsoft Word 2007 và…",
-      "text": "Kiểm tra sự tương thích của văn bản với phiên bản Microsoft Word 2007 và Microsoft Word 2010.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 11 để xem bố cục và minh họa.",
+      "title": "Thực hành tương đương · Tạo bản sao định dạng Word 97–2003 để dùng được với Word 2",
+      "text": "Thực hành tương đương · Tạo bản sao định dạng Word 97–2003 để dùng được với Word 2007 và 2010. Lưu dưới tên TuongThich.doc trong Tài nguyên, giữ mở để chấm.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan2.pdf · trang 1, câu 11",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan2.pdf, trang 1, câu 11 để xem bố cục và minh họa."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "otherDoc",
+          "file": "TuongThich.doc",
+          "format": 0,
+          "texts": [
+            "iPhone",
+            "Nội dung"
+          ],
+          "live": true
         }
-      ]
+      ],
+      "originalText": "Kiểm tra sự tương thích của văn bản với phiên bản Microsoft Word 2007 và Microsoft Word 2010."
     },
     {
       "title": "Thiết lập Word để tự động lưu văn bản thường xuyên nhất (tần suất lưu tự động 1…",

@@ -42,34 +42,141 @@
     {
       "title": "b. Canh phải cho nội dung của các cột Dung lượng và Giá bán.",
       "text": "Mở file Data3_Tuan8.docx. Chuyển nội dung từ “Tên sản phẩm…” đến “…28.99” thành bảng sao cho độ rộng bảng vừa đủ để chứa nội dung. Định dạng bảng theo yêu cầu sau:\nb. Canh phải cho nội dung của các cột Dung lượng và Giá bán.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan8.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "alignColumns",
+          "label": "b. Canh phải cho nội dung của các cột Dung lượng và Giá bán",
+          "titles": [
+            "Dung lượng",
+            "Giá bán (triệu đồng)"
+          ],
+          "align": 2,
+          "live": true
         }
       ]
     },
     {
       "title": "c. Sắp xếp bảng giảm dần theo Tên sản phẩm và tăng dần theo Giá bán.",
       "text": "Mở file Data3_Tuan8.docx. Chuyển nội dung từ “Tên sản phẩm…” đến “…28.99” thành bảng sao cho độ rộng bảng vừa đủ để chứa nội dung. Định dạng bảng theo yêu cầu sau:\nc. Sắp xếp bảng giảm dần theo Tên sản phẩm và tăng dần theo Giá bán.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan8.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan8.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan8_Result.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "sortedTable",
+          "label": "c. Sắp xếp bảng giảm dần theo Tên sản phẩm và tăng dần theo Giá bán",
+          "rows": [
+            [
+              "Tên sản phẩm",
+              "Dung lượng",
+              "Giá bán (triệu đồng)"
+            ],
+            [
+              "iPhone 5s",
+              "16 GB",
+              "5.99"
+            ],
+            [
+              "iPhone 6",
+              "32 GB",
+              "7.99"
+            ],
+            [
+              "iPhone 6s",
+              "128 GB",
+              "16.99"
+            ],
+            [
+              "iPhone 6s",
+              "32 GB",
+              "12.49"
+            ],
+            [
+              "iPhone 6s Plus",
+              "32 GB",
+              "12.99"
+            ],
+            [
+              "iPhone 7",
+              "128 GB",
+              "18.99"
+            ],
+            [
+              "iPhone 7",
+              "256 GB",
+              "19.99"
+            ],
+            [
+              "iPhone 7",
+              "32 GB",
+              "15.99"
+            ],
+            [
+              "iPhone 7 Plus",
+              "128 GB",
+              "21.99"
+            ],
+            [
+              "iPhone 7 Plus",
+              "256 GB",
+              "23.99"
+            ],
+            [
+              "iPhone 7 Plus",
+              "32 GB",
+              "19.99"
+            ],
+            [
+              "iPhone 8",
+              "256 GB",
+              "24.79"
+            ],
+            [
+              "iPhone 8",
+              "64 GB",
+              "20.99"
+            ],
+            [
+              "iPhone 8 Plus",
+              "256 GB",
+              "27.79"
+            ],
+            [
+              "iPhone 8 Plus",
+              "64 GB",
+              "23.99"
+            ],
+            [
+              "iPhone X",
+              "256 GB",
+              "33.79"
+            ],
+            [
+              "iPhone X",
+              "64 GB",
+              "28.99"
+            ]
+          ],
+          "keys": [
+            -1,
+            3
+          ],
+          "live": true
         }
       ]
     },
@@ -82,7 +189,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -95,9 +202,10 @@
           "exclude": []
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí cột."
+          "query": "boolean(//w:tbl/w:tr[1]/w:tc[last()][contains(.,\"Bảo hành\")])",
+          "message": "Kiểm tra lại d. Chèn thêm cột Bảo hành vào cuối bảng."
         }
       ]
     },
@@ -110,7 +218,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -119,9 +227,10 @@
           "message": "Kiểm tra lại e. Gộp các ô nội dung của cột Bảo hành thành một ô duy nhất và nhập nội dung “12…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm phạm vi gộp ô."
+          "query": "boolean(//w:tbl[w:tr[1]/w:tc[last()][contains(.,\"Bảo hành\")] and w:tr[2]/w:tc[last()][contains(.,\"12 tháng\") and w:tcPr/w:vMerge[@w:val=\"restart\"]] and not(w:tr[position()>2]/w:tc[last()][not(w:tcPr/w:vMerge) or w:tcPr/w:vMerge/@w:val=\"restart\"])])",
+          "message": "Kiểm tra lại e. Gộp các ô nội dung của cột Bảo hành thành một ô duy nhất và nhập nội dung “12…."
         }
       ]
     },
@@ -306,7 +415,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -323,9 +432,13 @@
           "text": "Bảng giá iPhone chính hãng"
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm đích liên kết."
+          "mode": "headingLinks",
+          "texts": [
+            "Giới thiệu iPhone",
+            "Bảng giá iPhone chính hãng"
+          ]
         }
       ]
     },
@@ -338,7 +451,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -346,12 +459,8 @@
           "mode": "link",
           "label": "Tạo liên kết cho dòng “iPhone thế hệ mới nhất – iPhone X” đến bookmark iphonex…",
           "bookmark": "iphonex",
-          "text": "iPhone thế hệ mới nhất – iPhone X"
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm gợi ý khi rê chuột."
+          "text": "iPhone thế hệ mới nhất – iPhone X",
+          "tip": "Xem giá bán"
         }
       ]
     },
@@ -364,19 +473,15 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
           "mosRequirement": true,
           "mode": "link",
           "label": "Tạo liên kết cho hình trong văn bản để liên kết đến địa chỉ…",
-          "url": "https://www.apple.com/iphone"
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm liên kết trên hình."
+          "url": "https://www.apple.com/iphone",
+          "image": true
         }
       ]
     },

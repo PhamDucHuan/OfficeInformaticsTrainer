@@ -16,14 +16,28 @@
     {
       "title": "Sao chép định dạng từ ô E7 sang vùng ô J7:J28 và M7:M28",
       "text": "Trên trang tính US, thực hiện các yêu cầu sau:\nSao chép định dạng từ ô E7 sang vùng ô J7:J28 và M7:M28",
-      "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTVN_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTVN_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 7",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 7 trong CLC_BTVN_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "format",
+          "sheet": "US",
+          "range": "J7:J28",
+          "source": "E7",
+          "live": true
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "format",
+          "sheet": "US",
+          "range": "M7:M28",
+          "source": "E7",
+          "live": true
         }
       ]
     },
@@ -33,11 +47,22 @@
       "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTVN_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 8",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTVN_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "US",
+            "range": "A1:M3"
+          },
+          "assert": [
+            {
+              "path": "Interior.Color",
+              "equals": 5296274
+            }
+          ]
         }
       ]
     },
@@ -47,7 +72,7 @@
       "hint": "Xem trang “Yeu cau”, dòng 9 trong CLC_BTVN_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 9",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -65,9 +90,12 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm màu nền và hướng chuyển màu."
+          "mode": "gradient",
+          "sheet": "US",
+          "range": "A4:M6",
+          "theme": 7
         }
       ]
     },
@@ -116,14 +144,27 @@
     {
       "title": "Thay đổi độ rộng cột D vừa khít với nội dung trong cột",
       "text": "Trên trang tính US, thực hiện các yêu cầu sau:\nThay đổi độ rộng cột D vừa khít với nội dung trong cột",
-      "hint": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTVN_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 11",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 11 trong CLC_BTVN_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "US",
+            "range": "D:D"
+          },
+          "assert": [
+            {
+              "path": "ColumnWidth",
+              "equals": 10.33,
+              "tolerance": 0.8780500000000001
+            }
+          ],
+          "live": true
         }
       ]
     },
@@ -184,11 +225,67 @@
       "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 14",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "US",
+            "range": "N1"
+          },
+          "assert": [
+            {
+              "path": "EntireColumn.Hidden",
+              "equals": false
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "US",
+            "range": "O1"
+          },
+          "assert": [
+            {
+              "path": "EntireColumn.Hidden",
+              "equals": false
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "US",
+            "range": "P1"
+          },
+          "assert": [
+            {
+              "path": "EntireColumn.Hidden",
+              "equals": false
+            }
+          ]
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "US",
+            "range": "Q1"
+          },
+          "assert": [
+            {
+              "path": "EntireColumn.Hidden",
+              "equals": false
+            }
+          ]
         }
       ]
     },
@@ -227,7 +324,7 @@
       "hint": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 17",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -237,9 +334,12 @@
           "style": "NewTitle"
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng NewTitle."
+          "mode": "styleLike",
+          "sheet": "Canadian",
+          "style": "NewTitle",
+          "source": "D2"
         }
       ]
     },
@@ -331,7 +431,7 @@
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "NewTitle"
             }
           ]
@@ -448,11 +548,11 @@
     },
     {
       "title": "Chuyển bảng thành vùng ô, giữ nguyên định dạng",
-      "text": "Trên trang tính Mexican, thực hiện các yêu cầu sau\nChuyển bảng thành vùng ô, giữ nguyên định dạng",
-      "hint": "Xem trang “Yeu cau”, dòng 25 trong CLC_BTVN_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Trên trang tính Mexican, thực hiện các yêu cầu sau\nChuyển bảng thành vùng ô, giữ nguyên định dạng\nPhần chấm bổ sung · Kiểm tra vùng còn dữ liệu, kiểu tiêu đề và định dạng của bảng sau khi chuyển thành ô thường.",
+      "hint": "Xem trang “Yeu cau”, dòng 25 trong CLC_BTVN_Excel_Tuan5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 25",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -466,12 +566,15 @@
               "path": "ListObjects.Count",
               "equals": 0
             }
-          ]
+          ],
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm giữ định dạng của bảng."
+          "mode": "unlisted",
+          "sheet": "Mexican",
+          "range": "A4:I10"
         }
       ]
     },

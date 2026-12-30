@@ -15,23 +15,22 @@
   "tasks": [
     {
       "title": "Dựa vào số liệu trên Bảng Thống kê, vẽ và định dạng các biểu đồ",
-      "text": "Biểu đồ: Trong trang tính bai 1, thực hiện các yêu cầu sau:\nDựa vào số liệu trên Bảng Thống kê, vẽ và định dạng các biểu đồ",
-      "hint": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Biểu đồ: Trong trang tính bai 1, thực hiện các yêu cầu sau:\nDựa vào số liệu trên Bảng Thống kê, vẽ và định dạng các biểu đồ\nPhần chấm bổ sung · Chấm biểu đồ cột đầu tiên với tiêu đề THÀNH TIỀN, lấy tên sản phẩm ở B4:B6 và giá trị tại C4:C6.",
+      "hint": "Xem trang “Yêu cầu”, dòng 8 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 8",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
           "mosRequirement": true,
           "mode": "chart",
           "sheet": "bai 1",
-          "style": 51
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "style": 51,
+          "live": true,
+          "range": "B4:B6,C4:C6",
+          "count": 1,
+          "title": "THÀNH TIỀN"
         }
       ]
     },
@@ -54,18 +53,33 @@
       ]
     },
     {
-      "title": "Dựa vào bảng Thống kê, vẽ và định dạng các biểu đồ",
-      "text": "Biểu đồ: theo dạng cột (Column) như các hình bên phải (Hình 1, Hình 2 và Hình 3)\nDựa vào bảng Thống kê, vẽ và định dạng các biểu đồ",
-      "hint": "Xem trang “Yêu cầu”, dòng 11 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "title": "Thực hành tương đương · Trang bai 1, tạo hai biểu đồ Pie từ Bảng thống kê, một cho",
+      "text": "Thực hành tương đương · Trang bai 1, tạo hai biểu đồ Pie từ Bảng thống kê, một cho THÀNH TIỀN và một cho SỐ LƯỢNG. Dùng tên sản phẩm làm nhãn.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yêu cầu · dòng 11",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 11 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "bai 1",
+          "style": 5,
+          "range": "B4:B6,C4:C6",
+          "count": 1
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "chart",
+          "sheet": "bai 1",
+          "style": 5,
+          "range": "B4:B6,D4:D6",
+          "count": 1
         }
-      ]
+      ],
+      "originalText": "Biểu đồ: theo dạng cột (Column) như các hình bên phải (Hình 1, Hình 2 và Hình 3)\nDựa vào bảng Thống kê, vẽ và định dạng các biểu đồ"
     },
     {
       "title": "Lưu tập tin.",
@@ -88,10 +102,10 @@
     {
       "title": "Vẽ biểu đồ dạng cột như Hình 6 chỉ cho cột thành tiền của các mặt hàng Xà bông…",
       "text": "Biểu đồ: Trong trang tính bai 2, thực hiện các yêu cầu sau:\nVẽ biểu đồ dạng cột như Hình 6 chỉ cho cột thành tiền của các mặt hàng Xà bông LifeBoy và Súp Knor.",
-      "hint": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 15",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -99,12 +113,21 @@
           "mode": "chart",
           "sheet": "bai 2",
           "style": 51,
-          "title": "THÀNH TIỀN"
+          "title": "THÀNH TIỀN",
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "mode": "chartValues",
+          "sheet": "bai 2",
+          "rows": [
+            5,
+            7
+          ],
+          "kind": 51,
+          "source": "C",
+          "title": "THÀNH TIỀN"
         }
       ]
     },
@@ -147,14 +170,18 @@
     {
       "title": "Mở rộng biểu đồ dạng Line để dữ liệu bao gồm tất cả các dòng trong bảng",
       "text": "Biểu đồ: Đặt tên cột mới sẽ hiển thị trong phần ghi chú là \"SL\".\nMở rộng biểu đồ dạng Line để dữ liệu bao gồm tất cả các dòng trong bảng",
-      "hint": "Xem trang “Yêu cầu”, dòng 19 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 19",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 19 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "lineSeries",
+          "sheet": "bai 2",
+          "source": "D5:D7",
+          "live": true
         }
       ]
     },
@@ -288,28 +315,56 @@
     {
       "title": "Tạo biểu đồ Sparkline dạng cột trên các ô giống như Hình 7.",
       "text": "Sparklines: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nTạo biểu đồ Sparkline dạng cột trên các ô giống như Hình 7.",
-      "hint": "Xem trang “Yêu cầu”, dòng 29 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yêu cầu · dòng 29",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 29 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "sparks",
+          "sheet": "bai 3",
+          "style": 2,
+          "range": "I5",
+          "from": "C5:H5"
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "sparks",
+          "sheet": "bai 3",
+          "style": 2,
+          "range": "I14",
+          "from": "C14:H14"
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "sparks",
+          "sheet": "bai 3",
+          "style": 2,
+          "range": "I24",
+          "from": "C24:H24"
         }
       ]
     },
     {
       "title": "Tạo biểu đồ Sparkline dạng dòng trên các ô giống như Hình 8.",
       "text": "Sparklines: Trong trang tính bai 3, thực hiện các yêu cầu sau:\nTạo biểu đồ Sparkline dạng dòng trên các ô giống như Hình 8.",
-      "hint": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yêu cầu · dòng 30",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 30 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "sparks",
+          "sheet": "bai 3",
+          "style": 1,
+          "range": "C33",
+          "from": "C5:E32"
         }
       ]
     },
@@ -353,28 +408,38 @@
     {
       "title": "Tạo biểu đồ Sparkline trên các ô giống như Hình 9.",
       "text": "Sparklines: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nTạo biểu đồ Sparkline trên các ô giống như Hình 9.",
-      "hint": "Xem trang “Yêu cầu”, dòng 34 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yêu cầu · dòng 34",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 34 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "sparks",
+          "sheet": "bai 4",
+          "style": 2,
+          "range": "I5:I8",
+          "from": "E5:H8"
         }
       ]
     },
     {
       "title": "Tạo biểu đồ Sparkline trên các ô giống như Hình 10.",
       "text": "Sparklines: Trong trang tính bai 4, thực hiện các yêu cầu sau:\nTạo biểu đồ Sparkline trên các ô giống như Hình 10.",
-      "hint": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yêu cầu · dòng 35",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 35 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "sparks",
+          "sheet": "bai 4",
+          "style": 2,
+          "range": "E33",
+          "from": "E29:H32"
         }
       ]
     },
@@ -398,23 +463,19 @@
     },
     {
       "title": "Thực hiện chèn 1 hình tên ClipArt.png trong thư mục bai tap tuan 10 (vừa giải…",
-      "text": "Các đối tượng minh họa: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nThực hiện chèn 1 hình tên ClipArt.png trong thư mục bai tap tuan 10 (vừa giải nén) vào trang tính bai 2 và đặt tại vị trí như Hình 11.",
+      "text": "Các đối tượng minh họa: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nThực hiện chèn 1 hình tên ClipArt.png trong thư mục bai tap tuan 10 (vừa giải nén) vào trang tính bai 2 và đặt tại vị trí như Hình 11.\nPhần chấm bổ sung · Chèn ảnh ở bai 2 theo Hình 11, đặt góc trái trên trong A3. Đặt Alt Text ở câu sau trên chính ảnh này.",
       "hint": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 39",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
           "mosRequirement": true,
           "mode": "object",
-          "sheet": "bai 5",
-          "kind": 13
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm ảnh ClipArt."
+          "sheet": "bai 2",
+          "kind": 13,
+          "range": "A3"
         }
       ]
     },
@@ -430,7 +491,7 @@
           "type": "2016.sheet",
           "mosRequirement": true,
           "mode": "object",
-          "sheet": "bai 5",
+          "sheet": "bai 2",
           "kind": 13,
           "title": "Hình ClipArt",
           "alt": "Công việc"
@@ -439,33 +500,11 @@
     },
     {
       "title": "Thực hiện chèn 1 SmartArt vào trang tính bai 5 và định dạng như Hình 12.",
-      "text": "Các đối tượng minh họa: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nThực hiện chèn 1 SmartArt vào trang tính bai 5 và định dạng như Hình 12.",
-      "hint": "Xem trang “Yêu cầu”, dòng 41 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Các đối tượng minh họa: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nThực hiện chèn 1 SmartArt vào trang tính bai 5 và định dạng như Hình 12.\nPhần chấm bổ sung · Nhập năm mục Bai 1 đến Bai 5.",
+      "hint": "Xem trang “Yêu cầu”, dòng 41 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 41",
       "images": [],
-      "gradingStatus": "partial",
-      "checks": [
-        {
-          "type": "2016.sheet",
-          "mosRequirement": true,
-          "mode": "object",
-          "sheet": "bai 5",
-          "kind": 24
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
-        }
-      ]
-    },
-    {
-      "title": "Sao chép SmartArt trong câu c thành 1 SmartArt mới và thay đổi thành dạng như…",
-      "text": "Các đối tượng minh họa: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nSao chép SmartArt trong câu c thành 1 SmartArt mới và thay đổi thành dạng như Hình 13.",
-      "hint": "Xem trang “Yêu cầu”, dòng 42 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
-      "sourceReference": "Yêu cầu · dòng 42",
-      "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -473,12 +512,54 @@
           "mode": "object",
           "sheet": "bai 5",
           "kind": 24,
-          "min": 2
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "mode": "smart",
+          "sheet": "bai 5",
+          "labels": [
+            "Bai 1",
+            "Bai 2",
+            "Bai 3",
+            "Bai 4",
+            "Bai 5"
+          ],
+          "count": 1
+        }
+      ]
+    },
+    {
+      "title": "Sao chép SmartArt trong câu c thành 1 SmartArt mới và thay đổi thành dạng như…",
+      "text": "Các đối tượng minh họa: Trong trang tính bai 5, thực hiện các yêu cầu sau:\nSao chép SmartArt trong câu c thành 1 SmartArt mới và thay đổi thành dạng như Hình 13.\nPhần chấm bổ sung · Nhập năm mục Bai 1 đến Bai 5. Dùng hai bố cục khác nhau.",
+      "hint": "Xem trang “Yêu cầu”, dòng 42 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
+      "sourceReference": "Yêu cầu · dòng 42",
+      "images": [],
+      "gradingStatus": "automatic",
+      "checks": [
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "bai 5",
+          "kind": 24,
+          "min": 2,
+          "live": true
+        },
+        {
+          "type": "2016.detail",
+          "mosRequirement": true,
+          "mode": "smart",
+          "sheet": "bai 5",
+          "labels": [
+            "Bai 1",
+            "Bai 2",
+            "Bai 3",
+            "Bai 4",
+            "Bai 5"
+          ],
+          "count": 2
         }
       ]
     },
@@ -488,7 +569,7 @@
       "hint": "Xem trang “Yêu cầu”, dòng 43 trong Bai tap Tai lop Tuan 10.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 43",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -498,9 +579,14 @@
           "kind": 1
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "mode": "shapeText",
+          "sheet": "bai 2",
+          "text": "BẢNG THỐNG KÊ NĂM 2016",
+          "shape": 34,
+          "fill": 255,
+          "font": 16777215
         }
       ]
     },

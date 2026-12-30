@@ -46,7 +46,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -57,15 +57,33 @@
           "assert": [
             {
               "path": "Footnotes.Count",
-              "min": 3
+              "equals": 4
             }
           ],
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.practice",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí và nội dung chú thích."
+          "mode": "footnote",
+          "anchor": "Giờ Trái Đất",
+          "text": "Tiếng Anh là Earth Hour",
+          "first": true
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "footnote",
+          "anchor": "CO2",
+          "text": "Khí Carbon dioxide",
+          "first": true
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "footnote",
+          "anchor": "El Niño",
+          "text": "Hiện tượng nước biển nóng lên"
         }
       ]
     },
@@ -78,7 +96,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -89,14 +107,38 @@
           "assert": [
             {
               "path": "Footnotes.Count",
-              "equals": 2
+              "equals": 3
             }
           ]
         },
         {
-          "type": "manual.review",
+          "type": "2016.practice",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm đã xóa đúng chú thích thứ ba."
+          "mode": "footnote",
+          "anchor": "Giờ Trái Đất",
+          "text": "Tiếng Anh là Earth Hour",
+          "first": true
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "footnote",
+          "anchor": "CO2",
+          "text": "Khí Carbon dioxide",
+          "first": true
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "footnote",
+          "anchor": "El Niño",
+          "text": "Hiện tượng nước biển nóng lên"
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "removeNote",
+          "anchor": "Ô nhiễm ánh sáng"
         }
       ]
     },
@@ -139,7 +181,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -155,9 +197,32 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "2016.practice",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí và nội dung chú thích."
+          "mode": "endnote",
+          "anchor": "UNESCO",
+          "text": "Tổ chức Giáo dục, Khoa học và Văn hóa Liên Hiệp Quốc"
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "endnote",
+          "anchor": "HSBC",
+          "text": "Tập đoàn tài chính HSBC"
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "endnote",
+          "anchor": "FIFA",
+          "text": "Liên đoàn bóng đá thế giới"
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "endnote",
+          "anchor": "UEFA",
+          "text": "Liên đoàn bóng đá châu Âu"
         }
       ]
     },
@@ -170,7 +235,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -186,9 +251,12 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu và vị trí mục lục."
+          "mode": "contents",
+          "title": "Mục lục",
+          "levels": 2,
+          "leader": 0
         }
       ]
     },
@@ -201,11 +269,18 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan10.pdf, trang 1, câu 7 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Result.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "headings",
+          "label": "Thay đổi nội dung các tiêu đề như sau:",
+          "texts": [
+            "Giờ Trái Đất 2017",
+            "Giờ Trái Đất 2018"
+          ],
+          "level": 2
         }
       ]
     },
@@ -218,11 +293,18 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan10.pdf, trang 2, câu 8 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan10_Result.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "tocEntries",
+          "label": "Cập nhật toàn bộ mục lục",
+          "texts": [
+            "Giờ Trái Đất 2017",
+            "Giờ Trái Đất 2018"
+          ],
+          "level": 2
         }
       ]
     },
@@ -235,7 +317,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -246,9 +328,15 @@
           "n": 1
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm nguồn và vị trí trích dẫn."
+          "mode": "citations",
+          "texts": [
+            "Tim13"
+          ],
+          "anchor": "National Hockey League",
+          "ieee": true,
+          "anchors": []
         }
       ]
     },
@@ -261,7 +349,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -272,9 +360,11 @@
           "n": 1
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu và vị trí danh mục."
+          "mode": "references",
+          "title": "Tham khảo",
+          "size": 9
         }
       ]
     },

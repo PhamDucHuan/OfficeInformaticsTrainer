@@ -9,7 +9,7 @@
   "title": "Tuần 12 · Tại lớp",
   "description": "Tuần 12 · Tại lớp. Mở Tài nguyên để xem đề và dữ liệu đi kèm. Chấm từng câu khi ôn luyện. Xem điểm và các mục cần đối chiếu khi nộp bài.",
   "sourceReference": "excel/BaiTap_Excel_Tuan12/Bai tap Tai lop Tuan 12.xlsx",
-  "template": "Resources/Bai tap Tai lop Tuan 12.xlsx",
+  "template": "Resources/Thuc-hanh-34.xlsx",
   "resourcesFolder": "Resources",
   "timeMinutes": 0,
   "tasks": [
@@ -126,11 +126,11 @@
     },
     {
       "title": "Chèn ngắt trang trước dòng 22. Sau đó xem trang ở chế độ Page Break và đảm bảo…",
-      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Chụp ảnh màn hình hiện tại và dán hình vừa chụp vào sheet KETQUA.\nChèn ngắt trang trước dòng 22. Sau đó xem trang ở chế độ Page Break và đảm bảo cột A đến E sẽ xuất hiện ở",
+      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Chụp ảnh màn hình hiện tại và dán hình vừa chụp vào sheet KETQUA.\nChèn ngắt trang trước dòng 22. Sau đó xem trang ở chế độ Page Break và đảm bảo cột A đến E sẽ xuất hiện ở\nPhần chấm bổ sung · Chấm ngay ở Page Break Preview trước khi đặt lại ngắt trang. Giữ ảnh chụp trong KETQUA.",
       "hint": "Xem trang “Yêu cầu”, dòng 14 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 14",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -141,9 +141,19 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm chế độ xem và đặt lại ngắt trang."
+          "mode": "pageBreakView",
+          "sheet": "Bai 1",
+          "cols": 5,
+          "live": true
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "KETQUA",
+          "kind": 13
         }
       ]
     },
@@ -204,7 +214,7 @@
           "mosRequirement": true,
           "mode": "saved",
           "sheet": "Yêu cầu",
-          "original": "e24240058a84baf7a97697c732d32d635a4b7bdb0dade771da58535ac1d7fd0f",
+          "original": "a128a931cebc99e077da3339244840af11c1fa9c409adc37508fbc90bfca1cab",
           "live": true
         }
       ]
@@ -212,15 +222,24 @@
     {
       "title": "Thiết lập vùng cần in (print area) là khối ô A2:M52.",
       "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: Trong trang tính Bai 2, thực hiện các yêu cầu sau:\nThiết lập vùng cần in (print area) là khối ô A2:M52.",
-      "hint": "Xem trang “Yêu cầu”, dòng 22 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yêu cầu · dòng 22",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
+          "type": "office.properties",
           "mosRequirement": true,
-          "reason": "Tệp gốc đã có thiết lập này. Đối chiếu với yêu cầu trước khi ghi điểm."
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Bai 2"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.PrintArea",
+              "equals": "$A$2:$M$52"
+            }
+          ]
         }
       ]
     },
@@ -277,7 +296,7 @@
           "mosRequirement": true,
           "mode": "saved",
           "sheet": "Yêu cầu",
-          "original": "e24240058a84baf7a97697c732d32d635a4b7bdb0dade771da58535ac1d7fd0f",
+          "original": "a128a931cebc99e077da3339244840af11c1fa9c409adc37508fbc90bfca1cab",
           "live": true
         }
       ]
@@ -343,7 +362,7 @@
           "mosRequirement": true,
           "mode": "saved",
           "sheet": "Yêu cầu",
-          "original": "e24240058a84baf7a97697c732d32d635a4b7bdb0dade771da58535ac1d7fd0f",
+          "original": "a128a931cebc99e077da3339244840af11c1fa9c409adc37508fbc90bfca1cab",
           "live": true
         }
       ]
@@ -431,7 +450,7 @@
           "mosRequirement": true,
           "mode": "saved",
           "sheet": "Yêu cầu",
-          "original": "e24240058a84baf7a97697c732d32d635a4b7bdb0dade771da58535ac1d7fd0f",
+          "original": "a128a931cebc99e077da3339244840af11c1fa9c409adc37508fbc90bfca1cab",
           "live": true
         }
       ]
@@ -624,18 +643,67 @@
       ]
     },
     {
-      "title": "Thiết lập in ấn với các tùy chọn sau:",
-      "text": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: - Sử dụng lệnh Print để xem trang in, chụp ảnh giao diện màn hình và dán vào trang tính KETQUA.\nThiết lập in ấn với các tùy chọn sau: - Máy in: Microsoft XPS Document Writer - In toàn bộ sổ tính - In từ trang 3 đến trang 10 - In ra 3 bản và tuỳ chọn sao cho 3 bản của trang 1 được in trước sau đó mới đến 3 bản của các trang sau. - Hướng trang in: Hướng ngang - Khổ giấy: A4 - Dạng lề trang: Narrow",
-      "hint": "Xem trang “Yêu cầu”, dòng 47 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "title": "Thực hành tương đương · Trên Bai 5 đặt hướng ngang, khổ A4, lề Narrow. Trong KETQU",
+      "text": "Thực hành tương đương · Trên Bai 5 đặt hướng ngang, khổ A4, lề Narrow. Trong KETQUA, nhập vào A1:D1 tên máy in XPS, trang đầu 3, trang cuối 10, số bản 3. Ô E1 nhập thứ tự sáu trang in đầu khi in không sắp bộ, cách nhau bằng dấu phẩy.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 47",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yêu cầu”, dòng 47 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.sheet",
+            "sheet": "Bai 5"
+          },
+          "assert": [
+            {
+              "path": "PageSetup.Orientation",
+              "equals": 2
+            },
+            {
+              "path": "PageSetup.PaperSize",
+              "equals": 9
+            },
+            {
+              "path": "PageSetup.TopMargin",
+              "equals": 54.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.BottomMargin",
+              "equals": 54.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.LeftMargin",
+              "equals": 18.0,
+              "tolerance": 1
+            },
+            {
+              "path": "PageSetup.RightMargin",
+              "equals": 18.0,
+              "tolerance": 1
+            }
+          ],
+          "live": true
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "KETQUA",
+          "range": "A1:E1",
+          "values": [
+            "Microsoft XPS Document Writer",
+            3,
+            10,
+            3,
+            "3,3,3,4,4,4"
+          ]
         }
-      ]
+      ],
+      "originalText": "Thao tác với lựa chọn Page Setup cho sổ tính - In trang tính, sổ tính: - Sử dụng lệnh Print để xem trang in, chụp ảnh giao diện màn hình và dán vào trang tính KETQUA.\nThiết lập in ấn với các tùy chọn sau: - Máy in: Microsoft XPS Document Writer - In toàn bộ sổ tính - In từ trang 3 đến trang 10 - In ra 3 bản và tuỳ chọn sao cho 3 bản của trang 1 được in trước sau đó mới đến 3 bản của các trang sau. - Hướng trang in: Hướng ngang - Khổ giấy: A4 - Dạng lề trang: Narrow"
     },
     {
       "title": "Lưu tập tin.",
@@ -650,7 +718,7 @@
           "mosRequirement": true,
           "mode": "saved",
           "sheet": "Yêu cầu",
-          "original": "e24240058a84baf7a97697c732d32d635a4b7bdb0dade771da58535ac1d7fd0f",
+          "original": "a128a931cebc99e077da3339244840af11c1fa9c409adc37508fbc90bfca1cab",
           "live": true
         }
       ]
@@ -723,15 +791,23 @@
     {
       "title": "Thêm từ \"Bài tập tại lớp tuần 12\" vào thuộc tính tiêu đề (Title) của sổ tính.",
       "text": "Kiểm soát sổ tính:\nThêm từ \"Bài tập tại lớp tuần 12\" vào thuộc tính tiêu đề (Title) của sổ tính.",
-      "hint": "Xem trang “Yêu cầu”, dòng 62 trong Bai tap Tai lop Tuan 12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yêu cầu · dòng 62",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
+          "type": "office.properties",
           "mosRequirement": true,
-          "reason": "Tệp gốc đã có thiết lập này. Đối chiếu với yêu cầu trước khi ghi điểm."
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "BuiltInDocumentProperties[Title].Value",
+              "equals": "Bài tập tại lớp tuần 12"
+            }
+          ]
         }
       ]
     },
@@ -748,7 +824,7 @@
           "mosRequirement": true,
           "mode": "saved",
           "sheet": "Yêu cầu",
-          "original": "e24240058a84baf7a97697c732d32d635a4b7bdb0dade771da58535ac1d7fd0f",
+          "original": "a128a931cebc99e077da3339244840af11c1fa9c409adc37508fbc90bfca1cab",
           "live": true
         }
       ]

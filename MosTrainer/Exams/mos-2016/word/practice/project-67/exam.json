@@ -6,502 +6,688 @@
   "category": "practice",
   "projectNumber": 67,
   "studyOnly": true,
-  "title": "Tuần 15 · Ôn tập (đọc đề)",
-  "description": "Chỉ có bảng câu hỏi. Thiếu các văn bản đầu vào ghi trong đề, cần bổ sung để thực hành.",
+  "title": "Tuần 15 · Ôn tập Word (mô phỏng)",
+  "description": "Tài liệu mô phỏng chung cho cả tuần vì thiếu tệp đầu vào. Đề gốc nằm trong bảng Excel ở thư mục Tài nguyên.",
   "sourceReference": "word/BT_On_Word_Tuan15.xlsx",
-  "template": "",
+  "template": "Resources/Mo-phong-67.docx",
   "resourcesFolder": "Resources",
   "timeMinutes": 0,
   "tasks": [
     {
-      "title": "Microsoft Office.docx · Áp dụng kiểu định dạng (style set) Lines (Simple) cho văn…",
-      "text": "Microsoft Office.docx · Áp dụng kiểu định dạng (style set) Lines (Simple) cho văn bản.",
-      "hint": "Đề gốc yêu cầu Microsoft Office.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 1 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Áp dụng bộ kiểu Lines (Simple).",
+      "text": "Mô phỏng · Áp dụng bộ kiểu Lines (Simple).",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 2",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Microsoft Office.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 1 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.style_set",
+          "mosRequirement": true,
+          "preset": "linessimple"
         }
-      ]
+      ],
+      "originalText": "Microsoft Office.docx · Áp dụng kiểu định dạng (style set) Lines (Simple) cho văn bản."
     },
     {
-      "title": "Microsoft Office.docx · Áp dụng tô màu (highlight) cho nội dung \"Bill Gates\" với…",
-      "text": "Microsoft Office.docx · Áp dụng tô màu (highlight) cho nội dung \"Bill Gates\" với màu Bright Green.",
-      "hint": "Đề gốc yêu cầu Microsoft Office.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 2 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Tô sáng Bill Gates bằng Bright Green.",
+      "text": "Mô phỏng · Tô sáng Bill Gates bằng Bright Green.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 3",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Microsoft Office.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 2 trong BT_On_Word_Tuan15.xlsx."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "word.range",
+            "text": "Bill Gates"
+          },
+          "assert": [
+            {
+              "path": "HighlightColorIndex",
+              "equals": 4
+            }
+          ]
         }
-      ]
+      ],
+      "originalText": "Microsoft Office.docx · Áp dụng tô màu (highlight) cho nội dung \"Bill Gates\" với màu Bright Green."
     },
     {
-      "title": "Microsoft Office.docx · Đổi biểu tượng bullet của danh sách không thứ tự (bullet)…",
-      "text": "Microsoft Office.docx · Đổi biểu tượng bullet của danh sách không thứ tự (bullet) trong văn bản thành hình \"Microsoft Office.png\" trong thư mục Documents.",
-      "hint": "Đề gốc yêu cầu Microsoft Office.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 3 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Đặt bullet bằng hình ảnh cho ba dòng Word, Excel, PowerPoint. Có thể dù",
+      "text": "Mô phỏng · Đặt bullet bằng hình ảnh cho ba dòng Word, Excel, PowerPoint. Có thể dùng LuckyStar.png.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 4",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Microsoft Office.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 3 trong BT_On_Word_Tuan15.xlsx."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "list",
+          "texts": [
+            "Word",
+            "Excel",
+            "PowerPoint"
+          ],
+          "kind": 6,
+          "labels": []
         }
-      ]
+      ],
+      "originalText": "Microsoft Office.docx · Đổi biểu tượng bullet của danh sách không thứ tự (bullet) trong văn bản thành hình \"Microsoft Office.png\" trong thư mục Documents."
     },
     {
-      "title": "Microsoft Office.docx · Chèn biểu tượng Registered Sign ngay sau nội dung \"IBM\"…",
-      "text": "Microsoft Office.docx · Chèn biểu tượng Registered Sign ngay sau nội dung \"IBM\" trong văn bản.",
-      "hint": "Đề gốc yêu cầu Microsoft Office.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 4 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Chèn ® ngay sau IBM.",
+      "text": "Mô phỏng · Chèn ® ngay sau IBM.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 5",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Microsoft Office.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 4 trong BT_On_Word_Tuan15.xlsx."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "content",
+          "label": "Mô phỏng · Chèn ® ngay sau IBM",
+          "texts": [
+            "IBM®"
+          ],
+          "exclude": []
         }
-      ]
+      ],
+      "originalText": "Microsoft Office.docx · Chèn biểu tượng Registered Sign ngay sau nội dung \"IBM\" trong văn bản."
     },
     {
-      "title": "Microsoft Office.docx · Sử dụng chức năng Go to để di chuyển đến phân vùng 2 và…",
-      "text": "Microsoft Office.docx · Sử dụng chức năng Go to để di chuyển đến phân vùng 2 và xóa đoạn văn bản thứ 3 trong phân vùng này.",
-      "hint": "Đề gốc yêu cầu Microsoft Office.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 5 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Tại phần 2 xóa đoạn thứ ba “Đoạn giới thiệu cũ cần loại bỏ.”, giữ tiêu ",
+      "text": "Mô phỏng · Tại phần 2 xóa đoạn thứ ba “Đoạn giới thiệu cũ cần loại bỏ.”, giữ tiêu đề và dòng thực đơn.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 6",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Microsoft Office.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 5 trong BT_On_Word_Tuan15.xlsx."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "content",
+          "label": "Mô phỏng · Tại phần 2 xóa đoạn thứ ba “Đoạn giới thiệu cũ cần loại bỏ.”, giữ tiêu ",
+          "texts": [
+            "Đồ uống tại Starbucks",
+            "Thực đơn theo mùa."
+          ],
+          "exclude": [
+            "Đoạn giới thiệu cũ cần loại bỏ."
+          ]
         }
-      ]
+      ],
+      "originalText": "Microsoft Office.docx · Sử dụng chức năng Go to để di chuyển đến phân vùng 2 và xóa đoạn văn bản thứ 3 trong phân vùng này."
     },
     {
-      "title": "Microsoft Office.docx · Thiết lập hướng trang thành hướng ngang (landscape) cho…",
-      "text": "Microsoft Office.docx · Thiết lập hướng trang thành hướng ngang (landscape) cho phân vùng 2.",
-      "hint": "Đề gốc yêu cầu Microsoft Office.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 6 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Đặt hướng trang ngang cho vùng 2. Chấm trước khi thêm ngắt vùng mới.",
+      "text": "Mô phỏng · Đặt hướng trang ngang cho vùng 2. Chấm trước khi thêm ngắt vùng mới.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 7",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Microsoft Office.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 6 trong BT_On_Word_Tuan15.xlsx."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Sections[2].PageSetup.Orientation",
+              "equals": 1
+            }
+          ],
+          "live": true
         }
-      ]
+      ],
+      "originalText": "Microsoft Office.docx · Thiết lập hướng trang thành hướng ngang (landscape) cho phân vùng 2."
     },
     {
-      "title": "Microsoft Office.docx · Thêm nội dung \"Microsoft Office\" vào thuộc tính Title của…",
-      "text": "Microsoft Office.docx · Thêm nội dung \"Microsoft Office\" vào thuộc tính Title của văn bản.",
-      "hint": "Đề gốc yêu cầu Microsoft Office.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 7 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Đặt thuộc tính Title là “Microsoft Office”.",
+      "text": "Mô phỏng · Đặt thuộc tính Title là “Microsoft Office”.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 8",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Microsoft Office.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 7 trong BT_On_Word_Tuan15.xlsx."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "BuiltInDocumentProperties[Title].Value",
+              "equals": "Microsoft Office"
+            }
+          ]
         }
-      ]
+      ],
+      "originalText": "Microsoft Office.docx · Thêm nội dung \"Microsoft Office\" vào thuộc tính Title của văn bản."
     },
     {
-      "title": "Honda.docx · Gộp tất cả các ô trong dòng cuối cùng của bảng thành một ô.",
-      "text": "Honda.docx · Gộp tất cả các ô trong dòng cuối cùng của bảng thành một ô.",
-      "hint": "Đề gốc yêu cầu Honda.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 8 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Gộp dòng cuối bảng xe Honda thành một ô.",
+      "text": "Mô phỏng · Gộp dòng cuối bảng xe Honda thành một ô.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 9",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Honda.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 8 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:tbl[contains(.,\"Vision\") and w:tr[last()][count(w:tc)=1 and w:tc/w:tcPr/w:gridSpan]])",
+          "message": "Kiểm tra lại Mô phỏng · Gộp dòng cuối bảng xe Honda thành một ô."
         }
-      ]
+      ],
+      "originalText": "Honda.docx · Gộp tất cả các ô trong dòng cuối cùng của bảng thành một ô."
     },
     {
-      "title": "Honda.docx · Chèn văn bản thay thế (alternate text) cho bảng trong văn bản với…",
-      "text": "Honda.docx · Chèn văn bản thay thế (alternate text) cho bảng trong văn bản với tiêu đề \"Bảng giá\" và nội dung mô tả \"Bảng giá xe tay ga Honda tháng 8/2018\".",
-      "hint": "Đề gốc yêu cầu Honda.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 9 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Thêm Alt Text cho bảng xe, Title “Bảng giá”, Description “Bảng giá xe t",
+      "text": "Mô phỏng · Thêm Alt Text cho bảng xe, Title “Bảng giá”, Description “Bảng giá xe tay ga Honda tháng 8/2018”.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 10",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Honda.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 9 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:tbl[contains(.,\"Vision\") and w:tblPr/w:tblCaption[@w:val=\"Bảng giá\"] and w:tblPr/w:tblDescription[@w:val=\"Bảng giá xe tay ga Honda tháng 8/2018\"]])",
+          "message": "Kiểm tra lại Mô phỏng · Thêm Alt Text cho bảng xe, Title “Bảng giá”, Description “Bảng giá xe t."
         }
-      ]
+      ],
+      "originalText": "Honda.docx · Chèn văn bản thay thế (alternate text) cho bảng trong văn bản với tiêu đề \"Bảng giá\" và nội dung mô tả \"Bảng giá xe tay ga Honda tháng 8/2018\"."
     },
     {
-      "title": "Honda.docx · Chèn hình 8-Point Star vào văn bản, hiệu chỉnh chiều ngang và chiều…",
-      "text": "Honda.docx · Chèn hình 8-Point Star vào văn bản, hiệu chỉnh chiều ngang và chiều cao của hình là 1.2”, thiết lập vị trí hình nằm ở góc trên bên trái của trang.",
-      "hint": "Đề gốc yêu cầu Honda.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 10 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Vẽ sao 8 cánh 1,2 × 1,2 inch, căn góc trên bên trái.",
+      "text": "Mô phỏng · Vẽ sao 8 cánh 1,2 × 1,2 inch, căn góc trên bên trái.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 11",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Honda.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 10 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:drawing[.//a:prstGeom[@prst=\"star8\"] and .//wp:extent[@cx>1084580 and @cx<1110200 and @cy>1084580 and @cy<1110200] and .//wp:positionH/wp:align[.=\"left\"] and .//wp:positionV/wp:align[.=\"top\"]])",
+          "message": "Kiểm tra lại Mô phỏng · Vẽ sao 8 cánh 1,2 × 1,2 inch, căn góc trên bên trái."
         }
-      ]
+      ],
+      "originalText": "Honda.docx · Chèn hình 8-Point Star vào văn bản, hiệu chỉnh chiều ngang và chiều cao của hình là 1.2”, thiết lập vị trí hình nằm ở góc trên bên trái của trang."
     },
     {
-      "title": "Honda.docx · Thêm nội dung \"2 bánh\" vào hình ngôi sao vừa tạo.",
-      "text": "Honda.docx · Thêm nội dung \"2 bánh\" vào hình ngôi sao vừa tạo.",
-      "hint": "Đề gốc yêu cầu Honda.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 11 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Thêm “2 bánh” vào ngôi sao 8 cánh.",
+      "text": "Mô phỏng · Thêm “2 bánh” vào ngôi sao 8 cánh.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 12",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Honda.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 11 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:drawing[.//a:prstGeom[@prst=\"star8\"] and contains(.,\"2 bánh\")])",
+          "message": "Kiểm tra lại Mô phỏng · Thêm “2 bánh” vào ngôi sao 8 cánh."
         }
-      ]
+      ],
+      "originalText": "Honda.docx · Thêm nội dung \"2 bánh\" vào hình ngôi sao vừa tạo."
     },
     {
-      "title": "Suntory PepsiCo.docx · Áp dụng hình mờ (watermark) \"DO NOT COPY 1\" cho tất cả các…",
-      "text": "Suntory PepsiCo.docx · Áp dụng hình mờ (watermark) \"DO NOT COPY 1\" cho tất cả các trang của văn bản.",
-      "hint": "Đề gốc yêu cầu Suntory PepsiCo.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 12 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Chèn watermark DO NOT COPY.",
+      "text": "Mô phỏng · Chèn watermark DO NOT COPY.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 13",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Suntory PepsiCo.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 12 trong BT_On_Word_Tuan15.xlsx."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "watermark",
+          "label": "Mô phỏng · Chèn watermark DO NOT COPY",
+          "text": "DO NOT COPY"
         }
-      ]
+      ],
+      "originalText": "Suntory PepsiCo.docx · Áp dụng hình mờ (watermark) \"DO NOT COPY 1\" cho tất cả các trang của văn bản."
     },
     {
-      "title": "Suntory PepsiCo.docx · Thay đổi năm của trích dẫn (1) (citation) thành 2013.",
-      "text": "Suntory PepsiCo.docx · Thay đổi năm của trích dẫn (1) (citation) thành 2013.",
-      "hint": "Đề gốc yêu cầu Suntory PepsiCo.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 13 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Tạo nguồn trích dẫn cho Honda, năm 2013.",
+      "text": "Mô phỏng · Tạo nguồn trích dẫn cho Honda, năm 2013.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 14",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Suntory PepsiCo.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 13 trong BT_On_Word_Tuan15.xlsx."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "citation",
+          "author": "Honda",
+          "year": 2013
         }
-      ]
+      ],
+      "originalText": "Suntory PepsiCo.docx · Thay đổi năm của trích dẫn (1) (citation) thành 2013."
     },
     {
-      "title": "Suntory PepsiCo.docx · Di chuyển hình trong văn bản để hình nằm dưới tiêu đề…",
-      "text": "Suntory PepsiCo.docx · Di chuyển hình trong văn bản để hình nằm dưới tiêu đề \"Giới thiệu PepsiCo\".",
-      "hint": "Đề gốc yêu cầu Suntory PepsiCo.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 14 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Di chuyển đoạn chứa ảnh điện thoại đến ngay sau “Giới thiệu PepsiCo”.",
+      "text": "Mô phỏng · Di chuyển đoạn chứa ảnh điện thoại đến ngay sau “Giới thiệu PepsiCo”.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 15",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Suntory PepsiCo.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 14 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body/w:p[contains(.,\"Giới thiệu PepsiCo\")]/following-sibling::*[1][.//a:blip])",
+          "message": "Kiểm tra lại Mô phỏng · Di chuyển đoạn chứa ảnh điện thoại đến ngay sau “Giới thiệu PepsiCo”."
         }
-      ]
+      ],
+      "originalText": "Suntory PepsiCo.docx · Di chuyển hình trong văn bản để hình nằm dưới tiêu đề \"Giới thiệu PepsiCo\"."
     },
     {
-      "title": "Suntory PepsiCo.docx · Áp dụng kiểu định dạng Relaxed Perspective, White cho ảnh…",
-      "text": "Suntory PepsiCo.docx · Áp dụng kiểu định dạng Relaxed Perspective, White cho ảnh trong văn bản.",
-      "hint": "Đề gốc yêu cầu Suntory PepsiCo.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 15 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Áp dụng hiệu ứng phối cảnh cho ảnh điện thoại (Relaxed Perspective, Whi",
+      "text": "Mô phỏng · Áp dụng hiệu ứng phối cảnh cho ảnh điện thoại (Relaxed Perspective, White).",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 16",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Suntory PepsiCo.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 15 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:drawing[.//a:blip and .//a:scene3d/a:camera[starts-with(@prst,\"perspective\")]])",
+          "message": "Kiểm tra lại Mô phỏng · Áp dụng hiệu ứng phối cảnh cho ảnh điện thoại (Relaxed Perspective, Whi."
         }
-      ]
+      ],
+      "originalText": "Suntory PepsiCo.docx · Áp dụng kiểu định dạng Relaxed Perspective, White cho ảnh trong văn bản."
     },
     {
-      "title": "Suntory PepsiCo.docx · Chèn ngắt phân vùng dạng Even Page ngay trước tiêu đề…",
-      "text": "Suntory PepsiCo.docx · Chèn ngắt phân vùng dạng Even Page ngay trước tiêu đề \"Lịch sử công ty\".",
-      "hint": "Đề gốc yêu cầu Suntory PepsiCo.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 16 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Chèn ngắt vùng Even Page ngay trước “Lịch sử công ty”.",
+      "text": "Mô phỏng · Chèn ngắt vùng Even Page ngay trước “Lịch sử công ty”.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 17",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Suntory PepsiCo.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 16 trong BT_On_Word_Tuan15.xlsx."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "evenSection",
+          "anchor": "Lịch sử công ty"
         }
-      ]
+      ],
+      "originalText": "Suntory PepsiCo.docx · Chèn ngắt phân vùng dạng Even Page ngay trước tiêu đề \"Lịch sử công ty\"."
     },
     {
-      "title": "Suntory PepsiCo.docx · Xóa các thông tin cá nhân khỏi văn bản.",
-      "text": "Suntory PepsiCo.docx · Xóa các thông tin cá nhân khỏi văn bản.",
-      "hint": "Đề gốc yêu cầu Suntory PepsiCo.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 17 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Bật Remove personal information from file properties on save.",
+      "text": "Mô phỏng · Bật Remove personal information from file properties on save.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 18",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Suntory PepsiCo.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 17 trong BT_On_Word_Tuan15.xlsx."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "RemovePersonalInformation",
+              "equals": true
+            }
+          ]
         }
-      ]
+      ],
+      "originalText": "Suntory PepsiCo.docx · Xóa các thông tin cá nhân khỏi văn bản."
     },
     {
-      "title": "Menu.docx · Chèn bảng gồm 8 dòng và 4 cột vào văn bản sao cho bảng nằm dưới đoạn…",
-      "text": "Menu.docx · Chèn bảng gồm 8 dòng và 4 cột vào văn bản sao cho bảng nằm dưới đoạn \"Đồ uống tại Starbucks\".",
-      "hint": "Đề gốc yêu cầu Menu.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 18 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Chèn bảng 8 hàng 4 cột ngay sau tiêu đề Đồ uống tại Starbucks.",
+      "text": "Mô phỏng · Chèn bảng 8 hàng 4 cột ngay sau tiêu đề Đồ uống tại Starbucks.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 19",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Menu.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 18 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body/w:p[contains(.,\"Đồ uống tại Starbucks\")]/following-sibling::*[not(self::w:p[not(.//w:t)])][1][self::w:tbl and count(w:tr)=8 and count(w:tblGrid/w:gridCol)=4])",
+          "message": "Kiểm tra lại Mô phỏng · Chèn bảng 8 hàng 4 cột ngay sau tiêu đề Đồ uống tại Starbucks."
         }
-      ]
+      ],
+      "originalText": "Menu.docx · Chèn bảng gồm 8 dòng và 4 cột vào văn bản sao cho bảng nằm dưới đoạn \"Đồ uống tại Starbucks\"."
     },
     {
-      "title": "Menu.docx · Áp dụng kiểu Grid Table 4 - Accent 3 cho bảng.",
-      "text": "Menu.docx · Áp dụng kiểu Grid Table 4 - Accent 3 cho bảng.",
-      "hint": "Đề gốc yêu cầu Menu.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 19 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Áp dụng Grid Table 4 – Accent 3 cho bảng 8 hàng 4 cột.",
+      "text": "Mô phỏng · Áp dụng Grid Table 4 – Accent 3 cho bảng 8 hàng 4 cột.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 20",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Menu.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 19 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:tbl[count(w:tr)=8 and count(w:tblGrid/w:gridCol)=4]/w:tblPr/w:tblStyle[contains(@w:val,\"GridTable4\") and contains(@w:val,\"Accent3\")])",
+          "message": "Kiểm tra lại Mô phỏng · Áp dụng Grid Table 4 – Accent 3 cho bảng 8 hàng 4 cột."
         }
-      ]
+      ],
+      "originalText": "Menu.docx · Áp dụng kiểu Grid Table 4 - Accent 3 cho bảng."
     },
     {
-      "title": "Menu.docx · Thay đổi nội dung trường Title trong tiêu đề đầu trang (header) thành…",
-      "text": "Menu.docx · Thay đổi nội dung trường Title trong tiêu đề đầu trang (header) thành \"Menu\".",
-      "hint": "Đề gốc yêu cầu Menu.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 20 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Thêm chữ Menu vào đầu trang.",
+      "text": "Mô phỏng · Thêm chữ Menu vào đầu trang.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 21",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Menu.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 20 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:hdr[contains(.,\"Menu\")])",
+          "message": "Kiểm tra lại Mô phỏng · Thêm chữ Menu vào đầu trang."
         }
-      ]
+      ],
+      "originalText": "Menu.docx · Thay đổi nội dung trường Title trong tiêu đề đầu trang (header) thành \"Menu\"."
     },
     {
-      "title": "Menu.docx · Tạo đánh dấu (bookmark) cho tiêu đề \"Đồ uống\" với tên \"Drinks\".",
-      "text": "Menu.docx · Tạo đánh dấu (bookmark) cho tiêu đề \"Đồ uống\" với tên \"Drinks\".",
-      "hint": "Đề gốc yêu cầu Menu.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 21 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Tạo bookmark Drinks cho “Đồ uống” trong tiêu đề Đồ uống tại Starbucks.",
+      "text": "Mô phỏng · Tạo bookmark Drinks cho “Đồ uống” trong tiêu đề Đồ uống tại Starbucks.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 22",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Menu.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 21 trong BT_On_Word_Tuan15.xlsx."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "mark",
+          "label": "Mô phỏng · Tạo bookmark Drinks cho “Đồ uống” trong tiêu đề Đồ uống tại Starbucks",
+          "text": "Đồ uống",
+          "name": "Drinks"
         }
-      ]
+      ],
+      "originalText": "Menu.docx · Tạo đánh dấu (bookmark) cho tiêu đề \"Đồ uống\" với tên \"Drinks\"."
     },
     {
-      "title": "iPhone.docx · Chèn nội dung của văn bản \"Price.docx\" vào văn bản ngay sau tiêu đề…",
-      "text": "iPhone.docx · Chèn nội dung của văn bản \"Price.docx\" vào văn bản ngay sau tiêu đề \"Bảng giá iPhone chính hãng\".",
-      "hint": "Đề gốc yêu cầu iPhone.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 22 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Chèn nội dung Price.docx ngay dưới Bảng giá iPhone chính hãng.",
+      "text": "Mô phỏng · Chèn nội dung Price.docx ngay dưới Bảng giá iPhone chính hãng.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 23",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu iPhone.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 22 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:p[contains(.,\"Bảng giá iPhone chính hãng\")]/following-sibling::w:p[1][contains(.,\"iPhone 8 | 18 triệu\")])",
+          "message": "Kiểm tra lại Mô phỏng · Chèn nội dung Price.docx ngay dưới Bảng giá iPhone chính hãng."
         }
-      ]
+      ],
+      "originalText": "iPhone.docx · Chèn nội dung của văn bản \"Price.docx\" vào văn bản ngay sau tiêu đề \"Bảng giá iPhone chính hãng\"."
     },
     {
-      "title": "iPhone.docx · Chèn sơ đồ kiểu Vertical Box List vào văn bản ngay sau nội dung…",
-      "text": "iPhone.docx · Chèn sơ đồ kiểu Vertical Box List vào văn bản ngay sau nội dung \"...mới biết được câu trả lời.\", nhập nội dung \"iPhone X\" vào hình đầu tiên.",
-      "hint": "Đề gốc yêu cầu iPhone.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 23 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Chèn SmartArt ngay sau đoạn “…câu trả lời.” với hai nhãn iPhone X và iP",
+      "text": "Mô phỏng · Chèn SmartArt ngay sau đoạn “…câu trả lời.” với hai nhãn iPhone X và iPhone 8 theo thứ tự này.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 24",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu iPhone.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 23 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:p[contains(.,\"câu trả lời.\")]/following-sibling::w:p[1][.//dgm:relIds] and //dgm:dataModel[.//a:t[.=\"iPhone X\"]/following::a:t[.=\"iPhone 8\"]])",
+          "message": "Kiểm tra lại Mô phỏng · Chèn SmartArt ngay sau đoạn “…câu trả lời.” với hai nhãn iPhone X và iP.",
+          "live": true
         }
-      ]
+      ],
+      "originalText": "iPhone.docx · Chèn sơ đồ kiểu Vertical Box List vào văn bản ngay sau nội dung \"...mới biết được câu trả lời.\", nhập nội dung \"iPhone X\" vào hình đầu tiên."
     },
     {
-      "title": "iPhone.docx · Thay đổi vị trí hình trong sơ đồ sao cho hình \"iPhone X\" nằm ở vị…",
-      "text": "iPhone.docx · Thay đổi vị trí hình trong sơ đồ sao cho hình \"iPhone X\" nằm ở vị trí cuối cùng.",
-      "hint": "Đề gốc yêu cầu iPhone.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 24 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Đảo vị trí hai mục SmartArt để iPhone X đứng sau iPhone 8.",
+      "text": "Mô phỏng · Đảo vị trí hai mục SmartArt để iPhone X đứng sau iPhone 8.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 25",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu iPhone.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 24 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//dgm:dataModel[.//a:t[.=\"iPhone 8\"]/following::a:t[.=\"iPhone X\"]])",
+          "message": "Kiểm tra lại Mô phỏng · Đảo vị trí hai mục SmartArt để iPhone X đứng sau iPhone 8."
         }
-      ]
+      ],
+      "originalText": "iPhone.docx · Thay đổi vị trí hình trong sơ đồ sao cho hình \"iPhone X\" nằm ở vị trí cuối cùng."
     },
     {
-      "title": "iPhone.docx · Áp dụng kiểu Intense Effect cho sơ đồ, đổi màu sơ đồ thành Colorful…",
-      "text": "iPhone.docx · Áp dụng kiểu Intense Effect cho sơ đồ, đổi màu sơ đồ thành Colorful Range - Accent Colors 4 to 5.",
-      "hint": "Đề gốc yêu cầu iPhone.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 25 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Áp dụng SmartArt Style Intense Effect và màu Colorful Range – Accent Co",
+      "text": "Mô phỏng · Áp dụng SmartArt Style Intense Effect và màu Colorful Range – Accent Colors 4 to 5.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 26",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu iPhone.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 25 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//dgm:dataModel[.//a:t[.=\"iPhone X\"] and .//dgm:prSet[contains(@qsTypeId,\"/quickstyle/simple5\") and contains(@csTypeId,\"/colors/colorful4\")]])",
+          "message": "Kiểm tra lại Mô phỏng · Áp dụng SmartArt Style Intense Effect và màu Colorful Range – Accent Co."
         }
-      ]
+      ],
+      "originalText": "iPhone.docx · Áp dụng kiểu Intense Effect cho sơ đồ, đổi màu sơ đồ thành Colorful Range - Accent Colors 4 to 5."
     },
     {
-      "title": "Da Lat.docx · Dùng chức năng của Word để tìm và thay thế tất cả các từ \"3N2Đ\"…",
-      "text": "Da Lat.docx · Dùng chức năng của Word để tìm và thay thế tất cả các từ \"3N2Đ\" thành \"3 ngày 2 đêm\".",
-      "hint": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 26 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Thay cả hai chuỗi 3N2Đ bằng “3 ngày 2 đêm”.",
+      "text": "Mô phỏng · Thay cả hai chuỗi 3N2Đ bằng “3 ngày 2 đêm”.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 27",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 26 trong BT_On_Word_Tuan15.xlsx."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "content",
+          "label": "Mô phỏng · Thay cả hai chuỗi 3N2Đ bằng “3 ngày 2 đêm”",
+          "texts": [
+            "Combo 3 ngày 2 đêm",
+            "Hành trình 3 ngày 2 đêm"
+          ],
+          "exclude": [
+            "3N2Đ"
+          ]
         }
-      ]
+      ],
+      "originalText": "Da Lat.docx · Dùng chức năng của Word để tìm và thay thế tất cả các từ \"3N2Đ\" thành \"3 ngày 2 đêm\"."
     },
     {
-      "title": "Da Lat.docx · Chèn trang bìa kiểu Facet vào văn bản, nhập nội dung \"Tour du lịch…",
-      "text": "Da Lat.docx · Chèn trang bìa kiểu Facet vào văn bản, nhập nội dung \"Tour du lịch Đà Lạt\" vào trường Subtitle, xóa các trường Abstract và Email.",
-      "hint": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 27 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Thêm bìa Facet, nhập “Tour du lịch Đà Lạt” trên bìa, xóa Abstract và Em",
+      "text": "Mô phỏng · Thêm bìa Facet, nhập “Tour du lịch Đà Lạt” trên bìa, xóa Abstract và Email. Chấm nội dung và các trường.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 28",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 27 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:sdt[w:sdtPr/w:docPartObj/w:docPartGallery[@w:val=\"Cover Pages\"] and contains(.,\"Tour du lịch Đà Lạt\") and not(.//w:alias[@w:val=\"Abstract\" or @w:val=\"Email\"])])",
+          "message": "Kiểm tra lại Mô phỏng · Thêm bìa Facet, nhập “Tour du lịch Đà Lạt” trên bìa, xóa Abstract và Em."
         }
-      ]
+      ],
+      "originalText": "Da Lat.docx · Chèn trang bìa kiểu Facet vào văn bản, nhập nội dung \"Tour du lịch Đà Lạt\" vào trường Subtitle, xóa các trường Abstract và Email."
     },
     {
-      "title": "Da Lat.docx · Chèn số trang kiểu Brackets 1 ở cuối mỗi trang trừ trang đầu tiên.",
-      "text": "Da Lat.docx · Chèn số trang kiểu Brackets 1 ở cuối mỗi trang trừ trang đầu tiên.",
-      "hint": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 28 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Chèn số trang trong ngoặc vuông ở chân trang, bật Different First Page.",
+      "text": "Mô phỏng · Chèn số trang trong ngoặc vuông ở chân trang, bật Different First Page.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 29",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 28 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:titlePg and //w:ftr[.//w:instrText[contains(.,\"PAGE\")] and contains(.,\"[\") and contains(.,\"]\")])",
+          "message": "Kiểm tra lại Mô phỏng · Chèn số trang trong ngoặc vuông ở chân trang, bật Different First Page."
         }
-      ]
+      ],
+      "originalText": "Da Lat.docx · Chèn số trang kiểu Brackets 1 ở cuối mỗi trang trừ trang đầu tiên."
     },
     {
-      "title": "Da Lat.docx · Nhập nội dung \"Chi tiết combo\" bên dưới đoạn kết thúc bằng \"...có ý…",
-      "text": "Da Lat.docx · Nhập nội dung \"Chi tiết combo\" bên dưới đoạn kết thúc bằng \"...có ý định đi Đà Lạt.\" ở phân vùng 2.",
-      "hint": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 29 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Thêm đoạn “Chi tiết combo” ngay sau đoạn “…có ý định đi Đà Lạt.”",
+      "text": "Mô phỏng · Thêm đoạn “Chi tiết combo” ngay sau đoạn “…có ý định đi Đà Lạt.”",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 30",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 29 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:p[contains(.,\"có ý định đi Đà Lạt.\")]/following-sibling::w:p[1][contains(.,\"Chi tiết combo\")])",
+          "message": "Kiểm tra lại Mô phỏng · Thêm đoạn “Chi tiết combo” ngay sau đoạn “…có ý định đi Đà Lạt.”."
         }
-      ]
+      ],
+      "originalText": "Da Lat.docx · Nhập nội dung \"Chi tiết combo\" bên dưới đoạn kết thúc bằng \"...có ý định đi Đà Lạt.\" ở phân vùng 2."
     },
     {
-      "title": "Da Lat.docx · Thêm tiêu đề đầu trang (header) kiểu Facet (Even Page) cho văn bản…",
-      "text": "Da Lat.docx · Thêm tiêu đề đầu trang (header) kiểu Facet (Even Page) cho văn bản trừ trang đầu tiên.",
-      "hint": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 30 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Thêm tiêu đề đầu trang “Facet” cho trang chẵn, bật Different First Page",
+      "text": "Mô phỏng · Thêm tiêu đề đầu trang “Facet” cho trang chẵn, bật Different First Page và Different Odd & Even Pages.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 31",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 30 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:titlePg and //w:evenAndOddHeaders and //w:sectPr/w:headerReference[@w:type=\"even\"] and //w:hdr[contains(.,\"Facet\")])",
+          "message": "Kiểm tra lại Mô phỏng · Thêm tiêu đề đầu trang “Facet” cho trang chẵn, bật Different First Page."
         }
-      ]
+      ],
+      "originalText": "Da Lat.docx · Thêm tiêu đề đầu trang (header) kiểu Facet (Even Page) cho văn bản trừ trang đầu tiên."
     },
     {
-      "title": "Da Lat.docx · Chèn hình \"Maze.jpg\" trong thư mục Documents vào văn bản sao cho…",
-      "text": "Da Lat.docx · Chèn hình \"Maze.jpg\" trong thư mục Documents vào văn bản sao cho hình nằm giữa đoạn 2 và 3 trong văn bản.",
-      "hint": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 31 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Chèn ảnh Maze.jpg vào đoạn riêng ngay sau “Thực đơn theo mùa.”",
+      "text": "Mô phỏng · Chèn ảnh Maze.jpg vào đoạn riêng ngay sau “Thực đơn theo mùa.”",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 32",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 31 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body/w:p[contains(.,\"Thực đơn theo mùa.\")]/following-sibling::*[1][.//a:blip])",
+          "message": "Kiểm tra lại Mô phỏng · Chèn ảnh Maze.jpg vào đoạn riêng ngay sau “Thực đơn theo mùa.”."
         }
-      ]
+      ],
+      "originalText": "Da Lat.docx · Chèn hình \"Maze.jpg\" trong thư mục Documents vào văn bản sao cho hình nằm giữa đoạn 2 và 3 trong văn bản."
     },
     {
-      "title": "Da Lat.docx · Chuyển nội dung bắt đầu từ \"Vé máy bay khứ hồi...\" đến \"...vé máy…",
-      "text": "Da Lat.docx · Chuyển nội dung bắt đầu từ \"Vé máy bay khứ hồi...\" đến \"...vé máy bay cuối tuần\" thành danh sách có thứ tự (Numbering).",
-      "hint": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 32 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Đánh số ba đoạn từ Vé máy bay khứ hồi đến Phụ thu vé máy bay cuối tuần.",
+      "text": "Mô phỏng · Đánh số ba đoạn từ Vé máy bay khứ hồi đến Phụ thu vé máy bay cuối tuần.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 33",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 32 trong BT_On_Word_Tuan15.xlsx."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "list",
+          "texts": [
+            "Vé máy bay khứ hồi",
+            "Khách sạn trung tâm",
+            "Phụ thu vé máy bay cuối tuần"
+          ],
+          "kind": 3,
+          "labels": [],
+          "live": true
         }
-      ]
+      ],
+      "originalText": "Da Lat.docx · Chuyển nội dung bắt đầu từ \"Vé máy bay khứ hồi...\" đến \"...vé máy bay cuối tuần\" thành danh sách có thứ tự (Numbering)."
     },
     {
-      "title": "Da Lat.docx · Tùy chỉnh danh sách có thứ tự (Numbering) trong văn bản để bắt đầu…",
-      "text": "Da Lat.docx · Tùy chỉnh danh sách có thứ tự (Numbering) trong văn bản để bắt đầu đánh số từ 1001.",
-      "hint": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 33 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Đặt số bắt đầu là 1001, dùng dấu chấm sau mỗi số.",
+      "text": "Mô phỏng · Đặt số bắt đầu là 1001, dùng dấu chấm sau mỗi số.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 34",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 33 trong BT_On_Word_Tuan15.xlsx."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "list",
+          "texts": [
+            "Vé máy bay khứ hồi",
+            "Khách sạn trung tâm",
+            "Phụ thu vé máy bay cuối tuần"
+          ],
+          "kind": 3,
+          "labels": [
+            "1001.",
+            "1002.",
+            "1003."
+          ]
         }
-      ]
+      ],
+      "originalText": "Da Lat.docx · Tùy chỉnh danh sách có thứ tự (Numbering) trong văn bản để bắt đầu đánh số từ 1001."
     },
     {
-      "title": "Da Lat.docx · Định dạng WordArt kiểu Fill - Lime, Accent 2, Outline - Accent 2…",
-      "text": "Da Lat.docx · Định dạng WordArt kiểu Fill - Lime, Accent 2, Outline - Accent 2 cho nội dung \"Du lịch Đà Lạt\" ở đầu văn bản, canh giữa cho WordArt này.",
-      "hint": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 34 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Chuyển tiêu đề Du lịch Đà Lạt thành WordArt, viền chữ Accent 2 và căn g",
+      "text": "Mô phỏng · Chuyển tiêu đề Du lịch Đà Lạt thành WordArt, viền chữ Accent 2 và căn giữa theo chiều ngang.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 35",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 34 trong BT_On_Word_Tuan15.xlsx."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//wp:anchor[contains(.,\"Du lịch Đà Lạt\") and .//w14:textOutline//w14:schemeClr[@w14:val=\"accent2\"] and wp:positionH/wp:align[.=\"center\"]])",
+          "message": "Kiểm tra lại Mô phỏng · Chuyển tiêu đề Du lịch Đà Lạt thành WordArt, viền chữ Accent 2 và căn g."
         }
-      ]
+      ],
+      "originalText": "Da Lat.docx · Định dạng WordArt kiểu Fill - Lime, Accent 2, Outline - Accent 2 cho nội dung \"Du lịch Đà Lạt\" ở đầu văn bản, canh giữa cho WordArt này."
     },
     {
-      "title": "Da Lat.docx · Sử dụng Goto để đi đến đánh dấu (Bookmark) \"MT\" và xóa nội dung của…",
-      "text": "Da Lat.docx · Sử dụng Goto để đi đến đánh dấu (Bookmark) \"MT\" và xóa nội dung của đoạn này.",
-      "hint": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 35 trong BT_On_Word_Tuan15.xlsx.",
+      "title": "Mô phỏng · Đến bookmark MT, xóa đoạn “Thông tin khuyến mại đã hết hạn.” và giữ dòn",
+      "text": "Mô phỏng · Đến bookmark MT, xóa đoạn “Thông tin khuyến mại đã hết hạn.” và giữ dòng phụ thu.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_On_Word_Tuan15.xlsx · dòng 36",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Đề gốc yêu cầu Da Lat.docx. Thư mục nguồn thiếu tệp này. Xem lại câu 35 trong BT_On_Word_Tuan15.xlsx."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "content",
+          "label": "Mô phỏng · Đến bookmark MT, xóa đoạn “Thông tin khuyến mại đã hết hạn.” và giữ dòn",
+          "texts": [
+            "Phụ thu vé máy bay cuối tuần"
+          ],
+          "exclude": [
+            "Thông tin khuyến mại đã hết hạn."
+          ]
         }
-      ]
+      ],
+      "originalText": "Da Lat.docx · Sử dụng Goto để đi đến đánh dấu (Bookmark) \"MT\" và xóa nội dung của đoạn này."
     }
   ]
 }

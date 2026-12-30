@@ -16,23 +16,21 @@
     {
       "title": "J5:O9: sao chép bình thường.",
       "text": "Trong trang tính Sao chép thực hiện các yêu cầu sau: Sao chép khối C5:H9 sang khối:\nJ5:O9: sao chép bình thường.",
-      "hint": "Xem trang “Yeu cau”, dòng 8 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 8 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 8",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "2016.sheet",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "mode": "same",
+          "mode": "copyAll",
           "sheet": "Sao chép",
+          "source": "C5:H9",
           "range": "J5:O9",
-          "from": "C5:H9"
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và công thức đã sao chép."
+          "sourceSheet": "Sao chép",
+          "skipBorders": false,
+          "live": true
         }
       ]
     },
@@ -331,14 +329,59 @@
     {
       "title": "Sử dụng tự động điền dữ liệu (autofill) cho khối C2:C26 bắt đầu từ January",
       "text": "Trong trang tính Điền tự động thực hiện các yêu cầu sau (HÌNH 5):\nSử dụng tự động điền dữ liệu (autofill) cho khối C2:C26 bắt đầu từ January sao cho chỉ điền định dạng.",
-      "hint": "Xem trang “Yeu cau”, dòng 24 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yeu cau · dòng 24",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 24 trong Bai tap Ve nha Tuan 6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Điền tự động",
+            "range": "C2"
+          },
+          "assert": [
+            {
+              "path": "Value2",
+              "equals": "January"
+            }
+          ]
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "empty",
+          "sheet": "Điền tự động",
+          "range": "C3:C26"
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "copyFormat",
+          "sheet": "Điền tự động",
+          "source": "C2",
+          "range": "C3:C26"
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Điền tự động",
+            "range": "C2:C26"
+          },
+          "assert": [
+            {
+              "path": "Interior.Color",
+              "equals": 65535
+            },
+            {
+              "path": "Font.Color",
+              "equals": 255
+            }
+          ]
         }
       ]
     },

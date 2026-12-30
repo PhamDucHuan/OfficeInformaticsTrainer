@@ -15,32 +15,22 @@
   "tasks": [
     {
       "title": "Mở file Data2_Tuan4.docx. Xem văn bản ở dạng Read Mode. Sau đó, xem văn bản ở…",
-      "text": "Mở file Data2_Tuan4.docx. Xem văn bản ở dạng Read Mode. Sau đó, xem văn bản ở dạng Print Layout.",
+      "text": "Mở file Data2_Tuan4.docx. Xem văn bản ở dạng Read Mode. Sau đó, xem văn bản ở dạng Print Layout.\nPhần chấm bổ sung · Bấm Chấm câu này ở cả hai trạng thái theo đúng thứ tự.",
       "hint": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 1 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan4.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "office.properties",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "target": {
-            "kind": "root"
-          },
-          "assert": [
-            {
-              "path": "ActiveWindow.View.Type",
-              "equals": 7
-            }
-          ],
+          "mode": "transition",
+          "setting": "view",
+          "begin": 7,
+          "end": 3,
           "live": true
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm chuyển lại chế độ Print Layout."
         }
       ]
     },
@@ -129,16 +119,23 @@
     {
       "title": "Áp dụng style set kiểu Lines (Simple), thay đổi màu của kiểu Lines (Simple) thành…",
       "text": "Áp dụng style set kiểu Lines (Simple), thay đổi màu của kiểu Lines (Simple) thành Red Orange và kiểu chữ của style set thành Calibri Light-Constantia.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 3 để xem bố cục và minh họa.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BTVenha_2016_Tuan4.pdf · trang 1, câu 3",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan4.pdf, trang 1, câu 3 để xem bố cục và minh họa."
+          "type": "word.style_set",
+          "mosRequirement": true,
+          "preset": "linessimple"
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//a:clrScheme[contains(@name,\"Red Orange\") or contains(@name,\"Red-Orange\")] and //a:fontScheme[a:majorFont/a:latin[@typeface=\"Calibri Light\"] and a:minorFont/a:latin[@typeface=\"Constantia\"]])",
+          "message": "Kiểm tra lại Áp dụng style set kiểu Lines (Simple), thay đổi màu của kiểu Lines (Simple) thành…."
         }
       ]
     },
@@ -150,7 +147,7 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -181,9 +178,16 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm hiệu ứng chữ."
+          "query": "boolean(//w:p[contains(.,\"Du lịch Đà Lạt\")]//w:rPr[.//w14:bevelT and (.//w14:schemeClr[@w14:val=\"accent3\"] or w:color[@w:themeColor=\"accent3\"])])",
+          "message": "Kiểm tra lại Định dạng tiêu đề “Du lịch Đà Lạt” và “Thông tin thêm” theo yêu cầu sau: cỡ chữ…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:p[contains(.,\"Thông tin thêm\")]//w:rPr[.//w14:bevelT and (.//w14:schemeClr[@w14:val=\"accent3\"] or w:color[@w:themeColor=\"accent3\"])])",
+          "message": "Kiểm tra lại Định dạng tiêu đề “Du lịch Đà Lạt” và “Thông tin thêm” theo yêu cầu sau: cỡ chữ…."
         }
       ]
     },

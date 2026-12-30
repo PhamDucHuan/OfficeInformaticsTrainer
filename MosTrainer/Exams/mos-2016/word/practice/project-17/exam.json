@@ -14,9 +14,9 @@
   "timeMinutes": 0,
   "tasks": [
     {
-      "title": "a. Định dạng khoảng cách giữa tất cả các đoạn trong văn bản cho giống với file…",
-      "text": "Mở file Data2_Tuan5.docx. Định dạng văn bản cho giống file Data2_Tuan5_Result.pdf.\na. Định dạng khoảng cách giữa tất cả các đoạn trong văn bản cho giống với file Data2_Tuan5_Result.pdf",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 15 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Result.pdf.",
+      "title": "Thực hành tương đương · Đặt khoảng cách After 12 pt cho toàn bộ các đoạn trong tài",
+      "text": "Thực hành tương đương · Đặt khoảng cách After 12 pt cho toàn bộ các đoạn trong tài liệu.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan5.pdf · trang 4, câu 15",
       "images": [
         "Mau/Trang-4.jpg",
@@ -25,17 +25,28 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 15 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "Content.ParagraphFormat.SpaceAfter",
+              "equals": 12
+            }
+          ],
+          "live": true
         }
-      ]
+      ],
+      "originalText": "Mở file Data2_Tuan5.docx. Định dạng văn bản cho giống file Data2_Tuan5_Result.pdf.\na. Định dạng khoảng cách giữa tất cả các đoạn trong văn bản cho giống với file Data2_Tuan5_Result.pdf"
     },
     {
       "title": "b. Thiết lập điểm dừng (Tab) cho các đoạn từ “Tới:” đến “…TÀI CHÍNH LONG THÀNH”…",
-      "text": "Mở file Data2_Tuan5.docx. Định dạng văn bản cho giống file Data2_Tuan5_Result.pdf.\nb. Thiết lập điểm dừng (Tab) cho các đoạn từ “Tới:” đến “…TÀI CHÍNH LONG THÀNH” cho giống file Data2_Tuan5_Result.pdf",
+      "text": "Mở file Data2_Tuan5.docx. Định dạng văn bản cho giống file Data2_Tuan5_Result.pdf.\nb. Thiết lập điểm dừng (Tab) cho các đoạn từ “Tới:” đến “…TÀI CHÍNH LONG THÀNH” cho giống file Data2_Tuan5_Result.pdf\nPhần chấm bổ sung · Đặt tab trái tại 1,5″ cho năm dòng từ Tới đến Về.",
       "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 15 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Result.pdf.",
       "sourceReference": "BTTailop_2016_Tuan5.pdf · trang 4, câu 15",
       "images": [
@@ -45,7 +56,7 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -62,16 +73,41 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(//w:body//w:p[contains(.,\"Nguyenthanhnhan\")]/w:pPr/w:tabs[w:tab[@w:val=\"left\" and @w:pos>=2148 and @w:pos<=2172]])",
+          "message": "Kiểm tra lại b. Thiết lập điểm dừng (Tab) cho các đoạn từ “Tới:” đến “…TÀI CHÍNH LONG THÀNH”…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(.,\"Tranthaihoa\")]/w:pPr/w:tabs[w:tab[@w:val=\"left\" and @w:pos>=2148 and @w:pos<=2172]])",
+          "message": "Kiểm tra lại b. Thiết lập điểm dừng (Tab) cho các đoạn từ “Tới:” đến “…TÀI CHÍNH LONG THÀNH”…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(.,\"Giamdoc\")]/w:pPr/w:tabs[w:tab[@w:val=\"left\" and @w:pos>=2148 and @w:pos<=2172]])",
+          "message": "Kiểm tra lại b. Thiết lập điểm dừng (Tab) cho các đoạn từ “Tới:” đến “…TÀI CHÍNH LONG THÀNH”…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(.,\"15/05/2017\")]/w:pPr/w:tabs[w:tab[@w:val=\"left\" and @w:pos>=2148 and @w:pos<=2172]])",
+          "message": "Kiểm tra lại b. Thiết lập điểm dừng (Tab) cho các đoạn từ “Tới:” đến “…TÀI CHÍNH LONG THÀNH”…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(.,\"Về:\")]/w:pPr/w:tabs[w:tab[@w:val=\"left\" and @w:pos>=2148 and @w:pos<=2172]])",
+          "message": "Kiểm tra lại b. Thiết lập điểm dừng (Tab) cho các đoạn từ “Tới:” đến “…TÀI CHÍNH LONG THÀNH”…."
         }
       ]
     },
     {
-      "title": "c. Thiết lập điểm dừng (Tab) cho phần nội dung để ký tên ở cuối trang 2 cho giống…",
-      "text": "Mở file Data2_Tuan5.docx. Định dạng văn bản cho giống file Data2_Tuan5_Result.pdf.\nc. Thiết lập điểm dừng (Tab) cho phần nội dung để ký tên ở cuối trang 2 cho giống file Data2_Tuan5_Result.pdf",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 15 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Result.pdf.",
+      "title": "Thực hành tương đương · Ở phần ký tên, tạo hai tab căn giữa tại 1,6 và 4,8 inch tr",
+      "text": "Thực hành tương đương · Ở phần ký tên, tạo hai tab căn giữa tại 1,6 và 4,8 inch trên dòng có hai chữ “Ngày”.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BTTailop_2016_Tuan5.pdf · trang 4, câu 15",
       "images": [
         "Mau/Trang-4.jpg",
@@ -80,13 +116,16 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan5.pdf, trang 4, câu 15 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan5_Result.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:p[contains(substring-after(.,\"Ngày\"),\"Ngày\") and .//w:tab[@w:val=\"center\" and @w:pos>=2290 and @w:pos<=2320] and .//w:tab[@w:val=\"center\" and @w:pos>=6900 and @w:pos<=6925]])",
+          "message": "Kiểm tra lại Thực hành tương đương · Ở phần ký tên, tạo hai tab căn giữa tại 1,6 và 4,8 inch tr."
         }
-      ]
+      ],
+      "originalText": "Mở file Data2_Tuan5.docx. Định dạng văn bản cho giống file Data2_Tuan5_Result.pdf.\nc. Thiết lập điểm dừng (Tab) cho phần nội dung để ký tên ở cuối trang 2 cho giống file Data2_Tuan5_Result.pdf"
     },
     {
       "title": "d. Định dạng Numbering cho các nội dung tương ứng trong văn bản cho giống file…",
@@ -100,7 +139,7 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -109,9 +148,20 @@
           "message": "Kiểm tra lại d. Định dạng Numbering cho các nội dung tương ứng trong văn bản cho giống file…."
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "mode": "paragraphList",
+          "texts": [
+            "Cả hai bên đồng ý để khuyế",
+            "Cả hai bên sẽ thực hiện mọ",
+            "Chi tiết cụ thể của việc t",
+            "Các bên xác nhận rằng nếu ",
+            "Thoả thuận này sẽ vẫn có h",
+            "Các tài sản liên quan c",
+            "Thỏa thuận này được lập th"
+          ],
+          "kind": "numbers",
+          "start": 1
         }
       ]
     },
@@ -127,7 +177,7 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -144,9 +194,13 @@
           "exclude": []
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí chèn."
+          "mode": "insertion",
+          "after": "Các sản phẩm bên A",
+          "first": "Tên sản phẩm",
+          "last": "Phần mềm/email server",
+          "before": "Các sản phẩm bên B"
         }
       ]
     }

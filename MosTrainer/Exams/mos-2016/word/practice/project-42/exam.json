@@ -16,16 +16,35 @@
     {
       "title": "Mở file Data3_Tuan9.docx. Chèn trang bìa kiểu Austin vào văn bản. Nhập thông tin…",
       "text": "Mở file Data3_Tuan9.docx. Chèn trang bìa kiểu Austin vào văn bản. Nhập thông tin vào trang bìa theo yêu cầu sau:\na. Nhập “Giờ Trái Đất” vào trường Title (Tiêu đề)\nb. Nhập “Earth Hour” vào trường Subtitle (Tiêu đề phụ)\nc. Nhập “Wikipedia” vào trường Author (Tác giả)\nd. Xóa trường Abstract (Mô tả)",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Result.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BTVenha_2016_Tuan9.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Result.pdf."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "BuiltInDocumentProperties[Title].Value",
+              "equals": "Giờ Trái Đất"
+            },
+            {
+              "path": "BuiltInDocumentProperties[Author].Value",
+              "equals": "Wikipedia"
+            }
+          ]
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:sdt[w:sdtPr/w:docPartObj/w:docPartGallery[@w:val=\"Cover Pages\"] and contains(.,\"Earth Hour\") and not(.//w:alias[@w:val=\"Abstract\"])])",
+          "message": "Kiểm tra lại Mở file Data3_Tuan9.docx. Chèn trang bìa kiểu Austin vào văn bản. Nhập thông tin…."
         }
       ]
     },
@@ -112,13 +131,13 @@
     },
     {
       "title": "Chèn tiêu đề đầu trang (Header) kiểu Motion (Odd Page) chỉ cho trang lẻ của văn bản.",
-      "text": "Chèn tiêu đề đầu trang (Header) kiểu Motion (Odd Page) chỉ cho trang lẻ của văn bản.",
+      "text": "Chèn tiêu đề đầu trang (Header) kiểu Motion (Odd Page) chỉ cho trang lẻ của văn bản.\nPhần chấm bổ sung · Chấm phần đầu hoặc chân trang theo vị trí, thành phần đồ họa và trường nội dung của mẫu.",
       "hint": "Mở Tài nguyên → BTVenha_2016_Tuan9.pdf, trang 1, câu 6 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Result.pdf.",
       "sourceReference": "BTVenha_2016_Tuan9.pdf · trang 1, câu 6",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -127,21 +146,26 @@
           "message": "Kiểm tra lại Chèn tiêu đề đầu trang (Header) kiểu Motion (Odd Page) chỉ cho trang lẻ của văn bản."
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu Motion."
+          "mode": "margin",
+          "section": 1,
+          "footer": false,
+          "even": false,
+          "decor": true,
+          "page": true
         }
       ]
     },
     {
       "title": "Chèn tiêu đề đầu trang (Header) kiểu Motion (Even Page) chỉ cho trang chẵn của…",
-      "text": "Chèn tiêu đề đầu trang (Header) kiểu Motion (Even Page) chỉ cho trang chẵn của văn bản.",
+      "text": "Chèn tiêu đề đầu trang (Header) kiểu Motion (Even Page) chỉ cho trang chẵn của văn bản.\nPhần chấm bổ sung · Chấm phần đầu hoặc chân trang theo vị trí, thành phần đồ họa và trường nội dung của mẫu.",
       "hint": "Mở Tài nguyên → BTVenha_2016_Tuan9.pdf, trang 1, câu 7 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Result.pdf.",
       "sourceReference": "BTVenha_2016_Tuan9.pdf · trang 1, câu 7",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -150,9 +174,14 @@
           "message": "Kiểm tra lại Chèn tiêu đề đầu trang (Header) kiểu Motion (Even Page) chỉ cho trang chẵn của…."
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu Motion."
+          "mode": "margin",
+          "section": 1,
+          "footer": false,
+          "even": true,
+          "decor": true,
+          "page": true
         }
       ]
     },
@@ -164,41 +193,25 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "office.properties",
+          "type": "word.xml",
           "mosRequirement": true,
-          "target": {
-            "kind": "root"
-          },
-          "assert": [
-            {
-              "path": "Sections.Count",
-              "min": 3
-            },
-            {
-              "path": "Sections[3].Footers[1].PageNumbers.StartingNumber",
-              "equals": 6
-            }
-          ]
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm số trang các phần trước."
+          "query": "boolean((//w:body//w:sectPr)[1]/w:pgNumType[@w:start=\"1\"] and (//w:body//w:sectPr)[2]/w:pgNumType[@w:start=\"2\"] and (//w:body//w:sectPr)[3]/w:pgNumType[@w:start=\"6\"])",
+          "message": "Kiểm tra lại Thay đổi tiêu đề đầu trang (Header) của văn bản để đánh số trang theo yêu cầu sau:."
         }
       ]
     },
     {
       "title": "Chèn tiêu đề chân trang (Footer) kiểu Filigree cho văn bản.",
-      "text": "Chèn tiêu đề chân trang (Footer) kiểu Filigree cho văn bản.",
+      "text": "Chèn tiêu đề chân trang (Footer) kiểu Filigree cho văn bản.\nPhần chấm bổ sung · Chấm phần đầu hoặc chân trang theo vị trí, thành phần đồ họa và trường nội dung của mẫu.",
       "hint": "Mở Tài nguyên → BTVenha_2016_Tuan9.pdf, trang 1, câu 9 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan9_Result.pdf.",
       "sourceReference": "BTVenha_2016_Tuan9.pdf · trang 1, câu 9",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -207,9 +220,12 @@
           "message": "Kiểm tra lại Chèn tiêu đề chân trang (Footer) kiểu Filigree cho văn bản."
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu Filigree."
+          "mode": "margin",
+          "section": 1,
+          "footer": true,
+          "decor": true
         }
       ]
     },

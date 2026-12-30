@@ -89,7 +89,7 @@
       "hint": "Xem trang “Yeu cau”, dòng 10 trong CLC_BTVN_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 10",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -142,9 +142,11 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm in 2 trang."
+          "mode": "pages",
+          "sheet": "Inventory",
+          "pages": 2
         }
       ]
     },
@@ -206,21 +208,20 @@
     },
     {
       "title": "In toàn bộ sổ tính thành tập tin với tên HomeWork_W12, sử dụng máy in Foxit…",
-      "text": "In toàn bộ sổ tính thành tập tin với tên HomeWork_W12, sử dụng máy in Foxit Reader PDF Printer (hoặc Microsoft XPS Document Writer)",
-      "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTVN_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "In toàn bộ sổ tính thành tập tin với tên HomeWork_W12, sử dụng máy in Foxit Reader PDF Printer (hoặc Microsoft XPS Document Writer)\nPhần chấm bổ sung · Lưu HomeWork_W12.pdf trong Tài nguyên và chấm ngay trước khi thay đổi bố cục.",
+      "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTVN_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 20",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "2016.file",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "name": "HomeWork_W12.pdf"
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm bố cục in."
+          "mode": "pdf",
+          "name": "HomeWork_W12.pdf",
+          "pages": 0,
+          "scope": "workbook",
+          "live": true
         }
       ]
     },
@@ -230,11 +231,23 @@
       "hint": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTVN_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 21",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTVN_Excel_Tuan12.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "Regions",
+          "kind": 24,
+          "title": "Sales"
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "Regions",
+          "kind": 13,
+          "title": "Toys"
         }
       ]
     },

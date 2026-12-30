@@ -202,14 +202,19 @@
     {
       "title": "Đường viền khung cho khối A5:H13 có màu Red, Accent 2, Lighter 40%",
       "text": "Trong trang tính bai 1 thực hiện các yêu cầu sau: Định dạng theo 1 số yêu cầu sau như hình bên phải:\nĐường viền khung cho khối A5:H13 có màu Red, Accent 2, Lighter 40%",
-      "hint": "Xem trang “Yeu cau”, dòng 15 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yeu cau · dòng 15",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 15 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "borders",
+          "sheet": "bai 1",
+          "range": "A5:H13",
+          "theme": 6,
+          "tint": 0.4
         }
       ]
     },
@@ -256,7 +261,7 @@
           },
           "assert": [
             {
-              "path": "Style",
+              "path": "Style.Name",
               "equals": "Accent2"
             }
           ]
@@ -327,14 +332,27 @@
     {
       "title": "Thay đổi độ rộng cột C sao cho vừa với nội dung lớn nhất trong cột.",
       "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau: Định dạng dữ liệu với một số định dạng bắt buộc sao cho giống như hình bên phải:\nThay đổi độ rộng cột C sao cho vừa với nội dung lớn nhất trong cột.",
-      "hint": "Xem trang “Yeu cau”, dòng 24 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 24",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 24 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "bai 2",
+            "range": "C:C"
+          },
+          "assert": [
+            {
+              "path": "ColumnWidth",
+              "equals": 14.78,
+              "tolerance": 1.2563
+            }
+          ],
+          "live": true
         }
       ]
     },
@@ -523,11 +541,11 @@
     },
     {
       "title": "Thêm dòng tổng cho bảng vừa tạo để tự động tính tổng cho cột Tổng cộng điểm.",
-      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau: Định dạng dữ liệu với một số định dạng bắt buộc sao cho giống như hình bên phải:\nThêm dòng tổng cho bảng vừa tạo để tự động tính tổng cho cột Tổng cộng điểm.",
+      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau: Định dạng dữ liệu với một số định dạng bắt buộc sao cho giống như hình bên phải:\nThêm dòng tổng cho bảng vừa tạo để tự động tính tổng cho cột Tổng cộng điểm.\nPhần chấm bổ sung · Chọn Sum trên dòng tổng cho cột J.",
       "hint": "Xem trang “Yeu cau”, dòng 28 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 28",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -545,19 +563,22 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm tổng điểm."
+          "mode": "totals",
+          "sheet": "bai 2",
+          "cols": "J",
+          "live": true
         }
       ]
     },
     {
       "title": "Chuyển bảng về dạng khối ô, giữ nguyên định dạng.",
-      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau:\nChuyển bảng về dạng khối ô, giữ nguyên định dạng.",
-      "hint": "Xem trang “Yeu cau”, dòng 29 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Trong trang tính bai 2 thực hiện các yêu cầu sau:\nChuyển bảng về dạng khối ô, giữ nguyên định dạng.\nPhần chấm bổ sung · Kiểm tra vùng còn dữ liệu, kiểu tiêu đề và định dạng của bảng sau khi chuyển thành ô thường.",
+      "hint": "Xem trang “Yeu cau”, dòng 29 trong Bai tap Ve nha Tuan 5.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 29",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -571,12 +592,30 @@
               "path": "ListObjects.Count",
               "equals": 0
             }
-          ]
+          ],
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm giữ định dạng của bảng."
+          "mode": "unlisted",
+          "sheet": "bai 2",
+          "range": "B12:J21"
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "bai 2",
+            "range": "J21"
+          },
+          "assert": [
+            {
+              "path": "Value2",
+              "equals": 142
+            }
+          ]
         }
       ]
     },

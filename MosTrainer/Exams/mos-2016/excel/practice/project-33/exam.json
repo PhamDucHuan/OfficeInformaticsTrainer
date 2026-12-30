@@ -2730,7 +2730,7 @@
       "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 14",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -2738,12 +2738,10 @@
           "mode": "subtotal",
           "sheet": "CellRange",
           "range": "C2:C120",
-          "function": 9
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm nhóm mặt hàng."
+          "function": 9,
+          "groupBy": 2,
+          "first": 2,
+          "records": 57
         }
       ]
     },
@@ -2796,7 +2794,7 @@
       "hint": "Xem trang “Yeu cau”, dòng 17 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 17",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -2805,26 +2803,29 @@
           "sheet": "Inventory",
           "range": "J10:J59",
           "kind": 4,
-          "bar": 0
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm màu xanh lá."
+          "bar": 0,
+          "green": true
         }
       ]
     },
     {
       "title": "Trong trang tính Inventory, định dạng tự động những ô trên trung bình (Above…",
-      "text": "Trong trang tính Inventory, định dạng tự động những ô trên trung bình (Above Average) với kiểu mặc định.",
-      "hint": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Trong trang tính Inventory, định dạng tự động những ô trên trung bình (Above Average) với kiểu mặc định.\nÁp dụng cho vùng J10:J59 của câu trước.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yeu cau · dòng 18",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 18 trong CLC_BTVN_Excel_Tuan11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "conditional",
+          "sheet": "Inventory",
+          "range": "J10:J59",
+          "kind": 12,
+          "above": 0,
+          "fill": 13551615,
+          "font": 393372
         }
       ]
     }

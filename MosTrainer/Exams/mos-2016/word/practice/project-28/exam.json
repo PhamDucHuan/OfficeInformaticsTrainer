@@ -16,51 +16,45 @@
     {
       "title": "Định dạng hình trang 2 của tập tin Data2_Tuan6_Input.docx giống với…",
       "text": "Định dạng hình trang 2 của tập tin Data2_Tuan6_Input.docx giống với Data2_Tuan6_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\na. Hình QuayVeTam\no Chiều cao: 1.5”, duy trì tỉ lệ giữa chiều rộng và chiều cao\no Văn bản bao bọc hình (Wrap text): Square\no Xoay hình: 300\no Kiểu (Style): Metal oval\no Màu nét viền khung: Orange Accent 6\no Độ đậm nét viền khung: 6pt\no Vị trí tương đối theo chiều ngang so với lề trang: 10%\no Hiệu ứng nghệ thuật: Glow Diffused\no Màu sắc: Shapen 50%",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan6_Output.pdf.",
-      "sourceReference": "CLC_BTVN_Word2016_Tuan6.pdf · trang 1, câu 1",
-      "images": [
-        "Mau/Trang-1.jpg",
-        "Mau/Trang-2.jpg"
-      ],
-      "gradingStatus": "partial",
-      "checks": [
-        {
-          "type": "word.xml",
-          "mosRequirement": true,
-          "query": "boolean(//a14:sharpenSoften[@amount=\"50000\"])",
-          "message": "Kiểm tra lại Định dạng hình trang 2 của tập tin Data2_Tuan6_Input.docx giống với…."
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
-        }
-      ]
-    },
-    {
-      "title": "Định dạng hình trang 2 của tập tin Data2_Tuan6_Input.docx giống với…",
-      "text": "Định dạng hình trang 2 của tập tin Data2_Tuan6_Input.docx giống với Data2_Tuan6_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nb. Hình (shape) trái tim\no Chiều cao: 1.8”\no Chiều rộng: 2.4”\no Hình trái tim nằm phía dưới hình quay về tâm\no Màu nền hình trái tim: Vàng\no Màu viền hình trái tim: đỏ (Red)\no Nội dung chữ trong trái tim: “Hoạt động tại Trung tâm”\n▪ Canh giữa\n▪ Cỡ chữ: 16\n▪ Định dạng chữ theo kiểu WordArt: Fill – Purple, Accent 4, Soft Bevel\n▪ Hiệu ứng chữ: Transform Chevron Down",
       "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan6_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan6.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "2016.word",
+          "type": "word.xml",
           "mosRequirement": true,
-          "mode": "picture",
-          "label": "Định dạng hình trang 2 của tập tin Data2_Tuan6_Input.docx giống với…",
-          "kind": 15,
-          "n": 1,
+          "query": "boolean(//a14:sharpenSoften[@amount=\"50000\"])",
+          "message": "Kiểm tra lại Định dạng hình trang 2 của tập tin Data2_Tuan6_Input.docx giống với….",
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(//wp:anchor[wp:wrapSquare and wp:extent[@cy>1358900 and @cy<1384300] and .//a:prstGeom[@prst=\"ellipse\"] and .//a:ln[@w=\"76200\"]//a:schemeClr[@val=\"accent6\"] and .//a14:artisticGlowDiffused])",
+          "message": "Kiểm tra lại Định dạng hình trang 2 của tập tin Data2_Tuan6_Input.docx giống với…."
+        }
+      ]
+    },
+    {
+      "title": "Định dạng hình trang 2 của tập tin Data2_Tuan6_Input.docx giống với…",
+      "text": "Định dạng hình trang 2 của tập tin Data2_Tuan6_Input.docx giống với Data2_Tuan6_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nb. Hình (shape) trái tim\no Chiều cao: 1.8”\no Chiều rộng: 2.4”\no Hình trái tim nằm phía dưới hình quay về tâm\no Màu nền hình trái tim: Vàng\no Màu viền hình trái tim: đỏ (Red)\no Nội dung chữ trong trái tim: “Hoạt động tại Trung tâm”\n▪ Canh giữa\n▪ Cỡ chữ: 16\n▪ Định dạng chữ theo kiểu WordArt: Fill – Purple, Accent 4, Soft Bevel\n▪ Hiệu ứng chữ: Transform Chevron Down",
+      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan6.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan6_Output.pdf.",
+      "sourceReference": "CLC_BTVN_Word2016_Tuan6.pdf · trang 1, câu 1",
+      "images": [
+        "Mau/Trang-1.jpg",
+        "Mau/Trang-2.jpg"
+      ],
+      "gradingStatus": "automatic",
+      "checks": [
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:drawing[contains(.,\"Hoạt động tại Trung tâm\") and .//a:prstGeom[@prst=\"heart\"] and .//w:sz[@w:val=\"32\"] and .//a:prstTxWarp[@prst=\"textChevronInverted\"] and .//w:jc[@w:val=\"center\"]])",
+          "message": "Kiểm tra lại Định dạng hình trang 2 của tập tin Data2_Tuan6_Input.docx giống với…."
         }
       ]
     },
@@ -73,7 +67,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -84,9 +78,10 @@
           "group": 2
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm đủ các hình theo mẫu."
+          "query": "boolean(//*[local-name()=\"wgp\"][.//a:blip and .//a:prstGeom[@prst=\"heart\"] and contains(.,\"Hoạt động tại Trung tâm\")])",
+          "message": "Kiểm tra lại c. Nhóm tất cả hình lại thành 1 nhóm."
         }
       ]
     }

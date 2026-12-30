@@ -14,55 +14,77 @@
   "timeMinutes": 0,
   "tasks": [
     {
-      "title": "Mở Microsoft Word 2016, tạo thêm thẻ “Thường dùng” gồm các nhóm lệnh như hình sau:",
-      "text": "Mở Microsoft Word 2016, tạo thêm thẻ “Thường dùng” gồm các nhóm lệnh như hình sau:",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf.",
+      "title": "Thực hành tương đương · Tạo thẻ Ribbon “Thường dùng” với ba nhóm Các lệnh, Các đoạ",
+      "text": "Thực hành tương đương · Tạo thẻ Ribbon “Thường dùng” với ba nhóm Các lệnh, Các đoạn, Đối tượng, mỗi nhóm có ít nhất một lệnh. Xuất toàn bộ tùy chỉnh thành Word.exportedUI trong Tài nguyên.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan2.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "customTab",
+          "title": "Thường dùng",
+          "groups": [
+            "Các lệnh",
+            "Các đoạn",
+            "Đối tượng"
+          ],
+          "live": true
         }
-      ]
+      ],
+      "originalText": "Mở Microsoft Word 2016, tạo thêm thẻ “Thường dùng” gồm các nhóm lệnh như hình sau:"
     },
     {
-      "title": "Tùy chỉnh thanh Ribbon bằng cách hiển thị thêm hoặc tắt bớt nút lệnh cho giống…",
-      "text": "Tùy chỉnh thanh Ribbon bằng cách hiển thị thêm hoặc tắt bớt nút lệnh cho giống hình sau:",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf.",
+      "title": "Thực hành tương đương · Đặt Save, Undo và Redo trên thanh Quick Access, thêm Print",
+      "text": "Thực hành tương đương · Đặt Save, Undo và Redo trên thanh Quick Access, thêm Print Preview and Print. Xuất toàn bộ tùy chỉnh vào Word.exportedUI trong Tài nguyên.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan2.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "qat",
+          "live": true
         }
-      ]
+      ],
+      "originalText": "Tùy chỉnh thanh Ribbon bằng cách hiển thị thêm hoặc tắt bớt nút lệnh cho giống hình sau:"
     },
     {
-      "title": "Sử dụng mẫu (template) Resume có sẵn trong Word để tự thiết kế một mẫu lý lịch.",
-      "text": "Sử dụng mẫu (template) Resume có sẵn trong Word để tự thiết kế một mẫu lý lịch.",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf.",
+      "title": "Thực hành tương đương · Tạo lý lịch có ba mục Học vấn, Kinh nghiệm, Kỹ năng. Áp dụ",
+      "text": "Thực hành tương đương · Tạo lý lịch có ba mục Học vấn, Kinh nghiệm, Kỹ năng. Áp dụng Heading 1 cho từng mục. Lưu Resume.docx vào Tài nguyên và giữ mở để chấm.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan2.pdf · trang 1, câu 3",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 1, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "otherDoc",
+          "file": "Resume.docx",
+          "texts": [
+            "Học vấn",
+            "Kinh nghiệm",
+            "Kỹ năng"
+          ],
+          "headings": true,
+          "live": true
         }
-      ]
+      ],
+      "originalText": "Sử dụng mẫu (template) Resume có sẵn trong Word để tự thiết kế một mẫu lý lịch."
     },
     {
       "title": "Mở file Data1_Tuan2_Input.docx. Sử dụng tập tin GioiThieu.docx để thêm nội dung…",
@@ -73,7 +95,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -93,9 +115,19 @@
           "exclude": []
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí chèn và ký tự đặc biệt theo đề."
+          "mode": "insertion",
+          "after": "Giới thiệu về trường",
+          "first": "Đại học Tôn Đức Thắng (TDTU) là đại",
+          "last": "CHUYÊN MÔN; 55 - NHÓM NGHIÊN CỨU",
+          "before": null
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body/w:p[contains(.,\"TDTU®\")])",
+          "message": "Kiểm tra lại Mở file Data1_Tuan2_Input.docx. Sử dụng tập tin GioiThieu.docx để thêm nội dung…."
         }
       ]
     },
@@ -162,7 +194,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -179,9 +211,10 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm thư mục sao lưu."
+          "mode": "recovery",
+          "live": true
         }
       ]
     },
@@ -239,21 +272,33 @@
       ]
     },
     {
-      "title": "Tạo mới văn bản, gõ và định dạng như sau.",
-      "text": "Tạo mới văn bản, gõ và định dạng như sau.",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf.",
+      "title": "Thực hành tương đương · Tạo DienGia.docx trong Tài nguyên. Nhập tiêu đề “THE EUROP",
+      "text": "Thực hành tương đương · Tạo DienGia.docx trong Tài nguyên. Nhập tiêu đề “THE EUROPEAN UNION IN THE WORLD TODAY” in đậm, căn giữa. Thêm các mục MỤC ĐÍCH, Thời gian, Địa điểm và Thành phần tham dự như mẫu. Giữ mở để chấm.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan2.pdf · trang 2, câu 11",
       "images": [
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan2.pdf, trang 2, câu 11 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan2_Output.pdf."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "otherDoc",
+          "file": "DienGia.docx",
+          "texts": [
+            "THE EUROPEAN UNION IN THE WORLD TODAY",
+            "MỤC ĐÍCH",
+            "Thời gian",
+            "Địa điểm",
+            "Thành phần tham dự"
+          ],
+          "center": true,
+          "live": true
         }
-      ]
+      ],
+      "originalText": "Tạo mới văn bản, gõ và định dạng như sau."
     }
   ]
 }

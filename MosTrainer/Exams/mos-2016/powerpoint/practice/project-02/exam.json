@@ -15,13 +15,13 @@
   "tasks": [
     {
       "title": "Soạn 6 Slide như hình vẽ",
-      "text": "Soạn 6 Slide như hình vẽ",
+      "text": "Soạn 6 Slide như hình vẽ\nPhần chấm bổ sung · Chấm tiêu đề, câu hỏi và phương án trên từng slide theo mẫu.",
       "hint": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 2. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu.",
       "sourceReference": "BT_PowerPoint_1.docx · bài 2, mục 1",
       "images": [
         "Mau/Slide-6.png"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.ppt",
@@ -36,9 +36,9 @@
           "exact": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "mode": "quiz"
         }
       ]
     },
@@ -88,23 +88,22 @@
     },
     {
       "title": "Xuất file sang .pdf dưới dạng Handout 4 slide trên 1 trang",
-      "text": "Xuất file sang .pdf dưới dạng Handout 4 slide trên 1 trang",
-      "hint": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 2. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu.",
+      "text": "Xuất file sang .pdf dưới dạng Handout 4 slide trên 1 trang\nPhần chấm bổ sung · Lưu Handout.pdf trong Tài nguyên và chấm ngay trước khi thay đổi bố cục.",
+      "hint": "Mở Tài nguyên → BT_PowerPoint_1.docx, bài tổng hợp 2. Xem các hình trong thẻ Mẫu đề gốc để đối chiếu. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BT_PowerPoint_1.docx · bài 2, mục 4",
       "images": [
         "Mau/Slide-6.png"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "2016.file",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "name": "*.pdf"
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm bố cục handout 4 slide trên một trang."
+          "mode": "pdf",
+          "name": "Handout.pdf",
+          "pages": 2,
+          "scope": "handout",
+          "live": true
         }
       ]
     }

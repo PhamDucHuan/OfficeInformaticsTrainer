@@ -44,7 +44,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -53,9 +53,10 @@
           "message": "Kiểm tra lại b. Canh giữa theo chiều ngang trang giấy."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm WordArt."
+          "query": "boolean(//w:drawing[contains(.,\"Du lịch Đà Lạt\") and .//wp:positionH/wp:align[.=\"center\"]])",
+          "message": "Kiểm tra lại b. Canh giữa theo chiều ngang trang giấy."
         }
       ]
     },
@@ -68,7 +69,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -77,9 +78,10 @@
           "message": "Kiểm tra lại c. Áp dụng hiệu ứng chữ cho WordArt (Text Effects → Reflection) kiểu Tight…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu Tight."
+          "query": "boolean(//w:drawing[contains(.,\"Du lịch Đà Lạt\") and (.//a:reflection[@dist=\"50800\" and @endPos<=50000] or .//w14:reflection[@w14:dist=\"50800\" and @w14:endPos<=50000])])",
+          "message": "Kiểm tra lại c. Áp dụng hiệu ứng chữ cho WordArt (Text Effects → Reflection) kiểu Tight…."
         }
       ]
     },
@@ -92,7 +94,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -101,9 +103,10 @@
           "message": "Kiểm tra lại d. Áp dụng hiệu ứng Text Effects Transform Can Down."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu Transform."
+          "query": "boolean(//w:drawing[contains(.,\"Du lịch Đà Lạt\") and .//a:prstTxWarp[@prst=\"textCanDown\"]])",
+          "message": "Kiểm tra lại d. Áp dụng hiệu ứng Text Effects Transform Can Down."
         }
       ]
     },
@@ -137,7 +140,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -149,9 +152,10 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(//w:txbxContent//w:drawing[.//a:blip and .//wp:extent[@cx>1998900 and @cx<2024400]])",
+          "message": "Kiểm tra lại a. Chèn hình “king.jpg” vào Text Box, chiều ngang ảnh 2.2”."
         }
       ]
     },
@@ -164,7 +168,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -172,12 +176,8 @@
           "mode": "picture",
           "label": "b. Kích thước Text Box: ngang 2.4”, cao 3.1”",
           "kind": 17,
-          "width": 2.4
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm chiều cao."
+          "width": 2.4,
+          "height": 3.1
         }
       ]
     },
@@ -190,11 +190,16 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data3_Tuan7_Result.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "c. Nhập nội dung sau vào Text Box với cỡ chữ 10 pt: Phòng Deluxe King Số người:…",
+          "kind": 17,
+          "content": "Phòng Deluxe King Số người: Tối đa 2 người lớn Hướng: Hướng núi Diện tích phòng: 35m² Số giường: 1 giường King",
+          "size": 10
         }
       ]
     },
@@ -207,7 +212,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -216,9 +221,10 @@
           "message": "Kiểm tra lại d. Đổi màu Text Box thành Green, Accent 1, Lighter 80%."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm sắc độ màu."
+          "query": "boolean(//w:drawing[.//w:txbxContent and .//*[local-name()=\"spPr\"]/a:solidFill/a:schemeClr[@val=\"accent1\"]/*[(@val=\"80000\" and (local-name()=\"lumOff\" or local-name()=\"tint\"))]])",
+          "message": "Kiểm tra lại d. Đổi màu Text Box thành Green, Accent 1, Lighter 80%."
         }
       ]
     },
@@ -231,7 +237,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -240,9 +246,10 @@
           "message": "Kiểm tra lại e. Đổi màu viền khung Text Box thành Green, Accent 1, Lighter 40%."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm sắc độ màu."
+          "query": "boolean(//w:drawing[.//w:txbxContent and .//*[local-name()=\"ln\"]/a:solidFill/a:schemeClr[@val=\"accent1\"]/*[(@val=\"40000\" and (local-name()=\"lumOff\" or local-name()=\"tint\"))]])",
+          "message": "Kiểm tra lại e. Đổi màu viền khung Text Box thành Green, Accent 1, Lighter 40%."
         }
       ]
     },

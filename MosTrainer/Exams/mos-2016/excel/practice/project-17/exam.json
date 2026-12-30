@@ -36,11 +36,11 @@
     },
     {
       "title": "Tại ô G6 nhập vào một công thức để tính DTB theo yêu cầu, sau đó sao chép công…",
-      "text": "Trong trang tính INTRODUCTION, thực hiện các yêu cầu sau:\nTại ô G6 nhập vào một công thức để tính DTB theo yêu cầu, sau đó sao chép công thức xuống phần còn lại của cột.",
+      "text": "Trong trang tính INTRODUCTION, thực hiện các yêu cầu sau:\nTại ô G6 nhập vào một công thức để tính DTB theo yêu cầu, sau đó sao chép công thức xuống phần còn lại của cột.\nPhần chấm bổ sung · Tính trung bình cộng của ba môn Toán, Lý, Hóa, mỗi môn hệ số 1.",
       "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTVN_Excel_Tuan7.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 8",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.cells",
@@ -52,12 +52,7 @@
             6.333333333333333
           ],
           "formula": true,
-          "pattern": "[A-Z]{1,3}\\d+|\\["
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm trọng số nếu có trong đề gốc."
+          "pattern": "(?i)(?:AVERAGE|SUM)\\(\\$?A\\$?[67]:\\$?C\\$?[67]\\)|(?=.*A\\$?[67])(?=.*B\\$?[67])(?=.*C\\$?[67])"
         }
       ]
     },

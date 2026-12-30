@@ -1,5 +1,6 @@
 using System.Reflection;
 using System.Runtime.InteropServices;
+using System.Diagnostics;
 
 namespace MosTrainer.Office;
 
@@ -8,6 +9,7 @@ public static class Com
 {
     private const int RpcCallRejected = unchecked((int)0x80010001);  // Office đang mở hộp thoại
     private const int ExcelBusy = unchecked((int)0x800AC472);        // Excel đang ở chế độ sửa ô
+    public static TimeSpan BusyCallTimeout { get; } = TimeSpan.FromSeconds(3);
 
     /// <summary>Lấy phần tử của collection: thử .Item(i), rồi indexer, rồi IDispatch thuần.</summary>
     public static dynamic Item(object collection, object index)
@@ -47,8 +49,35 @@ public static class Com
 
     public static bool IsBusy(Exception ex)
     {
+        if (ex is OfficeBusyTimeoutException) return true;
         for (var e = ex; e != null; e = e.InnerException)
             if (e is COMException c && (c.HResult == RpcCallRejected || c.HResult == ExcelBusy))
+                return true;
+        return false;
+    }
+
+    public static T RetryBusy<T>(Func<T> operation, TimeSpan? timeout = null)
+    {
+        var limit = timeout ?? BusyCallTimeout;
+        if (limit <= TimeSpan.Zero) throw new ArgumentOutOfRangeException(nameof(timeout));
+        var elapsed = Stopwatch.StartNew();
+        while (true)
+        {
+            try { return operation(); }
+            catch (Exception ex) when (IsRpcBusy(ex))
+            {
+                var remaining = limit - elapsed.Elapsed;
+                if (remaining <= TimeSpan.Zero) throw new OfficeBusyTimeoutException(limit, ex);
+                int delay = Math.Max(1, Math.Min(100, (int)Math.Ceiling(remaining.TotalMilliseconds)));
+                Thread.Sleep(delay);
+            }
+        }
+    }
+
+    private static bool IsRpcBusy(Exception ex)
+    {
+        for (var current = ex; current != null; current = current.InnerException)
+            if (current is COMException error && (error.HResult == RpcCallRejected || error.HResult == ExcelBusy))
                 return true;
         return false;
     }
@@ -60,4 +89,11 @@ public static class Com
             try { Marshal.FinalReleaseComObject(o); } catch { }
         }
     }
+
+}
+
+public sealed class OfficeBusyTimeoutException : TimeoutException
+{
+    public OfficeBusyTimeoutException(TimeSpan timeout, Exception innerException)
+        : base($"Office remained busy for {timeout.TotalSeconds:0.#} seconds.", innerException) { }
 }

@@ -16,7 +16,7 @@
     {
       "title": "Tạo một tập tin mới trong Word 2016, chọn font chữ VNI-Script, cỡ chữ 32. Chọn bộ…",
       "text": "Tạo một tập tin mới trong Word 2016, chọn font chữ VNI-Script, cỡ chữ 32. Chọn bộ mã VNI Windows trong Unikey. Nhập nội dung sau và lưu lại thành tập tin Baitho.docx trong thư mục Tuan1:\nNam quốc sơn hà Nam đế cư\nTiệt nhiên phân định tại thiên thư\nNhư hà nghịch lỗ lai xâm phạm?\nNhữ đẳng hành khan thủ bại hư!",
-      "hint": "Xem câu 44 trong Bai Tap Tuan 1.pdf. Chọn bảng mã phù hợp với phông chữ trước khi gõ.",
+      "hint": "Xem câu 44 trong Bai Tap Tuan 1.pdf. Chọn bảng mã phù hợp với phông chữ trước khi gõ. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Bai Tap Tuan 1.pdf · trang 3, câu 44",
       "images": [
         "Mau/Trang-3.jpg",
@@ -24,30 +24,46 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.file",
           "mosRequirement": true,
-          "name": "Baitho.docx"
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm nội dung bài thơ trong bảng mã cũ."
+          "name": "Baitho.docx",
+          "live": true
         },
         {
           "type": "word.xml",
           "mosRequirement": true,
           "query": "boolean(//w:body//w:r[w:rPr/w:rFonts/@w:ascii=\"VNI-Script\" and w:rPr/w:sz/@w:val=\"64\" and w:t])",
-          "message": "Kiểm tra lại Tạo một tập tin mới trong Word 2016, chọn font chữ VNI-Script, cỡ chữ 32. Chọn bộ…."
+          "message": "Kiểm tra lại Tạo một tập tin mới trong Word 2016, chọn font chữ VNI-Script, cỡ chữ 32. Chọn bộ….",
+          "live": true
+        },
+        {
+          "type": "2016.detail",
+          "mosRequirement": true,
+          "mode": "poem",
+          "texts": [
+            "Nam quốc sơn hà Nam đế cư",
+            "Tiệt nhiên phân định tại thiên thư",
+            "Như hà nghịch lỗ lai xâm phạm?",
+            "Nhữ đẳng hành khan thủ bại hư!"
+          ],
+          "encoded": [
+            "Nam quoác sôn haø Nam ñeá cö",
+            "Tieät nhieân phaân ñònh taïi thieân thö",
+            "Nhö haø nghòch loã lai xaâm phaïm?",
+            "Nhöõ ñaúng haønh khan thuû baïi hö!"
+          ],
+          "file": "Baitho.docx",
+          "live": true
         }
       ]
     },
     {
       "title": "Thay đổi font chữ thành .VNTime, cỡ chữ 18. Chọn bộ mã TCVN3 (ABC) trong Unikey.…",
       "text": "Thay đổi font chữ thành .VNTime, cỡ chữ 18. Chọn bộ mã TCVN3 (ABC) trong Unikey. Nhập tiếp nội dung sau và lưu tập tin với tên ThoThuphap.docx tại thư mục Tuan1.\nDịch thơ\nSông núi nước Nam, vua Nam ở,\nRành rành phân định tại sách trời\nCớ sao lũ giặc sang xâm phạm\nChúng bay sẽ bị đánh tơi bời",
-      "hint": "Xem câu 45 trong Bai Tap Tuan 1.pdf. Chọn bảng mã phù hợp với phông chữ trước khi gõ.",
+      "hint": "Xem câu 45 trong Bai Tap Tuan 1.pdf. Chọn bảng mã phù hợp với phông chữ trước khi gõ. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Bai Tap Tuan 1.pdf · trang 3, câu 45",
       "images": [
         "Mau/Trang-3.jpg",
@@ -55,23 +71,39 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-4.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.file",
           "mosRequirement": true,
-          "name": "ThoThuphap.docx"
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm nội dung bài thơ trong bảng mã cũ."
+          "name": "ThoThuphap.docx",
+          "live": true
         },
         {
           "type": "word.xml",
           "mosRequirement": true,
           "query": "boolean(//w:body//w:r[w:rPr/w:rFonts/@w:ascii=\".VNTime\" and w:rPr/w:sz/@w:val=\"36\" and w:t])",
-          "message": "Kiểm tra lại Thay đổi font chữ thành .VNTime, cỡ chữ 18. Chọn bộ mã TCVN3 (ABC) trong Unikey.…."
+          "message": "Kiểm tra lại Thay đổi font chữ thành .VNTime, cỡ chữ 18. Chọn bộ mã TCVN3 (ABC) trong Unikey.….",
+          "live": true
+        },
+        {
+          "type": "2016.detail",
+          "mosRequirement": true,
+          "mode": "poem",
+          "texts": [
+            "Sông núi nước Nam, vua Nam ở,",
+            "Rành rành phân định tại sách trời",
+            "Cớ sao lũ giặc sang xâm phạm",
+            "Chúng bay sẽ bị đánh tơi bời"
+          ],
+          "encoded": [
+            "S«ng nói n­íc Nam, vua Nam ë,",
+            "Rµnh rµnh ph©n ®Þnh t¹i s¸ch trêi",
+            "Cí sao lò giÆc sang x©m ph¹m",
+            "Chóng bay sÏ bÞ ®¸nh t¬i bêi"
+          ],
+          "file": "ThoThuphap.docx",
+          "live": true
         }
       ]
     }

@@ -15,49 +15,66 @@
   "tasks": [
     {
       "title": "Mở Microsoft Word 2016 và ẩn thanh Ribbon. Sau đó, hiển thị các thẻ và cả các…",
-      "text": "Mở Microsoft Word 2016 và ẩn thanh Ribbon. Sau đó, hiển thị các thẻ và cả các lệnh của thanh Ribbon.",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 1 để xem bố cục và minh họa.",
+      "text": "Mở Microsoft Word 2016 và ẩn thanh Ribbon. Sau đó, hiển thị các thẻ và cả các lệnh của thanh Ribbon.\nChọn đúng cụm “TDTU” trong tài liệu và chấm ngay ở trạng thái cuối.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan2.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 1 để xem bố cục và minh họa."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "ribbon",
+          "folded": false,
+          "anchor": "TDTU",
+          "live": true
         }
       ]
     },
     {
-      "title": "Tùy chỉnh thanh Ribbon cho giống hình sau:",
-      "text": "Tùy chỉnh thanh Ribbon cho giống hình sau:",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 2 để xem bố cục và minh họa.",
+      "title": "Thực hành tương đương · Tạo thẻ Ribbon “Chức năng hay” với ba nhóm Chèn nội dung, ",
+      "text": "Thực hành tương đương · Tạo thẻ Ribbon “Chức năng hay” với ba nhóm Chèn nội dung, Chèn nội dung khác, Xem văn bản, mỗi nhóm có ít nhất một lệnh. Xuất toàn bộ tùy chỉnh thành Word.exportedUI trong Tài nguyên.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan2.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 2 để xem bố cục và minh họa."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "customTab",
+          "title": "Chức năng hay",
+          "groups": [
+            "Chèn nội dung",
+            "Chèn nội dung khác",
+            "Xem văn bản"
+          ],
+          "live": true
         }
-      ]
+      ],
+      "originalText": "Tùy chỉnh thanh Ribbon cho giống hình sau:"
     },
     {
       "title": "Thu gọn thanh Ribbon.",
-      "text": "Thu gọn thanh Ribbon.",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 3 để xem bố cục và minh họa.",
+      "text": "Thu gọn thanh Ribbon.\nChọn đúng cụm “Nội dung” trong tài liệu và chấm ngay ở trạng thái cuối.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan2.pdf · trang 1, câu 3",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 3 để xem bố cục và minh họa."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "ribbon",
+          "folded": true,
+          "anchor": "Nội dung",
+          "live": true
         }
       ]
     },
@@ -69,7 +86,7 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -78,9 +95,10 @@
           "message": "Kiểm tra lại Mở file Data2_Tuan2_Input.docx. Chèn nội dung từ tập tin HinhAnh.docx vào văn bản…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm ảnh và vị trí chèn."
+          "query": "boolean(//w:body/w:p[contains(.,\"Một số hình ảnh về trường\") and count(following-sibling::w:p//a:blip)>=4])",
+          "message": "Kiểm tra lại Mở file Data2_Tuan2_Input.docx. Chèn nội dung từ tập tin HinhAnh.docx vào văn bản…."
         }
       ]
     },
@@ -211,20 +229,29 @@
       ]
     },
     {
-      "title": "Kiểm tra sự tương thích của văn bản với phiên bản Microsoft Word 2007 và…",
-      "text": "Kiểm tra sự tương thích của văn bản với phiên bản Microsoft Word 2007 và Microsoft Word 2010.",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 11 để xem bố cục và minh họa.",
+      "title": "Thực hành tương đương · Tạo bản sao định dạng Word 97–2003 để dùng được với Word 2",
+      "text": "Thực hành tương đương · Tạo bản sao định dạng Word 97–2003 để dùng được với Word 2007 và 2010. Lưu dưới tên TuongThich.doc trong Tài nguyên, giữ mở để chấm.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan2.pdf · trang 1, câu 11",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 11 để xem bố cục và minh họa."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "otherDoc",
+          "file": "TuongThich.doc",
+          "format": 0,
+          "texts": [
+            "TDTU",
+            "Nội dung"
+          ],
+          "live": true
         }
-      ]
+      ],
+      "originalText": "Kiểm tra sự tương thích của văn bản với phiên bản Microsoft Word 2007 và Microsoft Word 2010."
     },
     {
       "title": "Thiết lập Word để tự động lưu văn bản thường xuyên nhất.",

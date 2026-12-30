@@ -155,14 +155,18 @@
     {
       "title": "Di chuyển đến vùng Table14 và xoá dữ liệu trên vùng đó.",
       "text": "Trang tính CAIT\nDi chuyển đến vùng Table14 và xoá dữ liệu trên vùng đó.",
-      "hint": "Xem trang “CAIT”, dòng 108 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “CAIT”, dòng 108 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CAIT · dòng 108",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “CAIT”, dòng 108 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "empty",
+          "sheet": "CAIT",
+          "range": "K13:L15",
+          "live": true
         }
       ]
     },
@@ -172,7 +176,7 @@
       "hint": "Xem trang “CAIT”, dòng 109 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "CAIT · dòng 109",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -180,12 +184,10 @@
           "mode": "subtotal",
           "sheet": "CAIT",
           "range": "I4:I150",
-          "function": 9
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm nhóm LOCATION."
+          "function": 9,
+          "groupBy": 5,
+          "first": 4,
+          "records": 94
         }
       ]
     },
@@ -1344,14 +1346,337 @@
     {
       "title": "Trên trang tính \"Faculty Advisors\", sắp xếp bảng sao cho các dòng trên cột…",
       "text": "Trang tính Faculty Advisors\nTrên trang tính \"Faculty Advisors\", sắp xếp bảng sao cho các dòng trên cột \"State\" chứa giá trị \"TX\" đi trước các dòng chứa giá trị \"NY\" và cuối cùng là các dòng chứa giá trị \"WA\". Sau đó, sắp xếp theo cột \"City\" sao cho \"Austin\" đi trước \"Bastrop\". Cuối cùng sắp xếp theo thứ tự giảm dần của dữ liệu trên cột \"Postal Code\".",
-      "hint": "Xem trang “Faculty Advisors”, dòng 40 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Faculty Advisors · dòng 40",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Faculty Advisors”, dòng 40 trong BaiTap on Tuan 13.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "records",
+          "sheet": "Faculty Advisors",
+          "range": "A5:I32",
+          "records": [
+            [
+              "FAC-0393",
+              "Full-time",
+              "Northeast",
+              "Betancourt",
+              "Charles",
+              "156 Zarogoza St",
+              "Elgin",
+              "TX",
+              78621.0
+            ],
+            [
+              "FAC-0767",
+              "Full-time",
+              "Southeast",
+              "Soja",
+              "Binit",
+              "660 Cypress St",
+              "Bastrop",
+              "TX",
+              78602.0
+            ],
+            [
+              "FAC-1133",
+              "Full-time",
+              "Northwest",
+              "Bell",
+              "Dora",
+              "1450 Horseback Hollow",
+              "Austin",
+              "NY",
+              78732.0
+            ],
+            [
+              "FAC-1283",
+              "Full-time",
+              "Northwest",
+              "Hart-Rodriguez",
+              "Melanie",
+              "623 Camino Alto",
+              "Leander",
+              "TX",
+              78641.0
+            ],
+            [
+              "FAC-1772",
+              "Full-time",
+              "Southeast",
+              "Haq",
+              "Mark",
+              "1234 Tumbleweed Trl",
+              "Dale",
+              "TX",
+              78616.0
+            ],
+            [
+              "FAC-2245",
+              "Full-time",
+              "Northwest",
+              "Szulkin",
+              "Martin",
+              "3730 Deer Trl",
+              "Spicewood",
+              "TX",
+              78669.0
+            ],
+            [
+              "FAC-2322",
+              "Full-time",
+              "Southwest",
+              "Briggs",
+              "Luis",
+              "105 Bayou Bend Dr",
+              "Buda",
+              "TX",
+              78610.0
+            ],
+            [
+              "FAC-2877",
+              "Full-time",
+              "Southwest",
+              "Treiman",
+              "Roger",
+              "123 Moonlight Pl",
+              "Kyle",
+              "WA",
+              78640.0
+            ],
+            [
+              "FAC-2998",
+              "Full-time",
+              "Northwest",
+              "Holland",
+              "Timothy-John",
+              "156 Keirsey Ln",
+              "Red Rock",
+              "NY",
+              78662.0
+            ],
+            [
+              "FAC-3433",
+              "Full-time",
+              "Southeast",
+              "Hackett",
+              "Jessica",
+              "1265 Summit St",
+              "Austin",
+              "NY",
+              78741.0
+            ],
+            [
+              "FAC-3991",
+              "Full-time",
+              "Southeast",
+              "Capelle",
+              "Arturo",
+              "476 Rivers St",
+              "Smithville",
+              "WA",
+              78657.0
+            ],
+            [
+              "FAC-4901",
+              "Full-time",
+              "Northeast",
+              "Saguy",
+              "Vilma",
+              "600 Lonesome Lilly Way",
+              "Pflugerville",
+              "TX",
+              78665.0
+            ],
+            [
+              "FAC-6543",
+              "Full-time",
+              "Southwest",
+              "Goldani",
+              "ZsuZsa",
+              "256 Mill Race Ln",
+              "Wimberley",
+              "NY",
+              78674.0
+            ],
+            [
+              "FAC-2234",
+              "Partial Load",
+              "Southwest",
+              "Sweeney",
+              "Megan",
+              "910 Oak Meadow Dr",
+              "Leander",
+              "TX",
+              78620.0
+            ],
+            [
+              "FAC-2375",
+              "Partial Load",
+              "Northeast",
+              "Torres",
+              "Robert",
+              "190 Estancia Way",
+              "Georgetown",
+              "WA",
+              78626.0
+            ],
+            [
+              "FAC-2377",
+              "Partial Load",
+              "Northeast",
+              "Kubzansky",
+              "Amy",
+              "11640 Sunny Creek Ln",
+              "Manor",
+              "NY",
+              78653.0
+            ],
+            [
+              "FAC-3567",
+              "Partial Load",
+              "Southwest",
+              "Michaels",
+              "Payne",
+              "333Encino Way",
+              "Kyle",
+              "WA",
+              78666.0
+            ],
+            [
+              "FAC-8523",
+              "Partial Load",
+              "Northwest",
+              "Abromsky",
+              "Alexandru",
+              "25380 Pedernales Point Dr",
+              "Spicewood",
+              "WA",
+              78669.0
+            ],
+            [
+              "FAC-6534",
+              "Part-Time",
+              "Southeast",
+              "Lang",
+              "Phillippe",
+              "125 Peach St",
+              "Bastrop",
+              "TX",
+              78602.0
+            ],
+            [
+              "FAC-6678",
+              "Part-Time",
+              "Southeast",
+              "Hasenfeld",
+              "Larthia",
+              "6240 Stiles Cv",
+              "Austin",
+              "TX",
+              78721.0
+            ],
+            [
+              "FAC-7223",
+              "Part-Time",
+              "Northwest",
+              "Ong",
+              "Joel",
+              "745 Northcreek Blvd",
+              "Leander",
+              "TX",
+              78641.0
+            ],
+            [
+              "FAC-8223",
+              "Part-Time",
+              "Southeast",
+              "Kilbride",
+              "Thea",
+              "188 Dale Ln",
+              "Dale",
+              "TX",
+              78616.0
+            ],
+            [
+              "FAC-8727",
+              "Part-Time",
+              "Southeast",
+              "Gilmore",
+              "Teshome",
+              "1430 N Pecos St",
+              "Lockhart",
+              "TX",
+              78644.0
+            ],
+            [
+              "FAC-9005",
+              "Part-Time",
+              "Northwest",
+              "Wazir",
+              "Paul",
+              "11440 Sweet Basil Ct",
+              "Austin",
+              "TX",
+              78726.0
+            ],
+            [
+              "FAC-9119",
+              "Part-Time",
+              "Northeast",
+              "Bowman",
+              "Nuzhut",
+              "3208 Misty Oaks Way",
+              "Round Rock",
+              "TX",
+              78664.0
+            ],
+            [
+              "FAC-7342",
+              "Part-Time",
+              "Northwest",
+              "Villareal",
+              "Jose Luis",
+              "120 Blue Bonnet Ln",
+              "Liberty Hill",
+              "TX",
+              78642.0
+            ],
+            [
+              "FAC-8375",
+              "Part-Time",
+              "Southwest",
+              "Friend",
+              "Gyula",
+              "2193 Rio Grande St",
+              "Austin",
+              "TX",
+              78705.0
+            ],
+            [
+              "FAC-8662",
+              "Part-Time",
+              "Southwest",
+              "Suh",
+              "Kingston",
+              "290 Tobin Dr",
+              "Buda",
+              "TX",
+              78610.0
+            ]
+          ],
+          "sort": [
+            8,
+            7,
+            -9
+          ],
+          "order": [
+            "TX",
+            "NY",
+            "WA"
+          ]
         }
       ]
     },

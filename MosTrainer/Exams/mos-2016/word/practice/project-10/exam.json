@@ -125,7 +125,7 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -135,9 +135,21 @@
           "n": 2
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí ngắt và kích thước cột."
+          "mode": "columnBlock",
+          "start": "Combo 3N2Đ",
+          "end": "Điều kiện sử dụng",
+          "widths": [
+            360,
+            288
+          ]
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:p[contains(.,\"Điều kiện sử dụng\") and (.//w:br[@w:type=\"column\"] or preceding-sibling::w:p[1]//w:br[@w:type=\"column\"])])",
+          "message": "Kiểm tra lại Chia các đoạn văn bản sau đoạn “Thông tin thêm” như sau:."
         }
       ]
     },
@@ -149,7 +161,7 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -158,9 +170,10 @@
           "message": "Kiểm tra lại Chủ đề (themes): Facet."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu chữ."
+          "query": "boolean(//a:fontScheme[a:majorFont/a:latin[@typeface=\"Calibri Light\"] and a:minorFont/a:latin[@typeface=\"Constantia\"]])",
+          "message": "Kiểm tra lại Chủ đề (themes): Facet."
         }
       ]
     },
@@ -172,7 +185,7 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -181,9 +194,10 @@
           "message": "Kiểm tra lại Viền trang cho vùng đầu tiên."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu khung 3-D."
+          "query": "boolean((//w:sectPr)[1]/w:pgBorders[count(*[@w:val=\"threeDEmboss\" or @w:val=\"threeDEngrave\" or @w:frame=\"1\" or @w:frame=\"true\"])=4])",
+          "message": "Kiểm tra lại Viền trang cho vùng đầu tiên."
         }
       ]
     },
@@ -195,7 +209,7 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -204,9 +218,10 @@
           "message": "Kiểm tra lại Nền trang: Gold, Accent 1, Lighter 80%."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm sắc độ."
+          "query": "boolean(//w:background[@w:themeTint=\"33\" or @w:themeTint=\"32\"])",
+          "message": "Kiểm tra lại Nền trang: Gold, Accent 1, Lighter 80%."
         }
       ]
     },
@@ -218,7 +233,7 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -229,9 +244,10 @@
           "size": 54
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm góc xoay và định dạng chữ."
+          "mode": "watermarkDetail",
+          "diagonal": true
         }
       ]
     }

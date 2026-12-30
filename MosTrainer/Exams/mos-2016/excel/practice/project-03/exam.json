@@ -100,14 +100,30 @@
     {
       "title": "Sao chép trang tính bai 3 trong sổ tính BAITAP1.xlsx đặt sau trang tính Sheet2…",
       "text": "Khởi tạo và định dạng trang tính: Tạo 1 sổ tính mới và lưu với tên là BAITAP2.xlsx. Sau đó, chèn thêm 2 trang tính mới (sheet) vào vị trí cuối:\nSao chép trang tính bai 3 trong sổ tính BAITAP1.xlsx đặt sau trang tính Sheet2 trong sổ tính BAITAP2.xlsx.",
-      "hint": "Xem trang “Yeu cau”, dòng 13 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 13 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 13",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 13 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "after",
+          "sheet": "bai 3",
+          "workbook": "BAITAP2.xlsx",
+          "other": "Sheet2",
+          "live": true
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "same",
+          "sheet": "bai 3",
+          "workbook": "BAITAP2.xlsx",
+          "sourceSheet": "bai 3",
+          "range": "A1:G17",
+          "from": "A1:G17",
+          "live": true
         }
       ]
     },
@@ -138,42 +154,88 @@
     {
       "title": "Lưu tất cả các sổ tính đang làm việc và đóng sổ tính BAITAP2.xlsx.",
       "text": "Khởi tạo và định dạng trang tính: Tạo 1 sổ tính mới và lưu với tên là BAITAP2.xlsx. Sau đó, chèn thêm 2 trang tính mới (sheet) vào vị trí cuối:\nLưu tất cả các sổ tính đang làm việc và đóng sổ tính BAITAP2.xlsx.",
-      "hint": "Xem trang “Yeu cau”, dòng 15 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 15",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 15 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.file",
+          "mosRequirement": true,
+          "name": "BAITAP2.xlsx"
+        },
+        {
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "closed",
+          "file": "BAITAP2.xlsx",
+          "live": true
         }
       ]
     },
     {
       "title": "Di chuyển đến khối ô có tên phieu và chụp lại toàn màn hình sau khi thực hiện lệnh.",
-      "text": "Điều hướng thông qua một trang tính:\nDi chuyển đến khối ô có tên phieu và chụp lại toàn màn hình sau khi thực hiện lệnh. Chèn hình chụp vào trang tính HINH. Lưu tập tin.",
-      "hint": "Xem trang “Yeu cau”, dòng 17 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Điều hướng thông qua một trang tính:\nDi chuyển đến khối ô có tên phieu và chụp lại toàn màn hình sau khi thực hiện lệnh. Chèn hình chụp vào trang tính HINH. Lưu tập tin.\nPhần chấm bổ sung · Giữ vùng yêu cầu được chọn lúc chấm. Đặt Title của ảnh chụp là phieu.",
+      "hint": "Xem trang “Yeu cau”, dòng 17 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 17",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 17 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "goto",
+          "sheet": "bai 4",
+          "range": "A6:F10",
+          "live": true
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "HINH",
+          "kind": 13
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "HINH",
+          "kind": 13,
+          "title": "phieu"
         }
       ]
     },
     {
       "title": "Trên trang tính bai 4, di chuyển đến ô cuối cùng có chứa dữ liệu và chụp lại toàn…",
-      "text": "Điều hướng thông qua một trang tính:\nTrên trang tính bai 4, di chuyển đến ô cuối cùng có chứa dữ liệu và chụp lại toàn màn hình sau khi thực hiện lệnh. Chèn hình chụp vào trang tính HINH. Lưu tập tin. Trên sổ tính BAITAP1.xlsx:",
-      "hint": "Xem trang “Yeu cau”, dòng 19 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Điều hướng thông qua một trang tính:\nTrên trang tính bai 4, di chuyển đến ô cuối cùng có chứa dữ liệu và chụp lại toàn màn hình sau khi thực hiện lệnh. Chèn hình chụp vào trang tính HINH. Lưu tập tin. Trên sổ tính BAITAP1.xlsx:\nPhần chấm bổ sung · Giữ vùng yêu cầu được chọn lúc chấm. Đặt Title của ảnh chụp là Last Cell.",
+      "hint": "Xem trang “Yeu cau”, dòng 19 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 19",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 19 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "lastCell",
+          "sheet": "bai 4",
+          "live": true
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "HINH",
+          "kind": 13,
+          "min": 2
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "object",
+          "sheet": "HINH",
+          "kind": 13,
+          "title": "Last Cell"
         }
       ]
     },

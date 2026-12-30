@@ -23,7 +23,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -37,15 +37,16 @@
           "exclude": []
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm trang bìa Grid."
+          "query": "boolean(//w:sdt[w:sdtPr//w:docPartGallery[@w:val=\"Cover Pages\"] and contains(.,\"BẢNG BÁO GIÁ\") and (.//w:tbl or .//w:drawing) and contains(.,\"DTH\")])",
+          "message": "Kiểm tra lại Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những…."
         }
       ]
     },
     {
       "title": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những…",
-      "text": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chèn tiêu đề đầu trang (header) kiểu Banded\no Không hiển thị tiêu đề đầu trang cho trang bìa.\no Nhập nội dung “BÁO GIÁ VĂN PHÒNG PHẨM” cho trường tiêu đề (Title) của tiêu đề đầu trang.",
+      "text": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chèn tiêu đề đầu trang (header) kiểu Banded\no Không hiển thị tiêu đề đầu trang cho trang bìa.\no Nhập nội dung “BÁO GIÁ VĂN PHÒNG PHẨM” cho trường tiêu đề (Title) của tiêu đề đầu trang.\nPhần chấm bổ sung · Chấm phần đầu hoặc chân trang theo vị trí, thành phần đồ họa và trường nội dung của mẫu.",
       "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Output.pdf.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan9.pdf · trang 1, câu 1",
       "images": [
@@ -53,7 +54,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -62,9 +63,14 @@
           "message": "Kiểm tra lại Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những…."
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu và vị trí."
+          "mode": "margin",
+          "section": 1,
+          "footer": false,
+          "skipFirst": true,
+          "decor": true,
+          "title": "BÁO GIÁ VĂN PHÒNG PHẨM"
         }
       ]
     },
@@ -78,7 +84,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -101,9 +107,10 @@
           "message": "Kiểm tra lại Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu và đánh số trang."
+          "query": "boolean(//w:ftr[.//a:blip and not(.//w:alias[@w:val=\"Author\"]) and .//w:instrText[contains(.,\"PAGE\")]] and (//w:body//w:sectPr)[1]/w:pgNumType[@w:start=\"0\"])",
+          "message": "Kiểm tra lại Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những…."
         }
       ]
     },
@@ -117,7 +124,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -133,15 +140,16 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí trước Bảng 2."
+          "query": "boolean(//w:body/w:p[w:pPr/w:sectPr and following-sibling::w:p[normalize-space(.)!=\"\"][1][contains(.,\"Bảng 2\")]])",
+          "message": "Kiểm tra lại Chèn ngắt vùng (section break) trước “Bảng 2”."
         }
       ]
     },
     {
       "title": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những…",
-      "text": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chèn tiêu đề đầu trang (header) cho phân vùng 2 (section 2):\no Tiêu đề trang đầu tiên không khác tiêu đề các trang còn lại (Không có Different First Page).\no Tiêu đề phân vùng sau không giống tiêu đề phân vùng trước nó (Không Link to Previous).\no Tiêu đề đầu trang kiểu Integral.",
+      "text": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chèn tiêu đề đầu trang (header) cho phân vùng 2 (section 2):\no Tiêu đề trang đầu tiên không khác tiêu đề các trang còn lại (Không có Different First Page).\no Tiêu đề phân vùng sau không giống tiêu đề phân vùng trước nó (Không Link to Previous).\no Tiêu đề đầu trang kiểu Integral.\nPhần chấm bổ sung · Chấm phần đầu hoặc chân trang theo vị trí, thành phần đồ họa và trường nội dung của mẫu.",
       "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Output.pdf.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan9.pdf · trang 1, câu 1",
       "images": [
@@ -149,7 +157,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -158,15 +166,21 @@
           "message": "Kiểm tra lại Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những…."
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu Integral."
+          "mode": "margin",
+          "section": 2,
+          "footer": false,
+          "decor": true,
+          "unlink": true,
+          "continuation": false,
+          "skipFirst": false
         }
       ]
     },
     {
       "title": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những…",
-      "text": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chèn tiêu đề chân trang (footer) cho phân vùng 2 (section 2):\no Tiêu đề trang đầu tiên không khác tiêu đề các trang còn lại (Không có Different First Page).\no Tiêu đề phân vùng sau không giống tiêu đề phân vùng trước nó (Không Link to Previous).\no Tiêu đề chân trang (footer) kiểu Semaphore.\no Định dạng số trang tiếp tục từ trang trước.",
+      "text": "Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Chèn tiêu đề chân trang (footer) cho phân vùng 2 (section 2):\no Tiêu đề trang đầu tiên không khác tiêu đề các trang còn lại (Không có Different First Page).\no Tiêu đề phân vùng sau không giống tiêu đề phân vùng trước nó (Không Link to Previous).\no Tiêu đề chân trang (footer) kiểu Semaphore.\no Định dạng số trang tiếp tục từ trang trước.\nPhần chấm bổ sung · Chấm phần đầu hoặc chân trang theo vị trí, thành phần đồ họa và trường nội dung của mẫu.",
       "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan9.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan9_Output.pdf.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan9.pdf · trang 1, câu 1",
       "images": [
@@ -174,7 +188,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -183,9 +197,15 @@
           "message": "Kiểm tra lại Định dạng Data1_Tuan9_Input.docx giống với Data1_Tuan9_Output.pdf dựa vào những…."
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu và đánh số trang."
+          "mode": "margin",
+          "section": 2,
+          "footer": true,
+          "decor": true,
+          "unlink": true,
+          "continuation": true,
+          "skipFirst": false
         }
       ]
     }

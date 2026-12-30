@@ -224,7 +224,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -234,9 +234,12 @@
           "n": 2
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "mode": "columnBlock",
+          "start": "Combo 3N2Đ",
+          "end": "Điều kiện sử dụng",
+          "outside": "Hướng dẫn cách đặt"
         }
       ]
     },
@@ -250,7 +253,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -259,9 +262,10 @@
           "message": "Kiểm tra lại Đổi chủ đề (Themes) kiểu Celestial, màu chủ đề (Theme Colors) là Violet II và…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm màu và phông chữ của chủ đề."
+          "query": "boolean(//a:fontScheme[a:majorFont/a:latin[@typeface=\"Calibri Light\"] and a:minorFont/a:latin[@typeface=\"Constantia\"]] and //a:clrScheme[@name=\"Violet II\"])",
+          "message": "Kiểm tra lại Đổi chủ đề (Themes) kiểu Celestial, màu chủ đề (Theme Colors) là Violet II và…."
         }
       ]
     },
@@ -275,7 +279,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -284,9 +288,10 @@
           "message": "Kiểm tra lại Viền trang và định dạng màu nền văn bản kiểu Purple, Accent 2, Lighter 80% theo…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(//w:background[@w:themeTint=\"33\" or @w:themeTint=\"32\"] and //w:pgBorders[count(*)>=4])",
+          "message": "Kiểm tra lại Viền trang và định dạng màu nền văn bản kiểu Purple, Accent 2, Lighter 80% theo…."
         }
       ]
     },
@@ -300,7 +305,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -311,9 +316,12 @@
           "size": 54
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm góc xoay và định dạng chữ."
+          "mode": "watermarkDetail",
+          "font": "Cambria",
+          "color": 192,
+          "diagonal": true
         }
       ]
     },

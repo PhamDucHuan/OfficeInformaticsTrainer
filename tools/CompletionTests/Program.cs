@@ -15,7 +15,7 @@ internal static class Program
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         Application.SetHighDpiMode(HighDpiMode.PerMonitorV2); Application.EnableVisualStyles();
         Root = Path.GetFullPath(args[0]); Output = Path.Combine(Root, "artifacts", "completion", Guid.NewGuid().ToString("N")); Directory.CreateDirectory(Output);
-        try { if (args.Contains("--view-only")) NativeView(); else if (args.Contains("--office")) Native(); else { Scoring(); Submission(); Mos2016IntermediateSteps(); Ui(); } }
+        try { if (args.Contains("--view-only")) NativeView(); else if (args.Contains("--office")) Native(); else { Scoring(); Submission(); Mos2016IntermediateSteps(); Ui(); Mos2016Ui(); } }
         catch (Exception ex) { Check("Run completes: " + ex, false); }
         File.WriteAllText(Path.Combine(Output, "results.json"), JsonSerializer.Serialize(new { checks = Rows.Count, failures = Failures, results = Rows }, new JsonSerializerOptions { WriteIndented = true }));
         Console.WriteLine($"DONE {Rows.Count} checks, {Failures} failures. {Output}"); return Failures == 0 ? 0 : 1;
@@ -97,7 +97,40 @@ internal static class Program
     static void Modal(Button action,Action<StudyProjectForm> inspect)
     {
         using var timer=new System.Windows.Forms.Timer { Interval=50 };int ticks=0;Exception failure=null;
-        timer.Tick+=(_,_)=> {var form=Application.OpenForms.OfType<StudyProjectForm>().FirstOrDefault(f=>f.Visible);if(++ticks>100){timer.Stop();failure=new TimeoutException();form?.Close();return;}if(form==null||!Button(form,"Chấm câu này").Visible)return;timer.Stop();try{inspect(form);}catch(Exception ex){failure=ex;form.Close();}};
+        bool started = false, submitted = false;
+        timer.Tick += (_, _) =>
+        {
+            var setup = Application.OpenForms.OfType<MosSetupDialog>().FirstOrDefault(f => f.Visible);
+            var form = Application.OpenForms.OfType<StudyProjectForm>().FirstOrDefault(f => f.Visible);
+            var summary = Application.OpenForms.OfType<MosSummaryDialog>().FirstOrDefault(f => f.Visible);
+            try
+            {
+                if (++ticks > 200) throw new TimeoutException("MOS setup, practice or summary did not open.");
+                if (setup != null && !started)
+                {
+                    started = true;
+                    All(setup).OfType<ComboBox>().First().SelectedIndex = 0;
+                    Button(setup, "Bắt đầu kiểm tra MOS").PerformClick();
+                    return;
+                }
+                if (summary != null)
+                {
+                    timer.Stop();
+                    Button(summary, "Kết thúc bài").PerformClick();
+                    return;
+                }
+                if (form == null || submitted || !Button(form, "Lưu project").Enabled || !Button(form, "Chấm câu này").Visible) return;
+                submitted = true;
+                inspect(form);
+                Button(form, "Tổng hợp bài thi MOS").PerformClick();
+            }
+            catch (Exception ex)
+            {
+                timer.Stop();
+                failure = ex;
+                summary?.Close(); form?.Close(); setup?.Close();
+            }
+        };
         timer.Start();action.PerformClick();if(failure!=null)throw failure;
     }
     static void Ui()
@@ -106,17 +139,65 @@ internal static class Program
         foreach(var exam in new[]{Fixture("word","practice",1)}.Concat(Enumerable.Range(1,7).Select(i=>Fixture("word","mock-1",i,5)))) {string dir=Path.Combine(bank,exam.Id);Directory.CreateDirectory(dir);File.WriteAllText(Path.Combine(dir,"exam.json"),JsonSerializer.Serialize(exam));}
         Fake fake=null;int reads=0;var options=Options("ui",()=>fake=new Fake(),()=>new Reader(()=>{if(!fake.Closed)throw new InvalidOperationException("Live files were not closed.");reads++;}));
         using var main=new MainForm(bank,initialOfficeVersion:"2019",studyLaunchOptions:options);main.Show();Application.DoEvents();
-        Modal(Button(main,"Làm bài"),form=>{Check("Training shows the Complete button",Button(form,"Hoàn thành").Visible&&Button(form,"Hoàn thành").Enabled);fake.Answers[fake.Last]="correct";Button(form,"Hoàn thành").PerformClick();});
+        All(main).OfType<Button>().Single(b => b.GetType().Name == "MosAppCard" && (string)b.Tag == "word").PerformClick();
+        Application.DoEvents();
+        Button Tile() => All(main).OfType<Button>().Single(b => b.GetType().Name == "ExamTile" && b.Visible);
+        Modal(Tile(), form => {
+            Check("Training offers the current summary and submit flow", Button(form, "Tổng hợp bài thi MOS").Enabled);
+            fake.Answers[fake.Last] = "correct";
+        });
         WaitResult(main);
         Check("Complete exits practice, closes files and shows the embedded 100-point result", fake.Closed&&reads==1&&!Application.OpenForms.OfType<StudyProjectForm>().Any()&&All(main).OfType<ResultView>().Single().FindForm()==main&&All(main).Any(c=>c.Text=="100 / 100"));
         Check("Completed practice is written to the isolated history",File.ReadAllText(options.HistoryPath).Contains("100 / 100"));
         All(main).OfType<ResultView>().Single().ReturnButton.PerformClick();All(main).OfType<Button>().Single(b=>(string)b.Tag=="mock-1").PerformClick();
-        Modal(Button(main,"Làm bài"),form=>{fake.Answers[fake.Last]="correct";All(form).OfType<ComboBox>().Single().SelectedIndex=6;fake.Answers[fake.Last]="correct";Button(form,"Hoàn thành").PerformClick();});
+        Modal(Tile(),form=>{fake.Answers[fake.Last]="correct";All(form).OfType<ComboBox>().Single().SelectedIndex=6;fake.Answers[fake.Last]="correct";});
         WaitResult(main);
         Check("Complete grades the entire mock, including unopened projects",All(main).Any(c=>c.Text=="286 / 1000")&&All(main).OfType<ListView>().Single().Items.Count==35&&main.Enabled);
         using var image=new Bitmap(main.Width,main.Height);main.DrawToBitmap(image,new Rectangle(Point.Empty,main.Size));image.Save(Path.Combine(Output,"embedded-result.png"));main.Close();
     }
-    static void WaitResult(Control main) { for(int i=0;i<1000&&!All(main).OfType<ResultView>().Any();i++){Application.DoEvents();Thread.Sleep(10);}Application.DoEvents();if(!All(main).OfType<ResultView>().Any())throw new TimeoutException("No completion result."); }
+    static void Mos2016Ui()
+    {
+        string bank = Path.Combine(Output, "bank2016");
+        Directory.CreateDirectory(bank);
+        var exam = Fixture("word", "practice", 1, 10, template: "fixture.docx");
+        exam.OfficeVersion = "2016";
+        exam.Id = "fixture-2016";
+        for (int i = 7; i < 10; i++)
+            exam.Tasks[i] = Question(new { type = "office.properties", target = new { kind = "root" },
+                assert = new[] { new { path = "Answer", equals = "different" } } });
+        File.WriteAllText(Path.Combine(bank, exam.Template), "wrong");
+        File.WriteAllText(Path.Combine(bank, "exam.json"), JsonSerializer.Serialize(exam));
+        var fake = new Fake();
+        var options = Options("2016-ui", () => fake, () => new Reader(() => { }));
+        using var main = new MainForm(bank, initialOfficeVersion: "2016", studyLaunchOptions: options);
+        main.Show();
+        Application.DoEvents();
+        All(main).OfType<Button>().Single(b => b.GetType().Name == "MosAppCard" && (string)b.Tag == "word").PerformClick();
+        Application.DoEvents();
+        var tile = All(main).OfType<Button>().Single(b => b.GetType().Name == "ExamTile" && b.Visible);
+        Modal(tile, form => {
+            fake.Answers[fake.Last] = "correct";
+            using var closeGrade = new System.Windows.Forms.Timer { Interval = 70 };
+            closeGrade.Tick += (_, _) =>
+            {
+                var dialog = Application.OpenForms.Cast<Form>().FirstOrDefault(f => f.Text.StartsWith("Kết quả project"));
+                if (dialog == null) return;
+                closeGrade.Stop();
+                Check("2016: project preview shows the 70-point score and count",
+                    All(dialog).Any(c => c.Text.Contains("70/100") && c.Text.Contains("7/10")));
+                dialog.Close();
+            };
+            closeGrade.Start();
+            Button(form, "Chấm project MOS").PerformClick();
+            Check("2016: project preview was opened", !closeGrade.Enabled);
+        });
+        WaitResult(main);
+        Check("2016: complete and reopen grades the same 7/10 as the preview",
+            fake.Closed && All(main).Any(c => c.Text == "70 / 100") && File.ReadAllText(options.HistoryPath).Contains("70 / 100"));
+        main.Close();
+    }
+
+    static void WaitResult(Control main) { for(int i=0;i<1000&&!All(main).OfType<ResultView>().Any();i++){Application.DoEvents();Thread.Sleep(10);}Application.DoEvents();if(!All(main).OfType<ResultView>().Any())throw new TimeoutException("No completion result. " + string.Join(" | ", All(main).OfType<Label>().Where(c => c.Visible).Select(c => c.Text))); }
     static void Native()
     {
         var errors=new List<string>();var bank=ExamLoader.LoadAll(Path.Combine(Root,"MosTrainer","Exams"),errors);

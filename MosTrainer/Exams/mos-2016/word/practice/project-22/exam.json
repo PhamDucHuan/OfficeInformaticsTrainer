@@ -26,7 +26,7 @@
         "Mau/Trang-5.jpg",
         "Mau/Trang-6.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -38,16 +38,17 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(count(//wp:anchor[wp:wrapSquare and .//a:blip])>=2)",
+          "message": "Kiểm tra lại Mở file Data1_Tuan6.docx. Chèn hình ảnh và định dạng cho giống hình sau (Gợi ý:…."
         }
       ]
     },
     {
       "title": "Định dạng phong cách hình (Picture Styles) cho các hình đã chèn vào cho giống…",
       "text": "Định dạng phong cách hình (Picture Styles) cho các hình đã chèn vào cho giống hình sau (Gợi ý: Picture Styles: Rotated, White; Relaxed Perspective, White):",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
@@ -57,18 +58,21 @@
         "Mau/Trang-5.jpg",
         "Mau/Trang-6.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:drawing[.//a:blip and .//a:xfrm[@rot!=0] and .//a:ln] and //w:drawing[.//a:blip and .//a:scene3d/a:camera[starts-with(@prst,\"perspective\")]])",
+          "message": "Kiểm tra lại Định dạng phong cách hình (Picture Styles) cho các hình đã chèn vào cho giống….",
+          "live": true
         }
       ]
     },
     {
       "title": "Định dạng màu cho hình đã chèn giống với mẫu sau (Gợi ý: Color Saturation: 400%):",
       "text": "Định dạng màu cho hình đã chèn giống với mẫu sau (Gợi ý: Color Saturation: 400%):",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 2, câu 3",
       "images": [
         "Mau/Trang-2.jpg",
@@ -78,18 +82,21 @@
         "Mau/Trang-5.jpg",
         "Mau/Trang-6.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//a:blip//a:satMod[@val=\"400000\"] or //a:blip//a14:saturation[@sat=\"400000\"])",
+          "message": "Kiểm tra lại Định dạng màu cho hình đã chèn giống với mẫu sau (Gợi ý: Color Saturation: 400%):.",
+          "live": true
         }
       ]
     },
     {
       "title": "Định dạng hiệu ứng Artistic Effects cho hình thứ nhất kiểu Light Screen như mẫu sau:",
       "text": "Định dạng hiệu ứng Artistic Effects cho hình thứ nhất kiểu Light Screen như mẫu sau:",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 3, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 3, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 3, câu 4",
       "images": [
         "Mau/Trang-3.jpg",
@@ -99,24 +106,26 @@
         "Mau/Trang-5.jpg",
         "Mau/Trang-6.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
           "mosRequirement": true,
           "query": "boolean(//a14:artisticLightScreen)",
-          "message": "Kiểm tra lại Định dạng hiệu ứng Artistic Effects cho hình thứ nhất kiểu Light Screen như mẫu sau:."
+          "message": "Kiểm tra lại Định dạng hiệu ứng Artistic Effects cho hình thứ nhất kiểu Light Screen như mẫu sau:.",
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm hình thứ nhất."
+          "query": "boolean((//w:body//w:drawing[.//a:blip])[1]//a14:artisticLightScreen)",
+          "message": "Kiểm tra lại Định dạng hiệu ứng Artistic Effects cho hình thứ nhất kiểu Light Screen như mẫu sau:."
         }
       ]
     },
     {
       "title": "Thay đổi hình thứ nhất là hình LamVienSquare.jpg và chỉnh kích thước hình vừa…",
-      "text": "Thay đổi hình thứ nhất là hình LamVienSquare.jpg và chỉnh kích thước hình vừa thay đổi sao cho chiều cao hình là 2” và chiều ngang hình là 2.7”.",
+      "text": "Thay đổi hình thứ nhất là hình LamVienSquare.jpg và chỉnh kích thước hình vừa thay đổi sao cho chiều cao hình là 2” và chiều ngang hình là 2.7”.\nPhần chấm bổ sung · Đặt Title của hình thay thế là LamVienSquare.",
       "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 4, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
       "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 4, câu 5",
       "images": [
@@ -127,18 +136,28 @@
         "Mau/Trang-5.jpg",
         "Mau/Trang-6.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 4, câu 5 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "picture",
+          "label": "Thay đổi hình thứ nhất là hình LamVienSquare.jpg và chỉnh kích thước hình vừa…",
+          "width": 2.7,
+          "height": 2
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean((//w:body//w:drawing[.//a:blip])[1][.//wp:docPr[@title=\"LamVienSquare\"] and .//wp:extent[@cx>2456100 and @cx<2481600 and @cy>1816100 and @cy<1841600]])",
+          "message": "Kiểm tra lại Thay đổi hình thứ nhất là hình LamVienSquare.jpg và chỉnh kích thước hình vừa…."
         }
       ]
     },
     {
       "title": "Thay đổi vị trí hình phòng ngủ xuống dưới cùng của trang (Align Bottom).",
       "text": "Thay đổi vị trí hình phòng ngủ xuống dưới cùng của trang (Align Bottom).",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 4, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 4, câu 6",
       "images": [
         "Mau/Trang-4.jpg",
@@ -148,11 +167,13 @@
         "Mau/Trang-5.jpg",
         "Mau/Trang-6.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 4, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//wp:anchor[.//a:blip and wp:positionV/wp:align[.=\"bottom\"]])",
+          "message": "Kiểm tra lại Thay đổi vị trí hình phòng ngủ xuống dưới cùng của trang (Align Bottom)."
         }
       ]
     },
@@ -169,7 +190,7 @@
         "Mau/Trang-5.jpg",
         "Mau/Trang-6.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -181,16 +202,17 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(//w:drawing[.//a:prstGeom[contains(@prst,\"Arrow\")]])",
+          "message": "Kiểm tra lại Chèn shape hình mũi tên và đặt shape tại vị trí giống như hình sau:."
         }
       ]
     },
     {
       "title": "Thay đổi dạng (Edit Shape → Change Shape) của shape hình mũi tên vừa chèn và nhập…",
       "text": "Thay đổi dạng (Edit Shape → Change Shape) của shape hình mũi tên vừa chèn và nhập văn bản cho shape vừa đổi theo mẫu sau:",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan6.pdf, trang 5, câu 8 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan6_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan6.pdf · trang 5, câu 8",
       "images": [
         "Mau/Trang-5.jpg",
@@ -200,18 +222,20 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-6.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
           "mosRequirement": true,
           "query": "boolean(//w:body//w:txbxContent[.//w:t])",
-          "message": "Kiểm tra lại Thay đổi dạng (Edit Shape → Change Shape) của shape hình mũi tên vừa chèn và nhập…."
+          "message": "Kiểm tra lại Thay đổi dạng (Edit Shape → Change Shape) của shape hình mũi tên vừa chèn và nhập….",
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(//w:drawing[contains(.,\"NHẤC ALO LÊN VÀ ĐI\") and .//a:prstGeom[@prst=\"pentagon\" or @prst=\"leftArrow\" or @prst=\"homePlate\"]])",
+          "message": "Kiểm tra lại Thay đổi dạng (Edit Shape → Change Shape) của shape hình mũi tên vừa chèn và nhập…."
         }
       ]
     },
@@ -228,7 +252,7 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-6.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -240,9 +264,10 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(//w:drawing[contains(.,\"ĐẶT ONLINE GIẢM 5%\") and .//a:prstGeom[@prst=\"pentagon\" or @prst=\"leftArrow\" or @prst=\"homePlate\"]])",
+          "message": "Kiểm tra lại Tạo thêm một bản sao của shape và thay đổi nội dung bản sao của shape như hình sau:."
         }
       ]
     },

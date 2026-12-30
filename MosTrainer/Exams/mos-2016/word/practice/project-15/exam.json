@@ -88,7 +88,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -109,9 +109,10 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm chữ hoa và hiệu ứng chữ."
+          "query": "boolean(//w:p[.//w14:bevelT and (.//w14:schemeClr[@w14:val=\"accent4\"] or .//w:color[@w:themeColor=\"accent4\"]) and (contains(.,\"ÂM NHẠC DÂN TỘC\") or (.//w:caps and contains(.,\"Âm nhạc dân tộc\")))])",
+          "message": "Kiểm tra lại Định dạng trang 1 của tập tin Data2_Tuan4_Input.docx giống với…."
         }
       ]
     },
@@ -143,7 +144,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -152,9 +153,10 @@
           "message": "Kiểm tra lại Định dạng trang 1 của tập tin Data2_Tuan4_Input.docx giống với…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm hiệu ứng và căn lề."
+          "query": "boolean(//w:style[@w:styleId=\"Heading2\"]/w:rPr[w:i[not(@w:val=\"0\")] and w:smallCaps[not(@w:val=\"0\")]])",
+          "message": "Kiểm tra lại Định dạng trang 1 của tập tin Data2_Tuan4_Input.docx giống với…."
         }
       ]
     },
@@ -167,7 +169,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -176,9 +178,10 @@
           "message": "Kiểm tra lại Định dạng trang 1 của tập tin Data2_Tuan4_Input.docx giống với…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm hiệu ứng và căn lề."
+          "query": "boolean(//w:style[@w:styleId=\"Normal\"]/w:pPr/w:jc[@w:val=\"both\"])",
+          "message": "Kiểm tra lại Định dạng trang 1 của tập tin Data2_Tuan4_Input.docx giống với…."
         }
       ]
     },
@@ -218,7 +221,7 @@
         "Mau/Trang-2.jpg",
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -229,9 +232,24 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm những bước tìm kiếm trước đó."
+          "query": "boolean(//w:p[contains(.,\"Mục tiêu\")]/following-sibling::w:p[1][contains(.,\"Đại học\")] and //w:p[contains(.,\"ĐH\")])",
+          "message": "Kiểm tra lại Điều hướng và tìm kiếm trong tài liệu Data2_Tuan4_Output.docx như sau."
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "root"
+          },
+          "assert": [
+            {
+              "path": "ActiveWindow.DocumentMap",
+              "equals": true
+            }
+          ],
+          "live": true
         }
       ]
     }

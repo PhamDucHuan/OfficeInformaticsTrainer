@@ -122,7 +122,7 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -131,16 +131,17 @@
           "message": "Kiểm tra lại Thay đổi màu nền của kiểu Heading 2 là Green, Accent 1, Lighter 80% và đổi kiểu…."
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm màu nền."
+          "query": "boolean(//w:style[@w:styleId=\"Heading2\"][w:rPr/w:rFonts[@w:ascii=\"Tw Cen MT\" or @w:hAnsi=\"Tw Cen MT\"] and w:pPr/w:shd[@w:themeFill=\"accent1\" and (@w:themeFillTint=\"33\" or @w:themeFillTint=\"32\")]])",
+          "message": "Kiểm tra lại Thay đổi màu nền của kiểu Heading 2 là Green, Accent 1, Lighter 80% và đổi kiểu…."
         }
       ]
     },
     {
       "title": "Định dạng WordArt kiểu Fill – White, Outline – Accent 2, Hard Shadow – Accent 2…",
       "text": "Định dạng WordArt kiểu Fill – White, Outline – Accent 2, Hard Shadow – Accent 2 và WrapText kiểu Square cho nội dung “Du lịch Đà Lạt” ở đầu văn bản như sau:",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 1, câu 4 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf.",
       "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 1, câu 4",
       "images": [
         "Mau/Trang-1.jpg",
@@ -149,21 +150,13 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "2016.word",
+          "type": "word.xml",
           "mosRequirement": true,
-          "mode": "picture",
-          "label": "Định dạng WordArt kiểu Fill – White, Outline – Accent 2, Hard Shadow – Accent 2…",
-          "kind": 15,
-          "n": 1,
-          "live": true
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(//w:drawing[contains(.,\"Du lịch Đà Lạt\") and .//w14:shadow and .//w14:textOutline//w14:schemeClr[@w14:val=\"accent2\"] and .//wp:wrapSquare])",
+          "message": "Kiểm tra lại Định dạng WordArt kiểu Fill – White, Outline – Accent 2, Hard Shadow – Accent 2…."
         }
       ]
     },
@@ -194,7 +187,7 @@
     {
       "title": "Định dạng màu nền kiểu Green, Accent 1, chọn hiệu ứng (Shape Effects) làm mờ cạnh…",
       "text": "Định dạng màu nền kiểu Green, Accent 1, chọn hiệu ứng (Shape Effects) làm mờ cạnh cho nền của WordArt kiểu Soft Edges 25 point và định dạng sao cho WordArt nằm giữa trang theo chiều ngang (Align Center) như hình sau:",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 2, câu 6",
       "images": [
         "Mau/Trang-2.jpg",
@@ -203,18 +196,20 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 2, câu 6 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//wp:anchor[.//a:softEdge[@rad=\"317500\"] and .//a:solidFill/a:schemeClr[@val=\"accent1\"] and wp:positionH/wp:align[.=\"center\"]])",
+          "message": "Kiểm tra lại Định dạng màu nền kiểu Green, Accent 1, chọn hiệu ứng (Shape Effects) làm mờ cạnh…."
         }
       ]
     },
     {
       "title": "Chèn WordArt kiểu Fill – White, Outline – Accent 2, Hard Shadow – Accent 2 với…",
       "text": "Chèn WordArt kiểu Fill – White, Outline – Accent 2, Hard Shadow – Accent 2 với nội dung “Thông tin thêm” ở đầu trang 2 theo mẫu sau:",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 2, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
+      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 2, câu 7 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf.",
       "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 2, câu 7",
       "images": [
         "Mau/Trang-2.jpg",
@@ -223,21 +218,13 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "2016.word",
+          "type": "word.xml",
           "mosRequirement": true,
-          "mode": "picture",
-          "label": "Chèn WordArt kiểu Fill – White, Outline – Accent 2, Hard Shadow – Accent 2 với…",
-          "kind": 15,
-          "n": 2,
-          "live": true
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(//w:drawing[contains(.,\"Thông tin thêm\") and .//w14:shadow and .//w14:textOutline//w14:schemeClr[@w14:val=\"accent2\"]])",
+          "message": "Kiểm tra lại Chèn WordArt kiểu Fill – White, Outline – Accent 2, Hard Shadow – Accent 2 với…."
         }
       ]
     },
@@ -253,7 +240,7 @@
         "Mau/Trang-4.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -265,9 +252,10 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "mode": "overlap",
+          "live": true
         }
       ]
     },
@@ -283,7 +271,7 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.word",
@@ -295,16 +283,17 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "query": "boolean(//w:txbxContent[contains(.,\"ĐẶT NGAY\") and contains(.,\"1900\")] and //w:txbxContent[contains(.,\"TƯ VẤN THÊM\") and contains(.,\"1900\")])",
+          "message": "Kiểm tra lại Chèn 2 TextBox, nhập nội dung và đặt tại các vị trí như hình sau:."
         }
       ]
     },
     {
       "title": "Định dạng 2 TextBox vừa chèn theo mẫu sau:",
       "text": "Định dạng 2 TextBox vừa chèn theo mẫu sau:",
-      "hint": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 4, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BTTailop_2016_Tuan7.pdf · trang 4, câu 10",
       "images": [
         "Mau/Trang-4.jpg",
@@ -313,11 +302,19 @@
         "Mau/Trang-3.jpg",
         "Mau/Trang-5.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTTailop_2016_Tuan7.pdf, trang 4, câu 10 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Result.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:drawing[contains(.,\"ĐẶT NGAY\") and .//a:prstGeom[@prst=\"roundRect\"] and .//a:solidFill and .//w:jc[@w:val=\"center\"] and .//w:b and .//w:color[@w:val=\"FFFFFF\" or @w:themeColor=\"background1\"]])",
+          "message": "Kiểm tra lại Định dạng 2 TextBox vừa chèn theo mẫu sau:."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:drawing[contains(.,\"TƯ VẤN THÊM\") and .//a:prstGeom[@prst=\"roundRect\"] and .//a:solidFill and .//w:jc[@w:val=\"center\"] and .//w:b and .//w:color[@w:val=\"FFFFFF\" or @w:themeColor=\"background1\"]])",
+          "message": "Kiểm tra lại Định dạng 2 TextBox vừa chèn theo mẫu sau:."
         }
       ]
     },

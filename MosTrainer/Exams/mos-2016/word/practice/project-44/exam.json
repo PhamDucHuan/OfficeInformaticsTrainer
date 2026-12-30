@@ -23,7 +23,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -32,9 +32,14 @@
           "message": "Kiểm tra lại Định dạng Data2_Tuan9_Input.docx giống với Data2_Tuan9_Output.pdf dựa vào những…."
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm màu đường viền và phân vùng."
+          "mode": "margin",
+          "section": 1,
+          "footer": false,
+          "title": "Phần Giới thiệu",
+          "orange": true,
+          "skipFirst": true
         }
       ]
     },
@@ -48,7 +53,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -57,9 +62,14 @@
           "message": "Kiểm tra lại Định dạng Data2_Tuan9_Input.docx giống với Data2_Tuan9_Output.pdf dựa vào những…."
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm màu đường viền và phân vùng."
+          "mode": "margin",
+          "section": 2,
+          "footer": false,
+          "title": "Phần Nội dung",
+          "orange": true,
+          "skipFirst": false
         }
       ]
     },
@@ -73,7 +83,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -82,9 +92,14 @@
           "message": "Kiểm tra lại Định dạng Data2_Tuan9_Input.docx giống với Data2_Tuan9_Output.pdf dựa vào những…."
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm màu đường viền và phân vùng."
+          "mode": "margin",
+          "section": 3,
+          "footer": false,
+          "title": "Phần Kết luận",
+          "orange": true,
+          "skipFirst": false
         }
       ]
     },
@@ -98,7 +113,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-3.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -107,9 +122,70 @@
           "message": "Kiểm tra lại Định dạng Data2_Tuan9_Input.docx giống với Data2_Tuan9_Output.pdf dựa vào những…."
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí số trang."
+          "mode": "margin",
+          "section": 1,
+          "footer": true,
+          "even": true,
+          "page": true,
+          "alignment": 2,
+          "skipFirst": true
+        },
+        {
+          "type": "2016.detail",
+          "mosRequirement": true,
+          "mode": "margin",
+          "section": 1,
+          "footer": true,
+          "even": false,
+          "page": true,
+          "alignment": 0,
+          "skipFirst": true
+        },
+        {
+          "type": "2016.detail",
+          "mosRequirement": true,
+          "mode": "margin",
+          "section": 2,
+          "footer": true,
+          "even": true,
+          "page": true,
+          "alignment": 2,
+          "skipFirst": false
+        },
+        {
+          "type": "2016.detail",
+          "mosRequirement": true,
+          "mode": "margin",
+          "section": 2,
+          "footer": true,
+          "even": false,
+          "page": true,
+          "alignment": 0,
+          "skipFirst": false
+        },
+        {
+          "type": "2016.detail",
+          "mosRequirement": true,
+          "mode": "margin",
+          "section": 3,
+          "footer": true,
+          "even": true,
+          "page": true,
+          "alignment": 2,
+          "skipFirst": false
+        },
+        {
+          "type": "2016.detail",
+          "mosRequirement": true,
+          "mode": "margin",
+          "section": 3,
+          "footer": true,
+          "even": false,
+          "page": true,
+          "alignment": 0,
+          "skipFirst": false
         }
       ]
     }

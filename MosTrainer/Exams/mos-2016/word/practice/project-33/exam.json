@@ -16,109 +16,124 @@
     {
       "title": "Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin…",
       "text": "Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin Data1_Tuan7_Input.docx giống với Data1_Tuan7_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• “BẢN TIN TRƯỜNG ĐẠI HỌC TÔN ĐỨC THẮNG”\no Chuyển thành WordArt kiểu Fill-Green Accent 3, Sharp Bevel\no Màu nền khung chữ nhật chứa WordArt: Gold, Accent 5, Lighter 80%",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Output.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan7.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:drawing[contains(.,\"BẢN TIN\") and contains(.,\"TÔN ĐỨC THẮNG\") and .//a:schemeClr[@val=\"accent5\"] and .//w14:bevelT and (.//w:color[@w:themeColor=\"accent3\"] or .//w14:schemeClr[@w14:val=\"accent3\"])])",
+          "message": "Kiểm tra lại Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin…."
         }
       ]
     },
     {
       "title": "Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin…",
-      "text": "Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin Data1_Tuan7_Input.docx giống với Data1_Tuan7_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Hình logo TDT\no Dùng công cụ Screenshot cắt hình từ trang www.tdtu.edu.vn\no Văn bản bao bọc xung quanh hình (Wrap text): Square",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Output.pdf.",
+      "text": "Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin Data1_Tuan7_Input.docx giống với Data1_Tuan7_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• Hình logo TDT\no Dùng công cụ Screenshot cắt hình từ trang www.tdtu.edu.vn\no Văn bản bao bọc xung quanh hình (Wrap text): Square\nĐặt Alt Text Title là TDT cho ảnh cắt để xác định đúng ảnh khi chấm.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan7.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//wp:anchor[.//a:blip and wp:wrapSquare and wp:docPr[@title=\"TDT\"]])",
+          "message": "Kiểm tra lại Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin…."
         }
       ]
     },
     {
       "title": "Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin…",
       "text": "Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin Data1_Tuan7_Input.docx giống với Data1_Tuan7_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• “Cách thức tham gia”\no WordArt kiểu Fill – Red, Accent 2, Outline - Accent 2\no Văn bản bao bọc xung quanh WordArt (Wrap text): Square\no Canh giữa theo chiều ngang và chiều dọc\no Không giãn dòng và không khoảng cách đoạn\no Chiều cao: 1.5”\no Chiều rộng: 7”\no Hiệu ứng (Text Effects): Transform Can Down",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Output.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan7.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//wp:anchor[contains(.,\"Cách thức tham gia\") and wp:wrapSquare and .//a:prstTxWarp[@prst=\"textCanDown\"] and wp:extent[@cx>6388100 and @cx<6413500 and @cy>1358900 and @cy<1384300] and .//w14:textOutline//w14:schemeClr[@w14:val=\"accent2\"]])",
+          "message": "Kiểm tra lại Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin…."
         }
       ]
     },
     {
       "title": "Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin…",
       "text": "Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin Data1_Tuan7_Input.docx giống với Data1_Tuan7_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• SmartArt thứ nhất\no Kiểu (SmartArt style):Continuous Block Process\no Chiều cao: 3.5”\no Chiều rộng: 6”\no Màu smartArt: Colorful Range Accent 4 to 5\no Kiểu SmartArt (SmartArt style): 3D inset",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Output.pdf.",
+      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Output.pdf. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan7.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "word.xml",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "query": "boolean(//dgm:relIds)",
-          "message": "Kiểm tra lại Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin…."
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
+          "mode": "wordSmart",
+          "layout": "Continuous Block Process",
+          "style": "Inset",
+          "color": "4 to 5",
+          "live": true
         }
       ]
     },
     {
-      "title": "Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin…",
-      "text": "Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin Data1_Tuan7_Input.docx giống với Data1_Tuan7_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• SmartArt thứ 2:\no Được sao chép từ SmartArt thứ nhất\no Chuyển mũi tên theo hướng từ phải sang trái (Right to Left)\no Thay đổi vị trí các nội dung theo thứ tự mới dùng chức năng Move Up/Move Down\no Nền SmartArt: vàng\no Viền SmartArt: đỏ, kích thước nét viền: 3pt\no Hình có nội dung “Điền thông tin”\n▪ Màu nền: Orange, Accent 1, Darker 25%",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Output.pdf.",
+      "title": "Thực hành tương đương · Tạo SmartArt thứ hai có mục “Điền thông tin”. Áp dụng viền",
+      "text": "Thực hành tương đương · Tạo SmartArt thứ hai có mục “Điền thông tin”. Áp dụng viền đỏ #FF0000, nét 3 pt cho khung SmartArt vừa tạo.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan7.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Output.pdf."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "diagramFrame",
+          "anchor": "Điền thông tin"
         }
-      ]
+      ],
+      "originalText": "Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin Data1_Tuan7_Input.docx giống với Data1_Tuan7_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• SmartArt thứ 2:\no Được sao chép từ SmartArt thứ nhất\no Chuyển mũi tên theo hướng từ phải sang trái (Right to Left)\no Thay đổi vị trí các nội dung theo thứ tự mới dùng chức năng Move Up/Move Down\no Nền SmartArt: vàng\no Viền SmartArt: đỏ, kích thước nét viền: 3pt\no Hình có nội dung “Điền thông tin”\n▪ Màu nền: Orange, Accent 1, Darker 25%"
     },
     {
       "title": "Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin…",
       "text": "Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin Data1_Tuan7_Input.docx giống với Data1_Tuan7_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\n• 2 Text Box chứa nội dung “SmartArt 1”, “SmartArt 2”:\no Cỡ chữ (Font size): 20\no Chữ được canh giữa khung Text Box\no Không màu nền, không màu viền\no Hướng văn bản (Text direction): Vertical\no Màu chữ: đỏ",
-      "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Output.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan7.pdf · trang 1, câu 2",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan7.pdf, trang 1, câu 2 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan7_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:drawing[contains(.,\"SmartArt 1\") and .//*[@vert=\"wordArtVert\" or @vert=\"vert\"] and .//w:color[@w:val=\"FF0000\"] and .//w:sz[@w:val=\"40\"] and .//w:jc[@w:val=\"center\"]])",
+          "message": "Kiểm tra lại Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:drawing[contains(.,\"SmartArt 2\") and .//*[@vert=\"wordArtVert\" or @vert=\"vert\"] and .//w:color[@w:val=\"FF0000\"] and .//w:sz[@w:val=\"40\"] and .//w:jc[@w:val=\"center\"]])",
+          "message": "Kiểm tra lại Định dạng dòng tựa đề trên trang 1 và hình trên trang 2 của tập tin…."
         }
       ]
     }

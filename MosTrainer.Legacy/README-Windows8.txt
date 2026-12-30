@@ -3,10 +3,9 @@ MOS TRAINER — BẢN DÀNH CHO WINDOWS 8 / WINDOWS 8.1
 CÁCH CHẠY
 1. Giải nén toàn bộ bộ chạy vào một thư mục, ví dụ C:\MosTrainer.
 2. Giữ MosTrainer.exe, MosTrainer.exe.config, các DLL và thư mục Exams cùng nhau.
-3. Máy quản trị mở Webadmin\Start-Webadmin.cmd và xem Webadmin\README.md.
-4. Quản trị viên tạo tài khoản học viên và cấp quyền cho từng phần thi.
-5. Mở MosTrainer.exe và đăng nhập bằng tên tài khoản, mật khẩu được cấp.
-   Quản trị viên cấu hình sẵn điểm kết nối nếu dùng máy chủ riêng. Xem Webadmin\README.md.
+3. Mở MosTrainer.exe và đăng nhập bằng tên tài khoản, mật khẩu được cấp.
+4. Nếu chưa có tài khoản, thiếu quyền hoặc không kết nối được, liên hệ quản trị viên.
+   Quản trị viên triển khai dịch vụ đăng nhập từ gói Webadmin.zip riêng.
 
 YÊU CẦU
 - Windows 8: cài .NET Framework 4.6.1.
@@ -39,9 +38,3 @@ TÀI LIỆU MICROSOFT
 https://learn.microsoft.com/en-us/dotnet/framework/install/on-windows-and-server
 Office 2019 và hệ điều hành:
 https://learn.microsoft.com/en-us/office/2019/overview
-
-BUILD TỪ MÃ NGUỒN (TRÊN MÁY PHÁT TRIỂN)
-dotnet build MosTrainer.Legacy/MosTrainer.Legacy.csproj -c Release
-python tools/package_legacy.py
-
-Bản .NET 8 hiện có vẫn được build từ MosTrainer/MosTrainer.csproj.

@@ -48,7 +48,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -64,9 +64,17 @@
           ]
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu và vị trí mục lục."
+          "mode": "contents",
+          "title": "Table of contents",
+          "levels": 3
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(not(//w:body//w:p[contains(.,\"Insert Table of content here\")]))",
+          "message": "Kiểm tra lại b. Chèn bảng mục lục kiểu Automatic Table 2 vào văn bản thay thế cho dòng chữ…."
         }
       ]
     },
@@ -79,7 +87,7 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -88,9 +96,11 @@
           "message": "Kiểm tra lại c. Chèn ghi chú cuối trang (footnote) ngay sau nội dung “About TDTU” với nội dung…."
         },
         {
-          "type": "manual.review",
+          "type": "2016.practice",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm vị trí chú thích."
+          "mode": "footnote",
+          "anchor": "About TDTU",
+          "text": "Ton Duc Thang University"
         }
       ]
     },

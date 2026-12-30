@@ -181,7 +181,7 @@
           "sheet": "Basic",
           "range": "C20:C23",
           "formula": true,
-          "pattern": "(?=.*X)(?=.*Y)",
+          "pattern": "(?=.*\\bX\\b)(?=.*\\bY\\b)",
           "values": [
             9,
             144,
@@ -195,7 +195,7 @@
           "sheet": "Basic",
           "range": "D20:D23",
           "formula": true,
-          "pattern": "(?=.*X)(?=.*Y)",
+          "pattern": "(?=.*\\bX\\b)(?=.*\\bY\\b)",
           "values": [
             9,
             144,
@@ -209,7 +209,7 @@
           "sheet": "Basic",
           "range": "E20:E23",
           "formula": true,
-          "pattern": "(?=.*X)(?=.*Y)",
+          "pattern": "(?=.*\\bX\\b)(?=.*\\bY\\b)",
           "values": [
             0.5,
             2,
@@ -223,7 +223,7 @@
           "sheet": "Basic",
           "range": "F20:F23",
           "formula": true,
-          "pattern": "(?=.*X)(?=.*Y)",
+          "pattern": "(?=.*\\bX\\b)(?=.*\\bY\\b)",
           "values": [
             6,
             96,

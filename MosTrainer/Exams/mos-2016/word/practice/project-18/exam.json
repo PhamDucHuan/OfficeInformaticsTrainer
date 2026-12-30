@@ -196,7 +196,7 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -206,9 +206,22 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm tất cả các đoạn cần đặt tab."
+          "query": "boolean(//w:body//w:p[contains(.,\"1900 1870\")]/w:pPr/w:tabs[w:tab[@w:val=\"left\" and @w:pos>=2148 and @w:pos<=2172] and w:tab[@w:val=\"left\" and @w:pos>=3588 and @w:pos<=3612 and @w:leader=\"dot\"] and w:tab[@w:val=\"right\" and @w:pos>=6468 and @w:pos<=6492 and @w:leader=\"dot\"]])",
+          "message": "Kiểm tra lại Thiết lập điểm dừng (Tab) cho các đoạn sau tiêu đề “HƯỚNG DẪN CÁCH ĐẶT KHUYẾN MÃI…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(.,\"1900 2045\")]/w:pPr/w:tabs[w:tab[@w:val=\"left\" and @w:pos>=2148 and @w:pos<=2172] and w:tab[@w:val=\"left\" and @w:pos>=3588 and @w:pos<=3612 and @w:leader=\"dot\"] and w:tab[@w:val=\"right\" and @w:pos>=6468 and @w:pos<=6492 and @w:leader=\"dot\"]])",
+          "message": "Kiểm tra lại Thiết lập điểm dừng (Tab) cho các đoạn sau tiêu đề “HƯỚNG DẪN CÁCH ĐẶT KHUYẾN MÃI…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(.,\"27308668\")]/w:pPr/w:tabs[w:tab[@w:val=\"left\" and @w:pos>=2148 and @w:pos<=2172] and w:tab[@w:val=\"left\" and @w:pos>=3588 and @w:pos<=3612 and @w:leader=\"dot\"] and w:tab[@w:val=\"right\" and @w:pos>=6468 and @w:pos<=6492 and @w:leader=\"dot\"]])",
+          "message": "Kiểm tra lại Thiết lập điểm dừng (Tab) cho các đoạn sau tiêu đề “HƯỚNG DẪN CÁCH ĐẶT KHUYẾN MÃI…."
         }
       ]
     },
@@ -220,7 +233,7 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "word.xml",
@@ -230,21 +243,34 @@
           "live": true
         },
         {
-          "type": "manual.review",
+          "type": "word.xml",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm tất cả các đoạn cần đặt tab."
+          "query": "boolean(//w:body//w:p[contains(.,\"1900 1870\")]/w:pPr/w:tabs[w:tab[@w:val=\"left\" and @w:pos>=3588 and @w:pos<=3612 and @w:leader=\"dot\"] and w:tab[@w:val=\"right\" and @w:pos>=6468 and @w:pos<=6492 and @w:leader=\"dot\"] and not(w:tab[@w:val=\"left\" and @w:pos=\"2160\"])])",
+          "message": "Kiểm tra lại Xóa điểm dừng (Tab) trái đầu tiên của các đoạn sau tiêu đề “HƯỚNG DẪN CÁCH ĐẶT…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(.,\"1900 2045\")]/w:pPr/w:tabs[w:tab[@w:val=\"left\" and @w:pos>=3588 and @w:pos<=3612 and @w:leader=\"dot\"] and w:tab[@w:val=\"right\" and @w:pos>=6468 and @w:pos<=6492 and @w:leader=\"dot\"] and not(w:tab[@w:val=\"left\" and @w:pos=\"2160\"])])",
+          "message": "Kiểm tra lại Xóa điểm dừng (Tab) trái đầu tiên của các đoạn sau tiêu đề “HƯỚNG DẪN CÁCH ĐẶT…."
+        },
+        {
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:body//w:p[contains(.,\"27308668\")]/w:pPr/w:tabs[w:tab[@w:val=\"left\" and @w:pos>=3588 and @w:pos<=3612 and @w:leader=\"dot\"] and w:tab[@w:val=\"right\" and @w:pos>=6468 and @w:pos<=6492 and @w:leader=\"dot\"] and not(w:tab[@w:val=\"left\" and @w:pos=\"2160\"])])",
+          "message": "Kiểm tra lại Xóa điểm dừng (Tab) trái đầu tiên của các đoạn sau tiêu đề “HƯỚNG DẪN CÁCH ĐẶT…."
         }
       ]
     },
     {
       "title": "Chuyển các đoạn từ “Combo bao gồm:…” đến “… hồ bơi nước ấm, phòng gym” thành danh…",
       "text": "Chuyển các đoạn từ “Combo bao gồm:…” đến “… hồ bơi nước ấm, phòng gym” thành danh sách không có thứ tự. Giảm 1 cấp cho các dòng 2, 3, 4 và 5. Thay đổi kí tự đầu dòng của các dòng 2, 3, 4 và 5 thành hình LuckyStar.png.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 8 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 8 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan5.pdf · trang 1, câu 8",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -258,24 +284,35 @@
               "path": "ListFormat.ListType",
               "equals": 2
             }
-          ]
+          ],
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu và phạm vi danh sách."
+          "mode": "paragraphList",
+          "texts": [
+            "Combo bao gồm:",
+            "Xe ghế nằm cao cấp khứ hồi Sài",
+            "02 đêm nghỉ ở phòng Superior",
+            "Ăn sáng hàng ngày cho 2 khách",
+            "Miễn phí sử dụng các tiện ích "
+          ],
+          "kind": "bullet",
+          "picture": true,
+          "after": null
         }
       ]
     },
     {
       "title": "Định dạng các đoạn từ “Vé máy bay khứ hồi…” đến “…bay cuối tuần” thành danh sách…",
       "text": "Định dạng các đoạn từ “Vé máy bay khứ hồi…” đến “…bay cuối tuần” thành danh sách có thứ tự và việc đánh số bắt đầu từ số 3.",
-      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 9 để xem bố cục và minh họa.",
+      "hint": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 9 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTVenha_2016_Tuan5.pdf · trang 1, câu 9",
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "office.properties",
@@ -289,12 +326,24 @@
               "path": "ListFormat.ListType",
               "equals": 3
             }
-          ]
+          ],
+          "live": true
         },
         {
-          "type": "manual.review",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "reason": "Đối chiếu thêm kiểu và phạm vi danh sách."
+          "mode": "paragraphList",
+          "texts": [
+            "Vé máy bay khứ hồi chiều Sài G",
+            "Xe đưa đón sân bay 2 chiều",
+            "2 đêm nghỉ tại phòng Superior",
+            "Ăn sáng buffet",
+            "Miễn phí sử dụng các tiện ích:",
+            "Phụ thu vé máy bay cuối tuần"
+          ],
+          "kind": "numbers",
+          "start": 3,
+          "after": null
         }
       ]
     },
@@ -306,11 +355,17 @@
       "images": [
         "Mau/Trang-1.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → BTVenha_2016_Tuan5.pdf, trang 1, câu 10 để xem bố cục và minh họa."
+          "type": "2016.word",
+          "mosRequirement": true,
+          "mode": "plainList",
+          "label": "Chuyển danh sách từ “Áp dụng cho đặt phòng…” đến “…2/9/2018” thành văn bản bình…",
+          "texts": [
+            "Áp dụng cho đặt phòng tối thiểu",
+            "Thời gian đặt phòng & lưu trú"
+          ]
         }
       ]
     },

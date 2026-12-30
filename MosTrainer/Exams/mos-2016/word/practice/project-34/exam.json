@@ -16,51 +16,63 @@
     {
       "title": "Định dạng tập tin Data2_Tuan7_Input.docx giống với Data2_Tuan7_Output.pdf dựa vào…",
       "text": "Định dạng tập tin Data2_Tuan7_Input.docx giống với Data2_Tuan7_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\na. “GIỚI THIỆU PHÒNG QUAY VỀ TÂM TẠI TDTU”\no Chuyển thành WordArt kiểu Fill - White, Outline - Accent 2, Hard Shadow - Accent 2.\no Màu nền hình chữ nhật chứa WordArt (Shape Fill): Olive Green, Accent 3, Lighter 80%\no Màu nét viền khung hình chữ nhật chứa WordArt (Shape Outline): Orange, Accent 6",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Output.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan7.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:drawing[contains(.,\"GIỚI THIỆU PHÒNG QUAY\") and .//w14:textOutline//w14:schemeClr[@w14:val=\"accent2\"] and .//w14:shadow and .//a:solidFill/a:schemeClr[@val=\"accent3\"] and .//a:ln//a:schemeClr[@val=\"accent6\"]])",
+          "message": "Kiểm tra lại Định dạng tập tin Data2_Tuan7_Input.docx giống với Data2_Tuan7_Output.pdf dựa vào…."
         }
       ]
     },
     {
       "title": "Định dạng tập tin Data2_Tuan7_Input.docx giống với Data2_Tuan7_Output.pdf dựa vào…",
       "text": "Định dạng tập tin Data2_Tuan7_Input.docx giống với Data2_Tuan7_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nb. “Trả lời câu hỏi ... giảng dạy và làm việc”\no Thay đổi danh sách có thứ tự để danh sách được bắt đầu từ “a”",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Output.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan7.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Output.pdf."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "list",
+          "texts": [
+            "Trả lời câu hỏi"
+          ],
+          "kind": 3,
+          "labels": [
+            "a."
+          ]
         }
       ]
     },
     {
       "title": "Định dạng tập tin Data2_Tuan7_Input.docx giống với Data2_Tuan7_Output.pdf dựa vào…",
       "text": "Định dạng tập tin Data2_Tuan7_Input.docx giống với Data2_Tuan7_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nc. “Một vài hoạt động”\no WordArt kiểu Fill - Olive Green, Accent 3, Sharp Bevel\no Chiều cao WordArt: 1”\no Chiều rộng WordArt: 7”\no Hiệu ứng văn bản (Text Effects): Full Reflection, touching\no Canh lề WorArt giữa văn bản",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Output.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan7.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//wp:anchor[contains(.,\"Một vài hoạt động\") and wp:positionH/wp:align[.=\"center\"] and wp:extent[@cx>6388100 and @cx<6413500 and @cy>901700 and @cy<927100] and .//w14:reflection and .//w14:bevelT])",
+          "message": "Kiểm tra lại Định dạng tập tin Data2_Tuan7_Input.docx giống với Data2_Tuan7_Output.pdf dựa vào…."
         }
       ]
     },
@@ -73,55 +85,55 @@
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "2016.word",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "mode": "picture",
-          "label": "Định dạng tập tin Data2_Tuan7_Input.docx giống với Data2_Tuan7_Output.pdf dựa vào…",
-          "kind": 24,
-          "n": 1,
+          "mode": "wordSmart",
+          "layout": null,
+          "style": "Cartoon",
+          "color": "2 to 3",
           "live": true
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và bố cục theo hình mẫu."
         }
       ]
     },
     {
-      "title": "Định dạng tập tin Data2_Tuan7_Input.docx giống với Data2_Tuan7_Output.pdf dựa vào…",
-      "text": "Định dạng tập tin Data2_Tuan7_Input.docx giống với Data2_Tuan7_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\ne. SmartArt 2\no Được sao chép từ SmartArt 1\no Thay đổi vị trí của các hình (shape) trong SmartArt\no Màu nền của SmartArt (Shape Fill): Orange, Accent 6, Lighter 80%\no Màu khung chữ nhật bao quanh SmartArt (Shape Outline): đỏ\no Kích thước nét viền khung chữ nhật bao quanh SmartArt: 3pt\no Thay đổi WordArt cho hình “Khoá học” theo mẫu Fill – Red, Accent 2, Outline - Accent 2.",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Output.pdf.",
+      "title": "Thực hành tương đương · Tạo SmartArt thứ hai có mục “Khoá học”. Áp dụng viền đỏ #F",
+      "text": "Thực hành tương đương · Tạo SmartArt thứ hai có mục “Khoá học”. Áp dụng viền đỏ #FF0000, nét 3 pt cho khung SmartArt vừa tạo.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan7.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Output.pdf."
+          "type": "2016.practice",
+          "mosRequirement": true,
+          "mode": "diagramFrame",
+          "anchor": "Khoá học"
         }
-      ]
+      ],
+      "originalText": "Định dạng tập tin Data2_Tuan7_Input.docx giống với Data2_Tuan7_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\ne. SmartArt 2\no Được sao chép từ SmartArt 1\no Thay đổi vị trí của các hình (shape) trong SmartArt\no Màu nền của SmartArt (Shape Fill): Orange, Accent 6, Lighter 80%\no Màu khung chữ nhật bao quanh SmartArt (Shape Outline): đỏ\no Kích thước nét viền khung chữ nhật bao quanh SmartArt: 3pt\no Thay đổi WordArt cho hình “Khoá học” theo mẫu Fill – Red, Accent 2, Outline - Accent 2."
     },
     {
       "title": "Định dạng tập tin Data2_Tuan7_Input.docx giống với Data2_Tuan7_Output.pdf dựa vào…",
       "text": "Định dạng tập tin Data2_Tuan7_Input.docx giống với Data2_Tuan7_Output.pdf dựa vào những gợi ý sau đây: Gợi ý\nf. Text Box “Chuyển đổi của các hoạt động”\no Màu chữ (Font color): đỏ\no Cỡ chữ (Font size): 20\no Hướng chữ: Rotate all text 270o",
-      "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Output.pdf.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan7.pdf · trang 1, câu 1",
       "images": [
         "Mau/Trang-1.jpg",
         "Mau/Trang-2.jpg"
       ],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan7.pdf, trang 1, câu 1 để xem bố cục và minh họa. Đối chiếu với Data2_Tuan7_Output.pdf."
+          "type": "word.xml",
+          "mosRequirement": true,
+          "query": "boolean(//w:drawing[contains(.,\"Chuyển đổi của các hoạt động\") and .//*[@vert=\"vert270\"] and .//w:color[@w:val=\"FF0000\"] and .//w:sz[@w:val=\"40\"]])",
+          "message": "Kiểm tra lại Định dạng tập tin Data2_Tuan7_Input.docx giống với Data2_Tuan7_Output.pdf dựa vào…."
         }
       ]
     }

@@ -2,6 +2,8 @@
 
 Web PHP quản lý tài khoản học viên cho MOS Trainer. Một tài khoản có thể được cấp bất kỳ tổ hợp nào trong năm quyền CNTT cơ bản, CNTT nâng cao, MOS Word, MOS Excel và MOS PowerPoint. Mỗi quyền áp dụng cho các bài ôn và bài thi thử của phần tương ứng. Số lần làm bài không giới hạn.
 
+Gói phát hành `Webadmin.zip` chứa mã quản trị và dịch vụ đăng nhập. Giữ riêng cơ sở dữ liệu và thông tin đăng nhập khi nâng cấp. Chỉ phát `MosTrainer_HocVien.zip` cho học viên.
+
 ## Chạy trên máy này
 
 1. Mở `Start-Webadmin.cmd`. Script dùng PHP có sẵn trong PATH hoặc PHP của XAMPP ở ổ C/D. Giữ cửa sổ mở trong lúc sử dụng.

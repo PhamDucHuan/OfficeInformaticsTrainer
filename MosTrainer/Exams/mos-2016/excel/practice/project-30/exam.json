@@ -347,7 +347,7 @@
       "hint": "Xem trang “Yêu cầu”, dòng 15 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 15",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -356,12 +356,8 @@
           "sheet": "Bai1",
           "range": "G6:G11",
           "kind": 4,
-          "bar": 1
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm màu xanh lá."
+          "bar": 1,
+          "green": true
         }
       ]
     },
@@ -392,7 +388,7 @@
       "hint": "Xem trang “Yêu cầu”, dòng 17 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 17",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -401,12 +397,8 @@
           "sheet": "Bai1",
           "range": "A6:B11",
           "kind": 2,
-          "fill": 16711680
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm điều kiện Tiền phòng nhỏ hơn 180."
+          "fill": 16711680,
+          "condition": "G6<180"
         }
       ]
     },
@@ -1543,7 +1535,7 @@
       "hint": "Xem trang “Yêu cầu”, dòng 29 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yêu cầu · dòng 29",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -1552,12 +1544,8 @@
           "sheet": "Bai 2",
           "range": "M6:M35",
           "kind": 4,
-          "bar": 0
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm màu xanh lá."
+          "bar": 0,
+          "green": true
         }
       ]
     },
@@ -1683,7 +1671,7 @@
       "hint": "Xem trang “Yêu cầu”, dòng 38 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 38",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -1692,7 +1680,10 @@
           "sheet": "PhieuGN",
           "range": "M6:M100",
           "function": 9,
-          "live": true
+          "live": true,
+          "groupBy": 4,
+          "first": 6,
+          "records": 30
         },
         {
           "type": "2016.sheet",
@@ -1701,11 +1692,6 @@
           "sheet": "KETQUA 2",
           "kind": 13,
           "min": 1
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm nhóm và hình chụp kết quả."
         }
       ]
     },
@@ -1715,7 +1701,7 @@
       "hint": "Xem trang “Yêu cầu”, dòng 39 trong Bai tap Tai lop Tuan 11.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yêu cầu · dòng 39",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
           "type": "2016.sheet",
@@ -1724,7 +1710,10 @@
           "sheet": "PhieuGN",
           "range": "M6:M100",
           "function": 1,
-          "live": true
+          "live": true,
+          "groupBy": 8,
+          "first": 6,
+          "records": 30
         },
         {
           "type": "2016.sheet",
@@ -1733,11 +1722,6 @@
           "sheet": "KETQUA 2",
           "kind": 13,
           "min": 2
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm nhóm và hình chụp kết quả."
         }
       ]
     },

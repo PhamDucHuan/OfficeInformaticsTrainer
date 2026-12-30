@@ -87,11 +87,16 @@
       "hint": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 8",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 8 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "caseText",
+          "sheet": "Menu Items",
+          "range": "A1:N35",
+          "before": "Total",
+          "after": "TOTAL"
         }
       ]
     },
@@ -120,21 +125,18 @@
       "hint": "Xem trang “Yeu cau”, dòng 12 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 12",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "2016.sheet",
+          "type": "2016.detail",
           "mosRequirement": true,
-          "mode": "same",
+          "mode": "copyAll",
           "sheet": "Menu Items",
+          "source": "C13:E17",
           "range": "B5:D9",
-          "from": "C13:E17",
+          "sourceSheet": "Menu Items",
+          "skipBorders": true,
           "live": true
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm định dạng và công thức."
         }
       ]
     },
@@ -176,14 +178,19 @@
     {
       "title": "Sao chép định dạng vùng ô A5:D10 sang vùng ô F5:I10",
       "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nSao chép định dạng vùng ô A5:D10 sang vùng ô F5:I10",
-      "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 14",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 14 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "copyFormat",
+          "sheet": "Menu Items",
+          "range": "F5:I10",
+          "source": "A5:D10",
+          "live": true
         }
       ]
     },
@@ -193,20 +200,15 @@
       "hint": "Xem trang “Yeu cau”, dòng 15 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 15",
       "images": [],
-      "gradingStatus": "partial",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "2016.cells",
+          "type": "2016.sheet",
           "mosRequirement": true,
+          "mode": "copyFormula",
           "sheet": "Menu Items",
           "range": "G10:I10",
-          "formula": true,
-          "pattern": "SUM\\("
-        },
-        {
-          "type": "manual.review",
-          "mosRequirement": true,
-          "reason": "Đối chiếu thêm phạm vi tính."
+          "source": "B10"
         }
       ]
     },
@@ -285,77 +287,184 @@
     {
       "title": "Chỉnh độ rộng cột F khít với nội dung trong cột",
       "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nChỉnh độ rộng cột F khít với nội dung trong cột",
-      "hint": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 19",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 19 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Menu Items",
+            "range": "F:F"
+          },
+          "assert": [
+            {
+              "path": "ColumnWidth",
+              "equals": 20.22,
+              "tolerance": 1.7187000000000001
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Chèn thêm 1 dòng tại dòng 11, định dạng giống dòng bên dưới",
       "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nChèn thêm 1 dòng tại dòng 11, định dạng giống dòng bên dưới",
-      "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 20",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 20 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "empty",
+          "sheet": "Menu Items",
+          "range": "A11:I11",
+          "live": true
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "copyFormat",
+          "sheet": "Menu Items",
+          "source": "A12:I12",
+          "range": "A11:I11",
+          "live": true
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Menu Items",
+          "range": "A13",
+          "values": [
+            "Units Sold per Month"
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Chèm thêm các ô tại vị trí I13:I19, dịch chuyển các ô hiện hành sang phải, định…",
       "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nChèm thêm các ô tại vị trí I13:I19, dịch chuyển các ô hiện hành sang phải, định dạng các ô mới thêm giống vùng ô bên trái",
-      "hint": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 21",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 21 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Menu Items",
+          "range": "J13:J19",
+          "values": [
+            "Top Sellers",
+            "TOTAL",
+            52700,
+            40300,
+            12500,
+            21800,
+            127300
+          ],
+          "live": true
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "empty",
+          "sheet": "Menu Items",
+          "range": "I13:I19",
+          "live": true
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "copyFormat",
+          "sheet": "Menu Items",
+          "source": "H13:H19",
+          "range": "I13:I19",
+          "live": true
         }
       ]
     },
     {
       "title": "Chèn thêm 2 cột J và K, định dạng các cột mới chèn giống với cột bên trái",
       "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nChèn thêm 2 cột J và K, định dạng các cột mới chèn giống với cột bên trái",
-      "hint": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 22",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 22 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Menu Items",
+          "range": "L13:L19",
+          "values": [
+            "Top Sellers",
+            "TOTAL",
+            52700,
+            40300,
+            12500,
+            21800,
+            127300
+          ],
+          "live": true
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "empty",
+          "sheet": "Menu Items",
+          "range": "J13:K19",
+          "live": true
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "copyFormat",
+          "sheet": "Menu Items",
+          "source": "I13:I19",
+          "range": "J13:K19",
+          "live": true
         }
       ]
     },
     {
       "title": "Xóa vùng ô J5:K5, di chuyển các ô sang trái",
-      "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nXóa vùng ô J5:K5, di chuyển các ô sang trái",
-      "hint": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nXóa vùng ô J5:K5, di chuyển các ô sang trái\nĐể thấy kết quả dịch ô, trước khi xóa hãy nhập 2016 và 2017 lần lượt vào L5 và M5.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yeu cau · dòng 23",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 23 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Menu Items",
+          "range": "J5:K5",
+          "values": [
+            2016,
+            2017
+          ]
+        },
+        {
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "empty",
+          "sheet": "Menu Items",
+          "range": "L5:M5"
         }
       ]
     },
     {
       "title": "Sao chép chuyển vị chỉ giá trị từ vùng ô D22:H24 vào vùng ô I14:K18",
       "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nSao chép chuyển vị chỉ giá trị từ vùng ô D22:H24 vào vùng ô I14:K18",
-      "hint": "Xem trang “Yeu cau”, dòng 24 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 24 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 24",
       "images": [],
       "gradingStatus": "automatic",
@@ -367,14 +476,31 @@
           "sheet": "Menu Items",
           "range": "I14:K18",
           "transpose": true,
-          "from": "D22:H24"
+          "from": "D22:H24",
+          "live": true
+        },
+        {
+          "type": "office.properties",
+          "mosRequirement": true,
+          "target": {
+            "kind": "excel.range",
+            "sheet": "Menu Items",
+            "range": "I14:K18"
+          },
+          "assert": [
+            {
+              "path": "HasFormula",
+              "equals": false
+            }
+          ],
+          "live": true
         }
       ]
     },
     {
       "title": "Cắt vùng ô D25:F31 chèn vào vùng ô L13:N19, di chuyển các ô hiện hành sang phải",
       "text": "Sao chép và di chuyển dữ liệu Trong trang tính Menu Items, thực hiện các yêu cầu sau:\nCắt vùng ô D25:F31 chèn vào vùng ô L13:N19, di chuyển các ô hiện hành sang phải",
-      "hint": "Xem trang “Yeu cau”, dòng 25 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 25 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 25",
       "images": [],
       "gradingStatus": "automatic",
@@ -400,28 +526,35 @@
             3400.0,
             3200.0,
             4500.0
-          ]
+          ],
+          "live": true
         },
         {
           "type": "2016.sheet",
           "mosRequirement": true,
           "mode": "empty",
           "sheet": "Menu Items",
-          "range": "D25:F31"
+          "range": "D25:F31",
+          "live": true
         }
       ]
     },
     {
       "title": "Trong trang tính Menu Items, tự động điền chỉ định dạng (Formating Only) từ vùng…",
       "text": "Tự động điền\nTrong trang tính Menu Items, tự động điền chỉ định dạng (Formating Only) từ vùng ô H13:H19 đến hết vùng ô N13:N19",
-      "hint": "Xem trang “Yeu cau”, dòng 27 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem trang “Yeu cau”, dòng 27 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Yeu cau · dòng 27",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 27 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "copyFormat",
+          "sheet": "Menu Items",
+          "range": "I13:N19",
+          "source": "H13:H19",
+          "live": true
         }
       ]
     },
@@ -431,11 +564,21 @@
       "hint": "Xem trang “Yeu cau”, dòng 28 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 28",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 28 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Menu Items",
+          "range": "I14:N14",
+          "values": [
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ]
         }
       ]
     },
@@ -445,11 +588,15 @@
       "hint": "Xem trang “Yeu cau”, dòng 29 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 29",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 29 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.sheet",
+          "mosRequirement": true,
+          "mode": "copyFormula",
+          "sheet": "Menu Items",
+          "range": "I19:N19",
+          "source": "H19"
         }
       ]
     },
@@ -459,11 +606,21 @@
       "hint": "Xem trang “Yeu cau”, dòng 30 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 30",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 30 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Unit Sold",
+          "range": "B6:B29",
+          "sequence": 1
+        },
+        {
+          "type": "2016.detail",
+          "mosRequirement": true,
+          "mode": "keepFormats",
+          "sheet": "Unit Sold",
+          "range": "B6:B29"
         }
       ]
     },
@@ -575,14 +732,110 @@
     {
       "title": "Trong trang tính Working Schedule, tạo bảng phân công nhiệm vụ xoay tua cho 6…",
       "text": "Tự động điền\nTrong trang tính Working Schedule, tạo bảng phân công nhiệm vụ xoay tua cho 6 người trong 2 tuần bằng cách tạo danh sách tự động điền gồm {Mai, Lan, Cúc, Trúc, Sen, Đào} sau đó sử dụng chức năng tự động điền để điền dữ liệu cho bảng như hình.",
-      "hint": "Xem trang “Yeu cau”, dòng 33 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
+      "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "Yeu cau · dòng 33",
       "images": [],
-      "gradingStatus": "review",
+      "gradingStatus": "automatic",
       "checks": [
         {
-          "type": "manual.review",
-          "reason": "Xem trang “Yeu cau”, dòng 33 trong CLC_BTTL_Excel_Tuan6.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính."
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Working Schedule",
+          "range": "B4:K9",
+          "values": [
+            "Mai",
+            "Lan",
+            "Cúc",
+            "Trúc",
+            "Sen",
+            "Đào",
+            "Mai",
+            "Lan",
+            "Cúc",
+            "Trúc",
+            "Lan",
+            "Cúc",
+            "Trúc",
+            "Sen",
+            "Đào",
+            "Mai",
+            "Lan",
+            "Cúc",
+            "Trúc",
+            "Sen",
+            "Cúc",
+            "Trúc",
+            "Sen",
+            "Đào",
+            "Mai",
+            "Lan",
+            "Cúc",
+            "Trúc",
+            "Sen",
+            "Đào",
+            "Trúc",
+            "Sen",
+            "Đào",
+            "Mai",
+            "Lan",
+            "Cúc",
+            "Trúc",
+            "Sen",
+            "Đào",
+            "Mai",
+            "Sen",
+            "Đào",
+            "Mai",
+            "Lan",
+            "Cúc",
+            "Trúc",
+            "Sen",
+            "Đào",
+            "Mai",
+            "Lan",
+            "Đào",
+            "Mai",
+            "Lan",
+            "Cúc",
+            "Trúc",
+            "Sen",
+            "Đào",
+            "Mai",
+            "Lan",
+            "Cúc"
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Working Schedule",
+          "range": "B2:K2",
+          "values": [
+            43724,
+            43725,
+            43726,
+            43727,
+            43728,
+            43731,
+            43732,
+            43733,
+            43734,
+            43735
+          ]
+        },
+        {
+          "type": "2016.cells",
+          "mosRequirement": true,
+          "sheet": "Working Schedule",
+          "range": "A4:A9",
+          "values": [
+            "Bữa sáng",
+            "Bữa trưa",
+            "Bữa tối",
+            "Rửa bát",
+            "Giặt đồ",
+            "Gom rác"
+          ]
         }
       ]
     }

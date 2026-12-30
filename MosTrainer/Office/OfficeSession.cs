@@ -9,6 +9,7 @@ namespace MosTrainer.Office;
 public abstract class OfficeSession : IDisposable
 {
     private readonly List<string> _workDirs = new();
+    public OfficeSessionState State { get; private set; } = OfficeSessionState.Created;
 
     protected OfficeSession(string templatePath)
     {
@@ -42,19 +43,23 @@ public abstract class OfficeSession : IDisposable
 
     public void Start()
     {
-        WorkPath = CopyTemplate();
-        if (App == null) App = CreateApp();
+        ThrowIfDisposed();
+        State = OfficeSessionState.Starting;
         try
         {
-            Doc = OpenDocument(WorkPath);
+            WorkPath = CopyTemplate();
+            if (App == null) App = CreateApp();
+            try { Doc = Com.RetryBusy(() => OpenDocument(WorkPath)); }
+            catch (Exception ex) when (ex is COMException or InvalidComObjectException)
+            {
+                // Người dùng có thể đã tự đóng Office: tạo phiên mới rồi mở lại
+                Com.Release(App);
+                App = CreateApp();
+                Doc = Com.RetryBusy(() => OpenDocument(WorkPath));
+            }
+            State = OfficeSessionState.Ready;
         }
-        catch (Exception ex) when (ex is COMException or InvalidComObjectException)
-        {
-            // Người dùng có thể đã tự đóng Office: tạo phiên mới rồi mở lại
-            Com.Release(App);
-            App = CreateApp();
-            Doc = OpenDocument(WorkPath);
-        }
+        catch (Exception ex) { SetFailureState(ex); throw; }
     }
 
     /// <summary>Hủy mọi thay đổi và mở lại file mẫu từ đầu.</summary>
@@ -69,27 +74,41 @@ public abstract class OfficeSession : IDisposable
     /// <summary>Reactivates the current document, or reopens its existing work copy after Office was closed.</summary>
     public void Reopen()
     {
-        try { if (Doc != null) { Ping(); return; } }
-        catch (Exception ex) when (!Com.IsBusy(ex)) { }
-        if (string.IsNullOrEmpty(WorkPath) || !File.Exists(WorkPath)) throw new FileNotFoundException("Không tìm thấy bản làm bài hiện tại.", WorkPath);
-        Com.Release(Doc); Doc = null;
-        if (App == null) App = CreateApp();
-        try { Doc = OpenDocument(WorkPath); }
-        catch (Exception ex) when (ex is COMException or InvalidComObjectException)
+        ThrowIfDisposed();
+        try
         {
-            Com.Release(App); App = CreateApp();
-            Doc = OpenDocument(WorkPath);
+            try { if (Doc != null) { Ping(); return; } }
+            catch (Exception ex) when (!Com.IsBusy(ex)) { }
+            if (string.IsNullOrEmpty(WorkPath) || !File.Exists(WorkPath)) throw new FileNotFoundException("Không tìm thấy bản làm bài hiện tại.", WorkPath);
+            Com.Release(Doc); Doc = null;
+            if (App == null) App = CreateApp();
+            State = OfficeSessionState.Starting;
+            try { Doc = Com.RetryBusy(() => OpenDocument(WorkPath)); }
+            catch (Exception ex) when (ex is COMException or InvalidComObjectException)
+            {
+                Com.Release(App); App = CreateApp();
+                Doc = Com.RetryBusy(() => OpenDocument(WorkPath));
+            }
+            State = OfficeSessionState.Ready;
         }
+        catch (Exception ex) { SetFailureState(ex); throw; }
     }
 
     /// <summary>Gọi thử một thuộc tính để biết Office còn sống và không bận.</summary>
     public void Ping()
     {
-        _ = Com.Str(Doc.Name);
+        ThrowIfDisposed();
+        try
+        {
+            Com.RetryBusy(() => Com.Str(Doc.Name));
+            State = OfficeSessionState.Ready;
+        }
+        catch (Exception ex) { SetFailureState(ex); throw; }
     }
 
     public void Dispose()
     {
+        if (State == OfficeSessionState.Disposed) return;
         try { if (Doc != null) CloseDocument(); } catch { }
         try { if (App != null) QuitApp(); } catch { }
         Com.Release(Doc);
@@ -100,14 +119,23 @@ public abstract class OfficeSession : IDisposable
         {
             try { Directory.Delete(dir, true); } catch { }
         }
+        State = OfficeSessionState.Disposed;
     }
 
-    private dynamic CreateApp()
+    protected virtual dynamic CreateApp()
     {
         var type = Type.GetTypeFromProgID(ProgId)
             ?? throw new InvalidOperationException($"Máy chưa cài Microsoft {AppName} (không tìm thấy {ProgId}).");
         return Activator.CreateInstance(type);
     }
+
+    private void ThrowIfDisposed()
+    {
+        if (State == OfficeSessionState.Disposed) throw new ObjectDisposedException(GetType().Name);
+    }
+
+    private void SetFailureState(Exception error) =>
+        State = Com.IsBusy(error) ? OfficeSessionState.Busy : OfficeSessionState.Faulted;
 
     private string CopyTemplate()
     {
@@ -119,7 +147,10 @@ public abstract class OfficeSession : IDisposable
         File.SetAttributes(dest, FileAttributes.Normal);
         return dest;
     }
+
 }
+
+public enum OfficeSessionState { Created, Starting, Ready, Busy, Faulted, Disposed }
 
 internal sealed class WordSession : OfficeSession
 {

@@ -13,6 +13,11 @@ __MACOSX/
 *.log
 *.zip
 *.7z
+/Webadmin-ban-giao/
+*.pfx
+*.p12
+*.key
+__pycache__/
 
 # Local data and generated Office/package files
 *.sqlite
