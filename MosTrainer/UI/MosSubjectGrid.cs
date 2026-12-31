@@ -8,7 +8,6 @@ internal sealed class MosSubjectGrid : Panel
     private readonly List<MosAppCard> _items = new();
     private readonly List<Label> _headings = new();
     private List<MosAppCard[]> _rows = new();
-    private int _rowHeight;
 
     public MosSubjectGrid()
     {
@@ -74,30 +73,25 @@ internal sealed class MosSubjectGrid : Panel
     private static string VersionName(string office) =>
         office == OfficeVersions.Office365 ? "Microsoft 365 Apps" : "Microsoft " + OfficeVersions.Display(office);
 
-    public void FitHeight(int available)
-    {
-        _rowHeight = Math.Max(UiScale.Pixels(this,144), Math.Min(UiScale.Pixels(this,234),available / 3));
-        PlaceCards();
-    }
-
     private void PlaceCards()
     {
-        if (_rowHeight <= 0 || Width < 1) return;
+        if (Width < 1) return;
         int P(int n) => UiScale.Pixels(this,n);
+        int rowHeight = P(228);
         int gap = P(18);
         int width = Math.Max(1,(ClientSize.Width-P(12)-gap*2)/3);
         int heading = P(46);
-        int height = _rowHeight * _rows.Count;
+        int height = rowHeight * _rows.Count;
         if (Height != height) Height = height;
         for (int i = 0; i < _rows.Count; i++)
         {
-            int top = i * _rowHeight;
+            int top = i * rowHeight;
             _headings[i].SetBounds(0,top,ClientSize.Width,heading);
             for (int j = 0; j < _rows[i].Length; j++)
             {
                 var card = _rows[i][j];
                 card.TabIndex = i * 3 + j;
-                card.SetBounds(j*(width+gap),top+heading,width,_rowHeight-heading-P(6));
+                card.SetBounds(j*(width+gap),top+heading,width,rowHeight-heading-P(6));
             }
         }
     }

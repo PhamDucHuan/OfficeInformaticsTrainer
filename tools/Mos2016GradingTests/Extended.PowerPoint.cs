@@ -145,8 +145,12 @@
                 link.Action=7;
                 link.Hyperlink.Address="https://cait.tdtu.edu.vn";
                 Expect(18);link.Hyperlink.Address="https://example.org";Expect(18,false);
-                doc.SaveCopyAs(FileInCopy("MyPDF.pdf"),32);
+                string studentFolder = Directory.CreateDirectory(FileInCopy("T2_NguyenVanAn_123456")).FullName;
+                string pdf = Path.Combine(studentFolder, "MyPDF.pdf");
+                doc.SaveCopyAs(pdf,32);
                 Expect(21);
+                File.Move(pdf, FileInCopy("MyPDF.pdf"));
+                Expect(21,false);
                 break;
         }
     }

@@ -6,6 +6,23 @@ namespace MosTrainer.Grading;
 
 internal static partial class Mos2016Checks
 {
+    private static IEnumerable<string> StudentFolders(string root)
+    {
+        return Directory.EnumerateDirectories(root).Where(path =>
+            (File.GetAttributes(path) & FileAttributes.ReparsePoint) == 0 &&
+            Regex.IsMatch(Path.GetFileName(path), @"^T2_[\p{L}][\p{L} ._-]*_[A-Za-z0-9]*\d[A-Za-z0-9]*$", RegexOptions.IgnoreCase));
+    }
+
+    private static bool RecoveryFolder(string root, string selected, bool student)
+    {
+        if (string.IsNullOrWhiteSpace(root) || !Directory.Exists(selected)) return false;
+        var dir = new DirectoryInfo(selected);
+        if ((dir.Attributes & FileAttributes.ReparsePoint) != 0 ||
+            !string.Equals(dir.Parent?.FullName, new DirectoryInfo(root).FullName, StringComparison.OrdinalIgnoreCase)) return false;
+        return student ? Regex.IsMatch(dir.Name, @"^CLC_T2_[\p{L}][\p{L} ._-]*_[A-Za-z0-9]*\d[A-Za-z0-9]*$", RegexOptions.IgnoreCase)
+            : dir.Name.Equals("Van ban", StringComparison.OrdinalIgnoreCase);
+    }
+
     private static CheckResult Practice(dynamic doc, CheckArgs a)
     {
         string msg = a.Str("message", "Kiểm tra lại yêu cầu của bước này.");
@@ -51,8 +68,7 @@ internal static partial class Mos2016Checks
                     Items((object)s.SmartArt.AllNodes).Any(node=>Same((object)node.TextFrame2.TextRange.Text,a.Str("anchor")))),msg);
             case "folder":
                 string dir = Com.Str((object)doc.Path);
-                return Check(Directory.Exists(dir) && Directory.EnumerateDirectories(dir).Any(path =>
-                    Regex.IsMatch(Path.GetFileName(path), @"^T2_[\p{L}][\p{L} ._-]*_[A-Za-z0-9]*\d[A-Za-z0-9]*$", RegexOptions.IgnoreCase)), msg);
+                return Check(Directory.Exists(dir) && StudentFolders(dir).Any(), msg);
             case "normalView":
                 if (doc.Windows.Count == 0) return Fail(msg);
                 return Check(doc.Slides.Count >= 24 && doc.Windows[1].ViewType == 9 &&

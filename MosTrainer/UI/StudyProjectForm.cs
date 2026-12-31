@@ -613,6 +613,14 @@ public sealed partial class StudyProjectForm : Form
             _text.AppendText(L("\n\nThư mục lưu hiện tại: ", "\n\nCurrent save folder: ") + folder +
                 L("\nBấm Thư mục lưu… để đổi đường dẫn.", "\nSelect Save folder… to change it."));
         }
+        if (Current.ProgramKey == ExamPrograms.Mos && Current.OfficeVersionKey == OfficeVersions.Office2016 && Mos2016Workspace.UsesPracticeFolder(task))
+        {
+            string folder = _practiceSession?.ActiveMos2016Folder ?? Mos2016FolderSettings.Folder;
+            _text.AppendText(L("\n\nThư mục làm bài (Tài nguyên) — ", "\n\nPractice folder (Resources) — ") + folder);
+            _text.AppendText(_previewOnly
+                ? L("\nKhi bắt đầu, ứng dụng sẽ tạo thư mục con riêng cho lượt làm bài.", "\nA separate subfolder will be created when you start.")
+                : L("\nBấm Tài nguyên để mở thư mục. Tệp làm bài tại đây sẽ được dọn sau khi chấm xong.", "\nSelect Resources to open it. These practice files are removed after grading."));
+        }
         _hint.Enabled = _answersUnlocked && task.Guidance.Length > 0;
         _mark.Enabled = true;
         _check.Enabled = !_previewOnly && (!_dockWithOffice || _documentReady);
@@ -756,6 +764,7 @@ public sealed partial class StudyProjectForm : Form
                 UpdateProgress();
             }
             _documentReady = true;
+            if (_practiceSession.ActiveMos2016Folder != null && !_overview && _questions.SelectedIndex >= 0) ShowQuestion();
             _reference.Text = _combinedExam != null ? Current.App == "windows" ? L("Đã mở thư mục thực hành Windows phía trên. Các phần dùng chung thư mục của bộ đề.", "The Windows practice folder is open above. Exam sections use a shared folder.") : L("Đã mở ", "Opened ") + Current.AppDisplay + (Current.HasTemplate ? L(" trên bản sao riêng.", " as a separate working copy.") : L(" trắng vì phần này chưa có file đầu vào.", " with a blank file because the original is unavailable.")) + L(" Tự luyện theo đề gốc, chưa chấm tự động.", " Use the original exam instructions for self-review.")
                 : _dockWithOffice
                 ? Current.HasTemplate ? L("Đã mở ", "Opened ") + Current.AppDisplay + L(". Ctrl+S để lưu bài. Bấm Chấm câu này để kiểm tra bài đang mở.", ". Press Ctrl+S to save. Select Check question to check the open task.") : L("Đã mở ", "Opened ") + Current.AppDisplay + L(" trắng vì project chưa có file đầu vào. Các câu yêu cầu dữ liệu sẵn cần bổ sung file gốc.", " with a blank file. Add the original file for tasks that require existing data.")

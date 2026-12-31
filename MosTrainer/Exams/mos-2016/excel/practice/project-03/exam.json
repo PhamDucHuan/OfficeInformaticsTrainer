@@ -14,8 +14,8 @@
   "timeMinutes": 0,
   "tasks": [
     {
-      "title": "Lưu tập tin bai tap ve nha tuan 3.xlsx vào thư mục vừa tạo với tên là BAITAP1.xlsx>.",
-      "text": "Lưu tập tin bai tap ve nha tuan 3.xlsx vào thư mục vừa tạo với tên là BAITAP1.xlsx>.",
+      "title": "Lưu bai tap ve nha tuan 3.xlsx thành BAITAP1.xlsx trong Tài nguyên.",
+      "text": "Lưu bai tap ve nha tuan 3.xlsx thành BAITAP1.xlsx trong Tài nguyên.",
       "hint": "Xem trang “Yeu cau”, dòng 5 trong Bai tap Ve nha Tuan 3.xlsx. Đối chiếu yêu cầu với dữ liệu và hình mẫu của sổ tính.",
       "sourceReference": "Yeu cau · dòng 5",
       "images": [],

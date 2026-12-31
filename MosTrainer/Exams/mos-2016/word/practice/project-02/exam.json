@@ -41,7 +41,7 @@
     },
     {
       "title": "Tùy chỉnh thanh Ribbon bằng cách hiển thị thêm hoặc tắt bớt nút lệnh cho giống…",
-      "text": "Tùy chỉnh thanh Ribbon bằng cách hiển thị thêm hoặc tắt bớt nút lệnh cho giống hình sau: Chụp giao diện màn hình Word hiện tại và lưu thành tập tin Cau2.docx trong thư mục T2_HoTen_MSSV.\nPhần chấm bổ sung · Ngoài ảnh trong Cau2.docx, xuất tùy chỉnh vào Word.exportedUI. Chấm các nút Save, Undo và Redo trên Quick Access.",
+      "text": "Tùy chỉnh thanh Ribbon bằng cách hiển thị thêm hoặc tắt bớt nút lệnh cho giống hình sau: Chụp giao diện màn hình Word hiện tại và lưu thành tập tin Cau2.docx trong thư mục Tài nguyên.\nPhần chấm bổ sung · Ngoài ảnh trong Cau2.docx, xuất tùy chỉnh vào Word.exportedUI. Chấm các nút Save, Undo và Redo trên Quick Access.",
       "hint": "Mở Tài nguyên → BTTailop_2016_Tuan2.pdf, trang 1, câu 2 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "BTTailop_2016_Tuan2.pdf · trang 1, câu 2",
       "images": [

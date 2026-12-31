@@ -41,6 +41,17 @@ public partial class MainForm
                 try { ResultStore.Save(submission.Exam, student, training, results, submission.Elapsed, _accounts?.Profile.HistoryPath(submission.Exam.ProgramKey) ?? _studyLaunchOptions.HistoryPath); }
                 catch (Exception ex) { historyError = ex.Message; }
                 ShowSubmittedResult(submission.Exam, student, results, submission.Elapsed, training, englishQuestions);
+                while (submission.CanRetryCleanup)
+                {
+                    var choice = MessageBox.Show(this,
+                        L("Đóng các tệp của bài tập còn mở rồi bấm Thử lại. Bấm Hủy để giữ tệp còn lại.", "Close open practice files and retry. Cancel to keep the remaining files.")
+                        + "\n\n" + submission.CleanupWarning, L("Dọn thư mục làm bài", "Clean practice folder"),
+                        MessageBoxButtons.RetryCancel, MessageBoxIcon.Warning);
+                    if (choice != DialogResult.Retry) break;
+                    submission.RetryCleanup();
+                }
+                if (!submission.CanRetryCleanup && submission.CleanupWarning.Length > 0)
+                    MessageBox.Show(this, submission.CleanupWarning, L("Chưa dọn hết thư mục làm bài", "Some practice files were retained"), MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 if (historyError.Length > 0) _breadcrumb.Text = L("Đã chấm bài; chưa lưu được lịch sử: ", "Graded, but could not save score history: ") + historyError;
             }
             catch (Exception ex)

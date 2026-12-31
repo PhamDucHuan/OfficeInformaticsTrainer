@@ -38,6 +38,7 @@ public sealed class AccountProfile
         return new StudyLaunchOptions
         {
             WorkspaceRoot = Path.Combine(DataRoot, "Work"),
+            Mos2016Folder = () => Mos2016FolderSettings.Folder,
             CheckpointRoot = Path.Combine(DataRoot, "SavedProjects")
         };
     }

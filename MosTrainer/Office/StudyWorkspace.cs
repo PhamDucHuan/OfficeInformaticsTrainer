@@ -13,6 +13,11 @@ public static class StudyWorkspace
         string root = outputRoot ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "MOS Trainer",
             exam.ProgramKey == ExamPrograms.Mos ? "Bai-luyen-" + exam.OfficeVersionKey : exam.ProgramKey == ExamPrograms.Basic ? "Bai-luyen-CNTT-co-ban" : "Bai-luyen-CNTT-nang-cao");
         string folder = Path.Combine(root, exam.Id, DateTime.Now.ToString("yyyyMMdd-HHmmss") + "-" + Guid.NewGuid().ToString("N")[..8]);
+        return Populate(exam, source, folder);
+    }
+
+    internal static (string Folder, string Document) Populate(Exam exam, string source, string folder)
+    {
         Directory.CreateDirectory(folder);
         string document = source == null ? "" : Path.Combine(folder, Path.GetFileName(source));
         if (!string.IsNullOrEmpty(exam.ResourcesPath) && Directory.Exists(exam.ResourcesPath))

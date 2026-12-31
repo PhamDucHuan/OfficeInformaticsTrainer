@@ -23,13 +23,25 @@ public sealed class StudySubmission
     public TimeSpan Elapsed { get; }
     public IReadOnlyList<SubmittedProject> Projects { get; }
     internal IReadOnlyDictionary<ExamTask, TaskResult> LiveResults { get; init; } = new Dictionary<ExamTask, TaskResult>();
+    internal Mos2016Workspace Workspace { get; init; }
+    public string CleanupWarning { get; private set; } = "";
+    internal bool CanRetryCleanup { get; private set; }
+
+    internal void RetryCleanup()
+    {
+        if (!CanRetryCleanup) return;
+        CleanupWarning = Workspace.Cleanup();
+        CanRetryCleanup = CleanupWarning.Length > 0;
+    }
     private readonly Func<ISubmissionDocumentReader> _readerFactory;
     public StudySubmission(Exam exam, string folder, TimeSpan elapsed, IReadOnlyList<SubmittedProject> projects, Func<ISubmissionDocumentReader> readerFactory)
     { Exam = exam; Folder = folder; Elapsed = elapsed; Projects = projects; _readerFactory = readerFactory; }
 
     public List<TaskResult> Grade(Action<int, int> progress = null)
     {
+        CanRetryCleanup = false;
         var results = new List<TaskResult>();
+        bool readFailed = false;
         int total = Projects.Sum(p => p.Project.Tasks.Count);
         foreach (var saved in Projects)
         {
@@ -38,7 +50,7 @@ public sealed class StudySubmission
             bool attempted = saved.Path != null;
             if (attempted && saved.Project.Tasks.Any(Grader.NeedsDocument) && saved.Project.App != "windows")
                 try { document = reader.Open(saved.Project, saved.Path); }
-                catch (Exception ex) { openError = ex.Message; }
+                catch (Exception ex) { readFailed = true; openError = ex.Message; }
             for (int local = 0; local < saved.Project.Tasks.Count; local++)
             {
                 var task = saved.Project.Tasks[local]; TaskResult result;
@@ -54,10 +66,21 @@ public sealed class StudySubmission
                         reader.PrepareQuestion(saved.Project, task, document);
                         result = Grader.GradeTask(results.Count, task, document);
                     }
-                    catch (Exception ex) { result = Unchecked(results.Count, task, "Chưa chấm được câu này: " + ex.Message, true); }
+                    catch (Exception ex) { readFailed = true; result = Unchecked(results.Count, task, "Chưa chấm được câu này: " + ex.Message, true); }
                 }
                 result.ProjectId = saved.Project.Id; result.ProjectNumber = saved.Project.ProjectNumber; result.LocalIndex = local;
                 results.Add(result); progress?.Invoke(results.Count, total);
+            }
+        }
+        // Readers have released their Office handles. Never clean on save, cancellation or failed grading.
+        if (Workspace != null && results.Count == total && total > 0)
+        {
+            if (readFailed)
+                CleanupWarning = L("Giữ lại tệp vì không đọc được một phần bài nộp.", "Files retained because some answers could not be read.");
+            else
+            {
+                CanRetryCleanup = true;
+                RetryCleanup();
             }
         }
         return results;

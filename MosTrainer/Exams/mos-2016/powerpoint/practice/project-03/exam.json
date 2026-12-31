@@ -14,8 +14,8 @@
   "timeMinutes": 0,
   "tasks": [
     {
-      "title": "Trên ổ đĩa sinh viên, tạo thư mục T2_HOTEN_MSSV để lưu bài tập.",
-      "text": "Trên ổ đĩa sinh viên, tạo thư mục T2_HOTEN_MSSV để lưu bài tập.\nTạo thư mục con trong thư mục Tài nguyên của bài làm. Thay HOTEN và MSSV bằng họ tên và mã số của bạn.",
+      "title": "Tạo thư mục T2_HOTEN_MSSV trong Tài nguyên.",
+      "text": "Tạo thư mục T2_HOTEN_MSSV trong Tài nguyên.\nThay HOTEN và MSSV bằng họ tên và mã số của bạn.",
       "hint": "Xem yêu cầu và kiểm tra kết quả trong tệp bài làm.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 1",
       "images": [],
@@ -462,7 +462,7 @@
     },
     {
       "title": "Tạo Handouts cho bài thuyết trình chọn layout Blank lines below slides lưu với…",
-      "text": "Tạo Handouts cho bài thuyết trình chọn layout Blank lines below slides lưu với tên MyHandout trên ổ đĩa sinh viên. (File Export)",
+      "text": "Tạo Handouts với bố cục Blank lines below slides. Lưu MyHandout.docx trong Tài nguyên.",
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 20",
       "images": [],
@@ -481,8 +481,8 @@
       ]
     },
     {
-      "title": "Xuất bài thuyết trình dạng PDF lưu với tên MyPDF trong thư mục đã tạo ở câu 1.",
-      "text": "Xuất bài thuyết trình dạng PDF lưu với tên MyPDF trong thư mục đã tạo ở câu 1.",
+      "title": "Xuất MyPDF.pdf vào thư mục T2_HOTEN_MSSV đã tạo ở câu 1 trong Tài nguyên.",
+      "text": "Xuất MyPDF.pdf vào thư mục T2_HOTEN_MSSV đã tạo ở câu 1 trong Tài nguyên.",
       "hint": "Mở Tài nguyên → BT_PowerPoint_2.docx, bài tổng hợp 3.",
       "sourceReference": "BT_PowerPoint_2.docx · bài 3, mục 21",
       "images": [],
@@ -491,7 +491,8 @@
         {
           "type": "2016.file",
           "mosRequirement": true,
-          "name": "MyPDF.pdf"
+          "name": "MyPDF.pdf",
+          "folder": "student"
         }
       ]
     }

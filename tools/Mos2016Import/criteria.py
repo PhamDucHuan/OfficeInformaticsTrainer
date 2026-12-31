@@ -505,7 +505,7 @@ pp(17,'cover',count=26,layout=1,texts=['Bài giảng Powerpoint','Trường ĐH 
 pp(18,'web',host='cait.tdtu.edu.vn',text='Trường ĐH Tôn Đức Thắng')
 pp(19,'ink');manual(19,'vị trí các vòng tròn')
 out(20,'MyHandout.docx');manual(20,'bố cục Blank lines below slides')
-out(21,'MyPDF.pdf')
+out(21,'MyPDF.pdf')['folder']='student'
 
 # Excel charts, layout, page setup and mixed review projects.
 def shape(q,s,kind=13,**kw):return op(q,s,'object',kind=kind,**kw)
@@ -681,7 +681,7 @@ for n in range(1,64):
         if line.startswith('Kiểm tra văn bản và xóa các thông tin'):doc(q,RemovePersonalInformation=True)
         if 'sao cho tương thích với các phiên bản cũ' in line:out(q,line.split('với tên ')[1].split()[0]+'.doc')
         if 'Thêm thuộc tính tiêu đề (Title)' in line:title(q,line.split('“')[1].split('”')[0])
-        if line.startswith('Đổi thư mục lưu tự động'):live(wd(q,'folder'))
+        if (n,q) in ((3,13),(5,13)):live(wd(q,'folder'))
         if 'Tách văn bản thành 2 phần' in line:live(doc(q,ActiveWindow__Split=True))
         if 'Mở một cửa sổ mới' in line or 'Mở thêm một cửa sổ' in line or 'Mở văn bản hiện tại trong một cửa sổ' in line:live(doc(q,Windows__Count=atleast(2)))
     if n in [2,3,4,5]:
@@ -1414,6 +1414,30 @@ practice.install(sys.modules[__name__])
 import complete
 complete.install(sys.modules[__name__],practice)
 
+def practice_location(a,n,q,t):
+    # "Tài nguyên" opens the active OfficeTrainer attempt, including after resume.
+    key=a,n,q
+    if key==('p',3,1):
+        t['title']='Tạo thư mục T2_HOTEN_MSSV trong Tài nguyên.'
+        t['text']=t['title']+'\nThay HOTEN và MSSV bằng họ tên và mã số của bạn.'
+    elif key==('p',3,20):
+        t['text']='Tạo Handouts với bố cục Blank lines below slides. Lưu MyHandout.docx trong Tài nguyên.'
+    elif key==('p',3,21):
+        t['title']=t['text']='Xuất MyPDF.pdf vào thư mục T2_HOTEN_MSSV đã tạo ở câu 1 trong Tài nguyên.'
+    elif key==('x',3,1):
+        t['title']=t['text']='Lưu bai tap ve nha tuan 3.xlsx thành BAITAP1.xlsx trong Tài nguyên.'
+    elif a=='w' and n==1:
+        t['text']=t['text'].replace('thư mục Tuan1','thư mục Tài nguyên')
+    elif a=='w' and n in (2,3) and q==2:
+        t['text']=t['text'].replace('thư mục T2_HoTen_MSSV','thư mục Tài nguyên')
+    elif a=='w' and n in (3,5) and q==13:
+        t['title']='Đổi thư mục AutoRecover thành “Van ban”.'
+        t['text']='Tạo thư mục con “Van ban” trong Tài nguyên. Chọn thư mục này làm vị trí lưu tự động (AutoRecover) của Word.'
+    elif key==('w',4,8):
+        t['text']='Trong Tài nguyên, tạo thư mục CLC_T2_HoTen_MSSV với họ tên và mã số của bạn. Đặt Word tự động lưu sau mỗi 3 phút, chọn thư mục vừa tạo làm vị trí AutoRecover.'
+    elif key==('w',9,11):
+        t['text']=t['text'].replace('thư mục CLC_T3_HoTen_MSSV với tên là MyTheme.', 'Tài nguyên với tên MyTheme.thmx.')
+
 def generate():
     counts=collections.Counter()
     pending=[]
@@ -1427,6 +1451,7 @@ def generate():
                 if a=='x' and (i,q) in corrected:
                     t['text']=corrected[i,q]
                     t['title']=t['text'][:82]
+                practice_location(a,n,q,t)
                 checks=spec.get((app,i,q)) or [dict(type='manual.review',reason=t['hint'].split(' Bấm “Chấm câu này”')[0])]
                 live_hint=' Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.'
                 t['hint']=t['hint'].replace(live_hint,'')

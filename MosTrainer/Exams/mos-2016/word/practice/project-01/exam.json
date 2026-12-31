@@ -15,7 +15,7 @@
   "tasks": [
     {
       "title": "Tạo một tập tin mới trong Word 2016, chọn font chữ VNI-Script, cỡ chữ 32. Chọn bộ…",
-      "text": "Tạo một tập tin mới trong Word 2016, chọn font chữ VNI-Script, cỡ chữ 32. Chọn bộ mã VNI Windows trong Unikey. Nhập nội dung sau và lưu lại thành tập tin Baitho.docx trong thư mục Tuan1:\nNam quốc sơn hà Nam đế cư\nTiệt nhiên phân định tại thiên thư\nNhư hà nghịch lỗ lai xâm phạm?\nNhữ đẳng hành khan thủ bại hư!",
+      "text": "Tạo một tập tin mới trong Word 2016, chọn font chữ VNI-Script, cỡ chữ 32. Chọn bộ mã VNI Windows trong Unikey. Nhập nội dung sau và lưu lại thành tập tin Baitho.docx trong thư mục Tài nguyên:\nNam quốc sơn hà Nam đế cư\nTiệt nhiên phân định tại thiên thư\nNhư hà nghịch lỗ lai xâm phạm?\nNhữ đẳng hành khan thủ bại hư!",
       "hint": "Xem câu 44 trong Bai Tap Tuan 1.pdf. Chọn bảng mã phù hợp với phông chữ trước khi gõ. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Bai Tap Tuan 1.pdf · trang 3, câu 44",
       "images": [
@@ -62,7 +62,7 @@
     },
     {
       "title": "Thay đổi font chữ thành .VNTime, cỡ chữ 18. Chọn bộ mã TCVN3 (ABC) trong Unikey.…",
-      "text": "Thay đổi font chữ thành .VNTime, cỡ chữ 18. Chọn bộ mã TCVN3 (ABC) trong Unikey. Nhập tiếp nội dung sau và lưu tập tin với tên ThoThuphap.docx tại thư mục Tuan1.\nDịch thơ\nSông núi nước Nam, vua Nam ở,\nRành rành phân định tại sách trời\nCớ sao lũ giặc sang xâm phạm\nChúng bay sẽ bị đánh tơi bời",
+      "text": "Thay đổi font chữ thành .VNTime, cỡ chữ 18. Chọn bộ mã TCVN3 (ABC) trong Unikey. Nhập tiếp nội dung sau và lưu tập tin với tên ThoThuphap.docx tại thư mục Tài nguyên.\nDịch thơ\nSông núi nước Nam, vua Nam ở,\nRành rành phân định tại sách trời\nCớ sao lũ giặc sang xâm phạm\nChúng bay sẽ bị đánh tơi bời",
       "hint": "Xem câu 45 trong Bai Tap Tuan 1.pdf. Chọn bảng mã phù hợp với phông chữ trước khi gõ. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "Bai Tap Tuan 1.pdf · trang 3, câu 45",
       "images": [

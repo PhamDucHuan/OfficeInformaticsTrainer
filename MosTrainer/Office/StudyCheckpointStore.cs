@@ -7,6 +7,7 @@ internal sealed class StudyCheckpoint
 {
     public string Folder { get; set; }
     public Dictionary<string, string> Documents { get; set; } = new();
+    public Guid[] Mos2016Attempts { get; set; }
     public DateTime SavedUtc { get; set; }
     public string CurrentProjectId { get; set; } = "";
 }

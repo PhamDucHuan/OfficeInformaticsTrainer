@@ -5,7 +5,7 @@ using MosTrainer.Models;
 using MosTrainer.Office;
 using MosTrainer.UI;
 
-internal static class Program
+public static class Program
 {
     static string Root, Output;
     static readonly List<object> Rows = new();
@@ -17,7 +17,7 @@ internal static class Program
         // Pin the fixture language in this process only.
         typeof(MainForm).Assembly.GetType("MosTrainer.UiLanguage").GetProperty("English").SetValue(null, false);
         Root = Path.GetFullPath(args[0]); Output = Path.Combine(Root, "artifacts", "completion", Guid.NewGuid().ToString("N")); Directory.CreateDirectory(Output);
-        try { if (args.Contains("--view-only")) NativeView(); else if (args.Contains("--office")) Native(); else { Scoring(); Submission(); Mos2016IntermediateSteps(); Ui(); Mos2016Ui(); } }
+        try { if (args.Contains("--view-only")) NativeView(); else if (args.Contains("--office")) Native(); else { Scoring(); Submission(); Mos2016IntermediateSteps(); Mos2016WorkspaceTests(); Ui(); Mos2016Ui(); } }
         catch (Exception ex) { Check("Run completes: " + ex, false); }
         File.WriteAllText(Path.Combine(Output, "results.json"), JsonSerializer.Serialize(new { checks = Rows.Count, failures = Failures, results = Rows }, new JsonSerializerOptions { WriteIndented = true }));
         Console.WriteLine($"DONE {Rows.Count} checks, {Failures} failures. {Output}"); return Failures == 0 ? 0 : 1;
@@ -70,6 +70,113 @@ internal static class Program
         var results = submitted.Grade();
         Check("2016: live and saved steps combine once", results.Count == 2 && results.All(r => r.Passed)
             && ExamScoring.Evaluate(exam, results) is { Score: 100, Maximum: 100, Passed: true });
+    }
+
+    static void Mos2016WorkspaceTests()
+    {
+        string parent = Path.Combine(Output, "Thư mục khác");
+        string folder = Mos2016FolderSettings.Under(parent);
+        Check("OfficeTrainer inside Documents, no doubled folder", Mos2016FolderSettings.DefaultFolder ==
+            Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments),"OfficeTrainer") &&
+            Mos2016FolderSettings.Under(folder) == folder);
+        Directory.CreateDirectory(folder);
+        string unrelated = Path.Combine(folder,"MyPDF.pdf");
+        File.WriteAllText(unrelated,"personal");
+        var bank = ExamLoader.LoadAll(Path.Combine(Root, "MosTrainer", "Exams"), new List<string>());
+        Exam Find(string app,int number) => bank.Single(e=>e.OfficeVersionKey=="2016" && e.App==app && e.ProjectNumber==number);
+        var exam = Find("powerpoint",3);
+        var options = new StudyLaunchOptions
+        {
+            Mos2016Folder = () => folder, WorkspaceRoot = Path.Combine(Output,"private"),
+            LauncherFactory = () => new Fake(), SubmissionReaderFactory = () => new Reader(() => { })
+        };
+        if (Environment.GetCommandLineArgs().Contains("--all-workspaces"))
+        {
+            // Exercise actual templates and relative resources without changing or running the exam criteria.
+            int tested = 0;
+            foreach (var source in bank.Where(e => e.ProgramKey == "mos" && e.OfficeVersionKey == "2016"))
+            {
+                var copy = Fixture(source.App, "practice", source.ProjectNumber, 1, template: source.Template);
+                copy.OfficeVersion = "2016";
+                copy.Folder = source.Folder;
+                copy.ResourcesFolder = source.ResourcesFolder;
+                using var session = new StudyPracticeSession(copy, options, true);
+                var work = session.FilesFor(copy);
+                if (!File.Exists(work.Document) || Path.GetDirectoryName(work.Folder) != folder ||
+                    Directory.EnumerateFiles(source.ResourcesPath,"*",SearchOption.AllDirectories).Any(resource =>
+                        !File.Exists(Path.Combine(work.Folder, Path.GetRelativePath(source.ResourcesPath,resource)))))
+                    throw new InvalidDataException(source.Id);
+                var submission = session.Submit(copy,TimeSpan.Zero);
+                submission.Grade();
+                if (Directory.Exists(work.Folder)) throw new IOException(source.Id + " " + submission.CleanupWarning);
+                tested++;
+            }
+            Check("All 110 MOS 2016 workspaces copy and clean", tested == 110);
+        }
+        string first;
+        using (var study = new StudyPracticeSession(exam,options,true))
+        {
+            study.Open(exam);
+            first = study.FilesFor(exam).Folder;
+            Check("2016 folder contains template and resources", Path.GetDirectoryName(first)==folder && File.Exists(study.FilesFor(exam).Document));
+            string child = Directory.CreateDirectory(Path.Combine(first, "T2_NguyenVanAn_123456")).FullName;
+            File.WriteAllText(Path.Combine(first,"MyPDF.pdf"),"%PDF-1.4"+new string(' ',36));
+            Check("PPT3 needs the folder from question 1", study.CheckQuestion(exam,0).Passed==true && study.CheckQuestion(exam,20).Passed==false);
+            File.Copy(Path.Combine(first,"MyPDF.pdf"),Path.Combine(child,"MyPDF.pdf"));
+            Check("PPT3 nested PDF passes", study.CheckQuestion(exam,20).Passed==true);
+            study.SaveProject();
+            Check("Saving without grading retains files",Directory.Exists(child));
+        }
+        using (var study = new StudyPracticeSession(exam,options))
+        {
+            study.Open(exam);
+            string active = study.FilesFor(exam).Folder;
+            Check("Resume under OfficeTrainer with the nested file", active!=first && Path.GetDirectoryName(active)==folder &&
+                study.CheckQuestion(exam,20).Passed==true);
+            var submitted = study.Submit(exam, TimeSpan.Zero);
+            Check("Files remain until grading", Directory.Exists(active) && Directory.Exists(first));
+            var results = submitted.Grade();
+            Check("Grade first, then clean just this attempt", results[20].Passed && !Directory.Exists(active) &&
+                !Directory.Exists(first) && Directory.Exists(folder) && File.ReadAllText(unrelated)=="personal" &&
+                File.Exists(submitted.Projects.Single().Path) && File.Exists(exam.TemplatePath) && submitted.CleanupWarning.Length==0);
+        }
+        foreach (var (number,index,name) in new[]{(3,12,"Van ban"),(4,7,"CLC_T2_Huan_123"),(5,12,"Van ban")})
+        {
+            var question = Find("word",number).Tasks[index];
+            var doc = new AnswerDocument { Path=Directory.CreateDirectory(Path.Combine(Output,"Word"+number)).FullName };
+            doc.Application.Options.DefaultFilePath[5] = Directory.CreateDirectory(Path.Combine(parent,name)).FullName;
+            Check("Wrong recovery location rejected "+number, Grader.CheckQuestion(index,question,doc).Passed==false);
+            doc.Application.Options.DefaultFilePath[5] = Directory.CreateDirectory(Path.Combine(doc.Path,name)).FullName;
+            Check("Recovery folder under current attempt "+number, Grader.CheckQuestion(index,question,doc).Passed==true);
+        }
+        var basic = Fixture("excel","practice",1,1);
+        basic.OfficeVersion = "2016";
+        using (var session = new StudyPracticeSession(basic, options, true))
+        {
+            session.Open(basic);
+            string work = session.FilesFor(basic).Folder;
+            var submitted = session.Submit(basic, TimeSpan.Zero);
+            try { submitted.Grade((_,_) => throw new OperationCanceledException()); }
+            catch (OperationCanceledException) { }
+            Check("Interrupted grading does not clean",Directory.Exists(work));
+            submitted.Grade();
+            Check("Excel folder cleaned after grading",!Directory.Exists(work));
+        }
+        using (var session = new StudyPracticeSession(basic, options, true))
+        {
+            session.Open(basic);
+            string work = session.FilesFor(basic).Folder;
+            string locked = Path.Combine(work,"locked.csv");
+            File.WriteAllText(locked,"test");
+            var submitted = session.Submit(basic, TimeSpan.Zero);
+            using (File.Open(locked,FileMode.Open,FileAccess.Read,FileShare.None))
+            {
+                submitted.Grade();
+                Check("Locked file reported without erasing the result",submitted.CleanupWarning.Contains(work) && File.Exists(locked));
+            }
+            submitted.Grade();
+            Check("Cleanup can retry after unlock",!Directory.Exists(work) && submitted.CleanupWarning.Length==0);
+        }
     }
 
     static void Submission()
@@ -246,13 +353,21 @@ internal static class Program
     sealed class Fake:IStudyApplicationLauncher
     {
         public Dictionary<string,string> Answers=new();public bool Closed;public string Last;
-        public object GetDocument(Exam exam, string document) => new AnswerDocument { Answer = Answers[document] };
+        public object GetDocument(Exam exam, string document) => new AnswerDocument { Answer = Answers[document], Path = Path.GetDirectoryName(document) };
         public IReadOnlyList<string> OpenDocumentPaths=>Answers.Keys.ToList();
         public void Open(Exam exam,string folder,string document){Last=document;if(!Answers.ContainsKey(document)){if(!File.Exists(document))File.WriteAllText(document,"wrong");Answers[document]=File.ReadAllText(document);}}
         public void SaveDocuments(IReadOnlyDictionary<string,string> paths){foreach(var pair in paths)if(Answers.TryGetValue(pair.Key,out string text))File.WriteAllText(pair.Value,text);}
         public void CloseDocuments(){Closed=true;Answers.Clear();}public void Dispose(){}
     }
-    public class AnswerDocument { public string Answer {get;set;} }
+    public class AnswerDocument
+    {
+        public string Answer {get;set;}
+        public string Path {get;set;}
+        public AnswerDocument Application => this;
+        public AnswerDocument Options => this;
+        public int SaveInterval => 3;
+        public string[] DefaultFilePath {get;} = new string[6];
+    }
     sealed class Reader(Action onOpen):ISubmissionDocumentReader
     {public object Open(Exam project,string path){onOpen();return new AnswerDocument{Answer=File.ReadAllText(path)};}public void Dispose(){} }
 }

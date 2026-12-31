@@ -11,6 +11,7 @@ public sealed class StudyOpenedDocument
     public object Document { get; init; }
     public IntPtr WindowHandle { get; init; }
     public bool CreatedBlank { get; init; }
+    internal string PreviousRecoveryFolder { get; set; }
 }
 
 /// <summary>Opens the requested Microsoft Office application, retaining its document across section switches.</summary>
@@ -98,6 +99,10 @@ public sealed class OfficeStudyApplicationLauncher : IStudyApplicationLauncher
                 App = part.App, Path = document, Application = app, Document = doc,
                 WindowHandle = Handle(part.App, app, doc), CreatedBlank = create
             };
+            if (part.ProgramKey == ExamPrograms.Mos && part.OfficeVersionKey == OfficeVersions.Office2016 &&
+                part.App == "word" && part.Tasks.Any(t => t.Checks.Any(c =>
+                    c.TryGetProperty("mode", out var mode) && mode.GetString() is "recovery" or "folder")))
+                opened.PreviousRecoveryFolder = (string)app.Options.DefaultFilePath[5];
             _documents[document] = opened;
             Activate(opened);
         }
@@ -202,6 +207,18 @@ public sealed class OfficeStudyApplicationLauncher : IStudyApplicationLauncher
         }
     }
 
+    private static void RestoreRecoveryFolder(StudyOpenedDocument opened)
+    {
+        if (string.IsNullOrEmpty(opened.PreviousRecoveryFolder)) return;
+        dynamic options = ((dynamic)opened.Application).Options;
+        string current = (string)options.DefaultFilePath[5];
+        string work = Path.GetDirectoryName(opened.Path);
+        if (!string.IsNullOrWhiteSpace(current) &&
+            (current.Equals(work, StringComparison.OrdinalIgnoreCase) ||
+             current.StartsWith(work + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase)))
+            options.DefaultFilePath[5] = opened.PreviousRecoveryFolder;
+    }
+
     public void CloseDocuments()
     {
         var closed = new List<StudyOpenedDocument>();
@@ -217,6 +234,7 @@ public sealed class OfficeStudyApplicationLauncher : IStudyApplicationLauncher
             {
                 if (exists)
                 {
+                    RestoreRecoveryFolder(opened);
                     if (opened.App == "word") doc.Close(0);
                     else if (opened.App == "excel") doc.Close(false);
                     else { doc.Saved = -1; doc.Close(); }
@@ -249,6 +267,8 @@ public sealed class OfficeStudyApplicationLauncher : IStudyApplicationLauncher
         _folders.Dispose();
         foreach (var opened in _documents.Values)
         {
+            try { RestoreRecoveryFolder(opened); }
+            catch (COMException) { /* Word was closed separately. */ }
             Com.Release(opened.Document);
             Com.Release(opened.Application);
         }

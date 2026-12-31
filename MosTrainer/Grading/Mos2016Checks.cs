@@ -462,10 +462,12 @@ internal static partial class Mos2016Checks
     {
         string dir = Com.Str((object)doc.Path), name = a.Str("name");
         if (!Directory.Exists(dir)) return Review("Cần mở thư mục bài làm để kiểm tra tệp xuất.");
-        foreach (string file in Directory.EnumerateFiles(dir))
+        bool student = a.Str("folder") == "student";
+        var folders = student ? StudentFolders(dir) : new[] { dir };
+        foreach (string file in folders.SelectMany(folder => Directory.EnumerateFiles(folder)))
         {
             string leaf = Path.GetFileName(file);
-            if (leaf.StartsWith("~$") || !Same(leaf, name) && !(name.StartsWith("*.") && Same(Path.GetExtension(file), name.Substring(1)))) continue;
+            if ((File.GetAttributes(file) & FileAttributes.ReparsePoint) != 0 || leaf.StartsWith("~$") || !Same(leaf, name) && !(name.StartsWith("*.") && Same(Path.GetExtension(file), name.Substring(1)))) continue;
             using var stream = new FileStream(file, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete);
             if (stream.Length < 16) continue;
             if (a.Str("original") is string original)
@@ -513,7 +515,7 @@ internal static partial class Mos2016Checks
             }
             return Ok();
         }
-        return Fail("Chưa tìm thấy " + name + " trong thư mục bài làm.");
+        return Fail("Chưa tìm thấy " + name + (student ? " trong thư mục T2_HOTEN_MSSV của câu 1." : " trong thư mục bài làm."));
     }
 
     private static IEnumerable<dynamic> Items(object collection) => MosRequirementChecks.Items(collection);
@@ -887,7 +889,7 @@ internal static partial class Mos2016Checks
                     catch (System.Runtime.InteropServices.COMException ex) when (!Com.IsBusy(ex)) { return Fail(msg); }
                 }
                 return Ok();
-            case "folder": return Check(Norm((object)doc.Application.Options.DefaultFilePath[5]).TrimEnd('\\').EndsWith("\\Van ban", StringComparison.OrdinalIgnoreCase), msg);
+            case "folder": return Check(RecoveryFolder((string)doc.Path, (string)doc.Application.Options.DefaultFilePath[5], false), msg);
             case "entry":
                 try { return Check(Same((object)doc.Application.AutoCorrect.Entries[a.Str("name")].Value, a.Str("value")), msg); }
                 catch (System.Runtime.InteropServices.COMException ex) when (!Com.IsBusy(ex)) { return Fail(msg); }

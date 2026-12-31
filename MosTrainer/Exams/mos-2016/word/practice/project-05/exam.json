@@ -280,8 +280,8 @@
       ]
     },
     {
-      "title": "Đổi thư mục lưu tự động thành thư mục “Van ban” (Cần tạo thư mục “Van ban”).",
-      "text": "Đổi thư mục lưu tự động thành thư mục “Van ban” (Cần tạo thư mục “Van ban”).",
+      "title": "Đổi thư mục AutoRecover thành “Van ban”.",
+      "text": "Tạo thư mục con “Van ban” trong Tài nguyên. Chọn thư mục này làm vị trí lưu tự động (AutoRecover) của Word.",
       "hint": "Mở Tài nguyên → CLC_BTVN_Word2016_Tuan2.pdf, trang 1, câu 13 để xem bố cục và minh họa. Bấm “Chấm câu này” ngay sau khi làm bước này để ghi nhận trước khi chuyển bước.",
       "sourceReference": "CLC_BTVN_Word2016_Tuan2.pdf · trang 1, câu 13",
       "images": [
@@ -293,7 +293,7 @@
           "type": "2016.word",
           "mosRequirement": true,
           "mode": "folder",
-          "label": "Đổi thư mục lưu tự động thành thư mục “Van ban” (Cần tạo thư mục “Van ban”)",
+          "label": "Đổi thư mục AutoRecover thành “Van ban”",
           "live": true
         }
       ]

@@ -54,6 +54,9 @@ internal static class UiArt
             case "advanced":
                 Line(new(2,8),new(12,3),new(22,8),new(12,13),new(2,8));
                 Line(new(3,13),new(12,17),new(21,13)); Line(new(3,17),new(12,21),new(21,17)); break;
+            case "settings":
+                g.DrawLine(p,3,7,7,7); g.DrawEllipse(p,7,4,6,6); g.DrawLine(p,13,7,21,7);
+                g.DrawLine(p,3,17,11,17); g.DrawEllipse(p,11,14,6,6); g.DrawLine(p,17,17,21,17); break;
             case "help":
                 g.DrawEllipse(p,2,2,20,20); g.DrawArc(p,9,6,6,6,180,265); g.DrawLine(p,12,12,12,13); g.DrawLine(p,12,17,12,17.2f); break;
             case "logout":

@@ -274,7 +274,7 @@
     },
     {
       "title": "Mở BT2.docx (nếu tập tin chưa mở). Đổi màu chủ đề thành Violet II. Đổi font chủ…",
-      "text": "Mở BT2.docx (nếu tập tin chưa mở). Đổi màu chủ đề thành Violet II. Đổi font chủ đề thành Georgia. Lưu chủ đề vừa thay đổi trong thư mục CLC_T3_HoTen_MSSV với tên là MyTheme. Lưu tập tin với tên mới là BT3.docx.",
+      "text": "Mở BT2.docx (nếu tập tin chưa mở). Đổi màu chủ đề thành Violet II. Đổi font chủ đề thành Georgia. Lưu chủ đề vừa thay đổi trong Tài nguyên với tên MyTheme.thmx. Lưu tập tin với tên mới là BT3.docx.",
       "hint": "Mở Tài nguyên → CLC_BTTL_Word2016_Tuan3.pdf, trang 2, câu 3 để xem bố cục và minh họa. Đối chiếu với Data1_Tuan3_Output.pdf.",
       "sourceReference": "CLC_BTTL_Word2016_Tuan3.pdf · trang 2, câu 3",
       "images": [

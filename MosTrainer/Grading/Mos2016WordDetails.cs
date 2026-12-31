@@ -29,8 +29,7 @@ internal static partial class Mos2016Checks
             case "poem":
                 return Check(PoemFile(Path.Combine((string)doc.Path,a.Str("file")),a),"Kiểm tra bốn dòng thơ trong tệp đã lưu.");
             case "recovery":
-                string path=doc.Application.Options.DefaultFilePath[5];
-                return Check(Regex.IsMatch(path.TrimEnd('\\'),@"^E:\\CLC_T2_[^\\]+_[^\\]+$",RegexOptions.IgnoreCase),msg);
+                return Check(RecoveryFolder((string)doc.Path, (string)doc.Application.Options.DefaultFilePath[5], true), msg);
             case "transition":
                 string setting=a.Str("setting");
                 dynamic window=doc.ActiveWindow;

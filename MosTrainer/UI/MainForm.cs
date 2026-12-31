@@ -101,8 +101,12 @@ public partial class MainForm : Form
         _titleRow = stack.RowStyles[0];
         Row(_pageDescription, 32);
         _introRow = stack.RowStyles[1];
+        _welcome.SetCaption("MICROSOFT 365  ·  OFFICE 2019  ·  OFFICE 2016",
+            L("Chọn môn học hoặc tìm bài để bắt đầu.", "Choose a subject or search for an exam."));
+        Row(_welcome, 0);
+        _welcomeRow = stack.RowStyles[stack.RowCount - 1];
         Row(_searchBar, 48);
-        _searchRow = stack.RowStyles[2];
+        _searchRow = stack.RowStyles[stack.RowCount - 1];
         var collectionLabel = Theme.Label(L("Nội dung", "Content"), 10, true);
         collectionLabel.Margin = new Padding(0, 6, 14, 0);
         _collectionBar.Controls.Add(collectionLabel);
@@ -151,6 +155,8 @@ public partial class MainForm : Form
         setup.Controls.Add(_setupCard, 0, 1);
         setup.Controls.Add(_pageNote, 0, 2);
         _setupHost = setup;
+        _subjectScroll.Controls.Add(_mosSubjects);
+        _catalog.Controls.Add(_subjectScroll);
         _catalog.Controls.Add(stack);
         _catalogSurface.Controls.Add(_catalog);
         _catalogSurface.Controls.Add(setup);
@@ -242,6 +248,11 @@ public partial class MainForm : Form
             _applicationNav.Add(button);
         }
         nav.Controls.Add(_cnttStructure);
+        Nav(L("Cài đặt", "Settings"), () =>
+        {
+            using var settings = new Mos2016SettingsDialog();
+            settings.ShowDialog(this);
+        }, "settings");
         Nav(L("Hướng dẫn", "Help"), ShowGuide, "help");
         if (_accounts != null) Nav(L("Đăng xuất", "Sign out"), () => { SignOutRequested = true; Close(); }, "logout");
         var navHost = new Panel { Dock = DockStyle.Fill, Padding = new Padding(8, 10, 8, 0) };

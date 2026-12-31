@@ -27,6 +27,7 @@ public sealed class StudyLaunchOptions
 {
     public Func<IStudyApplicationLauncher> LauncherFactory { get; init; } = () => new OfficeStudyApplicationLauncher();
     public string WorkspaceRoot { get; init; }
+    public Func<string> Mos2016Folder { get; init; }
     public IReadOnlyDictionary<string, string> ResumeDocuments { get; set; }
     public string CheckpointRoot { get; init; }
     public string HistoryPath { get; init; }
@@ -39,6 +40,8 @@ public sealed class StudyPracticeSession : IDisposable
     private readonly Exam _exam;
     private readonly IStudyApplicationLauncher _launcher;
     private readonly string _outputRoot;
+    private readonly Mos2016Workspace _mos2016;
+    internal string ActiveMos2016Folder => _mos2016 != null && _files.TryGetValue(_exam.Id, out var work) ? work.Folder : null;
     private readonly IReadOnlyDictionary<string, string> _resumeDocuments;
     private readonly StudyLaunchOptions _options;
     private readonly StudyCheckpointStore _checkpoints;
@@ -54,6 +57,8 @@ public sealed class StudyPracticeSession : IDisposable
         _exam = exam;
         _options = options;
         _startFresh = startFresh;
+        if (exam.ProgramKey == ExamPrograms.Mos && exam.OfficeVersionKey == OfficeVersions.Office2016 && exam.StudyOnly && !exam.IsMosMock)
+            _mos2016 = new Mos2016Workspace(exam, options.Mos2016Folder?.Invoke() ?? options.WorkspaceRoot ?? Mos2016FolderSettings.Folder);
         _launcher = options.LauncherFactory();
         _outputRoot = options.WorkspaceRoot;
         _resumeDocuments = options.ResumeDocuments;
@@ -111,7 +116,12 @@ public sealed class StudyPracticeSession : IDisposable
         if (!_startFresh && !_exam.IsCombined && !_hasMockCheckpoint && _resumeDocuments != null && _resumeDocuments.TryGetValue(part.Id, out string resumed) && File.Exists(resumed))
         {
             string path = Path.GetFullPath(resumed);
-            var resumedFiles = (Path.GetDirectoryName(path), path);
+            var previous = _mos2016 == null ? null : _checkpoints.Find(part.Id);
+            bool sameCheckpoint = previous != null && previous.Documents.TryGetValue(part.Id, out var savedPath) &&
+                string.Equals(savedPath, path, StringComparison.OrdinalIgnoreCase);
+            var resumedFiles = _mos2016 == null ? (Path.GetDirectoryName(path), path) :
+                sameCheckpoint ? _mos2016.Resume(previous.Folder, path, previous.Mos2016Attempts) :
+                StudyWorkspace.Populate(part, path, _mos2016.Create());
             _files[part.Id] = resumedFiles;
             return resumedFiles;
         }
@@ -120,7 +130,8 @@ public sealed class StudyPracticeSession : IDisposable
             var saved = _startFresh || _hasMockCheckpoint ? null : _checkpoints.Find(part.Id);
             if (saved != null && saved.Documents.TryGetValue(part.Id, out string savedDocument))
             {
-                var restored = (saved.Folder, savedDocument);
+                var restored = _mos2016 == null ? (saved.Folder, savedDocument) :
+                    _mos2016.Resume(saved.Folder, savedDocument, saved.Mos2016Attempts);
                 _files[part.Id] = restored;
                 return restored;
             }
@@ -233,6 +244,7 @@ public sealed class StudyPracticeSession : IDisposable
             if (document.Length > 0) { destinations[pair.Value.Document] = document; resume[pair.Key] = document; }
             string key = _exam.IsCombined || _exam.IsMosMock ? _exam.Id : pair.Key;
             if (!records.TryGetValue(key, out var record)) records[key] = record = new StudyCheckpoint { Folder = _exam.IsMosMock ? root : folder, SavedUtc = DateTime.UtcNow, CurrentProjectId = _currentProjectId };
+            record.Mos2016Attempts = _mos2016?.Attempts;
             record.Documents[pair.Key] = document;
         }
         int archive = 0;
@@ -287,7 +299,9 @@ public sealed class StudyPracticeSession : IDisposable
             for (int i = 0; i < exam.Tasks.Count; i++)
             {
                 var task = exam.Tasks[i];
-                if (!IsIntermediate(task)) continue;
+                // Check exported files in the actual attempt before SaveProject creates
+                // its own copy, which must not count as a student's Save As.
+                if (!IsIntermediate(task) && !task.Checks.Any(c => new CheckArgs(c).Type == "2016.file")) continue;
                 // A single Ctrl+S cannot satisfy several separate save instructions.
                 if (IsSaveStep(task) && !_milestones.ContainsKey(task) && exam.Tasks.Skip(i + 1).Any(IsSaveStep))
                 {
@@ -308,7 +322,7 @@ public sealed class StudyPracticeSession : IDisposable
             ? exam.Sections.Select((section, index) => section.ToStudyExam(exam, index)).ToList()
             : new List<Exam> { exam };
         var files = projects.Select(part => new SubmittedProject(part, _files.TryGetValue(part.Id, out var file) ? file.Document : null)).ToList();
-        return new StudySubmission(exam, folder, elapsed, files, _options.SubmissionReaderFactory) { LiveResults = liveResults };
+        return new StudySubmission(exam, folder, elapsed, files, _options.SubmissionReaderFactory) { LiveResults = liveResults, Workspace = _mos2016 };
     }
 
     private void UpdateResume(IReadOnlyDictionary<string, string> updates)
@@ -320,7 +334,8 @@ public sealed class StudyPracticeSession : IDisposable
 
     private (string Folder, string Document) CreateProjectFiles(Exam part)
     {
-        var files = StudyWorkspace.Create(part, outputRoot: _outputRoot, allowEmpty: true);
+        var files = _mos2016 == null ? StudyWorkspace.Create(part, outputRoot: _outputRoot, allowEmpty: true) :
+            StudyWorkspace.Populate(part, part.HasTemplate ? part.TemplatePath : null, _mos2016.Create());
         if (files.Document.Length == 0) files.Document = BlankDocument(part, files.Folder);
         return files;
     }
@@ -357,6 +372,13 @@ public sealed class StudyPracticeSession : IDisposable
         bool intermediate = part.OfficeVersionKey == OfficeVersions.Office2016 && IsIntermediate(task);
         if (intermediate && _milestones.TryGetValue(task, out var saved))
             return new(saved.Passed ? true : null, "Đã ghi nhận bước này trong lần kiểm tra trước. " + string.Join(" · ", saved.Messages), saved);
+        if (_mos2016 != null && Mos2016Workspace.UsesPracticeFolder(task) &&
+            !string.Equals(Com.Str((object)((dynamic)document).Path), files.Folder, StringComparison.OrdinalIgnoreCase))
+        {
+            string message = L("Hãy lưu bài trong thư mục Tài nguyên của lượt này: ", "Save your work in this attempt's Resources folder: ") + files.Folder;
+            var wrongFolder = new TaskResult { Index = index, Task = task, HasAutomaticFailure = true, Messages = { message } };
+            return new(false, message, wrongFolder);
+        }
         var checkedTask = Grader.CheckQuestion(index, task, document);
         if (intermediate && checkedTask.Passed == true && IsSaveStep(task))
         {

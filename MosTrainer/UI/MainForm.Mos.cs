@@ -4,6 +4,15 @@ namespace MosTrainer.UI;
 
 public partial class MainForm
 {
+    private readonly WorkspaceBanner _welcome = new()
+    {
+        Text = L("Luyện thi MOS", "MOS practice"), Margin = new Padding(0,0,12,16), Visible = false
+    };
+    private RowStyle _welcomeRow;
+    private readonly Panel _subjectScroll = new BufferedPanel
+    {
+        Name = "mos-versions", Dock = DockStyle.Fill, AutoScroll = true, Visible = false
+    };
     private readonly MosSubjectGrid _mosSubjects = new();
     private IReadOnlyList<Exam> _mosBank = Array.Empty<Exam>();
     private bool _showGroups, _byApp, _switchingSubject;
@@ -87,9 +96,6 @@ public partial class MainForm
         _emptyCatalog.Visible = false;
         _cards.Controls.Add(_emptyCatalog);
         Disposed += (_, _) => _mosTitleFont.Dispose();
-        // Put the subject chooser above the project grid in the existing catalog stack.
-        var stack = (TableLayoutPanel)_cards.Parent;
-        int row = stack.RowCount++; stack.RowStyles.Add(new RowStyle(SizeType.AutoSize)); stack.Controls.Add(_mosSubjects, 0, row);
     }
 
     private void GroupSubjects(bool byApp)
@@ -132,7 +138,8 @@ public partial class MainForm
         stack.SuspendLayout();
         try { ArrangeMosCatalog(); }
         finally { stack.ResumeLayout(true); }
-        _catalog.AutoScrollPosition = Point.Empty;
+        if (_showGroups) _subjectScroll.AutoScrollPosition = Point.Empty;
+        else _catalog.AutoScrollPosition = Point.Empty;
     }
 
     private void ArrangeMosCatalog()
@@ -141,7 +148,10 @@ public partial class MainForm
         bool allowed = CanSee(_program);
         bool home = IsMosHome && allowed;
         bool subjects = _showGroups && allowed;
-        _mosSubjects.Visible = subjects;
+        // Keep the banner and search outside the scrolling version list.
+        _catalog.AutoScroll = !subjects;
+        _subjectScroll.Visible = subjects;
+        _welcome.Visible = home;
         _pageTitle.Visible = _pageDescription.Visible = !home;
         _titleRow.Height = home ? 0 : UiScale.Pixels(this, 39);
         _introRow.Height = home ? 0 : UiScale.Pixels(this, 32);
@@ -233,11 +243,11 @@ public partial class MainForm
     private void ResizeCatalog(bool force = false)
     {
         if (_arrangingCatalog || _mosSearch == null || IsDisposed) return;
-        if (_showGroups)
-        {
-            _mosSubjects.FitHeight(_catalog.ClientSize.Height - _catalog.Padding.Vertical - UiScale.Pixels(this,50));
-            return;
-        }
+        int banner = IsMosHome && CanSee(ExamPrograms.Mos)
+            ? Math.Max(UiScale.Pixels(this, 146), Math.Min(UiScale.Pixels(this, 200), _catalog.ClientSize.Height / 4))
+            : 0;
+        if (_welcomeRow.Height != banner) _welcomeRow.Height = banner;
+        if (_showGroups) return;
         int available = _catalog.ClientSize.Width - _catalog.Padding.Horizontal;
         int columns = _program != ExamPrograms.Mos ? 3 : Math.Max(1, Math.Min(3, available / UiScale.Pixels(this, 228)));
         int height = UiScale.Pixels(this, _program != ExamPrograms.Mos ? 178 : _appFilter == "all" ? 154 : 124);

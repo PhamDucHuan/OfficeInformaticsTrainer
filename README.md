@@ -309,7 +309,15 @@ Thêm đề 2016/2019 không làm chúng xuất hiện trong Office 365 hoặc h
 ### Bộ ôn luyện MOS 2016 tiếng Việt
 
 Vào **Thi MOS → Office 2016**, chọn môn và tìm theo tuần, “Tại lớp”, “Về nhà” hoặc “CLC”.
-Chọn **Tài nguyên** để mở thư mục bản sao. Hãy lưu tệp xuất vào đây để phần mềm tìm được.
+Mỗi lượt MOS 2016 có một thư mục làm bài riêng trong `Documents\OfficeTrainer`.
+Chọn **Tài nguyên** để mở đúng thư mục, lưu bản sao và tệp xuất ở đây. Nếu đề yêu cầu
+tạo thư mục con, hãy tạo trong thư mục của lượt hiện tại. Ví dụ, PowerPoint bài 3
+yêu cầu lưu `MyPDF.pdf` vào thư mục `T2_HOTEN_MSSV` của câu 1.
+Trong **Cài đặt → Chọn thư mục**, chọn thư mục cha rồi bấm **Lưu cài đặt**.
+Ứng dụng tạo `OfficeTrainer` bên trong thư mục đó từ lần mở bài tiếp theo.
+**Lưu project** giữ bài để làm tiếp. Sau khi chấm xong, ứng dụng dọn thư mục tạm
+của lượt đã nộp, giữ thư mục gốc, bản lưu riêng và bảng điểm. Nếu tệp vẫn đang
+được Office sử dụng, ứng dụng thông báo đường dẫn còn lại.
 Trong chế độ đào tạo, dùng **Chấm câu này** để kiểm tra từng bước và **Chấm project** để xem điểm tạm.
 Với bước chỉ tồn tại khi Office đang mở hoặc sẽ bị thay đổi ở câu kế tiếp, hãy chấm ngay sau khi làm.
 Riêng Excel Project 2 câu 5, 7 và Project 3 câu 6, lưu sổ tính thứ hai cùng thư mục

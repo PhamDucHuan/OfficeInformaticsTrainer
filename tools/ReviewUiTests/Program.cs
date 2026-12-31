@@ -72,6 +72,17 @@ internal static class Program
                 Check("compact login fits", fields.Length == 2 && secret.UseSystemPasswordChar &&
                     All(login).Where(c => c.Visible && c is Button).All(c => login.ClientRectangle.Contains(login.RectangleToClient(c.RectangleToScreen(c.ClientRectangle)))));
             }
+            using (var settings = (Form)Activator.CreateInstance(typeof(MainForm).Assembly.GetType("MosTrainer.UI.Mos2016SettingsDialog")))
+            {
+                settings.Opacity = 0;
+                settings.ShowInTaskbar = false;
+                settings.Show();
+                Snap(settings, "settings");
+                var path = All(settings).OfType<TextBox>().Single();
+                Check("MOS 2016 settings show the selected root", path.ReadOnly && path.Text == Mos2016FolderSettings.Folder);
+                Check("settings actions fit", All(settings).OfType<Button>().Count(b => b.Visible &&
+                    b.Parent.ClientRectangle.Contains(b.Bounds)) == 4);
+            }
             main.Show();
             Snap(main, "home");
             var query = All(main).OfType<TextBox>().Single(t => t.AccessibleName == (en ? "Search MOS exams" : "Tìm kiếm bài thi MOS"));
@@ -83,7 +94,20 @@ internal static class Program
             Check("no version combo", !All(main).OfType<ComboBox>().Any(c => c.AccessibleName is "Phiên bản Office" or "Office version"));
             Button Named(string name) => All(main).OfType<Button>().Single(b => b.Name == name && b.Visible);
             int TileCount() => All(main).Count(c => c.Visible && c.GetType().Name == "ExamTile");
+            var banner = All(main).Single(c => c.GetType().Name == "WorkspaceBanner");
+            var versions = All(main).OfType<Panel>().Single(c => c.Name == "mos-versions");
+            Point bannerStart = banner.PointToScreen(Point.Empty);
+            Point queryStart = query.PointToScreen(Point.Empty);
+            Check("fixed banner above scrollable versions", banner.Visible && banner.Text == (en ? "MOS practice" : "Luyện thi MOS") &&
+                bannerStart.Y + banner.Height <= queryStart.Y && versions.VerticalScroll.Visible && !versions.HorizontalScroll.Visible);
+            versions.AutoScrollPosition = new Point(0, versions.VerticalScroll.Maximum);
+            Snap(main, "home-scrolled");
+            var last = Named("mos-powerpoint-2016");
+            Check("scroll reaches 2016 without moving header", versions.AutoScrollPosition.Y < 0 &&
+                versions.ClientRectangle.Contains(versions.RectangleToClient(last.RectangleToScreen(last.ClientRectangle))) &&
+                query.PointToScreen(Point.Empty) == queryStart && banner.PointToScreen(Point.Empty) == bannerStart);
             Named("group-by-app").PerformClick();
+            Check("grouping returns to top", versions.AutoScrollPosition.Y == 0);
             Check("grouping by subject", subjects.GroupBy(b => b.Tag).All(g => g.Select(b => b.Top).Distinct().Count() == 1));
             Snap(main, "by-subject");
             Named("group-by-version").PerformClick();
@@ -91,6 +115,7 @@ internal static class Program
             Named("word").PerformClick();
             Check("sidebar offers every Word version", subjects.Count(b => b.Visible) == 3 && subjects.Where(b => b.Visible).All(b => (string)b.Tag == "word"));
             Named("mos-word-365").PerformClick();
+            Check("banner only on home", !banner.Visible && !versions.Visible);
             Check("365 opens from the home grid", TileCount() == 1 && query.TextLength == 0);
             Named("mos-home").PerformClick();
             Named("mos-excel-2019").PerformClick();
