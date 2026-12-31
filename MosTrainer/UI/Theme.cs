@@ -2,50 +2,119 @@ namespace MosTrainer.UI;
 
 internal static class Theme
 {
-    public static readonly Color Brand = Color.FromArgb(0x2B, 0x54, 0x93);
-    public static readonly Color BrandLight = Color.FromArgb(0xEA, 0xF0, 0xFA);
-    public static readonly Color Navy = Color.FromArgb(0x05, 0x2F, 0x5B);
-    public static readonly Color Ink = Color.FromArgb(0x27, 0x37, 0x4A);
-    public static readonly Color Muted = Color.FromArgb(0x72, 0x7E, 0x8E);
-    public static readonly Color Line = Color.FromArgb(0xDE, 0xE4, 0xEC);
-    public static readonly Color Canvas = Color.FromArgb(0xF3, 0xF5, 0xF8);
-    public static readonly Color Pass = Color.FromArgb(0x2B, 0x93, 0x78);
-    public static readonly Color Fail = Color.FromArgb(0xC4, 0x48, 0x48);
-    public static readonly Color Review = Color.FromArgb(0xD6, 0x97, 0x1B);
-    public static readonly Color Toolbar = Color.FromArgb(0xED, 0xF0, 0xF4);
-    public static readonly Color TaskTab = Color.FromArgb(0x4B, 0x50, 0x58);
+    // Cùng tệp với Webadmin. Cả hai bản Windows nhúng tài nguyên này khi build.
+    private static readonly Dictionary<string, string> Values = ReadTheme();
+    private static readonly string Typeface = Values["font"].Trim('"');
+    public static readonly Color Brand = ReadColor("brand");
+    public static readonly Color BrandLight = ReadColor("brand-light");
+    public static readonly Color Navy = ReadColor("navy");
+    public static readonly Color NavActive = ReadColor("nav-active");
+    public static readonly Color NavMuted = ReadColor("nav-muted");
+    public static readonly Color Ink = ReadColor("ink");
+    public static readonly Color Muted = ReadColor("muted");
+    public static readonly Color Line = ReadColor("line");
+    public static readonly Color Canvas = ReadColor("canvas");
+    public static readonly Color Surface = ReadColor("surface");
+    public static readonly Color OnBrand = ReadColor("on-brand");
+    public static readonly Color Pass = ReadColor("pass");
+    public static readonly Color PassLight = ReadColor("pass-light");
+    public static readonly Color Fail = ReadColor("fail");
+    public static readonly Color FailLight = ReadColor("fail-light");
+    public static readonly Color Review = ReadColor("review");
+    public static readonly Color Toolbar = ReadColor("toolbar");
+    public static readonly Color TaskTab = ReadColor("task-tab");
+    public static readonly Color CompletedCorner = ReadColor("completed-corner");
+    public static readonly Color ReviewCorner = ReadColor("review-corner");
+    public static readonly Color TimerWarning = ReadColor("timer-warning");
+    public static readonly Color Word = ReadColor("word");
+    public static readonly Color Excel = ReadColor("excel");
+    public static readonly Color PowerPoint = ReadColor("powerpoint");
+    public static readonly Color FieldBorder = ReadColor("field-border");
+    public static readonly Color Focus = ReadColor("focus");
+
+    private static Dictionary<string, string> ReadTheme()
+    {
+        using var stream = typeof(Theme).Assembly.GetManifestResourceStream("MosTrainer.theme.css")
+            ?? throw new InvalidOperationException("Missing embedded theme.css");
+        using var reader = new StreamReader(stream);
+        var values = new Dictionary<string, string>(StringComparer.Ordinal);
+        foreach (System.Text.RegularExpressions.Match match in System.Text.RegularExpressions.Regex.Matches(
+            reader.ReadToEnd(), @"--([a-z-]+)\s*:\s*([^;{}]+);"))
+            values.Add(match.Groups[1].Value, match.Groups[2].Value.Trim());
+        return values;
+    }
+
+    private static Color ReadColor(string name)
+    {
+        string value = Values[name];
+        if (value.Length != 7 || value[0] != '#') throw new FormatException($"theme.css --{name} must use #RRGGBB");
+        return ColorTranslator.FromHtml(value);
+    }
+
+    public static Font TextFont(float size = 10F, FontStyle style = FontStyle.Regular) => new(Typeface, size, style);
 
     public static Color AppColor(string app) => app?.ToLowerInvariant() switch
     {
-        "word" => Color.FromArgb(0x2B, 0x65, 0xBA),
-        "excel" => Color.FromArgb(0x22, 0x86, 0x60),
-        "powerpoint" or "ppt" => Color.FromArgb(0xCD, 0x65, 0x43),
+        "word" => Word,
+        "excel" => Excel,
+        "powerpoint" or "ppt" => PowerPoint,
         _ => Brand
     };
+
+    public static Color VerdictColor(bool? passed) => passed == true ? Pass : passed == false ? Fail : Muted;
 
     public static Button Button(string text, bool primary = false)
     {
         var button = new MotionButton
         {
-            Text = text, AutoSize = true,
-            MinimumSize = new Size(96, 36), Padding = new Padding(14, 3, 14, 3),
-            Margin = new Padding(0, 0, 8, 0), FlatStyle = FlatStyle.Flat,
-            BackColor = primary ? Brand : Color.White,
-            ForeColor = primary ? Color.White : Ink,
-            Font = new Font("Segoe UI", 9.5F), Cursor = Cursors.Hand,
+            Text = text, AutoSize = true, MinimumSize = new Size(96, 36),
+            Padding = new Padding(14, 3, 14, 3), Margin = new Padding(0, 0, 8, 0),
+            FlatStyle = FlatStyle.Flat, Font = TextFont(9.5F), Cursor = Cursors.Hand,
             UseVisualStyleBackColor = false
         };
-        button.FlatAppearance.BorderColor = primary ? Brand : Line;
-        button.FlatAppearance.BorderSize = primary ? 0 : 1;
-        button.FlatAppearance.MouseOverBackColor = primary ? Color.FromArgb(51, 78, 134) : BrandLight;
+        SetPrimary(button, primary);
+        return button;
+    }
+
+    public static void SetPrimary(Button button, bool primary)
+    {
+        if (primary) Solid(button, Brand);
+        else
+        {
+            button.BackColor = Surface;
+            button.ForeColor = Ink;
+            button.FlatAppearance.BorderSize = 1;
+            button.FlatAppearance.BorderColor = Line;
+            button.FlatAppearance.MouseOverBackColor = BrandLight;
+            button.FlatAppearance.MouseDownBackColor = Line;
+        }
+    }
+
+    public static void SetNavigation(Button button, bool selected)
+    {
+        Solid(button, selected ? NavActive : Navy);
+        button.FlatAppearance.MouseOverBackColor = NavActive;
+    }
+
+    public static Button Action(string text, Color color, EventHandler click)
+    {
+        var button = Button(text);
+        button.AutoSize = false;
+        button.MinimumSize = Size.Empty;
+        button.Size = new Size(130, 30);
+        button.Margin = new Padding(2, 0, 2, 0);
+        button.Padding = Padding.Empty;
+        Solid(button, color);
+        button.Click += click;
         return button;
     }
 
     public static void Solid(Button button, Color color, Color? text = null)
     {
         button.BackColor = color;
-        button.ForeColor = text ?? Color.White;
+        button.ForeColor = text ?? OnBrand;
         button.FlatAppearance.BorderSize = 0;
+        button.FlatAppearance.BorderColor = color;
         button.FlatAppearance.MouseOverBackColor = ControlPaint.Dark(color, 0.08F);
         button.FlatAppearance.MouseDownBackColor = ControlPaint.Dark(color, 0.16F);
     }
@@ -53,7 +122,7 @@ internal static class Theme
     public static Label Label(string text, float size = 10, bool bold = false, Color? color = null) => new()
     {
         Text = text, AutoSize = true, ForeColor = color ?? Ink,
-        Font = new Font("Segoe UI", size, bold ? FontStyle.Bold : FontStyle.Regular),
+        Font = TextFont(size, bold ? FontStyle.Bold : FontStyle.Regular),
         Margin = new Padding(0), BackColor = Color.Transparent
     };
 
@@ -64,7 +133,7 @@ internal static class Theme
         var icon = AppBranding.CreateIcon();
         form.Icon = icon;
         form.Disposed += (_, _) => icon.Dispose();
-        form.Font = new Font("Segoe UI", 10F);
+        form.Font = TextFont();
         form.ForeColor = Ink;
         form.BackColor = Canvas;
         form.AutoScaleDimensions = new SizeF(96, 96);
@@ -85,7 +154,7 @@ internal static class Theme
     public static void ConfigureView(UserControl view)
     {
         view.SuspendLayout();
-        view.Font = new Font("Segoe UI", 10F);
+        view.Font = TextFont();
         view.ForeColor = Ink;
         view.BackColor = Canvas;
         view.AutoScaleDimensions = new SizeF(96, 96);

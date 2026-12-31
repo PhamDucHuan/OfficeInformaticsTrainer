@@ -28,3 +28,10 @@ Trước khi phát bản học viên, quản trị viên tạo tệp `account-ap
 Trên cùng máy, ứng dụng mặc định dùng dịch vụ do `Start-Webadmin.cmd` mở. Bản nâng cấp cũng nhận cấu hình kết nối đã lưu từ phiên bản cũ khi chưa có `account-api.txt`. Học viên chỉ nhìn thấy tên đăng nhập và mật khẩu.
 
 MOS Trainer kiểm tra quyền trước khi xem đề, bắt đầu hoặc mở lại bài. Quyền vừa thay đổi được áp dụng ở lần kiểm tra tiếp theo. Khóa tài khoản và đặt lại mật khẩu sẽ thu hồi phiên đăng nhập. Mỗi phiên học viên có thời hạn 12 giờ. Bài lưu và bảng điểm trên máy Windows nằm theo từng tài khoản trong `%LOCALAPPDATA%\MosTrainer\Accounts`. Quyền quản lý việc mở phần thi trong MOS Trainer. Tệp Office đã được lưu riêng trên máy có thể được mở trực tiếp theo quyền của Windows.
+
+## Bảng điểm học viên
+
+- Đăng nhập quản trị rồi mở **Bảng điểm** (`?scores=1`). Từ trang **Tài khoản**, chọn **Xem điểm** để xem riêng một học viên. Có thể tìm theo tên, tài khoản, tên bài và lọc theo môn hoặc kết quả. Trên điện thoại, mở **Tìm kiếm và lọc điểm**. Chọn **Làm mới** để xem lượt nộp mới.
+- Triển khai bản Webadmin có cả `app/scores.php`, `app/scoreboard.php`, `public/api.php`, `public/index.php` và CSS cùng phiên bản trước khi cập nhật phần mềm học viên. Nếu tách hosting của API và trang quản trị, cập nhật cả hai và dùng chung thư mục dữ liệu. Giữ nguyên `accounts.sqlite` và cấu hình `MOS_DATA_DIR`. Bảng `exam_scores` được tạo khi ứng dụng mở cơ sở dữ liệu.
+- Ứng dụng Windows gửi kết quả sau khi nộp và chấm xong. Việc lưu nháp, xem mẫu, chấm riêng câu hoặc xem thử điểm project không tạo lượt nộp. Lịch sử CSV từ các bản cũ không được tải lên. Điểm chưa gửi được giữ tại thư mục `PendingScores` của tài khoản trên máy làm bài và được thử lại khi đăng nhập hoặc gửi bài tiếp theo.
+- Điểm và ngưỡng đạt 70% được tính từ trạng thái từng câu do máy học viên báo về. Máy chủ không nhận tài liệu Office để chấm lại. Giờ nộp lấy theo đồng hồ máy học viên và hiển thị theo giờ Việt Nam. Đây là bảng theo dõi luyện tập, dữ liệu đầu vào chưa được xác minh độc lập trên máy chủ.

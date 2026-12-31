@@ -19,16 +19,17 @@ public class TaskBarForm : Form
     private readonly System.Windows.Forms.Timer _timer = new() { Interval = 1000 };
     private readonly List<Button> _taskButtons = new();
     private readonly Button _overviewButton = Theme.Button(L("Tổng quan", "Overview"));
-    private readonly Label _taskTitle = new() { Dock = DockStyle.Top, Height = 27, Font = new Font("Segoe UI", 11F, FontStyle.Bold), ForeColor = Theme.Ink };
-    private readonly RichTextBox _taskText = new() { Dock = DockStyle.Fill, ReadOnly = true, BorderStyle = BorderStyle.None, BackColor = Color.White, ForeColor = Theme.Ink, Font = new Font("Segoe UI", 11F), DetectUrls = false, ScrollBars = RichTextBoxScrollBars.Vertical, AccessibleName = L("Yêu cầu câu hỏi", "Question instructions") };
-    private readonly TextBox _feedback = new() { Dock = DockStyle.Bottom, Height = 42, Multiline = true, ReadOnly = true, BorderStyle = BorderStyle.None, BackColor = Color.White, ScrollBars = ScrollBars.Vertical, TabStop = false, AccessibleName = L("Kết quả kiểm tra câu", "Question feedback") };
-    private readonly Label _clock = new() { Dock = DockStyle.Fill, TextAlign = ContentAlignment.MiddleCenter, ForeColor = Color.White, Font = new Font("Consolas", 13F), AccessibleDescription = L("Thời gian làm bài", "Exam time") };
-    private readonly Label _status = new() { Dock = DockStyle.Bottom, Height = 23, AutoEllipsis = true, ForeColor = Theme.Muted, Font = new Font("Segoe UI", 8.5F), TextAlign = ContentAlignment.MiddleLeft };
+    private readonly Label _taskTitle = new() { Dock = DockStyle.Top, Height = 27, Font = Theme.TextFont(11F, FontStyle.Bold), ForeColor = Theme.Ink };
+    private readonly RichTextBox _taskText = ExamToolbar.Instructions(L("Yêu cầu câu hỏi", "Question instructions"));
+    private readonly TextBox _feedback = new() { Dock = DockStyle.Bottom, Height = 42, Multiline = true, ReadOnly = true, BorderStyle = BorderStyle.None, BackColor = Theme.Surface, ScrollBars = ScrollBars.Vertical, TabStop = false, AccessibleName = L("Kết quả kiểm tra câu", "Question feedback") };
+    private readonly Label _clock = ExamToolbar.Clock();
+    private readonly Label _status = new() { Dock = DockStyle.Bottom, Height = 23, AutoEllipsis = true, ForeColor = Theme.Muted, Font = Theme.TextFont(8.5F), TextAlign = ContentAlignment.MiddleLeft };
     private Button _complete, _review, _check, _hint;
+    private readonly string _historyPath;
     private int _current;
     private bool _finished, _overview, _showHint;
 
-    public TaskBarForm(Exam exam, OfficeSession session, bool training, string student)
+    public TaskBarForm(Exam exam, OfficeSession session, bool training, string student, string historyPath = null)
     {
         if (exam.Tasks.Count == 0) throw new ArgumentException("Dự án chưa có câu hỏi.");
         SuspendLayout();
@@ -37,27 +38,28 @@ public class TaskBarForm : Form
         _session = session;
         _training = training;
         _student = student;
+        _historyPath = historyPath;
         _checks = new TaskResult[exam.Tasks.Count];
         _checkFeedback = new QuestionCheckResult[exam.Tasks.Count];
         _marked = new bool[exam.Tasks.Count];
         _completed = new bool[exam.Tasks.Count];
         Text = $"MOS Trainer – {exam.Title}";
-        Font = new Font("Segoe UI", 10F);
+        Font = Theme.TextFont(10F);
         AutoScaleDimensions = new SizeF(96, 96);
         AutoScaleMode = AutoScaleMode.Dpi;
         FormBorderStyle = FormBorderStyle.None;
         TopMost = true;
         StartPosition = FormStartPosition.Manual;
-        BackColor = Color.White;
+        BackColor = Theme.Surface;
         var wa = Screen.PrimaryScreen.WorkingArea;
         int height = Math.Min(UiScale.Pixels(this, 300), wa.Height / 2);
         Bounds = new Rectangle(wa.Left, wa.Bottom - height, wa.Width, height);
 
-        var header = new TableLayoutPanel { Dock = DockStyle.Top, Height = 42, ColumnCount = 3, BackColor = Theme.Brand, Padding = new Padding(14, 3, 8, 3) };
+        var header = ExamToolbar.Header();
         header.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 40));
         header.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 20));
         header.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 40));
-        var project = Theme.Label(L($"{exam.ProgramDisplay} · {exam.AppVersionDisplay}  |  Dự án 1 / 1", $"{exam.ProgramDisplay} · {exam.AppVersionDisplay}  |  Project 1 / 1"), 10, true, Color.White);
+        var project = Theme.Label(L($"{exam.ProgramDisplay} · {exam.AppVersionDisplay}  |  Dự án 1 / 1", $"{exam.ProgramDisplay} · {exam.AppVersionDisplay}  |  Project 1 / 1"), 10, true, Theme.OnBrand);
         project.Dock = DockStyle.Fill;
         project.AutoSize = false;
         project.TextAlign = ContentAlignment.MiddleLeft;
@@ -80,35 +82,26 @@ public class TaskBarForm : Form
         HeaderAction(L("Hoàn thành", "Finish"), (_, _) => Submit(auto: false));
         HeaderAction(L("Thoát", "Exit"), (_, _) => Close());
         header.Controls.Add(actions, 2, 0);
-        var tabs = new FlowLayoutPanel { Dock = DockStyle.Top, Height = 52, BackColor = Theme.Toolbar, Padding = new Padding(18, 4, 18, 0), WrapContents = false, AutoScroll = true, AccessibleName = L("Các câu hỏi", "Questions") };
-        void AddTab(Button button)
-        {
-            button.AutoSize = false;
-            button.Size = new Size(104, 30);
-            button.MinimumSize = Size.Empty;
-            button.Margin = new Padding(0, 0, 4, 0);
-            button.Padding = Padding.Empty;
-            tabs.Controls.Add(button);
-        }
+        var tabs = ExamToolbar.Tabs(L("Các câu hỏi", "Questions"));
         _overviewButton.Click += (_, _) => ShowOverview();
-        AddTab(_overviewButton);
+        ExamToolbar.AddTab(tabs, _overviewButton, 104);
         for (int i = 0; i < exam.Tasks.Count; i++)
         {
             int index = i;
             var button = Theme.Button(L($"Câu {i + 1}", $"Question {i + 1}"));
             button.Click += (_, _) => ShowTask(index);
             _taskButtons.Add(button);
-            AddTab(button);
+            ExamToolbar.AddTab(tabs, button, 104);
         }
-        var content = new Panel { Dock = DockStyle.Fill, BackColor = Color.White, Padding = new Padding(28, 6, 28, 4) };
+        var content = new Panel { Dock = DockStyle.Fill, BackColor = Theme.Surface, Padding = new Padding(28, 6, 28, 4) };
         content.Controls.Add(_taskText);
         content.Controls.Add(_feedback);
         content.Controls.Add(_taskTitle);
-        var buttons = new FlowLayoutPanel { Dock = DockStyle.Bottom, Height = 48, Padding = new Padding(18, 6, 0, 4), BackColor = Theme.Toolbar, WrapContents = false, AutoScroll = true };
-        _complete = AddButton(buttons, "Đánh dấu hoàn thành", (_, _) => { _completed[_current] = !_completed[_current]; UpdateNavigation(); });
+        var buttons = ExamToolbar.Actions();
+        _complete = AddButton(buttons, L("Đánh dấu hoàn thành", "Mark complete"), (_, _) => { _completed[_current] = !_completed[_current]; UpdateNavigation(); });
         Theme.Solid(_complete, Theme.Pass);
         _review = AddButton(buttons, L("Đánh dấu xem lại", "Flag for review"), (_, _) => { _marked[_current] = !_marked[_current]; UpdateNavigation(); });
-        Theme.Solid(_review, Theme.Review, Theme.Ink);
+        Theme.Solid(_review, Theme.Review);
         if (_training)
         {
             _hint = AddButton(buttons, L("Gợi ý  ?", "Hint  ?"), (_, _) => ToggleHint());
@@ -190,20 +183,12 @@ public class TaskBarForm : Form
         var result = _overview ? null : _checkFeedback[_current];
         _feedback.Visible = result != null;
         _feedback.Text = result?.Message ?? "";
-        _feedback.ForeColor = result?.Passed switch { true => Theme.Pass, false => Theme.Fail, _ => Theme.Muted };
+        _feedback.ForeColor = Theme.VerdictColor(result?.Passed);
     }
 
     private void UpdateNavigation()
     {
-        void Style(Button button, bool active, Color? border = null)
-        {
-            button.BackColor = active ? Color.White : Theme.TaskTab;
-            button.ForeColor = active ? Theme.Ink : Color.White;
-            button.FlatAppearance.BorderSize = active || border != null ? 2 : 0;
-            button.FlatAppearance.BorderColor = active ? Theme.Brand : border ?? Theme.TaskTab;
-            button.FlatAppearance.MouseOverBackColor = active ? Theme.BrandLight : Color.FromArgb(91, 101, 115);
-        }
-        Style(_overviewButton, _overview);
+        ExamToolbar.SetTab(_overviewButton, _overview);
         for (int i = 0; i < _taskButtons.Count; i++)
         {
             var result = _checks[i];
@@ -211,10 +196,10 @@ public class TaskBarForm : Form
             _taskButtons[i].Text = L($"Câu {i + 1}{state}{(_marked[i] ? " ⚑" : "")}", $"Question {i + 1}{state}{(_marked[i] ? " ⚑" : "")}");
             _taskButtons[i].AccessibleName = _taskButtons[i].Text;
             _taskButtons[i].AccessibleDescription = $"{_exam.Tasks[i].Title}. {(_completed[i] ? "Đã đánh dấu hoàn thành. " : "")}{(_marked[i] ? "Cần xem lại." : "")}";
-            Style(_taskButtons[i], !_overview && _current == i, _marked[i] ? Theme.Review : result == null ? null : result.Passed ? Theme.Pass : Theme.Fail);
+            ExamToolbar.SetTab(_taskButtons[i], !_overview && _current == i, _marked[i] ? Theme.Review : result == null ? null : result.Passed ? Theme.Pass : Theme.Fail);
         }
         _complete.Enabled = _review.Enabled = !_overview;
-        _complete.Text = !_overview && _completed[_current] ? "Bỏ dấu hoàn thành" : L("Đánh dấu hoàn thành", "Mark complete");
+        _complete.Text = !_overview && _completed[_current] ? L("Bỏ dấu hoàn thành", "Unmark complete") : L("Đánh dấu hoàn thành", "Mark complete");
         _review.Text = !_overview && _marked[_current] ? L("Bỏ dấu xem lại", "Remove flag") : L("Đánh dấu xem lại", "Flag for review");
         _check.Enabled = !_overview;
         if (_hint != null) _hint.Enabled = !_overview;
@@ -239,7 +224,7 @@ public class TaskBarForm : Form
         var remain = TimeSpan.FromMinutes(_exam.TimeMinutes) - elapsed;
         if (remain <= TimeSpan.Zero) { _timer.Stop(); _clock.Text = L("Hết giờ", "Time expired"); Submit(auto: true); return; }
         _clock.Text = remain.ToString(@"hh\:mm\:ss");
-        _clock.ForeColor = remain.TotalMinutes < 5 ? Color.FromArgb(255, 215, 142) : Color.White;
+        _clock.ForeColor = remain.TotalMinutes < 5 ? Theme.TimerWarning : Theme.OnBrand;
     }
 
 
@@ -358,7 +343,7 @@ public class TaskBarForm : Form
 
         try
         {
-            ResultStore.Save(_exam, _student, _training, results, elapsed);
+            ResultStore.Save(_exam, _student, _training, results, elapsed, _historyPath);
         }
         catch (Exception ex)
         {

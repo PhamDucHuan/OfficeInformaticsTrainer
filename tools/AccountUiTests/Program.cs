@@ -11,6 +11,7 @@ internal static class Program
     private static void Main(string[] args)
     {
         Application.EnableVisualStyles();
+        typeof(MainForm).Assembly.GetType("MosTrainer.UiLanguage").GetProperty("English").SetValue(null, false);
         string configuration = Path.Combine(Path.GetTempPath(), "MosLoginTest-" + Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(configuration);
         string endpointFile = Path.Combine(configuration, AccountClient.EndpointFileName);

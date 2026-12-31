@@ -34,6 +34,23 @@ class ReleaseTests(unittest.TestCase):
         release.select(self.dist, folder, version, None)
         return folder
 
+    def test_admin_includes_score_page_and_api(self):
+        for required in ("app/scores.php", "app/scoreboard.php"):
+            self.assertIn(required, ADMIN)
+            incomplete = {name: release.ROOT / "Webadmin" / name for name in ADMIN - {required}}
+            with self.assertRaisesRegex(ValueError, "Incomplete admin package"):
+                release.package(self.dist / Path(required).stem, "2.0.0", {"admin": incomplete}, False)
+
+    def test_admin_theme_and_legacy_rollback(self):
+        self.assertIn("public/theme.css", ADMIN)
+        css = (release.ROOT / "Webadmin/public/admin.css").read_bytes()
+        self.assertIn(b"theme.css", css)
+        old = dict.fromkeys(ADMIN - {"public/theme.css", "app/scoreboard.php", "app/scores.php"}, b"legacy")
+        release.package(self.dist / "old", "1.0.0", {"admin": old}, False)
+        old["public/admin.css"] = css
+        with self.assertRaisesRegex(ValueError, "Incomplete admin package"):
+            release.package(self.dist / "missing", "2.0.0", {"admin": old}, False)
+
     def test_student_package_rejects_missing_2016_bank(self):
         student = dict.fromkeys(STUDENT, b"student")
         for index in range(66):

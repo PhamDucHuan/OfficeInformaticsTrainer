@@ -19,7 +19,9 @@ class Program
  static void Image(Form form,string name,int width,int height){form.Size=new Size(width,height);Application.DoEvents();using var b=new Bitmap(form.Width,form.Height);form.DrawToBitmap(b,new Rectangle(Point.Empty,b.Size));b.Save(Path.Combine(output,name+".png"));}
  [STAThread] static int Main(string[] args)
  {
-  Application.SetHighDpiMode(HighDpiMode.PerMonitorV2);Application.EnableVisualStyles();Console.OutputEncoding=System.Text.Encoding.UTF8;
+  Application.SetHighDpiMode(HighDpiMode.PerMonitorV2);Application.EnableVisualStyles();
+        // Pin the fixture language in this process only.
+        typeof(MainForm).Assembly.GetType("MosTrainer.UiLanguage").GetProperty("English").SetValue(null, false);Console.OutputEncoding=System.Text.Encoding.UTF8;
   string root=args[0];output=Path.Combine(root,"artifacts/mos-video-ui",Guid.NewGuid().ToString("N"));Directory.CreateDirectory(output);
   var errors=new List<string>();var bank=ExamLoader.LoadAll(Path.Combine(root,"MosTrainer/Exams"),errors);Check("Bank loads",errors.Count==0);
   var options=new StudyLaunchOptions{WorkspaceRoot=Path.Combine(output,"work"),CheckpointRoot=Path.Combine(output,"saved"),LauncherFactory=()=>new Fake()};
@@ -76,6 +78,10 @@ class Program
     var collapse=(Button)Field(dock,"_dockCollapse");
     foreach(int width in new[]{1280,960,640}){
      Image(dock,$"question-tabs-{width}",width,230);
+     var actions=(FlowLayoutPanel)Field(dock,"_mosActions");
+     Check($"Action labels clear the scrollbar at {width} px",actions.Controls.Cast<Control>().Where(c=>c.Visible).All(c=>c.Bottom<=actions.ClientSize.Height));
+     var clock=(Label)Field(dock,"_mosClock");
+     Check($"Exam timer fits at {width} px",clock.Visible&&clock.Width>=TextRenderer.MeasureText(clock.Text,clock.Font).Width);
      var header=collapse.Parent;
      Check($"Collapse stays visible at {width} px",collapse.Visible&&collapse.Enabled&&collapse.Text=="Thu gọn"&&header.ClientRectangle.Contains(collapse.Bounds)&&dock.ClientRectangle.Contains(header.Bounds.Left+collapse.Right-1,0));
      Check($"All question tabs fit vertically at {width} px",tabs.Controls.Count==9&&tabs.Controls.Cast<Control>().All(tab=>tab.Bottom<=tabs.ClientRectangle.Bottom));
@@ -90,7 +96,9 @@ class Program
     Check("Show exam restores current question",tabs.Visible&&dock.Height==fullHeight&&collapse.Text=="Thu gọn"&&((ListBox)Field(dock,"_questions")).SelectedIndex==1&&dock.EnglishQuestions);
     var question=tabs.Controls.OfType<Button>().Single(b=>b.AccessibleName=="Câu 2");
     var originalCorners=Corners(question);
-    int green=Color.FromArgb(36,187,114).ToArgb(),yellow=Color.FromArgb(255,202,51).ToArgb();
+    string palette=File.ReadAllText(Path.Combine(root,"Webadmin","public","theme.css"));
+    int Marker(string key) => ColorTranslator.FromHtml(System.Text.RegularExpressions.Regex.Match(palette, "--"+key+@":\s*(#[a-fA-F0-9]{6})").Groups[1].Value).ToArgb();
+    int green=Marker("completed-corner"),yellow=Marker("review-corner");
     var review=(Button)Field(dock,"_mosReviewButton");review.PerformClick();Check("Review marker set",((Dictionary<string,bool[]>)Field(dock,"_mosReview"))[projects[0].Id][1]);
     Check("Review paints the yellow right corner",Corners(question)==(originalCorners.Left,yellow)&&question.Text=="Câu 2");
     var mark=(Button)Field(dock,"_mark");mark.PerformClick();

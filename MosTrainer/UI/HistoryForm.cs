@@ -11,11 +11,13 @@ public class HistoryView : UserControl
     public event EventHandler BackRequested;
     public Button ReturnButton { get; private set; }
     private readonly List<string[]> _rows = new();
-    private readonly ListView _list = new() { Dock = DockStyle.Fill, View = View.Details, FullRowSelect = true, HideSelection = false, BorderStyle = BorderStyle.None };
+    private readonly ListView _list = ReviewUi.List(L("Bảng điểm", "Score history"));
     private readonly Label _empty = Theme.Label(L("Chưa có kết quả nào. Hoàn thành và nộp một bài để xem tại đây.", "No results yet. Complete and submit an exam to see its result here."), 11, color: Theme.Muted);
     private readonly Label _count = Theme.Label("", 10, color: Theme.Muted);
     private readonly CueTextBox _search = new() { PlaceholderText = L("Tìm học viên, môn hoặc dự án…", "Search by student, application, or project…"), Width = 340, AccessibleName = L("Tìm kết quả", "Search results") };
     private readonly string _path;
+    private readonly Button _csv = Theme.Button(L("Mở tệp CSV", "Open CSV"));
+    private readonly RichTextBox _detail = ReviewUi.Detail(L("Chi tiết lần làm bài", "Attempt details"), 68);
 
     public HistoryView(string historyPath = null, string program = ExamPrograms.Mos)
     {
@@ -31,18 +33,18 @@ public class HistoryView : UserControl
         _count.AutoSize = false;
         heading.Controls.Add(_count);
         heading.Controls.Add(title);
-        var tools = new FlowLayoutPanel { Dock = DockStyle.Top, Height = 46 };
-        tools.Controls.Add(_search);
-        var card = new CardPanel { Dock = DockStyle.Fill, Padding = new Padding(1), AccessibleName = L("Danh sách kết quả", "Results list") };
+        var reload = Theme.Button(L("Tải lại", "Reload"));
+        reload.Click += (_, _) => ReadHistory();
+        var tools = ReviewUi.Filter(L("Tìm kết quả", "Find results"), _search, reload);
+        tools.Height = 48;
         foreach (var (titleText, width) in new[] { (L("Thời điểm", "Date and time"), 145), (L("Học viên", "Student"), 145), (L("Môn", "Application"), 95), (L("Dự án", "Project"), 280), (L("Chế độ", "Mode"), 95), (L("Điểm", "Score"), 65), (L("Kết quả", "Result"), 90), (L("Thời gian", "Duration"), 85) })
             _list.Columns.Add(titleText, width);
-        _list.ShowItemToolTips = true;
         void FitColumns()
         {
-            bool compact = _list.ClientSize.Width < UiScale.Pixels(this, 900);
+            bool compact = _list.ClientSize.Width < UiScale.Pixels(this, 1030);
             int[] order = compact ? new[] { 1, 3, 5, 6, 0, 2, 4, 7 } : Enumerable.Range(0, 8).ToArray();
             for (int i = 0; i < order.Length; i++) _list.Columns[order[i]].DisplayIndex = i;
-            int[] widths = compact ? new[] { 120, 110, 75, 0, 90, 55, 75, 60 } : new[] { 156, 180, 105, 0, 105, 65, 105, 85 };
+            int[] widths = compact ? new[] { 138, 128, 0, 0, 0, 98, 113, 0 } : new[] { 150, 140, 102, 0, 96, 98, 115, 85 };
             int occupied = 0;
             for (int i = 0; i < widths.Length; i++)
             {
@@ -50,27 +52,22 @@ public class HistoryView : UserControl
                 _list.Columns[i].Width = UiScale.Pixels(this, widths[i]);
                 occupied += _list.Columns[i].Width;
             }
-            _list.Columns[3].Width = compact ? UiScale.Pixels(this, 150) : Math.Max(UiScale.Pixels(this, 220), _list.ClientSize.Width - occupied - 8);
+            _list.Columns[3].Width = Math.Max(UiScale.Pixels(this, compact ? 130 : 220), _list.ClientSize.Width - occupied - 8);
         }
         _list.Resize += (_, _) => FitColumns();
         _empty.AutoSize = false;
         _empty.Dock = DockStyle.Fill;
         _empty.TextAlign = ContentAlignment.MiddleCenter;
-        card.Controls.Add(_list);
-        card.Controls.Add(_empty);
-        var bottom = new FlowLayoutPanel { Dock = DockStyle.Bottom, Height = 60, FlowDirection = FlowDirection.RightToLeft, Padding = new Padding(0, 16, 0, 0) };
-        var close = Theme.Button(L("Về danh sách bài thi", "Back to exams"));
-        ReturnButton = close;
-        close.Click += (_, _) => BackRequested?.Invoke(this, EventArgs.Empty);
-        var csv = Theme.Button(L("Mở tệp CSV", "Open CSV"));
+        var card = ReviewUi.Table(_list, _detail, item => item.ToolTipText, _empty);
+        ReturnButton = ReviewUi.Back((_, _) => BackRequested?.Invoke(this, EventArgs.Empty));
+        var bottom = ReviewUi.Footer(ReturnButton, _csv);
+        var csv = _csv;
         csv.Enabled = File.Exists(_path);
         csv.Click += (_, _) =>
         {
             try { Process.Start(new ProcessStartInfo(_path) { UseShellExecute = true }); }
             catch (Exception ex) { MessageBox.Show(this, ex.Message, L("Không mở được tệp", "Could not open the file"), MessageBoxButtons.OK, MessageBoxIcon.Warning); }
         };
-        bottom.Controls.Add(close);
-        bottom.Controls.Add(csv);
         body.Controls.Add(card);
         body.Controls.Add(bottom);
         body.Controls.Add(tools);
@@ -85,25 +82,38 @@ public class HistoryView : UserControl
     private void ReadHistory()
     {
         _rows.Clear();
+        _list.Items.Clear();
+        _detail.Visible = false;
+        _csv.Enabled = File.Exists(_path);
         try
         {
-            if (File.Exists(_path))
+            if (_csv.Enabled)
             {
                 using var parser = new TextFieldParser(_path, System.Text.Encoding.UTF8);
                 parser.SetDelimiters(",");
                 parser.HasFieldsEnclosedInQuotes = true;
-                if (!parser.EndOfData) parser.ReadFields(); // header
+                void Validate(string[] fields)
+                {
+                    if (fields == null || fields.Length < 8)
+                        throw new InvalidDataException(L("Mỗi dòng CSV cần có ít nhất 8 cột.", "Each CSV row needs at least 8 columns."));
+                }
+                if (!parser.EndOfData) Validate(parser.ReadFields());
                 while (!parser.EndOfData)
                 {
                     var row = parser.ReadFields();
-                    if (row?.Length >= 8) _rows.Add(row);
+                    Validate(row);
+                    _rows.Add(row);
                 }
                 _rows.Reverse();
             }
+            _search.Enabled = true;
             RefreshRows();
         }
         catch (Exception ex)
         {
+            _rows.Clear();
+            _count.Text = L("Kiểm tra tệp CSV rồi chọn Tải lại.", "Check the CSV file and select Reload.");
+            _search.Enabled = false;
             _empty.Text = L("Không đọc được lịch sử kết quả.\n", "Could not read the score history.\n") + ex.Message;
             _list.Visible = false;
             _empty.Visible = true;
@@ -113,27 +123,34 @@ public class HistoryView : UserControl
     private void RefreshRows()
     {
         string search = _search.Text.Trim();
-        var matches = _rows.Where(r => search.Length == 0 || r.Any(f => f.Contains(search, StringComparison.OrdinalIgnoreCase))).ToList();
+        if (!_search.Enabled) return;
         _list.BeginUpdate();
         _list.Items.Clear();
-        foreach (var row in matches)
+        foreach (var row in _rows)
         {
             var values = row.Take(8).ToArray();
             if (UiLanguage.English)
             {
                 values[4] = values[4] switch { "Luyện tập" or "Ôn luyện" => "Practice", "Thi thử" => "Mock exam", _ => values[4] };
-                values[6] = values[6] switch { "Đạt" => "Pass", "Chưa đạt" => "Fail", "Cần đối chiếu" => "Needs review", _ => values[6] };
+                values[6] = values[6] switch { "Đạt" => "Pass", "Chưa đạt" or "Không đạt" => "Fail", "Cần đối chiếu" => "Needs review", _ => values[6] };
             }
-            var item = new ListViewItem(values) { ToolTipText = string.Join(" · ", row) };
+            if (search.Length > 0 && !row.Concat(values).Any(field => field.Contains(search, StringComparison.OrdinalIgnoreCase))) continue;
+            string details = $"{values[1]}  ·  {values[2]}  ·  {values[3]}\n{values[0]}  ·  {values[4]}  ·  {values[5]}  ·  {values[6]}  ·  {values[7]}";
+            if (row.Length > 8 && !string.IsNullOrWhiteSpace(row[8]))
+                details += "\n" + L("Đ = Đúng, S = Sai, ? = Cần đối chiếu", "Đ = Correct, S = Incorrect, ? = Needs review") + "   ·   " + row[8];
+            var item = new ListViewItem(values) { ToolTipText = details };
             item.SubItems[6].ForeColor = row[6].Equals("Đạt", StringComparison.OrdinalIgnoreCase) ? Theme.Pass : row[6].Equals("Cần đối chiếu", StringComparison.OrdinalIgnoreCase) ? Theme.Muted : Theme.Fail;
             item.UseItemStyleForSubItems = false;
             _list.Items.Add(item);
         }
         _list.EndUpdate();
-        _count.Text = L($"{matches.Count} kết quả  ·  Ôn luyện: 100 điểm · Thi thử: 1.000 điểm · Mức đạt 70%", $"{matches.Count} results  ·  Practice: 100 points · Mock exam: 1,000 points · Pass: 70%");
+        int count = _list.Items.Count;
+        _detail.Visible = count > 0;
+        ReviewUi.SelectFirst(_list);
+        _count.Text = L($"{count} kết quả  ·  Ôn luyện: 100 điểm · Thi thử: 1.000 điểm · Mức đạt 70%", $"{count} results  ·  Practice: 100 points · Mock exam: 1,000 points · Pass: 70%");
         _empty.Text = _rows.Count == 0 ? L("Chưa có kết quả nào. Hoàn thành và nộp một bài để xem tại đây.", "No results yet. Complete and submit an exam to see its result here.") : L("Không tìm thấy kết quả phù hợp.", "No matching results.");
-        _empty.Visible = matches.Count == 0;
-        _list.Visible = matches.Count > 0;
+        _empty.Visible = count == 0;
+        _list.Visible = count > 0;
     }
 }
 

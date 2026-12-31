@@ -10,15 +10,18 @@ public partial class MainForm
     {
         if (_gradingSubmission) return;
         _gradingSubmission = true;
+        bool training = _training.Checked;
         var page = new UserControl { Dock = DockStyle.Fill, Padding = new Padding(28) };
         var status = Theme.Label(L("Đang chấm bài đã lưu…", "Grading the saved exam…"), 16, true);
         status.Dock = DockStyle.Top;
         var progress = new ProgressBar { Dock = DockStyle.Top, Height = 18, Maximum = Math.Max(1, submission.Exam.QuestionCount) };
         var note = Theme.Label(L("Bài làm đã được lưu. Kết quả sẽ hiện tại đây khi chấm xong.", "Your submission was saved. Results will appear when grading finishes."), 10, color: Theme.Muted);
         note.Dock = DockStyle.Top;
-        var back = Theme.Button(L("Về danh sách bài thi", "Back to exams"));
+        var failureDetails = new RichTextBox { Dock = DockStyle.Fill, ReadOnly = true, Visible = false, DetectUrls = false,
+            AccessibleName = L("Lỗi chấm bài và thư mục bài nộp", "Grading error and submission folder") };
+        page.Controls.Add(failureDetails);
+        var back = ReviewUi.Back((_, _) => ReturnToCatalog());
         back.Dock = DockStyle.Bottom; back.Enabled = false;
-        back.Click += (_, _) => ReturnToCatalog();
         page.Controls.Add(note); page.Controls.Add(progress); page.Controls.Add(status); page.Controls.Add(back);
         ShowPage(page, back, L("Đang chấm bài", "Grading"));
         Enabled = false; UseWaitCursor = true;
@@ -35,15 +38,17 @@ public partial class MainForm
             {
                 if (failure != null) throw failure;
                 string historyError = "";
-                try { ResultStore.Save(submission.Exam, student, submission.Exam.Category == ExamCollections.Practice, results, submission.Elapsed, _accounts?.Profile.HistoryPath(submission.Exam.ProgramKey) ?? _studyLaunchOptions.HistoryPath); }
+                try { ResultStore.Save(submission.Exam, student, training, results, submission.Elapsed, _accounts?.Profile.HistoryPath(submission.Exam.ProgramKey) ?? _studyLaunchOptions.HistoryPath); }
                 catch (Exception ex) { historyError = ex.Message; }
-                ShowExamResult(submission.Exam, student, results, submission.Elapsed, englishQuestions);
+                ShowSubmittedResult(submission.Exam, student, results, submission.Elapsed, training, englishQuestions);
                 if (historyError.Length > 0) _breadcrumb.Text = L("Đã chấm bài; chưa lưu được lịch sử: ", "Graded, but could not save score history: ") + historyError;
             }
             catch (Exception ex)
             {
-                status.Text = L("Chưa chấm được bài: ", "Could not grade the exam: ") + ex.Message;
-                note.Text = L("Bài nộp vẫn được giữ tại: ", "Your submission is retained at: ") + submission.Folder;
+                status.Text = L("Chưa chấm được bài", "Could not grade the exam");
+                progress.Visible = note.Visible = false;
+                failureDetails.Text = ex.Message + "\n\n" + L("Bài nộp vẫn được giữ tại\n", "Your submission is retained at\n") + submission.Folder;
+                failureDetails.Visible = true;
                 back.Enabled = true;
             }
             finally { Enabled = true; UseWaitCursor = false; _gradingSubmission = false; Activate(); }

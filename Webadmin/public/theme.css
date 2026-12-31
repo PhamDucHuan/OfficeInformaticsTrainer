@@ -1,0 +1,29 @@
+﻿:root {
+  --font: "Segoe UI";
+  --brand: #2b5493;
+  --brand-light: #eaf0fa;
+  --navy: #052f5b;
+  --nav-active: #334d6d;
+  --nav-muted: #bcd0e6;
+  --ink: #27374a;
+  --muted: #506075;
+  --line: #dee4ec;
+  --canvas: #f3f5f8;
+  --surface: #ffffff;
+  --on-brand: #ffffff;
+  --pass: #0d7058;
+  --pass-light: #e4f5ec;
+  --fail: #b13737;
+  --fail-light: #fbe8e6;
+  --review: #915000;
+  --toolbar: #edf0f4;
+  --task-tab: #4b5058;
+  --completed-corner: #24bb72;
+  --review-corner: #ffca33;
+  --timer-warning: #ffda6e;
+  --word: #2b65ba;
+  --excel: #228660;
+  --powerpoint: #cd6543;
+  --field-border: #aebfd6;
+  --focus: #5488e9;
+}

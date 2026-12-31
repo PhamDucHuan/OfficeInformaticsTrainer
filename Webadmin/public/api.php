@@ -38,7 +38,7 @@ try {
         query('INSERT INTO tokens (hash, account_id, expires) VALUES (?, ?, ?)', [hash('sha256', $token), $account['id'], time() + 43200]);
         reply(200, ['token' => $token, 'account' => public_account($account)]);
     }
-    if (!in_array($action, ['authorize', 'logout', 'profile'], true)) {
+    if (!in_array($action, ['authorize', 'logout', 'profile', 'submit_score'], true)) {
         reply(400, ['error' => 'Thao tác không hợp lệ.']);
     }
     $header = $_SERVER['HTTP_AUTHORIZATION'] ?? '';
@@ -56,8 +56,17 @@ try {
         reply(401, ['error' => 'Phiên đăng nhập đã hết hạn hoặc tài khoản đã bị khóa.']);
     }
     $profile = public_account($account);
-    if ($action === 'authorize' && !in_array(input($data, 'permission'), $profile['permissions'], true)) {
+    if (in_array($action, ['authorize', 'submit_score'], true) && !in_array(input($data, 'permission'), $profile['permissions'], true)) {
         reply(403, ['error' => 'Tài khoản chưa được cấp quyền cho phần thi này.', 'account' => $profile]);
+    }
+    if ($action === 'submit_score') {
+        require dirname(__DIR__) . '/app/scores.php';
+        try {
+            $attemptId = store_score((int)$account['id'], $data);
+            reply(200, ['attemptId' => $attemptId]);
+        } catch (InvalidArgumentException $e) {
+            reply(422, ['error' => $e->getMessage()]);
+        }
     }
     reply(200, ['account' => $profile]);
 } catch (Throwable $error) {

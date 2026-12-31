@@ -17,6 +17,7 @@ internal static class Program
     {
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         Application.SetHighDpiMode(HighDpiMode.PerMonitorV2); Application.EnableVisualStyles();
+        typeof(MainForm).Assembly.GetType("MosTrainer.UiLanguage").GetProperty("English").SetValue(null, false);
         string root = Path.GetFullPath(args[0]); Output = Path.Combine(root, "artifacts", "save-project", Guid.NewGuid().ToString("N")); Directory.CreateDirectory(Output);
         var errors = new List<string>(); Bank = ExamLoader.LoadAll(Path.Combine(root, "MosTrainer", "Exams"), errors);
         Check("Bank loads", errors.Count == 0);
@@ -78,7 +79,7 @@ internal static class Program
         var save = Controls(form).OfType<Button>().Single(b => b.AccessibleName == "Lưu project");
         Check("Save project replaces the old return button and fits the header", save.Visible && save.Enabled && save.Parent.ClientRectangle.Contains(save.Bounds) && !Controls(form).OfType<Button>().Any(b => b.AccessibleName == "Về danh sách bài thi"));
         save.PerformClick(); Application.DoEvents();
-        Check("UI save failure leaves the project and files open with retry available", form.Visible && save.Enabled && !launcher.Closed && Controls(form).OfType<TextBox>().Any(c => c.Visible && c.Text.Contains("Chưa lưu/đóng xong project")));
+        Check("UI save failure leaves the project and files open with retry available", form.Visible && save.Enabled && !launcher.Closed && Controls(form).OfType<Label>().Any(c => c.Visible && c.AccessibleName == "Kết quả kiểm tra câu" && c.Text.Contains("Chưa lưu/đóng xong project")));
         launcher.FailSave = false;
         using (var bitmap = new Bitmap(form.Width, form.Height)) { form.DrawToBitmap(bitmap, new Rectangle(Point.Empty, form.Size)); bitmap.Save(Path.Combine(Output, "save-button.png")); }
         save.PerformClick(); Application.DoEvents();

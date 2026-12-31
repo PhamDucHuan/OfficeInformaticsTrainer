@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "targets": [
+    "MosTrainer/UI",
+    "Webadmin/public"
+  ],
+  "items": [
+    {
+      "kind": "file",
+      "value": "Webadmin/public/admin.css",
+      "file": "Webadmin/public/admin.css",
+      "line": 1
+    }
+  ]
+}

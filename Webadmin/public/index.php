@@ -114,19 +114,24 @@ $editing = $admin && isset($_GET['edit']) ? query("SELECT * FROM accounts WHERE 
 $adding = $admin && isset($_GET['new']);
 $isPassword = $admin && isset($_GET['password']);
 $search = trim(input($_GET, 'q'));
-$students = $admin && !$editing && !$adding && !$isPassword ? query("SELECT * FROM accounts WHERE role = 'student' AND (instr(lower(username), lower(?)) > 0 OR instr(name, ?) > 0) ORDER BY id DESC", [$search, $search])->fetchAll() : [];
+$isScores = $admin && isset($_GET['scores']);
+$students = $admin && !$isScores && !$editing && !$adding && !$isPassword ? query("SELECT * FROM accounts WHERE role = 'student' AND (instr(lower(username), lower(?)) > 0 OR instr(name, ?) > 0) ORDER BY id DESC", [$search, $search])->fetchAll() : [];
 ?>
 <!doctype html>
 <html lang="vi">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Quản trị tài khoản · Tin Học Cần Thơ</title>
+  <title><?= $isScores ? 'Bảng điểm học viên' : 'Quản trị tài khoản' ?> · Tin Học Cần Thơ</title>
   <link rel="stylesheet" href="admin.css">
 </head>
 <body>
 <header class="masthead"><a href="./" class="brand"><img src="logo.png" alt="Tin Học Cần Thơ"><span>Quản trị tài khoản</span></a>
 <?php if ($admin): ?>
+  <nav class="sections" aria-label="Quản trị">
+    <a href="./" <?= !$isScores && !$isPassword ? 'aria-current="page"' : '' ?>>Tài khoản</a>
+    <a href="?scores=1" <?= $isScores ? 'aria-current="page"' : '' ?>>Bảng điểm</a>
+  </nav>
   <div class="session"><span><?= h($admin['name']) ?></span><a href="?password">Đổi mật khẩu</a><form method="post"><?php hidden('logout'); ?><button class="ghost">Đăng xuất</button></form></div>
 <?php endif; ?>
 </header>
@@ -143,10 +148,12 @@ $students = $admin && !$editing && !$adding && !$isPassword ? query("SELECT * FR
       <button class="primary">Đăng nhập</button>
     </form>
   </section>
+<?php elseif ($isScores): ?>
+  <?php require dirname(__DIR__) . '/app/scoreboard.php'; ?>
 <?php elseif ($isPassword): ?>
   <section class="panel login"><h1>Đổi mật khẩu quản trị</h1><form method="post" class="fields">
     <?php hidden('admin-password'); ?><label>Mật khẩu hiện tại<input type="password" name="current_password" required autocomplete="current-password"></label>
-    <label>Mật khẩu mới<input type="password" name="password" required minlength="10" autocomplete="new-password"></label>
+    <label>Mật khẩu mới (ít nhất 10 ký tự)<input type="password" name="password" required minlength="10" autocomplete="new-password"></label>
     <div class="actions"><button class="primary">Lưu mật khẩu</button><a href="./">Quay lại</a></div>
   </form></section>
 <?php elseif ($adding || $editing):
@@ -162,7 +169,7 @@ $students = $admin && !$editing && !$adding && !$isPassword ? query("SELECT * FR
       <label>Tên đăng nhập<input name="username" maxlength="40" autocomplete="off" required <?= $editing ? 'readonly' : '' ?> value="<?= h($editing['username'] ?? input($_POST, 'username')) ?>"></label>
       <label>Họ tên học viên<input name="name" maxlength="100" required value="<?= h($posted ? input($_POST, 'name') : ($editing['name'] ?? '')) ?>"></label>
     </div>
-    <label><?= $editing ? 'Mật khẩu mới (để trống nếu giữ nguyên)' : 'Mật khẩu' ?><input type="password" name="password" minlength="10" autocomplete="new-password" <?= $editing ? '' : 'required' ?>></label>
+    <label><?= $editing ? 'Mật khẩu mới (ít nhất 10 ký tự, để trống nếu giữ nguyên)' : 'Mật khẩu (ít nhất 10 ký tự)' ?><input type="password" name="password" minlength="10" autocomplete="new-password" <?= $editing ? '' : 'required' ?>></label>
     <fieldset><legend>Quyền làm bài</legend><div class="permissions">
       <?php foreach (PERMISSIONS as $key => $label): ?><label><input type="checkbox" name="permissions[]" value="<?= h($key) ?>" <?= in_array($key, $selected, true) ? 'checked' : '' ?>><?= h($label) ?></label><?php endforeach; ?>
     </div><p class="muted">Học viên có thể làm lại các phần được cấp quyền bao nhiêu lần cũng được.</p></fieldset>
@@ -172,15 +179,15 @@ $students = $admin && !$editing && !$adding && !$isPassword ? query("SELECT * FR
 <?php else: ?>
   <div class="heading"><div><h1>Tài khoản học viên</h1><p class="muted">Cấp quyền thi theo từng chương trình và từng môn MOS.</p></div><a href="?new=1" class="primary">+ Tạo tài khoản</a></div>
   <section class="panel listing">
-    <form method="get" class="actions search"><label class="sr-only" for="q">Tìm học viên</label><input id="q" type="search" name="q" placeholder="Tìm theo tên hoặc tên đăng nhập" value="<?= h($search) ?>"><button>Tìm</button><?php if ($search): ?><a href="./">Xóa lọc</a><?php endif; ?></form>
-    <div class="table-scroll"><table><thead><tr><th>Học viên</th><th>Quyền làm bài</th><th>Trạng thái</th><th><span class="sr-only">Thao tác</span></th></tr></thead><tbody>
+    <form method="get" class="actions search"><label class="sr-only" for="q">Tìm học viên</label><input id="q" type="search" name="q" placeholder="Tên hoặc tên đăng nhập" value="<?= h($search) ?>"><button>Tìm</button><?php if ($search !== ''): ?><a href="./">Xóa lọc</a><?php endif; ?></form>
+    <div class="table-scroll"><table aria-label="Danh sách học viên"><thead><tr><th>Học viên</th><th>Quyền làm bài</th><th>Trạng thái</th><th><span class="sr-only">Thao tác</span></th></tr></thead><tbody>
     <?php foreach ($students as $student): ?><tr>
       <td><strong><?= h($student['name']) ?></strong><small><?= h($student['username']) ?></small></td>
-      <td><?php $grants = clean_permissions(json_decode($student['permissions'], true)); ?>
+      <td><span class="mobile-label" aria-hidden="true">Quyền làm bài</span><?php $grants = clean_permissions(json_decode($student['permissions'], true)); ?>
       <?php if (!$grants): ?><span class="muted">Chưa cấp quyền</span><?php endif; ?>
       <?php foreach ($grants as $grant): ?><span class="badge"><?= h(PERMISSIONS[$grant]) ?></span><?php endforeach; ?></td>
       <td><span class="state <?= $student['active'] ? 'on' : '' ?>"><?= $student['active'] ? 'Đang hoạt động' : 'Đã khóa' ?></span></td>
-      <td><a href="?edit=<?= h($student['id']) ?>">Chỉnh sửa</a></td>
+      <td><div class="row-actions"><a href="?scores=1&amp;student=<?= h($student['id']) ?>">Xem điểm<span class="sr-only"> của <?= h($student['username']) ?></span></a><a href="?edit=<?= h($student['id']) ?>">Chỉnh sửa<span class="sr-only"> tài khoản <?= h($student['username']) ?></span></a></div></td>
     </tr><?php endforeach; ?>
     <?php if (!$students): ?><tr><td colspan="4" class="empty"><?= $search === '' ? 'Chưa có tài khoản học viên.' : 'Không tìm thấy học viên.' ?></td></tr><?php endif; ?>
     </tbody></table></div>

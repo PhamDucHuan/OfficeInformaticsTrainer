@@ -15,7 +15,8 @@ $projects = @(
     "tools/DesktopStabilityTests/DesktopStabilityTests.csproj",
     "tools/Mos2016GradingTests/Mos2016GradingTests.csproj",
     "tools/MosMockGroupTests/MosMockGroupTests.csproj",
-    "tools/MosCriteriaTests/MosCriteriaTests.csproj"
+    "tools/MosCriteriaTests/MosCriteriaTests.csproj",
+    "tools/ReviewUiTests/ReviewUiTests.csproj"
 )
 
 foreach ($project in $projects) {

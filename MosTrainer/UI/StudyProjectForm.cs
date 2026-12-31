@@ -35,7 +35,7 @@ public sealed partial class StudyProjectForm : Form
     private readonly List<Button> _sectionButtons = new();
     private readonly ComboBox _project = new() { Dock = DockStyle.Fill, DropDownStyle = ComboBoxStyle.DropDownList, DisplayMember = "NumberedTitle", AccessibleName = L("Project trong bộ đề", "Exam project") };
     private readonly ListBox _questions = new() { Dock = DockStyle.Fill, IntegralHeight = false, BorderStyle = BorderStyle.None, AccessibleName = L("Câu hỏi trong project", "Project questions") };
-    private readonly RichTextBox _text = new() { Dock = DockStyle.Fill, ReadOnly = true, BorderStyle = BorderStyle.None, BackColor = Color.White, Font = new Font("Segoe UI", 11F), ScrollBars = RichTextBoxScrollBars.Vertical, DetectUrls = false, AccessibleName = L("Đề bài và hướng dẫn giáo trình", "Exam instructions and guidance") };
+    private readonly RichTextBox _text = ExamToolbar.Instructions(L("Đề bài và hướng dẫn giáo trình", "Exam instructions and guidance"));
     private readonly Label _questionTitle = Theme.Label("", 11, true);
     private readonly TableLayoutPanel _questionLayout = new() { Dock = DockStyle.Fill, ColumnCount = 1, RowCount = 2, Margin = Padding.Empty, AccessibleName = L("Vùng đề bài", "Instructions area") };
     private bool _layingOutQuestion;
@@ -46,7 +46,7 @@ public sealed partial class StudyProjectForm : Form
     private readonly TabPage _imageTab = new(L("Mẫu đề gốc", "Reference images"));
     private readonly ReferenceImageView _images = new();
     private readonly Button _check = Theme.Button(L("Chấm câu này", "Check question"), true);
-    private readonly Label _feedback = new() { Dock = DockStyle.Fill, AutoSize = false, AutoEllipsis = true, TextAlign = ContentAlignment.MiddleLeft, UseMnemonic = false, Font = new Font("Segoe UI", 9F), Margin = Padding.Empty, BackColor = Color.Transparent, Visible = false, AccessibleName = L("Kết quả kiểm tra câu", "Question feedback") };
+    private readonly Label _feedback = new() { Dock = DockStyle.Fill, AutoSize = false, AutoEllipsis = true, TextAlign = ContentAlignment.MiddleLeft, UseMnemonic = false, Font = Theme.TextFont(9F), Margin = Padding.Empty, BackColor = Color.Transparent, Visible = false, AccessibleName = L("Kết quả kiểm tra câu", "Question feedback") };
     private readonly Button _hint = Theme.Button(L("Xem hướng dẫn", "Show guidance"));
     private readonly Button _mark = Theme.Button(L("Đánh dấu hoàn thành", "Mark complete"));
     private readonly Button _exportFolder = Theme.Button(L("Thư mục lưu…", "Save folder…"));
@@ -147,7 +147,7 @@ public sealed partial class StudyProjectForm : Form
         if (combinedExam != null) _questionTitle.Height = 26;
         _questionTitle.AutoSize = false;
         _questionTitle.AutoEllipsis = true;
-        var textTab = new TabPage(L("Nội dung", "Instructions")) { BackColor = Color.White };
+        var textTab = new TabPage(L("Nội dung", "Instructions")) { BackColor = Theme.Surface };
         textTab.Controls.Add(_text);
         _imageTab.Controls.Add(_images);
         _contentTabs.TabPages.Add(textTab);
@@ -263,20 +263,20 @@ public sealed partial class StudyProjectForm : Form
         TopMost = true;
         StartPosition = FormStartPosition.Manual;
         MinimumSize = Size.Empty;
-        BackColor = Color.White;
+        BackColor = Theme.Surface;
 
-        var header = new BufferedTableLayoutPanel { Dock = DockStyle.Top, Height = 42, ColumnCount = 3, RowCount = 1, BackColor = Theme.Brand, Padding = new Padding(14, 4, 10, 3) };
+        var header = ExamToolbar.Header(compact: _combinedExam == null);
         header.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
         header.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 27));
         header.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 43));
         header.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, _combinedExam == null ? 500 : 480));
-        _dockSummary = Theme.Label("", 9.5F, true, Color.White);
+        _dockSummary = Theme.Label("", 9.5F, true, Theme.OnBrand);
         _dockSummary.Dock = DockStyle.Fill;
         _dockSummary.AutoSize = false;
         _dockSummary.AutoEllipsis = true;
         _dockSummary.TextAlign = ContentAlignment.MiddleLeft;
         header.Controls.Add(_dockSummary, 0, 0);
-        _dockProjectTitle = Theme.Label("", 9.5F, true, Color.White);
+        _dockProjectTitle = Theme.Label("", 9.5F, true, Theme.OnBrand);
         _dockProjectTitle.Dock = DockStyle.Fill;
         _dockProjectTitle.AutoSize = false;
         _dockProjectTitle.AutoEllipsis = true;
@@ -316,9 +316,7 @@ public sealed partial class StudyProjectForm : Form
             UpdateOpeningVisibility();
             PlaceOfficeDock();
         };
-        _check.BackColor = Color.White;
-        _check.ForeColor = Theme.Brand;
-        _check.FlatAppearance.MouseOverBackColor = Theme.BrandLight;
+        Theme.SetPrimary(_check, false);
         foreach (var button in new[] { _check, back, collapse })
         {
             button.MinimumSize = new Size(60, 30);
@@ -369,7 +367,7 @@ public sealed partial class StudyProjectForm : Form
         header.Controls.Add(headerActions, 2, 0);
 
         _dockBody = new BufferedPanel { Dock = DockStyle.Fill };
-        _dockTabs = new FlowLayoutPanel { Dock = DockStyle.Top, Height = 42, Padding = new Padding(14, 4, 14, 0), BackColor = Theme.Toolbar, WrapContents = false, AutoScroll = true, AccessibleName = _combinedExam == null ? L("Các câu hỏi MOS", "MOS questions") : L("Các phần thi và yêu cầu CNTT", "IT exam sections and requirements") };
+        _dockTabs = ExamToolbar.Tabs(_combinedExam == null ? L("Các câu hỏi MOS", "MOS questions") : L("Các phần thi và yêu cầu CNTT", "IT exam sections and requirements"));
         foreach (var button in _sectionButtons)
         {
             button.MinimumSize = new Size(80, 30);
@@ -380,7 +378,7 @@ public sealed partial class StudyProjectForm : Form
         questionBody.Dock = DockStyle.Fill;
         questionBody.Padding = new Padding(16, 4, 16, 4);
         questionBody.Margin = Padding.Empty;
-        var actions = new FlowLayoutPanel { Dock = DockStyle.Bottom, Height = 48, BackColor = Theme.Toolbar, Padding = new Padding(14, 6, 14, 4), WrapContents = false, AutoScroll = true };
+        var actions = ExamToolbar.Actions();
         foreach (var button in new Button[] { _mark, _hint, _finish, _exportFolder })
         {
             button.MinimumSize = new Size(80, 32);
@@ -432,15 +430,7 @@ public sealed partial class StudyProjectForm : Form
         _dockTabs.Controls.Clear();
         _dockTabs.Controls.AddRange(_sectionButtons.ToArray());
         _dockQuestionButtons.Clear();
-        void AddTab(Button button, int width)
-        {
-            button.AutoSize = false;
-            button.MinimumSize = Size.Empty;
-            button.Size = new Size(UiScale.Pixels(this, IsMosDock ? Math.Min(width, 94) : width), UiScale.Pixels(this, IsMosDock ? 24 : 30));
-            button.Margin = new Padding(0, 0, UiScale.Pixels(this, 4), 0);
-            button.Padding = Padding.Empty;
-            _dockTabs.Controls.Add(button);
-        }
+        void AddTab(Button button, int width) => ExamToolbar.AddTab(_dockTabs, button, width, IsMosDock, this);
         _dockOverview = Theme.Button(L("Tổng quan", "Overview"));
         _dockOverview.AccessibleName = _combinedExam == null ? L("Tổng quan project MOS", "MOS project overview") : L("Tổng quan phần thi", "Section overview");
         _dockOverview.Click += (_, _) => ShowDockOverview();
@@ -501,13 +491,7 @@ public sealed partial class StudyProjectForm : Form
 
     private void UpdateDockTabs()
     {
-        void Style(Button button, bool active)
-        {
-            button.BackColor = IsMosDock ? (active ? Color.FromArgb(183, 183, 183) : MosVisuals.Tab) : active ? Theme.Brand : Color.White;
-            button.ForeColor = IsMosDock ? (active ? Color.FromArgb(40, 40, 40) : Color.White) : active ? Color.White : Theme.Ink;
-            button.FlatAppearance.BorderColor = active ? Theme.Brand : Theme.Line;
-        }
-        Style(_dockOverview, _overview);
+        ExamToolbar.SetTab(_dockOverview, _overview);
         bool[] reviewFlags = null;
         if (IsMosDock)
         {
@@ -526,8 +510,8 @@ public sealed partial class StudyProjectForm : Form
                 (review ? L(". Đã đánh dấu xem lại.", ". Flagged for review.") : "") +
                 (result != null ? ". " + result.Message : "");
             if (IsMosDock && button is MotionButton tab)
-                tab.SetCornerMarkers(done ? MosVisuals.CompletedCorner : Color.Empty, review ? MosVisuals.ReviewCorner : Color.Empty);
-            Style(button, !_overview && index == _questions.SelectedIndex);
+                tab.SetCornerMarkers(done ? Theme.CompletedCorner : Color.Empty, review ? Theme.ReviewCorner : Color.Empty);
+            ExamToolbar.SetTab(button, !_overview && index == _questions.SelectedIndex);
         }
     }
 
@@ -558,8 +542,7 @@ public sealed partial class StudyProjectForm : Form
         if (_dockWithOffice) BuildDockQuestionTabs();
         foreach (var (button, index) in _sectionButtons.Select((button, index) => (button, index)))
         {
-            button.BackColor = index == _project.SelectedIndex ? Theme.Brand : Color.White;
-            button.ForeColor = index == _project.SelectedIndex ? Color.White : Theme.Ink;
+            Theme.SetPrimary(button, index == _project.SelectedIndex);
         }
         if (_questions.Items.Count > 0) _questions.SelectedIndex = RuntimeCompat.Clamp(_selectedQuestions.GetValueOrDefault(Current.Id), 0, _questions.Items.Count - 1);
         else
@@ -649,6 +632,13 @@ public sealed partial class StudyProjectForm : Form
         {
             _reference.Text = Current.App == "windows" ? L("Thực hành Windows trong thư mục bài làm phía trên. Tự luyện theo đề gốc, chưa chấm tự động.", "Practice the Windows tasks in the work folder above. Use the original exam instructions for self-review.")
                 : Current.HasTemplate ? L("Bài làm là bản sao riêng; Ctrl+S để lưu. ", "You are working in a separate copy. Press Ctrl+S to save. ") + CriteriaLabel(task) : L("Phần này chưa có file đầu vào: đang dùng tài liệu trắng. Bổ sung file gốc để thực hiện các yêu cầu phụ thuộc dữ liệu có sẵn. ", "This section uses a blank document. Add the original file to complete tasks that require existing data. ") + CriteriaLabel(task);
+            if (IsMosDock && Current.HasTemplate)
+            {
+                string question = L($"Câu {index + 1}/{Current.Tasks.Count}", $"Question {index + 1}/{Current.Tasks.Count}");
+                string language = EnglishQuestions ? " · EN" : "";
+                _reference.Text = $"{Current.AppDisplay} · {question}{language} · " +
+                    L("Ctrl+S lưu bản sao. ", "Ctrl+S saves the copy. ") + CriteriaLabel(task);
+            }
             UpdateDockTabs();
         }
         UpdateProgress();
@@ -679,7 +669,7 @@ public sealed partial class StudyProjectForm : Form
     {
         int index = _questions.SelectedIndex;
         var result = _overview || Current == null || index < 0 ? null : _questionChecks[Current.Id][index];
-        SetFeedback(result?.Message ?? "", result?.Passed switch { true => Theme.Pass, false => Theme.Fail, _ => Theme.Muted }, !_previewOnly && result != null);
+        SetFeedback(result?.Message ?? "", Theme.VerdictColor(result?.Passed), !_previewOnly && result != null);
     }
 
     private void SetFeedback(string text, Color color, bool visible)

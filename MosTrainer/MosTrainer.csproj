@@ -16,6 +16,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <EmbeddedResource Include="..\Webadmin\public\theme.css" LogicalName="MosTrainer.theme.css" />
     <EmbeddedResource Include="Assets\tin-hoc-can-tho.png" />
     <EmbeddedResource Include="Assets\tin-hoc-can-tho-symbol.png" />
     <EmbeddedResource Include="Assets\tin-hoc-can-tho.ico" />

@@ -18,7 +18,7 @@ internal sealed class LoginForm : Form
         _client = client;
         Theme.Configure(this, "MOS Trainer", new Size(440, 450), new Size(380, 430));
         MaximizeBox = false;
-        var content = new TableLayoutPanel { BackColor = Color.White, Dock = DockStyle.Fill, AutoScroll = true, ColumnCount = 1, Padding = new Padding(28, 20, 28, 14) };
+        var content = new TableLayoutPanel { BackColor = Theme.Surface, Dock = DockStyle.Fill, AutoScroll = true, ColumnCount = 1, Padding = new Padding(28, 20, 28, 14) };
         content.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
         void Row(Control control, int height)
         {

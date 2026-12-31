@@ -28,6 +28,7 @@ public sealed class AccountProfile
     internal static string Permission(string program, string app)
         => program == ExamPrograms.Mos ? "mos-" + (app == "ppt" ? "powerpoint" : app) : program;
 
+    internal string ScoreFolder => Path.Combine(DataRoot, "PendingScores");
     private string DataRoot => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "MosTrainer", "Accounts", Id);
 
     public string HistoryPath(string program) => Path.Combine(DataRoot, "history-" + ExamPrograms.Normalize(program) + ".csv");
@@ -42,7 +43,7 @@ public sealed class AccountProfile
     }
 }
 
-public sealed class AccountClient : IDisposable
+public sealed partial class AccountClient : IDisposable
 {
     private const string DefaultEndpoint = "http://127.0.0.1:8765/api.php";
     public const string EndpointFileName = "account-api.txt";
@@ -136,13 +137,15 @@ public sealed class AccountClient : IDisposable
         finally { _token = null; Profile = null; }
     }
 
-    private async Task<(HttpStatusCode Status, ApiReply Body)> Send(object data)
+    private Task<(HttpStatusCode Status, ApiReply Body)> Send(object data) => Send(data, _endpoint, _token);
+
+    private async Task<(HttpStatusCode Status, ApiReply Body)> Send(object data, Uri endpoint, string token)
     {
-        using var request = new HttpRequestMessage(HttpMethod.Post, _endpoint)
+        using var request = new HttpRequestMessage(HttpMethod.Post, endpoint)
         {
             Content = new StringContent(JsonSerializer.Serialize(data), Encoding.UTF8, "application/json")
         };
-        if (_token != null) request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", _token);
+        if (token != null) request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", token);
         using var response = await _http.SendAsync(request).ConfigureAwait(false);
         try
         {
@@ -160,6 +163,7 @@ public sealed class AccountClient : IDisposable
     private sealed class ApiReply
     {
         public ApiReply() { }
+        public string AttemptId { get; set; }
         public string Token { get; set; }
         public AccountProfile Account { get; set; }
         public string Error { get; set; }

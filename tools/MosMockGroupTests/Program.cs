@@ -13,13 +13,15 @@ internal static class Program
     {
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         Application.SetHighDpiMode(HighDpiMode.PerMonitorV2); Application.EnableVisualStyles();
+        // Pin the fixture language in this process only.
+        typeof(MainForm).Assembly.GetType("MosTrainer.UiLanguage").GetProperty("English").SetValue(null, false);
         Root = Path.GetFullPath(args[0]);
         string reports = Environment.GetEnvironmentVariable("MOS_BUILD_ROOT") ?? Path.Combine(Root, "artifacts");
         Output = Path.Combine(reports, "mock-groups", Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(Output);
         var errors = new List<string>(); Bank = ExamLoader.LoadAll(Path.Combine(Root, "MosTrainer", "Exams"), errors); Check("Source bank loads", errors.Count == 0);
         Groups = MosMockExams.ForCatalog(Bank).Where(e => e.IsMosMock).ToList();
-        try { if (args.Contains("--office")) Native(); else { Model(); Sessions(); Ui(); Catalog(); } }
+        try { if (args.Contains("--office")) Native(); else { Model(); Sessions(); Ui(); Catalog(); SearchAndSetup(); } }
         catch (Exception ex) { Check("Run completes: " + ex, false); }
         File.WriteAllText(Path.Combine(Output, "results.json"), JsonSerializer.Serialize(new { checks = Results.Count, failures = Failures, results = Results }, new JsonSerializerOptions { WriteIndented = true }));
         Console.WriteLine($"DONE {Results.Count} checks; {Failures} failures. {Output}"); return Failures == 0 ? 0 : 1;
@@ -115,7 +117,7 @@ internal static class Program
             var setup = Application.OpenForms.OfType<MosSetupDialog>().FirstOrDefault(f => f.Visible);
             if (setup != null && !setupAccepted) {
                 setupAccepted = true;
-                var start = resume ? All(setup).OfType<Button>().Single(b => b.Text == "Mở lại bài đã lưu") : All(setup).OfType<Button>().Single(b => b.AccessibleName == "Bắt đầu kiểm tra MOS");
+                var start = resume ? All(setup).OfType<Button>().Single(b => b.Text == "Mở lại bài đã lưu") : (Button)setup.AcceptButton;
                 start.PerformClick(); return;
             }
             var form = Application.OpenForms.OfType<StudyProjectForm>().FirstOrDefault(f => f.Visible);
@@ -139,6 +141,76 @@ internal static class Program
         Modal(tiles[0], form => { Check("Resume opens the last active project", ((Exam)All(form).OfType<ComboBox>().Single().SelectedItem).ProjectNumber == 5); form.Close(); }, resume:true);
         using var image = new Bitmap(main.Width, main.Height); main.DrawToBitmap(image, new Rectangle(Point.Empty, main.Size)); image.Save(Path.Combine(Output, "catalog-word-mock.png")); main.Close();
     }
+    static void SearchAndSetup()
+    {
+        using var main = new MainForm(Path.Combine(Root, "MosTrainer", "Exams"), initialOfficeVersion: "2016");
+        main.Show();
+        Application.DoEvents();
+        var search = All(main).OfType<TextBox>().Single(t => t.AccessibleName == "Tìm kiếm bài thi MOS");
+        var clear = All(main).OfType<Button>().Single(t => t.Text == "Xóa tìm kiếm");
+        List<Button> VisibleTiles() => All(main).OfType<Button>().Where(c => c.Visible && c.GetType().Name == "ExamTile").ToList();
+        void Find(string query)
+        {
+            search.Focus();
+            search.Text = query;
+            Application.DoEvents();
+        }
+        void CheckMatch(string total)
+        {
+            var tiles = VisibleTiles();
+            Check("One matching Word project " + total, tiles.Count == 1 && tiles[0].AccessibleName.Contains("Bài ôn 67"));
+            Check("Search summary matches " + total, All(main).Any(c => c.Visible && c.Text.Contains(total + " bài phù hợp")));
+            Check("Result remains on screen " + total, tiles.Count == 1 &&
+                main.ClientRectangle.Contains(main.RectangleToClient(tiles[0].RectangleToScreen(tiles[0].ClientRectangle))));
+            Check("Search keeps keyboard focus", search.Focused);
+        }
+
+        Find("67");
+        CheckMatch("1/110");
+        clear.PerformClick();
+        Check("Clear returns to three applications", All(main).Count(c => c.Visible && c.GetType().Name == "MosAppCard") == 3 && search.Focused);
+        All(main).OfType<Button>().Single(b => b.Visible && (string)b.Tag == "word").PerformClick();
+        Check("Word has 67 exams", VisibleTiles().Count == 67);
+        foreach (int width in new[] { 960, 1180, 1366, 1920 })
+        {
+            main.Size = new Size(width, width == 960 ? 620 : 760);
+            Find(" Project 67 ");
+            CheckMatch("1/67");
+            Check("Clear button fits at " + width, clear.Visible && clear.Parent.ClientRectangle.Contains(clear.Bounds));
+            Find("zzzz-no-result");
+            Check("Zero results are explained", VisibleTiles().Count == 0 && All(main).Any(c => c.Visible && c.Text.StartsWith("Không có bài phù hợp")));
+            clear.PerformClick();
+            Application.DoEvents();
+            Check("Clear restores the list at " + width, VisibleTiles().Count == 67 && search.Focused);
+        }
+        Find("Tuần 15");
+        Check("Week filter", VisibleTiles().Count > 0 && VisibleTiles().All(t => t.AccessibleName.Contains("Tuần 15")));
+        Find("67");
+        All(main).OfType<Button>().Single(b => b.Visible && (string)b.Tag == "excel").PerformClick();
+        Check("Switch respects search and subject", VisibleTiles().Count == 0);
+        clear.PerformClick();
+        Check("Excel has 40 exams", VisibleTiles().Count == 40);
+        All(main).OfType<Button>().Single(b => b.Visible && (string)b.Tag == "powerpoint").PerformClick();
+        Check("PowerPoint has three exams", VisibleTiles().Count == 3);
+        var exam = Bank.Single(e => e.OfficeVersionKey == "2016" && e.App == "word" && e.ProjectNumber == 67);
+        foreach (bool saved in new[] { false, true })
+        {
+            using var setup = new MosSetupDialog(exam, true, "TEST", saved);
+            setup.Show();
+            setup.Size = setup.MinimumSize;
+            Application.DoEvents();
+            var start = (Button)setup.AcceptButton;
+            Check("Practice uses elapsed time and practice action", start.Text == (saved ? "Luyện tập mới" : "Bắt đầu luyện tập") &&
+                start.AccessibleName == start.Text + " MOS" && All(setup).Any(c => c.Text == "Không giới hạn"));
+            All(setup).OfType<ComboBox>().Single(c => c.AccessibleName == "Chế độ thi MOS").SelectedIndex = 1;
+            Check("Test shows countdown limit and exam action", start.Text == (saved ? "Kiểm tra mới" : "Bắt đầu kiểm tra") &&
+                start.AccessibleName == start.Text + " MOS" && All(setup).Any(c => c.Text == "Phút") && !setup.Training);
+            Check("Setup actions fit", All(setup).OfType<Button>().All(b => b.Parent.ClientRectangle.Contains(b.Bounds)));
+            setup.CancelButton.PerformClick();
+            Check("Cancel returns without opening Office", setup.DialogResult == DialogResult.Cancel);
+        }
+    }
+
     static void Native()
     {
         foreach (string app in new[] { "word", "excel", "powerpoint" })

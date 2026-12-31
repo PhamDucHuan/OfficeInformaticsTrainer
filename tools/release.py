@@ -56,7 +56,20 @@ def inventory(path, role):
                 else:
                     digest = hashlib.file_digest(stream, "sha256")
             files.append({"path": entry.filename, "bytes": entry.file_size, "sha256": digest.hexdigest()})
-    required = ADMIN if role == "admin" else STUDENT
+        required = ADMIN if role == "admin" else STUDENT
+        # Older Webadmin archives have no score endpoints or scoreboard.
+        if role == "admin":
+            for controller, dependency in (("public/api.php", "app/scores.php"),
+                                           ("public/index.php", "app/scoreboard.php")):
+                if dependency not in names and controller in names:
+                    with archive.open(prefix + controller) as source:
+                        if not any(dependency.encode() in line for line in source):
+                            required = required - {dependency}
+        # Releases made before the shared palette used a self-contained admin.css.
+        if role == "admin" and "public/theme.css" not in names and "public/admin.css" in names:
+            with archive.open(prefix + "public/admin.css") as css:
+                if not any(b"theme.css" in line.lower() for line in css):
+                    required = required - {"public/theme.css"}
     require(all(p.casefold() in names for p in required), f"Incomplete {role} package")
     if role == "student":
         require(sum(n.startswith("exams/mos-2019/") and n.endswith("/exam.json")

@@ -4,14 +4,19 @@ internal sealed class ReferenceImageView : UserControl
 {
     private readonly ComboBox _pages = new() { DropDownStyle = ComboBoxStyle.DropDownList, Width = 150, AccessibleName = L("Trang hình đề gốc", "Reference image page") };
     private readonly ComboBox _zoom = new() { DropDownStyle = ComboBoxStyle.DropDownList, Width = 150, AccessibleName = L("Phóng to hình đề gốc", "Reference image zoom") };
-    private readonly Panel _scroll = new() { Dock = DockStyle.Fill, AutoScroll = true, BackColor = Color.FromArgb(225, 229, 235) };
-    private readonly PictureBox _picture = new() { SizeMode = PictureBoxSizeMode.StretchImage, BackColor = Color.White };
+    private readonly Panel _scroll = new() { Dock = DockStyle.Fill, AutoScroll = true, BackColor = Theme.Line };
+    private readonly PictureBox _picture = new() { SizeMode = PictureBoxSizeMode.StretchImage, BackColor = Theme.Surface };
     private string[] _files = Array.Empty<string>();
 
     public ReferenceImageView()
     {
         Dock = DockStyle.Fill;
         var tools = new FlowLayoutPanel { Dock = DockStyle.Top, Height = 36, WrapContents = false };
+        tools.SizeChanged += (_, _) =>
+        {
+            int available = tools.ClientSize.Width - _pages.Margin.Horizontal - _zoom.Margin.Horizontal;
+            _zoom.Width = _pages.Width = Math.Max(1, Math.Min(UiScale.Pixels(this, 150), available / 2));
+        };
         tools.Controls.Add(_pages); tools.Controls.Add(_zoom);
         _zoom.Items.AddRange(new object[] { L("Vừa chiều rộng", "Fit to width"), "125%", "150%", "200%" });
         _zoom.SelectedIndex = 0;
@@ -32,13 +37,14 @@ internal sealed class ReferenceImageView : UserControl
         var previous = _picture.Image;
         _picture.Image = null;
         previous?.Dispose();
-        for (int index = 0; index < _files.Length; index++) _pages.Items.Add($"Hình {index + 1}/{_files.Length}");
+        for (int index = 0; index < _files.Length; index++) _pages.Items.Add(L($"Hình {index + 1}/{_files.Length}", $"Image {index + 1}/{_files.Length}"));
         if (_files.Length > 0) _pages.SelectedIndex = 0;
     }
 
     private void LoadPage()
     {
         if (_pages.SelectedIndex < 0) return;
+        _picture.AccessibleName = _pages.Text;
         using var original = Image.FromFile(_files[_pages.SelectedIndex]);
         var previous = _picture.Image;
         _picture.Image = new Bitmap(original);

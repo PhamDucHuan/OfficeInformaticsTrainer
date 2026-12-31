@@ -25,6 +25,7 @@ internal static class Program
             using var accounts = new Accounts.AccountClient();
             using var login = new UI.LoginForm(accounts);
             if (login.ShowDialog() != DialogResult.OK) return;
+            _ = accounts.RetryScoresAsync();
             var selection = (Program: program, Office: version, App: "all", Collection: Models.ExamCollections.Practice);
             FormWindowState windowState = FormWindowState.Normal;
             Rectangle windowBounds = Rectangle.Empty;

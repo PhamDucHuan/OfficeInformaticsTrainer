@@ -19,6 +19,7 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="..\MosTrainer\**\*.cs" Exclude="..\MosTrainer\bin\**;..\MosTrainer\obj\**" />
+    <EmbeddedResource Include="..\Webadmin\public\theme.css" LogicalName="MosTrainer.theme.css" />
     <EmbeddedResource Include="..\MosTrainer\Assets\tin-hoc-can-tho.png" LogicalName="MosTrainer.Assets.tin-hoc-can-tho.png" />
     <EmbeddedResource Include="..\MosTrainer\Assets\tin-hoc-can-tho-symbol.png" LogicalName="MosTrainer.Assets.tin-hoc-can-tho-symbol.png" />
     <EmbeddedResource Include="..\MosTrainer\Assets\tin-hoc-can-tho.ico" LogicalName="MosTrainer.Assets.tin-hoc-can-tho.ico" />

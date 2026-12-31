@@ -14,6 +14,8 @@ internal static class Program
     {
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         Application.SetHighDpiMode(HighDpiMode.PerMonitorV2); Application.EnableVisualStyles();
+        // Pin the fixture language in this process only.
+        typeof(MainForm).Assembly.GetType("MosTrainer.UiLanguage").GetProperty("English").SetValue(null, false);
         Root = Path.GetFullPath(args[0]); Output = Path.Combine(Root, "artifacts", "completion", Guid.NewGuid().ToString("N")); Directory.CreateDirectory(Output);
         try { if (args.Contains("--view-only")) NativeView(); else if (args.Contains("--office")) Native(); else { Scoring(); Submission(); Mos2016IntermediateSteps(); Ui(); Mos2016Ui(); } }
         catch (Exception ex) { Check("Run completes: " + ex, false); }
@@ -110,7 +112,7 @@ internal static class Program
                 {
                     started = true;
                     All(setup).OfType<ComboBox>().First().SelectedIndex = 0;
-                    Button(setup, "Bắt đầu kiểm tra MOS").PerformClick();
+                    setup.AcceptButton.PerformClick();
                     return;
                 }
                 if (summary != null)

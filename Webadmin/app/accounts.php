@@ -36,7 +36,19 @@ function db(): PDO
     CREATE INDEX IF NOT EXISTS tokens_account ON tokens(account_id);
     CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);
     CREATE TABLE IF NOT EXISTS attempts (scope TEXT NOT NULL, ip TEXT NOT NULL, time INTEGER NOT NULL);
-    CREATE INDEX IF NOT EXISTS attempts_time ON attempts(time);");
+    CREATE INDEX IF NOT EXISTS attempts_time ON attempts(time);
+    CREATE TABLE IF NOT EXISTS exam_scores (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        account_id INTEGER NOT NULL REFERENCES accounts(id) ON DELETE CASCADE,
+        attempt_id TEXT NOT NULL, permission TEXT NOT NULL,
+        exam_id TEXT NOT NULL, title TEXT NOT NULL, office TEXT NOT NULL,
+        training INTEGER NOT NULL, finished INTEGER NOT NULL, received INTEGER NOT NULL,
+        duration INTEGER NOT NULL, answers TEXT NOT NULL, correct INTEGER NOT NULL,
+        pending INTEGER NOT NULL, score INTEGER NOT NULL, maximum INTEGER NOT NULL,
+        verdict TEXT NOT NULL, UNIQUE(account_id, attempt_id)
+    );
+    CREATE INDEX IF NOT EXISTS scores_time ON exam_scores(finished DESC, id DESC);
+    CREATE INDEX IF NOT EXISTS scores_student ON exam_scores(account_id, finished DESC, id DESC);");
     import_first_admin($db, $directory);
     return $db;
 }

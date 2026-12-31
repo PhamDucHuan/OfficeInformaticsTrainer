@@ -18,7 +18,7 @@ public partial class MainForm : Form
     private readonly Button _start = Theme.Button(L("Làm bài", "Start"), true);
     private readonly Button _resume = Theme.Button(L("Mở lại bài cũ", "Resume saved exam"), true);
     private TableLayoutPanel _setupTable, _setupActions;
-    private readonly TableLayoutPanel _cards = new BufferedTableLayoutPanel { Dock = DockStyle.Top, AutoSize = true, ColumnCount = 3, Margin = new Padding(0) };
+    private readonly TableLayoutPanel _cards = new BufferedTableLayoutPanel { Dock = DockStyle.Top, AutoSize = true, AutoSizeMode = AutoSizeMode.GrowAndShrink, ColumnCount = 3, Margin = new Padding(0) };
     private readonly List<ExamTile> _tiles = new();
     private readonly List<Button> _filters = new();
     private readonly FlowLayoutPanel _appFilterBar = new() { Margin = Padding.Empty, WrapContents = false };
@@ -67,7 +67,7 @@ public partial class MainForm : Form
         Theme.Configure(this, L("MOS Trainer – Thi CNTT cơ bản, nâng cao & MOS", "MOS Trainer – Basic IT, Advanced IT & MOS"), new Size(1180, 760), new Size(960, 620));
         var sidebar = BuildSidebar();
         var workspace = new Panel { Dock = DockStyle.Fill };
-        var header = new Panel { Dock = DockStyle.Top, Height = 42, BackColor = Color.White, Padding = new Padding(28, 0, 28, 0) };
+        var header = new Panel { Dock = DockStyle.Top, Height = 42, BackColor = Theme.Surface, Padding = new Padding(28, 0, 28, 0) };
         _breadcrumb.Dock = DockStyle.Fill;
         _breadcrumb.TextAlign = ContentAlignment.MiddleLeft;
         _breadcrumb.AutoSize = false;
@@ -182,6 +182,7 @@ public partial class MainForm : Form
         _training.CheckedChanged += (_, _) => UpdateModeInfo();
         _name.TextChanged += (_, _) => _user.Text = string.IsNullOrWhiteSpace(_name.Text) ? L("Học viên", "Student") : _name.Text.Trim();
         BuildMosSubjects();
+        _catalog.ClientSizeChanged += (_, _) => ResizeCatalog();
         if (_accounts != null)
         {
             _name.Text = _accounts.Profile.Name;
@@ -200,7 +201,7 @@ public partial class MainForm : Form
 
     private Panel BuildSidebar()
     {
-        var sidebar = new Panel { Dock = DockStyle.Left, Width = 220, BackColor = MosVisuals.Navy };
+        var sidebar = new Panel { Dock = DockStyle.Left, Width = 220, BackColor = Theme.Navy };
         var brandHeader = new Panel { Dock = DockStyle.Bottom, Height = 92 };
         using var logoStream = typeof(MainForm).Assembly.GetManifestResourceStream("MosTrainer.Assets.tin-hoc-can-tho.png");
         using var logoSource = Image.FromStream(logoStream);
@@ -211,13 +212,13 @@ public partial class MainForm : Form
             AccessibleRole = AccessibleRole.Graphic,
             Image = new Bitmap(logoSource),
             SizeMode = PictureBoxSizeMode.Zoom,
-            BackColor = Color.FromArgb(244, 244, 244),
+            BackColor = Theme.Canvas,
             Dock = DockStyle.Top,
             Height = 88,
             TabStop = false
         };
         logo.Disposed += (_, _) => logo.Image.Dispose();
-        var sub = Theme.Label("CNTT CƠ BẢN · NÂNG CAO · MOS", 7.5F, color: Color.FromArgb(159, 181, 204));
+        var sub = Theme.Label("CNTT CƠ BẢN · NÂNG CAO · MOS", 7.5F, color: Theme.NavMuted);
         sub.Dock = DockStyle.Fill;
         sub.AutoSize = false;
         sub.TextAlign = ContentAlignment.MiddleCenter;
@@ -232,25 +233,27 @@ public partial class MainForm : Form
             button.Size = new Size(188, 36);
             button.Margin = new Padding(0, 0, 0, 4);
             button.TextAlign = ContentAlignment.MiddleLeft;
-            button.ForeColor = Color.White;
-            button.BackColor = active ? Color.FromArgb(4, 34, 65) : MosVisuals.Navy;
-            button.FlatAppearance.BorderSize = 0;
-            button.FlatAppearance.MouseOverBackColor = Color.FromArgb(51, 77, 109);
+            Theme.SetNavigation(button, active);
             button.Click += (_, _) => action();
             nav.Controls.Add(button);
             return button;
         }
-        _programNav[ExamPrograms.Mos] = Nav(L("⌂   Trang chủ MOS", "⌂   MOS home"), () => SelectProgram(ExamPrograms.Mos), true);
+        _programNav[ExamPrograms.Mos] = Nav(L("⌂   Trang chủ MOS", "⌂   MOS home"), () =>
+        {
+            _mosSearch.Clear();
+            SelectProgram(ExamPrograms.Mos);
+        }, true);
         _historyNav = Nav(L("▤   Bảng điểm", "▤   Score history"), () => ShowHistory());
         _programNav[ExamPrograms.Basic] = Nav(L("▦   Thi CNTT cơ bản", "▦   Basic IT exams"), () => SelectProgram(ExamPrograms.Basic));
         _programNav[ExamPrograms.Advanced] = Nav(L("▦   Thi CNTT nâng cao", "▦   Advanced IT exams"), () => SelectProgram(ExamPrograms.Advanced));
-        var label = Theme.Label(L("ỨNG DỤNG", "APPLICATIONS"), 8.5F, true, Color.FromArgb(159, 181, 204));
+        var label = Theme.Label(L("ỨNG DỤNG", "APPLICATIONS"), 8.5F, true, Theme.NavMuted);
         _applicationHeading = label;
         label.Margin = new Padding(14, 24, 0, 12);
         nav.Controls.Add(label);
         foreach (var (app, title) in new[] { ("word", "Microsoft Word"), ("excel", "Microsoft Excel"), ("powerpoint", "PowerPoint") })
         {
             var button = Nav(title, () => Filter(app));
+            button.Name = app;
             button.Image = OfficeAppIcons.For(app);
             _applicationNav.Add(button);
         }
@@ -260,7 +263,7 @@ public partial class MainForm : Form
         var navHost = new Panel { Dock = DockStyle.Fill, Padding = new Padding(8, 10, 8, 0) };
         navHost.Controls.Add(nav);
         nav.SizeChanged += (_, _) => { foreach (Button b in nav.Controls.OfType<Button>()) b.Width = Math.Max(100, nav.ClientSize.Width - SystemInformation.VerticalScrollBarWidth - 4); };
-        var footer = Theme.Label("MOS Trainer Desktop", 8, color: Color.FromArgb(159, 181, 204));
+        var footer = Theme.Label("MOS Trainer Desktop", 8, color: Theme.NavMuted);
         footer.Dock = DockStyle.Bottom;
         footer.AutoSize = false;
         footer.Height = 26;
@@ -393,7 +396,7 @@ public partial class MainForm : Form
         UpdateCollectionVisibility();
         UpdateProgramHeading();
         foreach (var entry in _programNav)
-            entry.Value.BackColor = entry.Key == _program ? Color.FromArgb(51, 77, 109) : Theme.Navy;
+            Theme.SetNavigation(entry.Value, entry.Key == _program);
         Filter("all");
     }
 
@@ -430,12 +433,6 @@ public partial class MainForm : Form
         if (_program != ExamPrograms.Mos) app = "all";
         if (!CanSee(_program, app)) app = "all";
         _appFilter = app;
-        _cards.SuspendLayout();
-        foreach (Control control in _cards.Controls.Cast<Control>().ToArray()) control.Dispose();
-        _tiles.Clear();
-        _cards.Controls.Clear();
-        _cards.RowStyles.Clear();
-        _cards.RowCount = 0;
         bool hasCollections = HasCollections;
         if (hasCollections && !_exams.Any(e => e.ProgramKey == _program && e.OfficeVersionKey == _officeVersion && e.Category == _collection))
             _collection = ExamCollections.Practice;
@@ -443,69 +440,44 @@ public partial class MainForm : Form
             (_program != ExamPrograms.Mos || e.OfficeVersionKey == _officeVersion) &&
             (!hasCollections || e.Category == _collection) &&
             (app == "all" || e.App.Equals(app, StringComparison.OrdinalIgnoreCase) || app == "powerpoint" && e.App.Equals("ppt", StringComparison.OrdinalIgnoreCase))));
-        for (int i = 0; i < visible.Count; i++)
+        // Reuse controls on repeated Load/RestoreCatalog calls for the same bank.
+        if (!_tiles.Select(tile => tile.Exam).SequenceEqual(visible) || _tiles.Any(t => t.ShowSubject != (app == "all")))
         {
-            if (i % 3 == 0) { _cards.RowCount++; _cards.RowStyles.Add(new RowStyle(SizeType.Absolute, UiScale.Pixels(this, 178))); }
-            var tile = new ExamTile(visible[i]);
-            tile.Margin = new Padding(0, 0, UiScale.Pixels(this, 14), UiScale.Pixels(this, 14));
-            tile.Click += (_, _) => ConfigureMosSelection(tile.Exam);
-            _tiles.Add(tile);
-            _cards.Controls.Add(tile, i % 3, i / 3);
-        }
-        if (visible.Count == 0)
-        {
-            _cards.RowCount = 1;
-            _cards.RowStyles.Add(new RowStyle(SizeType.Absolute, UiScale.Pixels(this, 150)));
-            string group = _program == ExamPrograms.Mos ? $"MOS · {OfficeVersions.Display(_officeVersion)}" + (HasCollections ? " · " + ExamCollections.Display(_collection) : "") : ExamPrograms.Display(_program);
-            string appName = app switch { "word" => "Word", "excel" => "Excel", "powerpoint" => "PowerPoint", _ => app };
-            var empty = Theme.Label(L($"Chưa có bài thi {group}{(app == "all" ? "" : " cho " + appName)}.\nCác bài thi sẽ xuất hiện tại đây khi được bổ sung.", $"No {group} exams are available{(app == "all" ? "" : " for " + appName)}.\nNew exams will appear here."), 11, color: Theme.Muted);
-            empty.AutoSize = false;
-            empty.Dock = DockStyle.Fill;
-            empty.TextAlign = ContentAlignment.MiddleCenter;
-            empty.BackColor = Color.White;
-            empty.Margin = new Padding(0, 0, UiScale.Pixels(this, 14), UiScale.Pixels(this, 14));
-            _cards.Controls.Add(empty, 0, 0);
-            _cards.SetColumnSpan(empty, 3);
+            _cards.SuspendLayout();
+            _cards.Controls.Clear();
+            _cards.Controls.Add(_emptyCatalog);
+            foreach (var old in _tiles) old.Dispose();
+            _tiles.Clear();
+            foreach (var exam in visible)
+            {
+                var tile = new ExamTile(exam) { ShowSubject = app == "all" };
+                int gap = UiScale.Pixels(this, 12);
+                tile.Margin = new Padding(0, 0, gap, gap);
+                tile.Click += (_, _) => ConfigureMosSelection(tile.Exam);
+                _tiles.Add(tile);
+                // Leave cell assignment to TableLayoutPanel so hidden tiles take no space.
+                _cards.Controls.Add(tile);
+            }
+            _cards.ResumeLayout(false);
         }
         bool needsSetup = visible.Count > 0;
-        _setupHost.Visible = needsSetup;
+        _setupHost.Visible = needsSetup && _program != ExamPrograms.Mos;
         _setupCard.Visible = _setupHeading.Visible = needsSetup;
         _setupRow.Height = needsSetup ? UiScale.Pixels(this, 184) : 0;
         _setupHeadingRow.Height = needsSetup ? UiScale.Pixels(this, 26) : 0;
-        _cards.ResumeLayout(true);
         foreach (var button in _filters)
-        {
-            bool active = (string)button.Tag == app;
-            if (active) Theme.Solid(button, Theme.Brand);
-            else
-            {
-                button.BackColor = Color.White;
-                button.ForeColor = Theme.Ink;
-                button.FlatAppearance.BorderSize = 1;
-                button.FlatAppearance.MouseOverBackColor = Theme.BrandLight;
-            }
-        }
+            Theme.SetPrimary(button, (string)button.Tag == app);
         foreach (var button in _collectionFilters)
-        {
-            bool active = (string)button.Tag == _collection;
-            button.BackColor = active ? Theme.Brand : Color.White;
-            button.ForeColor = active ? Color.White : Theme.Ink;
-            button.FlatAppearance.BorderColor = active ? Theme.Brand : Theme.Line;
-            button.FlatAppearance.MouseOverBackColor = active ? Color.FromArgb(51, 78, 134) : Theme.BrandLight;
-        }
-        string module = app switch { "word" => "Word", "excel" => "Excel", "powerpoint" => "PowerPoint", _ => "MOS" };
-        _catalogSummary.Text = $"{module} {(_program == ExamPrograms.Mos ? OfficeVersions.Normalize(_officeVersion) : "")} – {ExamCollections.Display(_collection)}: {visible.Count} " + (_collection == ExamCollections.Practice ? L("bài ôn", "practice exams") : "project");
-        if (visible.Any(e => e.IsMosMock)) _catalogSummary.Text = L($"{module} {OfficeVersions.Normalize(_officeVersion)} – {ExamCollections.Display(_collection)}: {visible.Count} bài thi · {visible.Sum(e => e.MosProjects.Count)} project", $"{module} {OfficeVersions.Normalize(_officeVersion)} – {ExamCollections.Display(_collection)}: {visible.Count} exams · {visible.Sum(e => e.MosProjects.Count)} projects");
-        if (_program != ExamPrograms.Mos) _catalogSummary.Text = L($"{visible.Count} bộ đề – {CnttExamStructure.RequiredApps(_program).Count} phần trong mỗi đề", $"{visible.Count} exams – {CnttExamStructure.RequiredApps(_program).Count} sections per exam");
-        _cards.Invalidate(true);
-        SelectExam(visible.FirstOrDefault(e => e.Id == _selected?.Id) ?? visible.FirstOrDefault());
+            Theme.SetPrimary(button, (string)button.Tag == _collection);
         if (hasCollections && _officeVersion == OfficeVersions.Office2016)
             _pageNote.Text = L("Chọn bài theo tuần. Chấm từng câu khi ôn luyện hoặc hoàn thành để xem điểm trên thang 100. Đạt từ 70 điểm.", "Check questions during practice or submit for a score out of 100. Pass at 70.");
         else if (HasCollections) _pageNote.Text = visible.Any(e => e.IsMosMock)
             ? L("Mỗi bài thi gồm các project cùng môn. Bấm Làm bài rồi chọn project trên thanh đề để chuyển bài.", "Each exam contains projects for the same application. Select Start, then switch projects from the exam toolbar.")
             : L($"{OfficeVersions.Display(_officeVersion)} · {ExamCollections.Display(_collection)} · {visible.Count} project. Hoàn thành để xem điểm; ôn luyện 100 điểm, thi thử 1.000 điểm, đạt từ 70%.", $"{OfficeVersions.Display(_officeVersion)} · {ExamCollections.Display(_collection)} · {visible.Count} projects. Submit to see your score. Practice is out of 100, mock exams out of 1,000, with a 70% passing score.");
+        if (_program == ExamPrograms.Mos && app != "all") Theme.SetNavigation(_programNav[ExamPrograms.Mos], false);
+        foreach (var button in _applicationNav)
+            Theme.SetNavigation(button, button.Name == app);
         UpdateMosCatalog();
-        _catalog.AutoScrollPosition = Point.Empty;
     }
 
     private void ShowCatalogHost()
@@ -520,8 +492,8 @@ public partial class MainForm : Form
         AcceptButton = _start;
         CancelButton = null;
         foreach (var entry in _programNav)
-            entry.Value.BackColor = entry.Key == _program ? Color.FromArgb(51, 77, 109) : Theme.Navy;
-        if (_historyNav != null) _historyNav.BackColor = Theme.Navy;
+            Theme.SetNavigation(entry.Value, entry.Key == _program);
+        if (_historyNav != null) Theme.SetNavigation(_historyNav, false);
         if (wasResultPage) UpdateProgramHeading();
     }
 
@@ -543,8 +515,9 @@ public partial class MainForm : Form
         _pageHost.BringToFront();
         _breadcrumb.Text = breadcrumb;
         AcceptButton = CancelButton = back;
-        foreach (var button in _programNav.Values) button.BackColor = Theme.Navy;
-        _historyNav.BackColor = Color.FromArgb(51, 77, 109);
+        foreach (var button in _programNav.Values) Theme.SetNavigation(button, false);
+        foreach (var button in _applicationNav) Theme.SetNavigation(button, false);
+        Theme.SetNavigation(_historyNav, true);
         back.Focus();
         page.AutoScrollPosition = Point.Empty;
     }
@@ -557,10 +530,30 @@ public partial class MainForm : Form
     }
 
     public void ShowExamResult(Exam exam, string student, List<TaskResult> results, TimeSpan elapsed, bool englishQuestions = false)
+        => DisplayResult(exam, student, results, elapsed, englishQuestions);
+
+    // Only completed submissions enter the sync queue. Opening a preview never posts scores.
+    private async void ShowSubmittedResult(Exam exam, string student, List<TaskResult> results, TimeSpan elapsed, bool training, bool englishQuestions = false)
+    {
+        var view = DisplayResult(exam, student, results, elapsed, englishQuestions);
+        if (_accounts?.Profile == null) return;
+        view.ShowSyncStatus(L("Đang gửi điểm…", "Sending score…"));
+        var state = await _accounts.SubmitScoreAsync(exam, results, elapsed, training);
+        if (view.IsDisposed || IsDisposed) return;
+        view.ShowSyncStatus(state switch
+        {
+            ScoreSyncState.Sent => L("Đã gửi điểm", "Score sent"),
+            ScoreSyncState.Queued => L("Điểm đang chờ gửi lại khi đăng nhập hoặc nộp bài tiếp theo.", "Score queued for your next sign-in or submission."),
+            _ => L("Không gửi được điểm. Vui lòng báo giáo viên.", "Could not send the score. Please tell your teacher.")
+        });
+    }
+
+    private ResultView DisplayResult(Exam exam, string student, List<TaskResult> results, TimeSpan elapsed, bool englishQuestions)
     {
         var view = new ResultView(exam, student, results, elapsed, englishQuestions);
         view.BackRequested += (_, _) => ReturnToCatalog();
         ShowPage(view, view.ReturnButton, L($"Kết quả bài làm {exam.AppDisplay}", $"{exam.AppDisplay} results"));
+        return view;
     }
 
     private void SelectExam(Exam exam)
@@ -613,7 +606,7 @@ public partial class MainForm : Form
     private void ShowGuide() => MessageBox.Show(this,
         UiLanguage.English
             ? "1. Choose MOS, Basic IT or Advanced IT from the sidebar. In MOS, select your Office version and application.\n"
-              + "2. Select an exam and choose Preview exam to view its instructions or Start to open the practice file.\n"
+              + "2. Select an exam. In MOS, choose Preview or select a mode and start a new attempt.\n"
               + "3. Select a question tab to work. In training mode, check individual questions and view guidance.\n"
               + "4. Use Save project or Save exam to return to the list and resume later. A new attempt starts from the template.\n"
               + "5. Mock exams group projects for the same application. Switch projects from the exam toolbar.\n"
@@ -621,7 +614,7 @@ public partial class MainForm : Form
             :
         "1. Chọn Thi CNTT cơ bản, Thi CNTT nâng cao hoặc Thi MOS ở menu bên trái.\n" +
         "2. Trong MOS, chọn phiên bản Office rồi chọn Word, Excel hoặc PowerPoint. Office 365 giữ ba bài mẫu có chấm điểm.\n" +
-        "3. Chọn thẻ đề rồi bấm Mở bài mẫu để xem nội dung, hoặc Làm bài để mở ứng dụng. Câu hỏi hiện sau khi tệp thực hành đã mở xong.\n" +
+        "3. Chọn bài MOS, bấm Xem đề hoặc chọn chế độ rồi bắt đầu. Câu hỏi hiện sau khi tệp thực hành đã mở xong.\n" +
         "4. Chọn câu bằng các tab. Nút Chấm câu này nằm ngay sau Lưu project trên thanh trên cùng; câu cần đối chiếu sẽ nêu rõ.\n" +
         "5. Bấm Lưu project để lưu bài vào thư mục tạm, đóng các file của phiên làm bài và quay về danh sách. Chọn Mở lại bài cũ để tiếp tục, hoặc Làm bài mới để bắt đầu từ file mẫu và giữ nguyên bản đã lưu.\n" +
         "6. Mỗi bài thi thử MOS gộp 7 project cùng môn; chọn project trên thanh đề để chuyển. Lưu project lưu cả bài thi. Reset project chỉ làm mới project đang chọn.\n" +

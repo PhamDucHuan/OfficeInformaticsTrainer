@@ -8,8 +8,8 @@ ROOT = Path(__file__).resolve().parents[1]
 PACKAGES = {"student": "MosTrainer_HocVien", "admin": "Webadmin"}
 ADMIN = set("""
 README.md Start-Webadmin.cmd setup.php .htaccess
-app/accounts.php app/.htaccess storage/.htaccess student-api/api.php student-api/.htaccess
-public/index.php public/api.php public/admin.css public/logo.png public/.htaccess
+app/accounts.php app/scores.php app/scoreboard.php app/.htaccess storage/.htaccess student-api/api.php student-api/.htaccess
+public/index.php public/api.php public/admin.css public/theme.css public/logo.png public/.htaccess
 """.split())
 RUNTIME = set("""
 MosTrainer.exe MosTrainer.exe.config Microsoft.Bcl.AsyncInterfaces.dll System.Buffers.dll

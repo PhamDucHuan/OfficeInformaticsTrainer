@@ -80,14 +80,15 @@ public partial class MainForm
             return;
         }
         finally { UseWaitCursor = false; _start.Enabled = true; }
-        var bar = new TaskBarForm(_selected, session, _training.Checked, student);
+        bool training = _training.Checked;
+        var bar = new TaskBarForm(_selected, session, training, student, _accounts?.Profile.HistoryPath(_selected.ProgramKey) ?? _studyLaunchOptions.HistoryPath);
         ExamCompletedEventArgs completed = null;
         bar.ExamCompleted += (_, result) => completed = result;
         bar.FormClosed += (_, _) =>
         {
             session.Dispose();
             Show();
-            if (completed != null) ShowExamResult(completed.Exam, completed.Student, completed.Results, completed.Elapsed);
+            if (completed != null) ShowSubmittedResult(completed.Exam, completed.Student, completed.Results, completed.Elapsed, training);
             Activate();
         };
         Hide();

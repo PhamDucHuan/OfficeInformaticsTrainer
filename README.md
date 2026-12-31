@@ -460,6 +460,22 @@ Kiểm tra phân nhóm, tính tương thích đề cũ và tách dữ liệu k�
 dotnet run --project tools/ProgramSplitTests/ProgramSplitTests.csproj -- .
 ```
 
+### Chỉnh giao diện dùng chung
+
+Đổi màu và phông chữ trong [Webadmin/public/theme.css](Webadmin/public/theme.css). Ví dụ, đổi giá trị `--brand` một lần để cập nhật màu chính trên Windows và Webadmin. Giữ tên biến, dùng mã màu `#RRGGBB` và kết thúc mỗi khai báo bằng dấu chấm phẩy. Biến `--font` nhận một tên phông Windows trong dấu ngoặc kép.
+
+| Cần chỉnh | Nơi sửa |
+|---|---|
+| Màu, phông chữ | [theme.css](Webadmin/public/theme.css) |
+| Kiểu nút, chữ, điều hướng và cửa sổ Windows | [Theme.cs](MosTrainer/UI/Theme.cs) |
+| Đồng hồ, thanh câu hỏi, vùng đề và nút thao tác MOS/CNTT | [ExamToolbar.cs](MosTrainer/UI/ExamToolbar.cs) |
+| Tìm kiếm, danh sách, chi tiết và nút cuối trang kết quả | [ReviewUi.cs](MosTrainer/UI/ReviewUi.cs) |
+| Bố cục trình duyệt và điện thoại | [admin.css](Webadmin/public/admin.css) |
+
+Hai dự án Windows nhúng cùng tệp CSS vào ứng dụng khi build. Sau khi sửa giao diện, build lại và cập nhật bản học viên. Máy học viên không cần cài Webadmin. Khi cập nhật trang quản trị, đưa cả `theme.css` và `admin.css` vào thư mục `public` của cùng bản web.
+
+Chạy `dotnet run --project tools/ReviewUiTests -c Release -- .` để kiểm tra giao diện kết quả và đối chiếu tệp nhúng. Chạy `dotnet run --project tools/MosVideoUiTests -c Release -- .` và `dotnet run --project tools/QuestionLayoutTests -c Release -- .` để kiểm tra thanh câu hỏi.
+
 ### Giao diện theo bố cục GMetrix SMS
 
 - Màn hình chọn bài có menu bên trái, bộ lọc Word/Excel/PowerPoint và thẻ dự án.
