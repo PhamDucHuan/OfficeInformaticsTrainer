@@ -57,6 +57,9 @@ internal sealed class MotionButton : Button
 {
     private readonly UiTween _hover;
     private bool _pressed;
+    internal string Glyph { get; set; }
+    internal bool Current { get; set; }
+    internal bool IsTab { get; set; }
     private Color _topLeftMarker, _topRightMarker;
 
     public void SetCornerMarkers(Color topLeft, Color topRight)
@@ -89,11 +92,31 @@ internal sealed class MotionButton : Button
         var background = UiTween.Blend(BackColor, over, Enabled ? _hover.Value : 0);
         if (_pressed && Enabled) background = FlatAppearance.MouseDownBackColor.IsEmpty ? ControlPaint.Dark(over, 0.08F) : FlatAppearance.MouseDownBackColor;
         if (!Enabled) background = UiTween.Blend(background, SystemColors.Control, 0.45F);
-        e.Graphics.Clear(background);
-        if (FlatAppearance.BorderSize > 0)
-            ControlPaint.DrawBorder(e.Graphics, ClientRectangle, FlatAppearance.BorderColor, FlatAppearance.BorderSize, ButtonBorderStyle.Solid,
-                FlatAppearance.BorderColor, FlatAppearance.BorderSize, ButtonBorderStyle.Solid, FlatAppearance.BorderColor, FlatAppearance.BorderSize, ButtonBorderStyle.Solid,
-                FlatAppearance.BorderColor, FlatAppearance.BorderSize, ButtonBorderStyle.Solid);
+        int P(int n) => UiScale.Pixels(this,n);
+        bool square = !_topLeftMarker.IsEmpty || !_topRightMarker.IsEmpty || Height < P(31);
+        e.Graphics.Clear(square ? background : Parent?.BackColor ?? background);
+        if (IsTab)
+        {
+            e.Graphics.Clear(background);
+            if (Current)
+                UiArt.Box(e.Graphics, new RectangleF(2,Height-P(3),Width-4,P(3)),P(1),ForeColor);
+        }
+        else if (square)
+        {
+            if (FlatAppearance.BorderSize > 0)
+                ControlPaint.DrawBorder(e.Graphics, ClientRectangle,
+                    FlatAppearance.BorderColor, FlatAppearance.BorderSize, ButtonBorderStyle.Solid,
+                    FlatAppearance.BorderColor, FlatAppearance.BorderSize, ButtonBorderStyle.Solid,
+                    FlatAppearance.BorderColor, FlatAppearance.BorderSize, ButtonBorderStyle.Solid,
+                    FlatAppearance.BorderColor, FlatAppearance.BorderSize, ButtonBorderStyle.Solid);
+        }
+        else
+        {
+            UiArt.Box(e.Graphics, new RectangleF(1,1,Width-3,Height-3), P(8), background,
+                FlatAppearance.BorderSize > 0 ? FlatAppearance.BorderColor : Color.Empty, FlatAppearance.BorderSize);
+        }
+        if (Current && !IsTab)
+            UiArt.Box(e.Graphics, new RectangleF(P(2),Height/4,P(3),Height/2),P(2),Theme.Mint);
         int markerInset = FlatAppearance.BorderSize;
         int markerSize = Math.Min(UiScale.Pixels(this, 11), Math.Min(Width, Height) / 3);
         if (!_topLeftMarker.IsEmpty)
@@ -118,10 +141,12 @@ internal sealed class MotionButton : Button
             });
         }
         var bounds = new Rectangle(Padding.Left, Padding.Top, Math.Max(0, Width - Padding.Horizontal), Math.Max(0, Height - Padding.Vertical));
-        if (Image != null)
+        if (Image != null || Glyph != null)
         {
             int size = UiScale.Pixels(this, 20);
-            OfficeAppIcons.Draw(e.Graphics, Image, new Rectangle(bounds.Left, bounds.Top + (bounds.Height - size) / 2, size, size));
+            var iconBounds = new Rectangle(bounds.Left, bounds.Top + (bounds.Height - size) / 2, size, size);
+            if (Image != null) OfficeAppIcons.Draw(e.Graphics, Image, iconBounds);
+            else UiArt.Glyph(e.Graphics, Glyph, iconBounds, Current ? Theme.Mint : Theme.NavMuted);
             int offset = UiScale.Pixels(this, 28);
             bounds = new Rectangle(bounds.Left + offset, bounds.Top, Math.Max(0, bounds.Width - offset), bounds.Height);
         }
@@ -135,7 +160,8 @@ internal sealed class MotionButton : Button
         else if (!ShowKeyboardCues) flags |= TextFormatFlags.HidePrefix;
         if (RightToLeft == RightToLeft.Yes) flags |= TextFormatFlags.RightToLeft;
         TextRenderer.DrawText(e.Graphics, Text, Font, bounds, Enabled ? ForeColor : SystemColors.GrayText, flags);
-        if (Focused && ShowFocusCues) ControlPaint.DrawFocusRectangle(e.Graphics, Rectangle.Inflate(ClientRectangle, -5, -5), ForeColor, background);
+        if (Focused && ShowFocusCues)
+            UiArt.Box(e.Graphics, new RectangleF(4,4,Width-9,Height-9), P(5), Color.Transparent, ForeColor, 2);
     }
 
     protected override void Dispose(bool disposing) { if (disposing) _hover.Dispose(); base.Dispose(disposing); }

@@ -41,17 +41,29 @@ public sealed class MosSetupDialog : Form
         MaximizeBox = false; MinimizeBox = false; ShowInTaskbar = false; BackColor = Theme.Canvas;
         var side = new Panel { Dock = DockStyle.Left, Width = 190, BackColor = Theme.Navy, Padding = new Padding(12) };
         var logo = MosVisuals.Logo(166, 62); logo.Dock = DockStyle.Bottom;
-        var nav = new FlowLayoutPanel { Dock = DockStyle.Fill, FlowDirection = FlowDirection.TopDown, WrapContents = false, Padding = new Padding(0, 12, 0, 0) };
-        var brand = Theme.Label("TIN HỌC CẦN THƠ", 10, true, Theme.OnBrand); brand.AutoSize = false; brand.Size = new Size(164, 44); nav.Controls.Add(brand);
-        void Nav(string text, DialogResult result) {
-            var b = Theme.Action(text, Theme.Navy, (_, _) => DialogResult = result); b.Width = 160; b.Height = 38; b.TextAlign = ContentAlignment.MiddleLeft; nav.Controls.Add(b);
+        var nav = new FlowLayoutPanel { Dock = DockStyle.Fill, FlowDirection = FlowDirection.TopDown, WrapContents = false, Padding = new Padding(0, 10, 0, 0) };
+        var brand = Theme.Label("MOS Trainer", 14, true, Theme.OnBrand);
+        brand.Margin = new Padding(10,0,0,22);
+        nav.Controls.Add(brand);
+        void Nav(string text, string glyph, DialogResult result)
+        {
+            var b = Theme.Action(text, Theme.Navy, (_, _) => DialogResult = result);
+            b.Width = 160;
+            b.Height = 42;
+            b.Padding = new Padding(8,0,0,0);
+            ((MotionButton)b).Glyph = glyph;
+            b.TextAlign = ContentAlignment.MiddleLeft;
+            Theme.SetNavigation(b, false);
+            nav.Controls.Add(b);
         }
-        Nav(L("⌂   Trang chủ", "⌂   Home"), DialogResult.Cancel); Nav(L("▤   Bảng điểm", "▤   Score history"), DialogResult.Abort); Nav(L("?   Hướng dẫn", "?   Help"), DialogResult.No);
+        Nav(L("Trang chủ", "Home"), "home", DialogResult.Cancel);
+        Nav(L("Bảng điểm", "Score history"), "history", DialogResult.Abort);
+        Nav(L("Hướng dẫn", "Help"), "help", DialogResult.No);
         side.Controls.Add(nav); side.Controls.Add(logo);
         var page = new TableLayoutPanel { Dock = DockStyle.Fill, Padding = new Padding(28, 24, 28, 24), ColumnCount = 2, RowCount = 7 };
         page.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 112)); page.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
-        foreach (float size in new float[] { 76, 42, 42, 46, 36, 150, 64 }) page.RowStyles.Add(new RowStyle(SizeType.Absolute, size));
-        var title = Theme.Label(exam.AppDisplay + " " + exam.OfficeVersionKey + "  ·  " + exam.NumberedTitle, 16); title.Dock = DockStyle.Fill; title.AutoSize = false;
+        foreach (float size in new float[] { 73, 42, 42, 46, 40, 140, 54 }) page.RowStyles.Add(new RowStyle(SizeType.Absolute, size));
+        var title = Theme.Label(exam.AppDisplay + " " + exam.OfficeVersionKey + "  ·  " + exam.NumberedTitle, 15, true); title.Dock = DockStyle.Fill; title.AutoSize = false;
         page.Controls.Add(title, 0, 0); page.SetColumnSpan(title, 2);
         page.Controls.Add(Theme.Label(L("Ngôn ngữ đề:", "Question language:"), 9), 0, 1);
         if (exam.SupportsEnglishQuestions)
@@ -77,8 +89,8 @@ public sealed class MosSetupDialog : Form
         (Label Number, Label Caption) Stat(int i, string number, string caption)
         {
             var tile = new Panel { Dock = DockStyle.Fill, Margin = new Padding(0, 4, 0, 8), BackColor = Theme.Surface };
-            var n = Theme.Label(number, 24, true, Theme.Ink); n.Dock = DockStyle.Fill; n.AutoSize = false; n.TextAlign = ContentAlignment.MiddleCenter;
-            var c = Theme.Label(caption, 10); c.Dock = DockStyle.Bottom; c.Height = 34; c.AutoSize = false; c.TextAlign = ContentAlignment.TopCenter;
+            var n = Theme.Label(number, 23, true, Theme.AppColor(exam.App)); n.Dock = DockStyle.Fill; n.AutoSize = false; n.TextAlign = ContentAlignment.MiddleCenter;
+            var c = Theme.Label(caption, 9.5f, true, Theme.Muted); c.Dock = DockStyle.Bottom; c.Height = 34; c.AutoSize = false; c.TextAlign = ContentAlignment.TopCenter;
             tile.Controls.Add(n); tile.Controls.Add(c); stats.Controls.Add(tile, i, 0);
             return (n, c);
         }
@@ -114,9 +126,12 @@ public sealed class MosSetupDialog : Form
         var preview = Theme.Action(L("Xem đề", "Preview"), Theme.Brand, (_, _) => DialogResult = DialogResult.Ignore); preview.Width = 85; buttons.Controls.Add(preview);
         foreach (Button secondary in buttons.Controls)
         {
+            secondary.Height = 40;
+            secondary.Margin = new Padding(5,0,0,0);
             if (secondary == start) continue;
             Theme.SetPrimary(secondary, false);
         }
+        cancel.Width = 86;
         page.Controls.Add(buttons, 0, 6); page.SetColumnSpan(buttons, 2); AcceptButton = start; CancelButton = cancel;
         if (selfReview && !exam.HasTemplate)
         {

@@ -4,12 +4,19 @@ namespace MosTrainer.UI;
 
 public partial class MainForm
 {
-    private Panel _mosSubjects;
+    private readonly MosSubjectGrid _mosSubjects = new();
+    private IReadOnlyList<Exam> _mosBank = Array.Empty<Exam>();
+    private bool _showGroups, _byApp, _switchingSubject;
+    private bool IsMosHome => _program == ExamPrograms.Mos && _appFilter == "all";
+    private readonly Button _byVersionButton = Theme.Button(L("Phiên bản", "Version"), true);
+    private readonly Button _byAppButton = Theme.Button(L("Môn học", "Subject"));
+    private readonly Button _backToSubjects = Theme.Button(L("Trang chủ MOS", "MOS home"));
+    private readonly Label _groupLabel = Theme.Label(L("Nhóm theo", "Group by"), 10, true);
     private CueTextBox _mosSearch;
     private bool _englishMosQuestions;
     private readonly Label _emptyCatalog = Theme.Label("", 11, color: Theme.Muted);
     private readonly Button _clearSearch = Theme.Button(L("Xóa tìm kiếm", "Clear search"));
-    private readonly Font _mosTitleFont = Theme.TextFont(18);
+    private readonly Font _mosTitleFont = Theme.TextFont(18, FontStyle.Bold);
     private int _resultCount;
     private bool _arrangingCatalog;
 
@@ -17,20 +24,31 @@ public partial class MainForm
 
     private void BuildMosSubjects()
     {
-        _mosSubjects = new Panel { Dock = DockStyle.Top, Height = 260, Visible = false, AccessibleName = L("Chọn môn thi MOS", "Choose a MOS application") };
-        var title = Theme.Label("Microsoft Office", 18, color: Theme.Muted); title.Dock = DockStyle.Top; title.AutoSize = false; title.Height = 56;
-        var grid = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 3, RowCount = 1 };
-        for (int i = 0; i < 3; i++) grid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F / 3));
-        int col = 0;
-        foreach (var (app, name) in new[] { ("word", "Word"), ("excel", "Excel"), ("powerpoint", "PowerPoint") })
+        var options = new FlowLayoutPanel
         {
-            var button = new MosAppCard(app, name) { Tag = app };
-            button.Click += (_, _) => Filter(app);
-            grid.Controls.Add(button, col++, 0);
-        }
-        _mosSubjects.Controls.Add(grid); _mosSubjects.Controls.Add(title);
+            Anchor = AnchorStyles.Left, AutoSize = true, AutoSizeMode = AutoSizeMode.GrowAndShrink,
+            Margin = Padding.Empty, WrapContents = false
+        };
+        _groupLabel.Margin = new Padding(0,7,12,0);
+        _byAppButton.Name = "group-by-app";
+        _byVersionButton.Name = "group-by-version";
+        _backToSubjects.Name = "mos-home";
+        _byAppButton.Click += (_, _) => GroupSubjects(true);
+        _byVersionButton.Click += (_, _) => GroupSubjects(false);
+        _backToSubjects.Click += (_, _) => BrowseSubject("all");
+        options.Controls.AddRange(new Control[] { _groupLabel, _byVersionButton, _byAppButton, _backToSubjects });
+        _searchBar.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
+        _searchBar.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
+        _searchBar.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
+        _searchBar.RowStyles.Add(new RowStyle(SizeType.Percent,100));
+        _searchBar.Controls.Add(options,0,0);
         _mosSearch = new CueTextBox { Width = 240, PlaceholderText = L("Tìm kiếm bài thi", "Search exams"), AccessibleName = L("Tìm kiếm bài thi MOS", "Search MOS exams") };
-        _mosSearch.TextChanged += (_, _) => UpdateMosCatalog();
+        _mosSearch.TextChanged += (_, _) =>
+        {
+            if (_switchingSubject) return;
+            if (IsMosHome) Filter("all");
+            else UpdateMosCatalog();
+        };
         _mosSearch.PreviewKeyDown += (_, e) =>
         {
             if (e.KeyCode is Keys.Enter or Keys.Down or Keys.Escape) e.IsInputKey = true;
@@ -44,20 +62,25 @@ public partial class MainForm
             }
             else if (e.KeyCode == Keys.Enter || e.KeyCode == Keys.Down)
             {
-                _tiles.FirstOrDefault(t => t.Visible)?.Focus();
+                if (_showGroups) _mosSubjects.FocusFirst();
+                else _tiles.FirstOrDefault(t => t.Visible)?.Focus();
                 e.SuppressKeyPress = true;
             }
         };
         _clearSearch.AutoSize = false;
         _clearSearch.MinimumSize = Size.Empty;
-        _clearSearch.Size = new Size(112, 28);
+        _clearSearch.Size = new Size(108, 40);
         _clearSearch.Padding = Padding.Empty;
         _clearSearch.Margin = new Padding(4, 1, 0, 0);
         _clearSearch.Visible = false;
         _clearSearch.Click += (_, _) => { _mosSearch.Focus(); _mosSearch.Clear(); };
-        _versionBar.Controls.Add(_mosSearch);
-        _versionBar.Controls.Add(_clearSearch);
-        _versionBar.SizeChanged += (_, _) => FitSearch();
+        var slot = new Panel { Dock = DockStyle.Fill, Margin = new Padding(8,4,0,4) };
+        var search = new InputFrame(_mosSearch, "search") { Dock = DockStyle.Right };
+        slot.Controls.Add(search);
+        slot.SizeChanged += (_, _) => search.Width = Math.Min(slot.ClientSize.Width, UiScale.Pixels(slot,360));
+        _searchBar.Controls.Add(slot,1,0);
+        _clearSearch.Anchor = AnchorStyles.Right;
+        _searchBar.Controls.Add(_clearSearch,2,0);
         _emptyCatalog.AutoSize = false;
         _emptyCatalog.Dock = DockStyle.Fill;
         _emptyCatalog.TextAlign = ContentAlignment.MiddleCenter;
@@ -68,9 +91,42 @@ public partial class MainForm
         var stack = (TableLayoutPanel)_cards.Parent;
         int row = stack.RowCount++; stack.RowStyles.Add(new RowStyle(SizeType.AutoSize)); stack.Controls.Add(_mosSubjects, 0, row);
     }
+
+    private void GroupSubjects(bool byApp)
+    {
+        _byApp = byApp;
+        Theme.SetPrimary(_byAppButton, byApp);
+        Theme.SetPrimary(_byVersionButton, !byApp);
+        Filter("all");
+    }
+
+    private void SetCatalogQuery(string query)
+    {
+        _switchingSubject = true;
+        try { _mosSearch.Text = query; }
+        finally { _switchingSubject = false; }
+    }
+
+    private void BrowseSubject(string app)
+    {
+        bool showVersions = IsMosHome && app != "all";
+        SetCatalogQuery(showVersions ? _mosBank.FirstOrDefault(e => e.AppDisplay.Equals(app, StringComparison.OrdinalIgnoreCase))?.AppDisplay ?? app : "");
+        Filter(showVersions ? "all" : app);
+    }
+
+    private void OpenSubject(MosAppCard card)
+    {
+        if (!CanSee(ExamPrograms.Mos, card.App)) return;
+        _officeVersion = card.Office;
+        _collection = ExamCollections.Practice;
+        UpdateCollectionVisibility();
+        UpdateProgramHeading();
+        SetCatalogQuery("");
+        Filter(card.App);
+    }
+
     private void UpdateMosCatalog()
     {
-        if (_mosSubjects == null) return;
         // Batch the row heights and visibility changes before WinForms measures the grid.
         var stack = _cards.Parent;
         stack.SuspendLayout();
@@ -83,21 +139,28 @@ public partial class MainForm
     {
         bool mos = _program == ExamPrograms.Mos;
         bool allowed = CanSee(_program);
-        bool subjects = mos && allowed && _appFilter == "all" && SearchTerm.Length == 0;
+        bool home = IsMosHome && allowed;
+        bool subjects = _showGroups && allowed;
         _mosSubjects.Visible = subjects;
-        _mosSubjects.Controls.OfType<Label>().First().Text = OfficeVersions.Display(_officeVersion);
+        _pageTitle.Visible = _pageDescription.Visible = !home;
+        _titleRow.Height = home ? 0 : UiScale.Pixels(this, 39);
+        _introRow.Height = home ? 0 : UiScale.Pixels(this, 32);
+        _searchBar.Visible = mos && allowed;
+        _searchRow.Height = mos && allowed ? UiScale.Pixels(this,48) : 0;
+        _groupLabel.Visible = _byVersionButton.Visible = _byAppButton.Visible = home;
+        _backToSubjects.Visible = !home;
         if (subjects) _cards.Visible = false;
-        _mosSubjects.Height = UiScale.Pixels(this, 240);
+
         if (mos)
         {
             _setupHost.Visible = false;
             _pageTitle.Font = _mosTitleFont;
-            _pageTitle.Text = subjects ? L("Trang chủ", "Home") : _appFilter == "all"
-                ? L("Kết quả tìm kiếm", "Search results")
-                : L("Bài thi ", "Exams for ") + (_appFilter == "powerpoint" ? "PowerPoint" : _appFilter == "word" ? "Word" : "Excel");
-            _pageDescription.Text = subjects
-                ? L("Chọn môn hoặc tìm bài theo tên, số bài hay tuần học.", "Choose a subject or search by title, number or week.")
-                : L("Chọn một bài để thiết lập chế độ và bắt đầu.", "Select an exam to choose a mode and begin.");
+            string subject = _appFilter switch { "word" => "Word", "excel" => "Excel", "powerpoint" => "PowerPoint", _ => "MOS" };
+            _pageTitle.Text = subject + " " + _officeVersion;
+            _breadcrumb.Text = home || !allowed
+                ? L("Không gian học viên   /   Trang chủ MOS", "Student workspace   /   MOS home")
+                : L("Trang chủ MOS   /   ", "MOS home   /   ") + _pageTitle.Text;
+            _pageDescription.Text = L("Chọn một bài để xem đề hoặc bắt đầu làm bài.", "Select an exam to preview it or start working.");
         }
         if (mos && !allowed)
         {
@@ -105,27 +168,26 @@ public partial class MainForm
             _pageTitle.Text = L("Chưa có quyền làm bài", "Exam access unavailable");
             _pageDescription.Text = L("Liên hệ quản trị viên để được cấp quyền. Đăng nhập lại sau khi quyền được cập nhật.", "Contact your administrator to request access. Sign in again after your permissions are updated.");
         }
-        _mosSearch.Visible = mos && allowed;
         _clearSearch.Visible = mos && allowed && _mosSearch.TextLength > 0;
-        FitSearch();
-        bool filters = mos && allowed && !subjects;
-        bool collections = filters && HasCollections;
+
+        bool filters = mos && allowed && !home;
+        bool collections = filters && HasCollections && _exams
+            .Where(e => e.ProgramKey == _program && e.OfficeVersionKey == _officeVersion && CanSee(e))
+            .Select(e => e.Category).Distinct().Skip(1).Any();
         _collectionBar.Visible = collections;
-        _collectionRow.Height = collections ? UiScale.Pixels(this, 46) : 0;
+        _collectionRow.Height = collections ? UiScale.Pixels(this, 50) : 0;
         _catalogSummary.Visible = allowed && !subjects;
-        _catalogSummaryRow.Height = allowed && !subjects ? UiScale.Pixels(this, 32) : 0;
+        _catalogSummaryRow.Height = allowed && !subjects ? UiScale.Pixels(this, 39) : 0;
         _appFilterBar.Visible = filters;
-        _appFilterRow.Height = filters ? UiScale.Pixels(this, 48) : 0;
+        _appFilterRow.Height = filters ? UiScale.Pixels(this, 49) : 0;
         ApplyMosSearch();
         _cards.Visible = !subjects && allowed;
     }
 
-    private void FitSearch()
-    {
-        int available = _versionBar.ClientSize.Width - _versions.Right - _mosSearch.Margin.Horizontal;
-        available -= _clearSearch.Width + _clearSearch.Margin.Horizontal;
-        _mosSearch.Width = Math.Max(UiScale.Pixels(this, 120), Math.Min(UiScale.Pixels(this, 300), available));
-    }
+    private static bool MatchesExam(Exam exam, string term) =>
+        term.Length == 0 ||
+        (exam.AppDisplay + " " + exam.NumberedTitle).IndexOf(term, StringComparison.OrdinalIgnoreCase) >= 0 ||
+        (exam.ProjectNumber > 0 && ("Project " + exam.ProjectNumber).Equals(term, StringComparison.OrdinalIgnoreCase));
 
     private void ApplyMosSearch()
     {
@@ -135,9 +197,7 @@ public partial class MainForm
         foreach (var tile in _tiles)
         {
             var exam = tile.Exam;
-            bool match = term.Length == 0 ||
-                (exam.AppDisplay + " " + exam.NumberedTitle).IndexOf(term, StringComparison.OrdinalIgnoreCase) >= 0 ||
-                (exam.ProjectNumber > 0 && ("Project " + exam.ProjectNumber).Equals(term, StringComparison.OrdinalIgnoreCase));
+            bool match = IsMosHome || MatchesExam(exam, term);
             tile.Visible = match;
             if (match) matches.Add(exam);
         }
@@ -152,24 +212,15 @@ public partial class MainForm
         }
         ResizeCatalog(true);
         _cards.ResumeLayout(true);
-        if (_appFilter == "all" && term.Length == 0 && _program == ExamPrograms.Mos)
-        {
-            foreach (var card in _mosSubjects.Controls.OfType<TableLayoutPanel>().SelectMany(p => p.Controls.OfType<MosAppCard>()))
-            {
-                string app = (string)card.Tag;
-                card.Visible = CanSee(ExamPrograms.Mos, app);
-                int count = matches.Count(e => e.App.Equals(app, StringComparison.OrdinalIgnoreCase) ||
-                    app == "powerpoint" && e.App.Equals("ppt", StringComparison.OrdinalIgnoreCase));
-                card.ShowCount(count, ExamCollections.Display(_collection));
-            }
-        }
 
         string module = _appFilter switch { "word" => "Word", "excel" => "Excel", "powerpoint" => "PowerPoint", _ => "MOS" };
         string prefix = $"{module} {OfficeVersions.Normalize(_officeVersion)} – {ExamCollections.Display(_collection)}";
+        int total = IsMosHome ? _mosBank.Count : _tiles.Count;
+        if (IsMosHome) prefix = L("Tất cả phiên bản", "All versions");
         if (_program != ExamPrograms.Mos)
             _catalogSummary.Text = L($"{matches.Count} bộ đề – {CnttExamStructure.RequiredApps(_program).Count} phần trong mỗi đề", $"{matches.Count} exams – {CnttExamStructure.RequiredApps(_program).Count} sections per exam");
         else if (term.Length > 0)
-            _catalogSummary.Text = L($"{prefix} · {matches.Count}/{_tiles.Count} bài phù hợp", $"{prefix} · {matches.Count} of {_tiles.Count} matches");
+            _catalogSummary.Text = L($"{prefix} · {matches.Count}/{total} bài phù hợp", $"{prefix} · {matches.Count} of {total} matches");
         else if (matches.Any(e => e.IsMosMock))
             _catalogSummary.Text = L($"{prefix}: {matches.Count} bài thi · {matches.Sum(e => e.MosProjects.Count)} project", $"{prefix}: {matches.Count} exams · {matches.Sum(e => e.MosProjects.Count)} projects");
         else
@@ -182,8 +233,13 @@ public partial class MainForm
     private void ResizeCatalog(bool force = false)
     {
         if (_arrangingCatalog || _mosSearch == null || IsDisposed) return;
+        if (_showGroups)
+        {
+            _mosSubjects.FitHeight(_catalog.ClientSize.Height - _catalog.Padding.Vertical - UiScale.Pixels(this,50));
+            return;
+        }
         int available = _catalog.ClientSize.Width - _catalog.Padding.Horizontal;
-        int columns = _program != ExamPrograms.Mos ? 3 : Math.Max(1, Math.Min(3, available / UiScale.Pixels(this, 260)));
+        int columns = _program != ExamPrograms.Mos ? 3 : Math.Max(1, Math.Min(3, available / UiScale.Pixels(this, 228)));
         int height = UiScale.Pixels(this, _program != ExamPrograms.Mos ? 178 : _appFilter == "all" ? 154 : 124);
         int rows = Math.Max(1, (_resultCount + columns - 1) / columns);
         if (columns == _cards.ColumnCount && (!force || (rows == _cards.RowStyles.Count &&

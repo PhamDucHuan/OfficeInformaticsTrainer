@@ -14,8 +14,16 @@ internal sealed class CardPanel : Panel
     protected override void OnPaint(PaintEventArgs e)
     {
         base.OnPaint(e);
-        using var pen = new Pen(Theme.Line);
-        e.Graphics.DrawRectangle(pen, 0, 0, Width - 1, Height - 1);
+        if (Padding.Left >= 8)
+        {
+            e.Graphics.Clear(Parent?.BackColor ?? Theme.Canvas);
+            UiArt.Box(e.Graphics, new RectangleF(1,1,Width-3,Height-3),UiScale.Pixels(this,10),BackColor,Theme.Line);
+        }
+        else
+        {
+            using var pen = new Pen(Theme.Line);
+            e.Graphics.DrawRectangle(pen,0,0,Width-1,Height-1);
+        }
     }
 }
 
@@ -50,10 +58,13 @@ internal sealed class ExamTile : Button
     protected override void OnPaint(PaintEventArgs e)
     {
         var g = e.Graphics;
-        g.Clear(UiTween.Blend(Theme.Surface, Theme.BrandLight, _selection.Value + _hover.Value * 0.32F));
         int P(int value) => UiScale.Pixels(this, value);
-        using var border = new Pen(UiTween.Blend(Theme.Line, Theme.Brand, _selection.Value), P(Selected ? 2 : 1));
-        g.DrawRectangle(border, 1, 1, Width - 3, Height - 3);
+        g.Clear(Parent.BackColor);
+        Color accent = Exam.IsCombined ? Theme.Brand : Theme.AppColor(Exam.App);
+        float active = Focused ? 1 : Math.Max(_selection.Value, _hover.Value * .8f);
+        var fill = UiTween.Blend(Theme.Surface, accent, active * .055f);
+        UiArt.Box(g, new RectangleF(2,2,Width-5,Height-5), P(10), fill,
+            UiTween.Blend(Theme.Line,accent,active), Focused || Selected ? P(2) : 1);
         if (!Exam.IsCombined)
         {
             DrawProject(g);
@@ -88,15 +99,19 @@ internal sealed class ExamTile : Button
         {
             var icon = OfficeAppIcons.For(Exam.App);
             if (icon != null) OfficeAppIcons.Draw(graphics, icon, new Rectangle(pad, P(12), P(24), P(24)));
-            TextRenderer.DrawText(graphics, Exam.AppDisplay, label,
+            TextRenderer.DrawText(graphics, Exam.AppVersionDisplay, label,
                 new Rectangle(pad + P(32), P(12), width - P(32), P(24)), Theme.Muted, flags | TextFormatFlags.VerticalCenter | TextFormatFlags.SingleLine);
         }
         int top = ShowSubject ? P(43) : pad;
+        var accent = Theme.AppColor(Exam.App);
+        UiArt.Glyph(graphics, "arrow", new Rectangle(Width-pad-P(17), top+P(2), P(17), P(17)),accent);
         TextRenderer.DrawText(graphics, Exam.NumberedTitle, title,
-            new Rectangle(pad, top, width, Height - top - P(35)), Theme.Ink, flags | TextFormatFlags.WordBreak | TextFormatFlags.EndEllipsis);
+            new Rectangle(pad, top, width-P(18), Height - top - P(35)), Theme.Ink, flags | TextFormatFlags.WordBreak | TextFormatFlags.EndEllipsis);
         string questions = L($"{Exam.QuestionCount} câu hỏi", $"{Exam.QuestionCount} questions");
         string detail = Exam.IsMosMock ? L($"{Exam.MosProjects.Count} project", $"{Exam.MosProjects.Count} projects")
             : Exam.StudyOnly ? L("Có hướng dẫn", "Guidance available") : L($"{Exam.TimeMinutes} phút", $"{Exam.TimeMinutes} minutes");
+        using var rule = new Pen(Theme.Line);
+        graphics.DrawLine(rule,pad,Height-P(39),Width-pad,Height-P(39));
         TextRenderer.DrawText(graphics, questions + "  ·  " + detail, label,
             new Rectangle(pad, Height - P(32), width, P(22)), Theme.Muted, flags | TextFormatFlags.SingleLine | TextFormatFlags.EndEllipsis);
     }

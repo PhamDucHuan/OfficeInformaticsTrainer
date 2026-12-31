@@ -55,7 +55,53 @@ internal static class Program
                     i == 1 ? "Đối chiếu bố cục trang đầu với tệp PDF mẫu. Kiểm tra lề trang, vị trí tiêu đề và khoảng cách giữa các đoạn." :
                     i == 2 ? "Kiểm tra lại định dạng trên trang đầu." : "Đã đáp ứng yêu cầu." } }).ToList();
             using var main = new MainForm(folder, initialOfficeVersion:"2016") { ShowInTaskbar = false, Opacity = 0, Size = new Size(960,620) };
+            using (var login = (Form)Activator.CreateInstance(typeof(MainForm).Assembly.GetType("MosTrainer.UI.LoginForm"), new object[] { null }))
+            {
+                login.ShowInTaskbar = false;
+                login.Opacity = 0;
+                login.Show();
+                Snap(login, "login");
+                var fields = All(login).OfType<TextBox>().ToArray();
+                var secret = fields.Single(f => f.UseSystemPasswordChar);
+                var reveal = All(login).OfType<CheckBox>().Single();
+                reveal.Checked = true;
+                Check("login reveals only on request", !secret.UseSystemPasswordChar);
+                reveal.Checked = false;
+                login.Size = login.MinimumSize;
+                Snap(login, "login-small");
+                Check("compact login fits", fields.Length == 2 && secret.UseSystemPasswordChar &&
+                    All(login).Where(c => c.Visible && c is Button).All(c => login.ClientRectangle.Contains(login.RectangleToClient(c.RectangleToScreen(c.ClientRectangle)))));
+            }
             main.Show();
+            Snap(main, "home");
+            var query = All(main).OfType<TextBox>().Single(t => t.AccessibleName == (en ? "Search MOS exams" : "Tìm kiếm bài thi MOS"));
+            Check("home search usable", query.Visible && query.Width >= 120 && query.Height > 10 &&
+                main.ClientRectangle.Contains(main.RectangleToClient(query.Parent.RectangleToScreen(query.Parent.ClientRectangle))));
+            var subjects = All(main).OfType<Button>().Where(b => b.Visible && b.GetType().Name == "MosAppCard").ToList();
+            Check("three versions with three applications each", subjects.Count == 9 && subjects.Select(b => b.Name).Distinct().Count() == 9 &&
+                subjects.All(b => b.Left >= 0 && b.Right <= b.Parent.Width) && subjects.GroupBy(b => b.Top).All(row => row.Count() == 3));
+            Check("no version combo", !All(main).OfType<ComboBox>().Any(c => c.AccessibleName is "Phiên bản Office" or "Office version"));
+            Button Named(string name) => All(main).OfType<Button>().Single(b => b.Name == name && b.Visible);
+            int TileCount() => All(main).Count(c => c.Visible && c.GetType().Name == "ExamTile");
+            Named("group-by-app").PerformClick();
+            Check("grouping by subject", subjects.GroupBy(b => b.Tag).All(g => g.Select(b => b.Top).Distinct().Count() == 1));
+            Snap(main, "by-subject");
+            Named("group-by-version").PerformClick();
+            Check("grouping by version", subjects.GroupBy(b => b.Name.Split('-').Last()).All(g => g.Select(b => b.Top).Distinct().Count() == 1));
+            Named("word").PerformClick();
+            Check("sidebar offers every Word version", subjects.Count(b => b.Visible) == 3 && subjects.Where(b => b.Visible).All(b => (string)b.Tag == "word"));
+            Named("mos-word-365").PerformClick();
+            Check("365 opens from the home grid", TileCount() == 1 && query.TextLength == 0);
+            Named("mos-home").PerformClick();
+            Named("mos-excel-2019").PerformClick();
+            Check("2019 practice and mock exams", TileCount() == 8 && All(main).OfType<Button>().Count(b => b.Visible && b.Tag is "mock-1" or "mock-2") == 2);
+            Named("mos-home").PerformClick();
+            main.Size = new Size(1500,900);
+            Snap(main, "home-wide");
+            main.Size = main.MinimumSize;
+            Named("mos-word-2016").PerformClick();
+            Check("2016 Word from the same grid", TileCount() == 67);
+            Snap(main, "catalog");
             var file = Path.Combine(output, lang + ".csv");
             main.ShowHistory(file);
             var view = All(main).OfType<HistoryView>().Single();
@@ -76,6 +122,13 @@ internal static class Program
             reload?.PerformClick();
             Check("retry after repair", list.Items.Count == 2 && search.Enabled);
             Snap(main, "history");
+            Check("search frame fits the filter bar", search.Parent.Parent.ClientRectangle.Contains(search.Parent.Bounds));
+            Check("compact history date follows verdict", list.Columns[0].DisplayIndex > list.Columns[6].DisplayIndex);
+            Check("student in first visible column", list.Columns[1].DisplayIndex == 0);
+            main.Size = new Size(1620, 900);
+            Snap(main, "history-wide");
+            main.Size = main.MinimumSize;
+            Snap(main, "history-compact");
             Check("full attempt details", All(view).OfType<RichTextBox>().Single().Text.Contains("00:18:53"));
             search.Text = en ? "Practice" : "Luyện tập";
             Check("search displayed mode", list.Items.Count == 1);

@@ -46,13 +46,16 @@ public class HistoryView : UserControl
             for (int i = 0; i < order.Length; i++) _list.Columns[order[i]].DisplayIndex = i;
             int[] widths = compact ? new[] { 138, 128, 0, 0, 0, 98, 113, 0 } : new[] { 150, 140, 102, 0, 96, 98, 115, 85 };
             int occupied = 0;
+            int room = _list.ClientSize.Width - SystemInformation.VerticalScrollBarWidth;
             for (int i = 0; i < widths.Length; i++)
             {
                 if (i == 3) continue;
-                _list.Columns[i].Width = UiScale.Pixels(this, widths[i]);
+                int target = UiScale.Pixels(this, widths[i]);
+                if (_list.Columns[i].Width != target) _list.Columns[i].Width = target;
                 occupied += _list.Columns[i].Width;
             }
-            _list.Columns[3].Width = Math.Max(UiScale.Pixels(this, compact ? 130 : 220), _list.ClientSize.Width - occupied - 8);
+            int project = Math.Max(UiScale.Pixels(this, compact ? 115 : 180), room - occupied);
+            if (_list.Columns[3].Width != project) _list.Columns[3].Width = project;
         }
         _list.Resize += (_, _) => FitColumns();
         _empty.AutoSize = false;

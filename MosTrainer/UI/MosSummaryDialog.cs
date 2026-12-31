@@ -12,7 +12,7 @@ public sealed class MosSummaryDialog : Form
         BackColor = Theme.Surface; Padding = new Padding(18); MaximizeBox = false; MinimizeBox = false;
         _tree.ItemHeight = UiScale.Pixels(this, 26);
         var top = new Panel { Dock = DockStyle.Top, Height = 112 };
-        var title = Theme.Label(L("Tổng hợp bài thi", "Exam summary"), 19); title.Dock = DockStyle.Top;
+        var title = Theme.Label(L("Tổng hợp bài thi", "Exam summary"), 19, true); title.Dock = DockStyle.Top;
         var legend = Theme.Label(L("✓ Đã xem     ⚑ Xem lại     ● Đã đánh dấu hoàn thành", "✓ Viewed     ⚑ Flagged     ● Marked complete"), 9, color: Theme.Muted); legend.Dock = DockStyle.Bottom; legend.Height = 24; legend.AutoSize = false;
         var search = new CueTextBox { Dock = DockStyle.Bottom, PlaceholderText = L("Tìm project hoặc nội dung câu hỏi", "Search projects or questions"), AccessibleName = L("Tìm câu hỏi MOS", "Search MOS questions") };
         var filter = ReviewUi.Filter(L("Tìm câu hỏi", "Find question"), search);

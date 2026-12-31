@@ -45,7 +45,7 @@ public class ResultView : UserControl
         badge.Dock = DockStyle.Top;
         badge.AutoSize = false;
         badge.Height = 26;
-        var scoreText = Theme.Label($"{score} / {assessment.Maximum}", 27, true);
+        var scoreText = Theme.Label($"{score} / {assessment.Maximum}", 27, true, verdictColor);
         scoreText.Dock = DockStyle.Fill;
         scoreText.AutoSize = false;
         void FitScoreText()

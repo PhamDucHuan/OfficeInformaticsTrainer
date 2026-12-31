@@ -132,7 +132,7 @@ internal static class Program
         Fake fake = null; var options = Options("catalog", () => fake = new Fake());
         using var main = new MainForm(Path.Combine(Root, "MosTrainer", "Exams"), initialOfficeVersion: "2019", studyLaunchOptions: options);
         main.Show(); Application.DoEvents();
-        typeof(MainForm).GetMethod("Filter",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance).Invoke(main,new object[]{"word"});
+        All(main).OfType<Button>().Single(b => b.Name == "mos-word-2019").PerformClick();
         All(main).OfType<Button>().Single(b => (string)b.Tag == "mock-1").PerformClick();
         var tiles = All(main).OfType<Button>().Where(b => b.GetType().Name == "ExamTile").ToList();
         Check("Word catalog shows a seven-project mock exam",tiles.Count==1 && tiles[0].AccessibleName.Contains("7 project, 35 câu"));
@@ -165,11 +165,13 @@ internal static class Program
             Check("Search keeps keyboard focus", search.Focused);
         }
 
+        Find("Excel 2019");
+        Check("Search a specific subject and version", All(main).Single(c => c.Visible && c.GetType().Name == "MosAppCard").Name == "mos-excel-2019");
         Find("67");
-        CheckMatch("1/110");
+        CheckMatch("1/143");
         clear.PerformClick();
-        Check("Clear returns to three applications", All(main).Count(c => c.Visible && c.GetType().Name == "MosAppCard") == 3 && search.Focused);
-        All(main).OfType<Button>().Single(b => b.Visible && (string)b.Tag == "word").PerformClick();
+        Check("Clear returns to all nine cards", All(main).Count(c => c.Visible && c.GetType().Name == "MosAppCard") == 9 && search.Focused);
+        All(main).OfType<Button>().Single(b => b.Visible && b.Name == "mos-word-2016").PerformClick();
         Check("Word has 67 exams", VisibleTiles().Count == 67);
         foreach (int width in new[] { 960, 1180, 1366, 1920 })
         {

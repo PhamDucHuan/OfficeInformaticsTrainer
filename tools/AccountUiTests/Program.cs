@@ -40,8 +40,9 @@ internal static class Program
         form.Show();
         Application.DoEvents();
         var controls = All(form).ToList();
-        Check(controls.Any(c => c.AccessibleName == "Chọn môn Word" && c.Visible), "Word card visible after signing in");
-        Check(controls.Where(c => c.AccessibleName is "Chọn môn Excel" or "Chọn môn PowerPoint").All(c => !c.Visible), "Other MOS cards hidden");
+        var cards = controls.Where(c => c.Visible && c.GetType().Name == "MosAppCard").ToList();
+        Check(cards.Count == 3 && cards.All(c => c.AccessibleName.StartsWith("Chọn môn Word ")), "Word cards visible for all three versions");
+        Check(controls.Where(c => c.Name.StartsWith("mos-excel-") || c.Name.StartsWith("mos-powerpoint-")).All(c => !c.Visible), "Other MOS cards hidden");
         Check(controls.OfType<Button>().Where(b => b.Text.Contains("Thi CNTT")).All(b => !b.Visible), "CNTT navigation hidden for a Word-only account");
         typeof(MainForm).GetMethod("Filter", BindingFlags.NonPublic | BindingFlags.Instance).Invoke(form, new object[] { "excel" });
         Application.DoEvents();

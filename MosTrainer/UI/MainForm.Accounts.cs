@@ -15,6 +15,8 @@ public partial class MainForm
 
     private void RefreshPermissions()
     {
+        _mosBank = MosMockExams.ForCatalog(_exams.Where(e => e.ProgramKey == ExamPrograms.Mos && CanSee(e)));
+        _mosSubjects.Bind(_mosBank, OpenSubject);
         foreach (var entry in _programNav) entry.Value.Visible = CanSee(entry.Key);
         if (CanSee(_program))
         {

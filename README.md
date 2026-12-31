@@ -284,11 +284,11 @@ dotnet run --project tools/StudyLaunchTests/StudyLaunchTests.csproj -- . --grade
 Chi tiết nhập đề ở `artifacts/cntt-import`; kiểm thử tự mở ứng dụng ở
 `artifacts/study-launch-tests`.
 
-Trong **Thi MOS**, chọn phiên bản **Office 365**, **Office 2019** hoặc **Office 2016**,
-rồi chọn Word, Excel hoặc PowerPoint. Ba bài mẫu ban đầu nằm trong **Office 365**;
-Office 2019 và Office 2016 có các bộ ôn luyện riêng bên dưới. Khi đổi phiên bản,
-bộ lọc ứng dụng và họ tên học viên được giữ lại. Lựa chọn này phân loại bộ đề;
-bài làm vẫn mở bằng Microsoft Office đã cài trên máy.
+Trên **Trang chủ MOS**, chọn trực tiếp thẻ môn trong nhóm **Microsoft 365 Apps**,
+**Microsoft Office 2019** hoặc **Microsoft Office 2016**. Mỗi thẻ hiển thị số bài ôn
+và số bài thi thử hiện có. Chọn **Nhóm theo → Môn học** để xem các phiên bản cạnh nhau.
+Ô tìm kiếm trên trang chủ tìm theo môn, phiên bản hoặc bài thi. Khi đã mở một môn,
+ô tìm kiếm lọc các bài trong danh sách hiện tại. Bài làm mở bằng Office đã cài trên máy.
 
 Để bổ sung đề, đặt thư mục đề mới (gồm `exam.json` và file mẫu) bên trong `Exams`.
 Ví dụ metadata cho đề Word 2019:
@@ -709,8 +709,8 @@ trong câu 8 mở hộp chọn đường dẫn, ghi nhớ lựa chọn cho các 
 Kiểm thử: `dotnet run --project tools/CertificateTests -- D:\UNITY\APPMOSTrainer`.
 
 
-Giao diện MOS theo video tham chiếu: trang chủ chọn Word/Excel/PowerPoint, chọn phiên bản,
-chọn bài và mở thiết lập Đào tạo/Kiểm tra. Logo Tin Học Cần Thơ thay cho thương hiệu của mẫu.
+Trên trang chủ MOS, chọn thẻ môn tương ứng với phiên bản,
+rồi chọn bài và mở thiết lập Đào tạo/Kiểm tra. Logo Tin Học Cần Thơ thay cho thương hiệu của mẫu.
 Thanh đề đặt dưới Office gồm đồng hồ, Tổng hợp, Làm lại project, Lưu bài, Chấm project,
 tab Tổng quan/câu hỏi và các nút Câu trước, Hoàn thành, Xem lại, Câu tiếp. Trong chế độ Đào tạo
 có hướng dẫn và chấm từng câu. Tổng hợp có tìm kiếm, trạng thái đã xem/xem lại/hoàn thành,

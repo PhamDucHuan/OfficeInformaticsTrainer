@@ -6,6 +6,9 @@ internal static class Theme
     private static readonly Dictionary<string, string> Values = ReadTheme();
     private static readonly string Typeface = Values["font"].Trim('"');
     public static readonly Color Brand = ReadColor("brand");
+    public static readonly Color Banner = ReadColor("banner");
+    public static readonly Color BannerEnd = ReadColor("banner-end");
+    public static readonly Color Mint = ReadColor("mint");
     public static readonly Color BrandLight = ReadColor("brand-light");
     public static readonly Color Navy = ReadColor("navy");
     public static readonly Color NavActive = ReadColor("nav-active");
@@ -93,6 +96,7 @@ internal static class Theme
     public static void SetNavigation(Button button, bool selected)
     {
         Solid(button, selected ? NavActive : Navy);
+        if (button is MotionButton nav) nav.Current = selected;
         button.FlatAppearance.MouseOverBackColor = NavActive;
     }
 
