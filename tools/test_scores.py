@@ -81,6 +81,8 @@ def run(folder, args):
             csrf = re.search(r'name="csrf" value="([^"]+)"', login)[1]
             accounts = page("/", dict(action="login", username="test.admin", password=password, csrf=csrf))
             assert "Xem điểm" in accounts and "Chưa nhận được điểm" in page("/?scores=1")
+            for student_id in (2, 3, 4):
+                assert f'href="?scores=1&amp;student={student_id}"' in accounts
             if args.desktop:
                 subprocess.run(["dotnet", "run", "--project", "tools/ScoreSyncTests", "-c", "Release",
                                 "-p:NuGetAudit=false", "--", str(folder), base, str(ROOT / "MosTrainer/Exams")],
@@ -121,6 +123,16 @@ def run(folder, args):
             html = page("/?scores=1&verdict=fail&subject=mos-excel")
             assert "21 lượt nộp" in html and "Trang sau" in html and html.count('class="score-value"') == 20
             assert "Trang trước" in page("/?scores=1&verdict=fail&subject=mos-excel&page=2")
+            # Follow the actual student-specific links, including pagination and an empty record.
+            personal = page("/?scores=1&student=3")
+            assert 'name="student" value="3"' in personal and "22 lượt nộp" in personal
+            next_page = re.search(r'href="([^"]+)">Trang sau</a>', personal)[1].replace("&amp;", "&")
+            assert next_page.startswith("?scores=1&student=3&")
+            last = page("/" + next_page)
+            assert last.count('class="score-value"') == 2 and "word.user" not in last
+            empty = page("/?scores=1&student=2&subject=mos-excel")
+            assert "0 lượt nộp" in empty and "excel.user" not in empty and 'class="score-value"' not in empty
+            assert 'href="?scores=1&amp;student=2">Xóa lọc' in empty
             api(dict(action="logout"), token)
             api(report, token, 401)
             with sqlite3.connect(folder / "database/accounts.sqlite") as db:
